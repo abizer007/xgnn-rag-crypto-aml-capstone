@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/investigation_report/1.0.0",
+  "title": "Investigation Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_id",
+    "prediction_id",
+    "corpus_version",
+    "retrieval_configuration_checksum",
+    "status",
+    "model_output",
+    "documentary_evidence",
+    "analyst_conclusions",
+    "citations",
+    "unsupported_claims",
+    "citation_failures"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "prediction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "corpus_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieval_configuration_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "COMPLETE",
+        "INSUFFICIENT_EVIDENCE",
+        "FAILED"
+      ]
+    },
+    "model_output": {
+      "type": "object"
+    },
+    "documentary_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "analyst_conclusions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "unsupported_claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "citation_failures": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

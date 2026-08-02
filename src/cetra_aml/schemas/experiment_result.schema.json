@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/experiment_result/1.0.0",
+  "title": "Experiment Result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "experiment_id",
+    "hypothesis",
+    "changed_variable",
+    "expected_observation",
+    "stopping_rule",
+    "git_commit",
+    "configuration_checksum",
+    "dataset_checksum",
+    "split_identifier",
+    "feature_manifest_identifier",
+    "seed",
+    "model",
+    "loss",
+    "imbalance_strategy",
+    "calibration_method",
+    "hardware",
+    "software_environment",
+    "start_time",
+    "elapsed_time",
+    "peak_ram",
+    "peak_vram",
+    "checkpoint_path",
+    "predictions_path",
+    "explanations_path",
+    "retrieval_outputs_path",
+    "metrics",
+    "failure_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "experiment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hypothesis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "changed_variable": {
+      "type": "string",
+      "minLength": 1
+    },
+    "expected_observation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stopping_rule": {
+      "type": "string",
+      "minLength": 1
+    },
+    "git_commit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "configuration_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "split_identifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "feature_manifest_identifier": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    },
+    "loss": {
+      "type": "string",
+      "minLength": 1
+    },
+    "imbalance_strategy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "calibration_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "hardware": {
+      "type": "string",
+      "minLength": 1
+    },
+    "software_environment": {
+      "type": "string",
+      "minLength": 1
+    },
+    "start_time": {
+      "type": "string",
+      "minLength": 1
+    },
+    "elapsed_time": {
+      "type": "number"
+    },
+    "peak_ram": {
+      "type": "number"
+    },
+    "peak_vram": {
+      "type": "number"
+    },
+    "checkpoint_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "predictions_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "explanations_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieval_outputs_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "metrics": {
+      "type": "object"
+    },
+    "failure_status": {
+      "enum": [
+        "SUCCEEDED",
+        "FAILED",
+        "ABORTED"
+      ]
+    }
+  }
+}

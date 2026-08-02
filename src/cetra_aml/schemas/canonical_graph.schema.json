@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/canonical_graph.schema.json",
+  "title": "CETRA-AML canonical graph interchange",
+  "type": "object",
+  "required": ["schema_version", "graph_id", "dataset_id", "representation", "directed", "nodes", "edges"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "graph_id": {"type": "string", "minLength": 1},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "representation": {"type": "string", "minLength": 1},
+    "directed": {"type": "boolean"},
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["graph_id", "node_id", "node_type", "dataset_id"],
+        "properties": {
+          "graph_id": {"type": "string"}, "node_id": {"type": "string"},
+          "node_type": {"type": "string"}, "dataset_id": {"type": "string"},
+          "label": {}, "label_provenance": {}, "feature_reference": {},
+          "source_file_provenance": {}, "subgraph_id": {}, "split_visibility": {}
+        },
+        "additionalProperties": true
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["graph_id", "edge_id", "edge_type", "relation_type", "source_node", "destination_node", "direction", "original_record_identifier", "dataset_id"],
+        "properties": {
+          "graph_id": {"type": "string"}, "edge_id": {"type": "string"},
+          "edge_type": {"type": "string"}, "relation_type": {"type": "string"},
+          "source_node": {"type": "string"}, "destination_node": {"type": "string"},
+          "direction": {"enum": ["directed", "undirected"]}, "timestamp": {},
+          "amount": {"type": ["number", "string"]}, "currency": {},
+          "original_record_identifier": {"type": "string"}, "label": {},
+          "label_provenance": {}, "dataset_id": {"type": "string"},
+          "source_file_provenance": {}, "subgraph_id": {}, "split_visibility": {}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

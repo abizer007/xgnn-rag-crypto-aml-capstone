@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cetra-aml"
+version = "0.2.0"
+description = "Research contracts and validated dataset-adapter foundation for CETRA-AML"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = {text = "Research-only; source dataset and corpus licences apply separately"}
+authors = [{name = "CETRA-AML Research Team"}]
+dependencies = [
+  "jsonschema>=4.23,<5",
+  "numpy>=1.26,<2",
+  "PyYAML>=6.0,<7",
+]
+
+[project.optional-dependencies]
+graph = ["networkx>=3.2,<4", "torch>=2.2,<3", "torch-geometric>=2.5,<3"]
+ml = ["scikit-learn>=1.4,<2", "pandas>=2.2,<3"]
+rag = ["rank-bm25>=0.2.2,<1", "sentence-transformers>=3,<6", "faiss-cpu>=1.8,<2", "chromadb>=0.5,<2"]
+dashboard = ["streamlit>=1.37,<2"]
+dev = [
+  "mypy>=1.11,<2",
+  "pre-commit>=3.8,<5",
+  "pytest>=8.3,<10",
+  "pytest-cov>=5,<8",
+  "ruff>=0.6,<1",
+  "types-PyYAML>=6.0.12",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cetra_aml = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-config --strict-markers"
+testpaths = ["tests"]
+markers = [
+  "data_integration: optional tests requiring lawfully acquired local real datasets",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF"]
+ignore = ["E501"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["cetra_aml"]
+exclude = ["scripts/"]

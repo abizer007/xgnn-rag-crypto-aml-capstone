@@ -1,0 +1,11 @@
+schema_version: 1.0.0
+amlsim:
+  primary_view: account_transaction_multigraph
+  directed: true
+  weighted: true
+  node_identifier: ACCOUNT_ID
+  edge_identifier: TX_ID
+  source_field: SENDER_ACCOUNT_ID
+  destination_field: RECEIVER_ACCOUNT_ID
+  timestamp_field: TIMESTAMP
+  amount_field: TX_AMOUNT

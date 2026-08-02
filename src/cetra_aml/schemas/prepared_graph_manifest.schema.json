@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prepared scalable graph manifest",
+  "type": "object",
+  "required": ["schema_version", "dataset_id", "graph_id", "representation", "directed", "weighted", "node_count", "edge_count", "node_identifier_field", "edge_identifier_field", "source_file_provenance", "checksum", "split_visibility_metadata"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "graph_id": {"type": "string", "minLength": 1},
+    "representation": {"type": "string", "minLength": 1},
+    "directed": {"type": "boolean"},
+    "weighted": {"type": "boolean"},
+    "node_count": {"type": "integer", "minimum": 0},
+    "edge_count": {"type": "integer", "minimum": 0},
+    "node_identifier_field": {"type": "string"},
+    "edge_identifier_field": {"type": "string"},
+    "source_file_provenance": {"type": "string"},
+    "checksum": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "split_visibility_metadata": {"type": "string"}
+  },
+  "additionalProperties": true
+}

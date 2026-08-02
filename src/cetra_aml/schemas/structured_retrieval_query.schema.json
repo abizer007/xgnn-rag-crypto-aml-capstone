@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/structured_retrieval_query/1.0.0",
+  "title": "Structured Retrieval Query",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "query_id",
+    "query_track",
+    "prediction_id",
+    "terms",
+    "filters"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "query_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "query_track": {
+      "enum": [
+        "prediction_only",
+        "raw_transaction_summary",
+        "explanation_conditioned",
+        "motif_aware",
+        "confidence_aware",
+        "similar_case",
+        "regulation_typology",
+        "threat_intelligence"
+      ]
+    },
+    "prediction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "filters": {
+      "type": "object"
+    },
+    "corpus_version": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

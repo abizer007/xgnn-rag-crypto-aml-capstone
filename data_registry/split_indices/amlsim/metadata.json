@@ -1,0 +1,92 @@
+{
+  "checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+  "configuration": "configs/splits/default.yaml",
+  "counts": {
+    "stratified_random": {
+      "test": 198487,
+      "train": 926263,
+      "validation": 198484
+    },
+    "temporal": {
+      "test": 200118,
+      "train": 923579,
+      "validation": 199537
+    }
+  },
+  "dataset_id": "amlsim",
+  "edge_boundary_policy": "transaction edges inherit the split of their own timestamp; no future edge is training-visible",
+  "equal_timestamp_policy": "keep native timestamp groups together; stable TX_ID tie ordering within artifacts",
+  "input_checksum": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "label_distributions": {
+    "stratified_random": {
+      "test": {
+        "fraud": 259,
+        "non_fraud": 198228
+      },
+      "train": {
+        "fraud": 1203,
+        "non_fraud": 925060
+      },
+      "validation": {
+        "fraud": 257,
+        "non_fraud": 198227
+      }
+    },
+    "temporal": {
+      "test": {
+        "fraud": 274,
+        "non_fraud": 199844
+      },
+      "train": {
+        "fraud": 1167,
+        "non_fraud": 922412
+      },
+      "validation": {
+        "fraud": 278,
+        "non_fraud": 199259
+      }
+    }
+  },
+  "ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "setting": "transductive for random/temporal; typology OOD for source ALERT_TYPE holdout",
+  "storage": {
+    "encoding": {
+      "0": "train",
+      "1": "validation",
+      "2": "test"
+    },
+    "identifier_array": "indices.npz"
+  },
+  "strategies": [
+    "stratified_random",
+    "temporal",
+    "rolling_temporal_metadata",
+    "group_aware_alert",
+    "typology_held_out"
+  ],
+  "temporal_ranges": {
+    "test": {
+      "maximum": 199,
+      "minimum": 170
+    },
+    "train": {
+      "maximum": 139,
+      "minimum": 0
+    },
+    "validation": {
+      "maximum": 169,
+      "minimum": 140
+    }
+  },
+  "unknown_label_count": 0,
+  "unsupported_or_blocked": {
+    "inductive_entity": "BLOCKED_ENTITY_CONNECTIVITY: account graph connectivity prevents a useful three-way fully inductive split",
+    "official_native": "UNSUPPORTED: no official split file is local"
+  }
+}

@@ -1,0 +1,641 @@
+schema_version: 1.0.0
+records:
+- id: P1
+  title: An Explainable Graph Neural Network Framework for Anti-Money Laundering in Cryptocurrency Transactions
+    Using the Elliptic Dataset
+  authors: Oluwatosin Lawal; Awele Okolie; Callistus Obunadike
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.5121/ijnsa.2025.17602
+  source_file: research_sources/papers/17625ijnsa02.pdf
+  dataset: Elliptic
+  graph_unit: transaction node
+  task: illicit classification
+  model: GCN
+  imbalance_method: class weighting; focal loss
+  split_protocol: random
+  explanation_method: GNNExplainer
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P2
+  title: Enhancing Cryptocurrency Fraud Detection with Hybrid Feature-Graph Learning
+  authors: Suryam Srivastava; Rajendra Bahadur Singh
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICOCT64433.2025.11118689
+  source_file: research_sources/papers/Enhancing_Cryptocurrency_Fraud_Detection_with_Hybrid_Feature-Graph_Learning.pdf
+  dataset: Elliptic
+  graph_unit: transaction node
+  task: fraud classification
+  model: hybrid MLP/GCN/GAT
+  imbalance_method: focal loss
+  split_protocol: temporal windows
+  explanation_method: SHAP
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P3
+  title: AI-Based Framework for Classifying Cryptocurrency Exchanges through Transaction Feature Analysis
+  authors: Won-Woong Kim; Soo-oh Yang; Jaejun Lee; Byung Wan Suh; Joonhong Kim; Sang-Yong Kang; Kibeom
+    Hong
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICBC64466.2025.11114507
+  source_file: research_sources/papers/AI-Based_Framework_for_Classifying_Cryptocurrency_Exchanges_through_Transaction_Feature_Analysis.pdf
+  dataset: Bitcoin exchange data
+  graph_unit: heterogeneous entity
+  task: exchange classification
+  model: HGT; HAN; R-GCN; trees
+  imbalance_method: UNKNOWN
+  split_protocol: random 80/20
+  explanation_method: feature importance
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P4
+  title: Cryptocurrency Money Laundering Techniques and AI-Driven Detection Approaches
+  authors: Naaja Fouzy; Mourad Elhadef; Hajer Zarouk; Anas Jawish; Kennedy Modugu
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICIICE69672.2026.11565462
+  source_file: research_sources/papers/Cryptocurrency_Money_Laundering_Techniques_and_AI-Driven_Detection_Approaches.pdf
+  dataset: multiple reviewed
+  graph_unit: review
+  task: systematic review
+  model: multiple
+  imbalance_method: multiple
+  split_protocol: not applicable
+  explanation_method: not applicable
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P5
+  title: Explaining the Prediction of Cryptocurrency Money Laundering Transactions Using XAI
+  authors: Ekta Unagar; Bhavesh Borisaniya
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1007/s12046-025-02899-4
+  source_file: research_sources/papers/XAI.pdf
+  dataset: cryptocurrency transactions
+  graph_unit: transaction graph
+  task: illicit classification
+  model: graph models
+  imbalance_method: UNKNOWN
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: GraphLIME; GNNExplainer
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P6
+  title: 'Detecting Illicit Transactions in Bitcoin: A Wavelet-Temporal Graph Transformer Approach for
+    Anti-Money Laundering'
+  authors: Ziqian Lin; Qining Luo; Dongze Wu; Jie Shen; Lingying Li; Xunyi Nong; Zhenkai Qin
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1038/s41598-025-23901-3
+  source_file: research_sources/papers/Detecting illicit transactions in bitcoin_ a wavelet-temporal graph  transformer
+    approach for anti- money laundering.pdf
+  dataset: Elliptic
+  graph_unit: transaction node
+  task: illicit classification
+  model: ChronoWave-GNN
+  imbalance_method: PENDING_VERIFICATION
+  split_protocol: rolling chronological
+  explanation_method: attention
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P7
+  title: Graph Contrastive Pre-training for Anti-money Laundering
+  authors: Hanbin Lu; Haosen Wang
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1007/s44196-024-00720-4
+  source_file: research_sources/papers/Graph Contrastive Pre training for Anti Money Laundering.pdf
+  dataset: Elliptic; AMLworld
+  graph_unit: transaction node
+  task: label-scarce classification
+  model: GCPAL/GIN
+  imbalance_method: contrastive views
+  split_protocol: label scarcity
+  explanation_method: not applicable
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P8
+  title: Behavioural Analysis for Money Laundering Activity in the Bitcoin Network
+  authors: Kanistan Raseswaran; Jeyakumar Samantha Tharani; Vallipuram Muthukkumarasamy
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICBC64466.2025.11185094
+  source_file: research_sources/papers/Behavioural_Analysis_for_Money_Laundering_Activity_in_the_Bitcoin_Network.pdf
+  dataset: Elliptic++
+  graph_unit: transaction/entity
+  task: illicit classification
+  model: LR; RF; XGBoost
+  imbalance_method: SMOTE
+  split_protocol: temporal
+  explanation_method: SHAP
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P9
+  title: 'FinFraud-LLM: Exploring Large Language Models for Financial Fraud Detection'
+  authors: Johnson Chen; Joshua Quintano; Yao Qiang
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICDMW69685.2025.00407
+  source_file: research_sources/papers/FinFraud-LLM_Exploring_Large_Language_Models_for_Financial_Fraud_Detection.pdf
+  dataset: IEEE-CIS
+  graph_unit: tabular row
+  task: fraud classification
+  model: LLM; XGBoost
+  imbalance_method: class imbalance discussed
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: natural-language rationale
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P10
+  title: LLM-Guided Subgraph Synthesis for Bitcoin Money Laundering Detection
+  authors: Jeongheon Kim; James Won-Ki Hong
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICBC67748.2026.11575444
+  source_file: research_sources/papers/LLM-Guided_Subgraph_Synthesis_for_Bitcoin_Money_Laundering_Detection.pdf
+  dataset: Elliptic; IBM AML synthetic
+  graph_unit: subgraph
+  task: illicit classification
+  model: RF; GCN; Skip-GCN
+  imbalance_method: LLM synthesis
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: synthetic motif
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P11
+  title: Deep Neural Networks for Anti Money Laundering Using Explainable Artificial Intelligence
+  authors: Giannis Konstantinidis; Alexander Gegov
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/IS61756.2024.10705194
+  source_file: research_sources/papers/Deep_Neural_Networks_for_Anti_Money_Laundering_Using_Explainable_Artificial_Intelligence.pdf
+  dataset: PaySim
+  graph_unit: transaction row
+  task: AML classification
+  model: DNN
+  imbalance_method: SMOTE
+  split_protocol: random subset
+  explanation_method: SHAP
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P12
+  title: An Explainable Ensemble Framework for Ethereum Fraud Detection Using SHAP-Based Interpretations
+  authors: Assal Aminian; Zining Wang
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICBC67748.2026.11575445
+  source_file: research_sources/papers/An_Explainable_Ensemble_Framework_for_Ethereum_Fraud_Detection_Using_SHAP-Based_Interpretations.pdf
+  dataset: Ethereum fraud
+  graph_unit: account row
+  task: fraud classification
+  model: XGBoost ensemble
+  imbalance_method: undersampling
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: TreeSHAP
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P13
+  title: Detection of Abnormal Bitcoin Transactions Based on Graph Convolutional Neural Networks
+  authors: Xiaoyan Zhu; Mingyu Liu; Hanlei Fu; Yangqing Liu; Lingling Chen; others PENDING_VERIFICATION
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICIPCA65645.2025.11138468
+  source_file: research_sources/papers/Detection_of_Abnormal_Bitcoin_Transactions_Based_on_Graph_Convolutional_Neural_Networks.pdf
+  dataset: Elliptic++
+  graph_unit: transaction node
+  task: abnormal classification
+  model: GCN with local hash attention
+  imbalance_method: SMOTE; focal loss
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: attention
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P14
+  title: 'The Shape of Money Laundering: Subgraph Representation Learning on the Blockchain with the Elliptic2
+    Dataset'
+  authors: Claudio Bellei; Muhua Xu; Ross Phillips; Tom Robinson; Mark Weber; Tim Kaler; Charles E. Leiserson;
+    Arvind; Jie Chen
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: UNKNOWN
+  source_file: research_sources/papers/Shape of money laundering Subgraph representation learning on blockchain
+    with Elliptic2 Dataset.pdf
+  dataset: Elliptic2
+  graph_unit: subgraph
+  task: suspicious-subgraph classification
+  model: GNN-Seg; Sub2Vec; GLASS
+  imbalance_method: class imbalance
+  split_protocol: disjoint subgraph PENDING_VERIFICATION
+  explanation_method: subgraph membership
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P15
+  title: Machine Learning in Money Laundering Detection Over Blockchain Technology
+  authors: Algimantas Venčkauskas; Šarūnas Grigaliūnas; Linas Pocius; Rasa Brūzgienė; Andrejs Romanovs
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ACCESS.2024.3452003
+  source_file: research_sources/papers/Machine_Learning_in_Money_Laundering_Detection.pdf
+  dataset: PENDING_VERIFICATION
+  graph_unit: transaction row
+  task: AML classification
+  model: XGBoost; RF; neural networks
+  imbalance_method: PENDING_VERIFICATION
+  split_protocol: random
+  explanation_method: feature importance
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P16
+  title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+  authors: Patrick Lewis; Ethan Perez; Aleksandra Piktus; Fabio Petroni; Vladimir Karpukhin; Naman Goyal;
+    Heinrich Küttler; Mike Lewis; Wen-tau Yih; Tim Rocktäschel; Sebastian Riedel; Douwe Kiela
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: UNKNOWN
+  source_file: research_sources/papers/RAG intensive NLP tasks.pdf
+  dataset: knowledge-intensive NLP benchmarks
+  graph_unit: passage
+  task: generation
+  model: RAG-Sequence; RAG-Token
+  imbalance_method: not applicable
+  split_protocol: benchmark splits
+  explanation_method: dense retrieval
+  retrieval_method: dense retrieval
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P17
+  title: Money Laundering Detection Using A Transaction-Based Graph Learning Approach
+  authors: Huu Huong; Xuan Nguyen; Tran Khanh Dang; Phat T. Tran-Truong
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/IMCOM60618.2024.10418307
+  source_file: research_sources/papers/Money_Laundering_Detection_Using_A_Transaction-Based_Graph_Learning_Approach.pdf
+  dataset: bank transactions
+  graph_unit: transaction graph
+  task: suspicious classification
+  model: graph embedding; RF
+  imbalance_method: PENDING_VERIFICATION
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: not applicable
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P18
+  title: 'RMGANets: Reinforcement Learning-Enhanced Multi-Relational Attention Graph-Aware Network for
+    Anti-Money Laundering Detection'
+  authors: Qianyu Wang; Wei-Tek Tsai; Bowen Du
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1007/s40747-024-01615-9
+  source_file: research_sources/papers/RMGANets reinforcement learning enhanced multi relational attention
+    graph aware network for anti money laundering detection.pdf
+  dataset: PENDING_VERIFICATION
+  graph_unit: multi-relational graph
+  task: AML classification
+  model: RMGANets
+  imbalance_method: masked information recovery
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: attention
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P19
+  title: Exploring the In-Context Learning Capabilities of LLMs for Money Laundering Detection in Financial
+    Graphs
+  authors: Erfan Pirmorad
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: UNKNOWN
+  source_file: research_sources/papers/Exploring_the_In-Context_Learning_Capabilities_of_.pdf
+  dataset: IBM AML synthetic
+  graph_unit: k-hop subgraph
+  task: suspicious reasoning
+  model: LLM
+  imbalance_method: not applicable
+  split_protocol: few-shot
+  explanation_method: serialized subgraph rationale
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P20
+  title: Structural Entropy Minimization Combining Graph Representation for Money Laundering Identification
+  authors: Shaojiang Wang; Pengcheng Wang; Bin Wu; Yifan Zhu; Wei Luo; Yicheng Pan
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1007/s13042-024-02129-z
+  source_file: research_sources/papers/Structural Entropy Minimization Combining Graph Representation
+    for Money Laundering Identification.pdf
+  dataset: PENDING_VERIFICATION
+  graph_unit: community graph
+  task: unsupervised laundering identification
+  model: SEGE
+  imbalance_method: label scarcity
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: community structure
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P21
+  title: 'FFDM-GNN: A Financial Fraud Detection Model Using Graph Neural Network'
+  authors: Abhishek Kesharwani; Prashant Shukla
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1109/ICCSC62048.2024.10830438
+  source_file: research_sources/papers/FFDM__GNNA_Financial_Fraud_Detection_Model_using_Graph_Neural_Network.pdf
+  dataset: IEEE-CIS
+  graph_unit: constructed transaction graph
+  task: fraud classification
+  model: GCN
+  imbalance_method: node sampling
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: feature importance
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P22
+  title: Explainable and Fair Anti-Money Laundering Models Using a Reproducible SHAP Framework for Financial
+    Institutions
+  authors: Pristly Turjo Mazumder
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1007/s44163-026-00944-7
+  source_file: research_sources/papers/s44163-026-00944-7.pdf
+  dataset: synthetic AML
+  graph_unit: transaction row
+  task: AML classification
+  model: LR; RF; MLP
+  imbalance_method: class weights; SMOTE-Tomek; focal loss
+  split_protocol: frozen split
+  explanation_method: TreeSHAP; KernelSHAP
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P23
+  title: Graph Neural Network for Fraud Detection via Context Encoding and Adaptive Aggregation
+  authors: Chaoli Lou; Yueyang Wang; Jianing Li; Yueru Qian; Xiuhua Li
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1016/j.eswa.2024.125473
+  source_file: research_sources/papers/Graph neural network for fraud detection via context encoding and
+    adaptive aggregation.pdf
+  dataset: fraud graphs
+  graph_unit: entity graph
+  task: fraud classification
+  model: CAFD
+  imbalance_method: adaptive aggregation
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: context weights
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P24
+  title: Fraud Detection Based on GNNs with Local Augmentation and Adaptive Relation Aggregation
+  authors: Zhou Mengzhe; Chen Jindong; Zhang Wen; Yan Zhihua
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1016/j.eswa.2025.130110
+  source_file: research_sources/papers/Fraud Detection Based on GNNs with Local Augmentation and Adaptive
+    Relation Aggregation.pdf
+  dataset: fraud graphs
+  graph_unit: multi-relational graph
+  task: fraud classification
+  model: GNN-LAARA
+  imbalance_method: local augmentation
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: relation weights
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P25
+  title: Metapath-Guided Graph Neural Networks for Financial Fraud Detection
+  authors: Junjie Qian; Guoxiang Tong
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1016/j.compeleceng.2025.110428
+  source_file: research_sources/papers/Metapath guided graph neural networks for financial fraud detection.pdf
+  dataset: YelpChi; Amazon
+  graph_unit: heterogeneous fraud graph
+  task: fraud classification
+  model: Metapath-GNN
+  imbalance_method: class imbalance
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: metapath attention
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: P26
+  title: An Imbalanced Learning Method Based on Graph Tran-SMOTE for Fraud Detection
+  authors: Jintao Wen; Xianghong Tang; Jianguang Lu
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: 10.1038/s41598-024-67550-4
+  source_file: research_sources/papers/An Imbalanced Learning Method Based on Graph Tran-SMOTE for Fraud
+    Detection.pdf
+  dataset: YelpChi; Amazon
+  graph_unit: fraud graph
+  task: fraud classification
+  model: Graph Tran-SMOTE
+  imbalance_method: graph oversampling
+  split_protocol: PENDING_VERIFICATION
+  explanation_method: synthetic minority structure
+  retrieval_method: not applicable
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+- id: S1
+  title: RAG-Enhanced LLM Framework for Real-Time Fraud Detection in Financial Systems
+  authors: Satishkumar Rajendran
+  venue: PENDING_VERIFICATION
+  publication_date: PENDING_VERIFICATION
+  DOI: UNKNOWN
+  source_file: research_sources/papers/IJASIS+Vol.+11+No.+6s+(2025)+-+56.pdf
+  dataset: reviewed financial fraud sources
+  graph_unit: review
+  task: supplementary review
+  model: RAG/LLM review
+  imbalance_method: not applicable
+  split_protocol: not applicable
+  explanation_method: retrieval review
+  retrieval_method: RAG review
+  metrics:
+  - PENDING_VERIFICATION
+  reported_limitations:
+  - See primary PDF and secondary synthesis; result extraction not completed in Phase 1.
+  intended_CETRA_AML_role: Defined in research_sources/research_context.docx evidence table.
+  reproduction_priority: PENDING_PRIORITIZATION
+  metadata_verification_status: TITLE_AUTHORS_SOURCE_FILE_VERIFIED; remaining fields PENDING_VERIFICATION
+duplicate_file_tracking:
+- sha256: 356C19BF97C6BFFC99EAF98C8ABB35838D88B686087E09F1AEF4A6369A367488
+  files:
+  - research_sources/papers/P01.pdf
+  - research_sources/papers/17625ijnsa02.pdf
+  status: EXACT_DUPLICATE
+- sha256: 7F895ECD7FE58E9170863524E2B74575E4C3F51195355B7B4840F3021652DCF4
+  files:
+  - research_sources/papers/P02.pdf
+  - research_sources/papers/Enhancing_Cryptocurrency_Fraud_Detection_with_Hybrid_Feature-Graph_Learning.pdf
+  status: EXACT_DUPLICATE
+- sha256: 8D4A7017F8F354BDAD233A9630C3BE858C1B2E671EDAEA0A07CF8EE7D0222439
+  files:
+  - research_sources/papers/P03.pdf
+  - research_sources/papers/AI-Based_Framework_for_Classifying_Cryptocurrency_Exchanges_through_Transaction_Feature_Analysis.pdf
+  status: EXACT_DUPLICATE
+- sha256: EE66BB26F88D59ADB94A77FD9D4C77C9335EB23AEC8DD12F9EBCD3716BD6AD5D
+  files:
+  - research_sources/papers/P04.pdf
+  - research_sources/papers/Cryptocurrency_Money_Laundering_Techniques_and_AI-Driven_Detection_Approaches.pdf
+  status: EXACT_DUPLICATE
+bibliography_cleaning_status:
+  overall: IN_PROGRESS
+  known_issue: P16 reference-sheet authors conflict with the local PDF title page.
+  policy: Original PDF title page/DOI metadata has priority; missing data remains explicit.
+  unresolved:
+  - Venue and publication-date verification
+  - DOI verification for P14, P16, P19 and S1
+  - Result-level extraction and limitation verification

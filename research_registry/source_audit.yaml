@@ -1,0 +1,199 @@
+schema_version: "1.0.0"
+audit_date: "2026-08-02"
+authority_order:
+  - docs/canonical_200_point_plan.md
+  - research_sources/papers/*.pdf
+  - research_sources/references_sheet.pdf
+  - research_sources/capstone_scope.pdf
+  - research_sources/research_context.docx
+observations:
+  - id: SRC-001
+    severity: material
+    sources:
+      - README_FIRST.md
+      - research_sources/papers/
+    issue: >-
+      README_FIRST states that only four original paper PDFs were available and that
+      P05-P26 and S1 must not be represented as locally present. The current directory
+      contains 31 PDF files representing 27 unique documents: P1-P26 and S1 can be
+      mapped to local files, subject to metadata verification.
+    resolution: >-
+      Preserve the bundle statement as historical context; registry presence is based
+      on current filesystem evidence and never implies reproduction or licence clearance.
+  - id: SRC-002
+    severity: material
+    sources:
+      - research_sources/research_context.docx
+      - research_sources/papers/
+    issue: >-
+      The context document reports 28 paper files, 27 unique documents and a duplicate
+      LLM-guided subgraph-synthesis paper. Current SHA-256 inspection finds 31 files,
+      27 unique documents and four exact duplicate pairs: P01/17625ijnsa02,
+      P02/Enhancing..., P03/AI-Based..., and P04/Cryptocurrency.... No second exact
+      P10 copy is present.
+    resolution: Track exact duplicate pairs by SHA-256 in the evidence matrix.
+  - id: SRC-003
+    severity: material
+    sources:
+      - research_sources/references_sheet.pdf
+      - research_sources/papers/RAG intensive NLP tasks.pdf
+    issue: >-
+      Reference-sheet P16 attribution is inconsistent with the local foundational RAG
+      paper, whose title page lists Patrick Lewis and coauthors.
+    resolution: Use the local PDF title page as primary metadata; leave DOI pending verification.
+  - id: SRC-004
+    severity: scope
+    sources:
+      - research_sources/research_context.docx
+      - research_sources/capstone_scope.pdf
+      - docs/canonical_200_point_plan.md
+    issue: >-
+      The context document excludes the dashboard from its proposed research scope;
+      the capstone deck describes it as tentative, while canonical points 138-150 make
+      it an engineering workstream.
+    resolution: >-
+      Retain the dashboard after core integration as an engineering deliverable, never
+      as the scientific contribution.
+  - id: SRC-005
+    severity: schedule
+    sources:
+      - research_sources/capstone_scope.pdf
+      - research_sources/research_context.docx
+      - docs/canonical_200_point_plan.md
+    issue: >-
+      The capstone deck shows a five-week prototype schedule, while the context and
+      canonical plan define a substantially longer 24-phase research program.
+    resolution: Use the exact 24-phase canonical allocation supplied in the Phase 1 contract.
+  - id: SRC-006
+    severity: metadata
+    sources:
+      - research_sources/references_sheet.pdf
+      - research_sources/papers/
+    issue: >-
+      Several sheet records omit venue/DOI details or contain date/title formatting
+      that requires title-page or DOI verification.
+    resolution: Use explicit UNKNOWN or PENDING_VERIFICATION and never complete metadata by inference.
+  - id: SRC-007
+    severity: tooling
+    sources:
+      - research_sources/research_context.docx
+    issue: >-
+      DOCX visual rendering could not be completed in the Phase 1 environment because
+      LibreOffice/soffice is unavailable and the document lacks explicit OOXML page-size
+      properties required by the renderer's fast path.
+    resolution: Structural paragraph/table extraction was used; visual-layout review remains pending.
+  - id: SRC-008
+    severity: dataset_identity
+    sources:
+      - https://doi.org/10.34894/GKAQYN
+      - https://www.kaggle.com/datasets/vagifa/ethereum-frauddetection-dataset
+      - research_registry/evidence_matrix.yaml#P12
+    issue: >-
+      Several account- and transaction-oriented Ethereum fraud datasets are publicly
+      referenced. Silently choosing one would change the graph unit, labels and available
+      temporal relationships.
+    resolution: >-
+      Select Farrugia, Ellul and Azzopardi's university-repository account dataset for
+      Phase 2 because it has an institutional DOI and matches the account-row evidence
+      track. Record the Kaggle page as an alternate source only; do not infer native edges.
+  - id: SRC-009
+    severity: access
+    sources:
+      - https://doi.org/10.1007/s44196-024-00720-4
+      - data_registry/dataset_cards/amlworld.md
+    issue: >-
+      The GCPAL paper describes AMLworld variants and uses HI-Small, but Phase 2 source
+      verification did not establish an authoritative downloadable release, exact schema,
+      or licence.
+    resolution: >-
+      Retain AMLworld as BLOCKED_ACCESS with a published-description contract fixture.
+      Do not substitute IBM AML-Data or another synthetic source.
+  - id: SRC-010
+    severity: dataset_identity
+    sources:
+      - https://github.com/IBM/AMLSim
+      - https://github.com/IBM/AML-Data
+    issue: >-
+      AMLSim and IBM Transactions for AML are separate projects with different generation
+      approaches, release mechanisms and licence records.
+    resolution: >-
+      Keep independent adapters and cards. AMLSim software is Apache-2.0 with generated-data
+      terms pending; IBM AML-Data states CDLA-Sharing-1.0 for the data.
+  - id: SRC-011
+    severity: schema
+    sources:
+      - https://github.com/git-disl/EllipticPlusPlus
+      - data_registry/dataset_cards/elliptic_plus_plus.md
+    issue: >-
+      Elliptic++ extends the research setting with address and entity representations but
+      is not a feature-compatible second release of Elliptic.
+    resolution: >-
+      Keep an independent adapter and explicit compatibility report. Automatic
+      concatenation is prohibited; unresolved snapshot/schema questions remain pending.
+  - id: SRC-012
+    severity: licence
+    sources:
+      - data_registry/datasets.yaml
+    issue: >-
+      Public visibility or an open-source code licence does not establish the permitted-use
+      terms of every hosted dataset file.
+    resolution: >-
+      Only IBM AML-Data's CDLA-Sharing-1.0 data statement and named code licences are marked
+      verified. All other unresolved dataset terms remain PENDING_VERIFICATION and their
+      real data is not prepared.
+  - id: SRC-013
+    severity: local_data_state
+    sources:
+      - data_registry/checksums/raw/local_raw_files.jsonl
+      - data_registry/dataset_roles.yaml
+    issue: >-
+      Phase 2 documentation said real source files were absent. The 2026-08-02 local
+      workspace contains 54 inventoried files totaling 45,515,852,357 bytes across ten
+      dataset folders plus two auxiliary sources.
+    resolution: >-
+      Preserve Phase 2 as historical context; use the raw checksum and dataset-role
+      registries for current state. Folder presence alone does not promote a dataset.
+  - id: SRC-014
+    severity: schema
+    sources:
+      - data/Ethereum/Complete.csv
+      - data/Ethereum/Readme.txt
+    issue: >-
+      The Ethereum account table contains five duplicate address identifiers. One address
+      occurs with both illicit and normal labels, creating a direct ground-truth conflict.
+    resolution: >-
+      Retain both source rows, record BLOCKED_VALIDATION, and do not deduplicate, aggregate,
+      or choose either label without authoritative source clarification.
+  - id: SRC-015
+    severity: integrity
+    sources:
+      - data/Elliptic2/background_edges-selected-columns.csv
+    issue: >-
+      The only local Elliptic2 file is zero bytes, does not match the registered five-table
+      contract, and the folder has no source.txt.
+    resolution: >-
+      Record the physical file and its empty SHA-256 digest, retain BLOCKED_SCHEMA, and do
+      not claim subgraph integration or extract/generated labels.
+  - id: SRC-016
+    severity: provenance
+    sources:
+      - data/AMLSim/Source.txt
+      - data/AMLSim/transactions.csv
+      - https://github.com/IBM/AMLSim
+    issue: >-
+      The local AMLSim-named files came from a Kaggle example URL and are not evidence of a
+      newly executed, commit-pinned upstream simulator run.
+    resolution: >-
+      Prepare and evaluate the files as the AMLSim Example Dataset with exact local
+      checksums; retain PARTIAL Phase 2 status and the provenance limitation.
+  - id: SRC-017
+    severity: access
+    sources:
+      - data/IEEE-CIS/sample_submission.csv
+      - data/IEEE-CIS/Source.txt
+    issue: >-
+      IEEE-CIS has only the competition submission template; train_transaction.csv and
+      train_identity.csv are absent.
+    resolution: >-
+      Retain BLOCKED_SCHEMA and do not derive labels, timestamps, amounts, or graph entities
+      from the submission template.

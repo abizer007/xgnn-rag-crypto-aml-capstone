@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dataset role registry",
+  "type": "object",
+  "required": ["schema_version", "roles"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "roles": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["canonical_identifier", "display_name", "local_folder", "aliases", "source_urls", "domain", "network", "origin", "research_role", "raw_format", "natural_observation_unit", "label_target", "label_granularity", "timestamp_availability", "intended_tasks", "supported_split_strategies", "supported_graph_strategies", "supported_temporal_features", "supported_motif_analysis", "adapter_identifier", "schema_identifier", "licence_status", "integration_status", "limitations"],
+        "properties": {
+          "canonical_identifier": {"type": "string", "pattern": "^[a-z0-9_]+$"},
+          "display_name": {"type": "string"}, "local_folder": {"type": ["string", "null"]},
+          "aliases": {"type": "array", "items": {"type": "string"}},
+          "source_urls": {"type": "array", "items": {"type": "string", "format": "uri"}},
+          "integration_status": {"enum": ["complete", "PARTIAL", "BLOCKED_SCHEMA", "BLOCKED_ACCESS", "BLOCKED_LICENSE", "BLOCKED_LABELS", "BLOCKED_VALIDATION", "UNSUPPORTED"]},
+          "limitations": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

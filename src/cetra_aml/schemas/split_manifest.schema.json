@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/split_manifest/1.0.0",
+  "title": "Split Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "split_id",
+    "dataset_id",
+    "dataset_checksum",
+    "protocol",
+    "train_indices_checksum",
+    "validation_indices_checksum",
+    "test_indices_checksum",
+    "unknown_label_policy",
+    "immutable"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "split_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "protocol": {
+      "type": "string",
+      "minLength": 1
+    },
+    "train_indices_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "validation_indices_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "test_indices_checksum": {
+      "type": "string",
+      "minLength": 1
+    },
+    "unknown_label_policy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "allowed_transductive_information": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "immutable": {
+      "const": true
+    }
+  }
+}

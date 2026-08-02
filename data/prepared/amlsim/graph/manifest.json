@@ -1,0 +1,17 @@
+{
+  "checksum": "8f0a3c0bf3bdcb9837d916b185782ea9563ac2762accb626ac234b7c90ed816f",
+  "configuration": "configs/graphs/dataset_views.yaml",
+  "dataset_id": "amlsim",
+  "directed": true,
+  "edge_count": 1323234,
+  "edge_identifier_field": "edge_ids",
+  "graph_id": "amlsim:account_transaction",
+  "input_checksum": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "node_count": 10000,
+  "node_identifier_field": "account_ids",
+  "representation": "account_transaction_multigraph",
+  "schema_version": "1.0.0",
+  "source_file_provenance": "data/AMLSim/transactions.csv",
+  "split_visibility_metadata": "join edge_ids to data_registry/split_indices/amlsim/indices.npz",
+  "weighted": true
+}

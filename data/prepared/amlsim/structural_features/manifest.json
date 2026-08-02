@@ -1,0 +1,32 @@
+{
+  "checksum": "756e19418b58e6db1733088aa4666c572b0de6741336cf050d82ca7ea20f9acd",
+  "computation_scope": "full_public_graph; labels excluded",
+  "dataset_id": "amlsim",
+  "edge_count": 1323234,
+  "features": [
+    "in_degree",
+    "out_degree",
+    "total_degree",
+    "weighted_in_degree",
+    "weighted_out_degree",
+    "unique_predecessor_count",
+    "unique_successor_count",
+    "weak_component_id",
+    "component_size",
+    "pagerank",
+    "fan_in_score",
+    "fan_out_score"
+  ],
+  "future_edge_policy": "static full-graph features are not authorized for temporal experiments; use split-specific visibility before modeling",
+  "graph_id": "amlsim:account_transaction",
+  "input_checksum": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "node_count": 10000,
+  "not_computed_full_scale": [
+    "strong_component_id",
+    "clustering",
+    "HITS",
+    "bridge_indicator",
+    "two_hop_count"
+  ],
+  "schema_version": "1.0.0"
+}

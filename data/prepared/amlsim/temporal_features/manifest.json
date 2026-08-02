@@ -1,0 +1,23 @@
+{
+  "calendar_features": "UNSUPPORTED_FOR_NATIVE_STEP",
+  "causal": true,
+  "checksum": "5ce4d15976dc0eb4001b6009804f3d6bdf4a83d20c8dd61997b55aac18d8a8aa",
+  "configuration": "configs/temporal/windows.yaml",
+  "dataset_id": "amlsim",
+  "feature_count": 12,
+  "future_records_used": false,
+  "input_checksum": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "row_count": 1323234,
+  "schema_version": "1.0.0",
+  "tie_policy": "timestamp then TX_ID; only earlier stable records contribute",
+  "timestamp_semantics": "native_simulator_step",
+  "timezone": "NOT_APPLICABLE",
+  "window_boundary": "inclusive previous records in [t-window,t]",
+  "windows": [
+    1,
+    6,
+    24,
+    48,
+    168
+  ]
+}

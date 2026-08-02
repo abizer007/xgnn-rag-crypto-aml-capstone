@@ -1,0 +1,495 @@
+schema_version: 1.0.0
+default_primary_metric: illicit_pr_auc
+prohibited_primary_metrics:
+- accuracy
+metrics:
+- id: illicit_pr_auc
+  name: illicit-class PR-AUC
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: precision
+  name: precision
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: recall
+  name: recall
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: illicit_f1
+  name: illicit F1
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: f2
+  name: F2
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: precision_fixed_recall
+  name: precision at fixed recall
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: recall_fixed_alert_budget
+  name: recall at fixed alert budget
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: roc_auc
+  name: ROC-AUC
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: mcc
+  name: MCC
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: balanced_accuracy
+  name: balanced accuracy
+  family: predictive
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: confusion_matrix
+  name: confusion matrix
+  family: predictive
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: accuracy
+  name: accuracy
+  family: predictive
+  direction: diagnostic_only
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: mean_rolling_fold_performance
+  name: mean rolling-fold performance
+  family: temporal
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: worst_fold_performance
+  name: worst-fold performance
+  family: temporal
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: future_test_decay
+  name: validation-to-future-test decay
+  family: temporal
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: score_drift
+  name: score drift
+  family: temporal
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: feature_drift
+  name: feature drift
+  family: temporal
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: embedding_drift
+  name: embedding drift
+  family: temporal
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: brier_score
+  name: Brier score
+  family: calibration
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: expected_calibration_error
+  name: expected calibration error
+  family: calibration
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: maximum_calibration_error
+  name: maximum calibration error
+  family: calibration
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: calibration_slope
+  name: calibration slope
+  family: calibration
+  direction: target_1
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: reliability_diagram
+  name: reliability diagram
+  family: calibration
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: fidelity
+  name: fidelity
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: sufficiency
+  name: sufficiency
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: comprehensiveness
+  name: comprehensiveness
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: sparsity
+  name: sparsity
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: connectedness
+  name: connectedness
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: selected_node_fraction
+  name: selected-node fraction
+  family: explanation
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: selected_edge_fraction
+  name: selected-edge fraction
+  family: explanation
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: selected_feature_fraction
+  name: selected-feature fraction
+  family: explanation
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: jaccard_stability
+  name: Jaccard stability
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: rank_correlation
+  name: rank correlation
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: seed_stability
+  name: seed stability
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: temporal_stability
+  name: temporal stability
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: motif_agreement
+  name: motif agreement
+  family: explanation
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: explanation_latency
+  name: explanation latency
+  family: explanation
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: recall_at_k
+  name: Recall@K
+  family: retrieval
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: precision_at_k
+  name: Precision@K
+  family: retrieval
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: mrr
+  name: MRR
+  family: retrieval
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: ndcg
+  name: nDCG
+  family: retrieval
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: query_sensitivity
+  name: query sensitivity
+  family: retrieval
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: corpus_version_sensitivity
+  name: corpus-version sensitivity
+  family: retrieval
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: citation_precision
+  name: citation precision
+  family: report
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: citation_coverage
+  name: citation coverage
+  family: report
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: unsupported_claim_rate
+  name: unsupported-claim rate
+  family: report
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: contradiction_rate
+  name: contradiction rate
+  family: report
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: evidence_sufficiency
+  name: evidence sufficiency
+  family: report
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: blinded_assessment
+  name: blinded assessment
+  family: report
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: report_completeness
+  name: report completeness
+  family: report
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: training_time
+  name: training time
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: peak_ram
+  name: peak RAM
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: peak_vram
+  name: peak VRAM
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: inference_latency
+  name: inference latency
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: retrieval_latency
+  name: retrieval latency
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: report_latency
+  name: report latency
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: throughput
+  name: throughput
+  family: operational
+  direction: maximize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: model_size
+  name: model size
+  family: operational
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: alert_rate
+  name: alert rate
+  family: governance
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: review_load
+  name: review load
+  family: governance
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: abstention_rate
+  name: abstention rate
+  family: governance
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: selective_risk_coverage
+  name: selective-risk coverage
+  family: governance
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: group_recall_gaps
+  name: group recall gaps where meaningful
+  family: governance
+  direction: minimize
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: equal_opportunity_diagnostics
+  name: equal-opportunity diagnostics where meaningful
+  family: governance
+  direction: diagnostic
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: five_seed_protocol
+  name: five-seed protocol
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: three_seed_elliptic2_minimum
+  name: three-seed minimum for Elliptic2-scale runs
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: paired_bootstrap_ci
+  name: paired bootstrap confidence intervals
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: effect_sizes
+  name: effect sizes
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: paired_significance_tests
+  name: paired significance tests
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: multiple_comparison_correction
+  name: multiple-comparison correction
+  family: statistics
+  direction: procedure
+  primary_eligible: true
+  definition_status: CONTRACT_DEFINED
+  implementation_status: NOT_IMPLEMENTED_PHASE_1

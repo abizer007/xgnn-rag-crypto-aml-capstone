@@ -1,0 +1,13 @@
+schema_version: 1.0.0
+source: https://github.com/IBM/AMLSim/tree/master/src/amlsim/model/aml
+status: SOURCE_NAMES_VERIFIED_IMPLEMENTATION_NOT_EXECUTED
+patterns:
+  - fan_in
+  - fan_out
+  - cycle
+  - bipartite
+  - stack
+note: >-
+  These names correspond to model families in the selected AMLSim implementation.
+  This file does not claim that a scenario has been generated or that generated-data
+  terms have been verified.

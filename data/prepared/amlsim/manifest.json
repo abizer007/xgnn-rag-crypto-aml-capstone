@@ -1,0 +1,79 @@
+{
+  "adapter_version": "3.0.0",
+  "configuration_hash": "a6af23798b5336ecb41791bd2ead63558aa21c6415499620ba47f220efac8341",
+  "dataset_name": "amlsim",
+  "dataset_role": "motif-validation and scenario benchmark",
+  "dataset_version": "local Kaggle example snapshot",
+  "deterministic_seed": "NOT_APPLICABLE",
+  "duplicate_summary": {
+    "duplicate_account_ids": 0,
+    "duplicate_transaction_ids": 0
+  },
+  "edge_count": 1323234,
+  "entity_count": 10000,
+  "feature_dimensions": 4,
+  "fixture": false,
+  "label_distribution": {
+    "fraud": 1719,
+    "non_fraud": 1321515
+  },
+  "limitations": [
+    "local data is a Kaggle example rather than a reproducibly pinned simulator run",
+    "synthetic realism"
+  ],
+  "missing_value_summary": {},
+  "node_count": 10000,
+  "output_files": [
+    "transactions.npz",
+    "alert_typologies.json",
+    "account_attributes.json"
+  ],
+  "preparation_command": "python -m cetra_aml.data prepare --dataset amlsim",
+  "preparation_timestamp": "2026-08-02T13:39:56.762092+00:00",
+  "prepared_checksums": {
+    "account_attributes.json": "cbf7c987cd3561e57000d965ca681645ab97cb349335f5c4db1d7e3804c0cd6a",
+    "alert_typologies.json": "f9cccafc6a54902916dbbc59f28692cd5fdad548424ea0bbc73391d96b1549b2",
+    "transactions.npz": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6"
+  },
+  "row_count": 1323234,
+  "schema_version": "1.0.0",
+  "schema_version_prepared": "1.0.0",
+  "source_raw_checksums": [
+    "21f6d56fd98fdf25f4e2df4e7534925a0e006bc2a5ad8b03dc576e2bb4cdf667",
+    "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7",
+    "2afddc306ebd623ef3f83449b289815b8647182f00c3cbf2ed73195e2786568c"
+  ],
+  "source_raw_files": [
+    {
+      "byte_size": 326177,
+      "dataset_relative_path": "accounts.csv",
+      "relative_path": "data/AMLSim/accounts.csv",
+      "sha256": "21f6d56fd98fdf25f4e2df4e7534925a0e006bc2a5ad8b03dc576e2bb4cdf667"
+    },
+    {
+      "byte_size": 61047116,
+      "dataset_relative_path": "transactions.csv",
+      "relative_path": "data/AMLSim/transactions.csv",
+      "sha256": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7"
+    },
+    {
+      "byte_size": 88071,
+      "dataset_relative_path": "alerts.csv",
+      "relative_path": "data/AMLSim/alerts.csv",
+      "sha256": "2afddc306ebd623ef3f83449b289815b8647182f00c3cbf2ed73195e2786568c"
+    }
+  ],
+  "source_urls": [
+    "https://www.kaggle.com/datasets/anshankul/ibm-amlsim-example-dataset",
+    "https://github.com/IBM/AMLSim"
+  ],
+  "subgraph_count": 391,
+  "temporal_range": {
+    "maximum": 199,
+    "minimum": 0
+  },
+  "unknown_label_count": 0,
+  "warnings": [
+    "Local files are a downloaded example dataset, not a newly executed commit-pinned AMLSim run."
+  ]
+}

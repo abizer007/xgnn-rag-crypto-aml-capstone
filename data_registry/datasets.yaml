@@ -1,0 +1,356 @@
+﻿schema_version: 2.0.0
+phase: 3
+defaults: &defaults
+  source_status: SOURCE_VERIFIED
+  access_status: MANUAL_DOWNLOAD_REQUIRED
+  licence_status: PENDING_VERIFICATION
+  raw_format: CSV
+  node_types: [PENDING_VERIFICATION]
+  edge_types: [PENDING_VERIFICATION]
+  task_type: PENDING_VERIFICATION
+  label_semantics: PENDING_VERIFICATION
+  unknown_label_policy: Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign.
+  timestamp_semantics: PENDING_VERIFICATION
+  feature_groups: [PENDING_VERIFICATION]
+  applicable_models: [PENDING_PHASE_IMPLEMENTATION]
+  applicable_split_protocols: [PENDING_PHASE_3]
+  expected_scale: PENDING_VERIFICATION
+  compute_risk: MEDIUM
+  known_limitations: [Real data is not locally acquired or validated.]
+  download_method_placeholder: Use the dataset-specific acquisition command and follow documented source terms.
+  checksum_placeholder: NOT_AVAILABLE_NO_LOCAL_RAW_DATA
+  availability_blocker: Real source files and checksums are not locally available.
+  ethical_notes: Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.
+
+datasets:
+  - <<: *defaults
+    id: elliptic
+    local_folder: Elliptic
+    source_txt_path: data/Elliptic/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS
+    preparation_status: PARTIAL_BLOCKED_LICENSE
+    canonical_name: Elliptic Data Set
+    aliases: [Elliptic, Elliptic Bitcoin Dataset]
+    primary_source: https://www.kaggle.com/datasets/ellipticco/elliptic-data-set
+    citation: Weber et al. (2019), Anti-Money Laundering in Bitcoin, arXiv:1908.02591
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: PENDING_VERIFICATION
+    raw_format: three CSV tables
+    graph_unit: Bitcoin transaction node
+    node_types: [transaction]
+    edge_types: [directed payment flow]
+    task_type: transaction-node illicit classification
+    label_semantics: Source classes licit, illicit, and unknown are preserved independently.
+    timestamp_semantics: 49 discrete time steps
+    feature_groups: [94 local features including time step, 72 aggregated neighbor features]
+    intended_project_role: Primary transaction-node benchmark for chronological evaluation, label scarcity, and explanations.
+    expected_scale: Source paper reports 203769 transaction nodes and 234355 directed edges; not a local observation.
+    known_limitations: [Unknown-label denominator and related-transaction leakage risk, 166-feature versus 167-raw-column ambiguity.]
+    raw_data_path: data/raw/elliptic/
+    processed_data_path: data/processed/elliptic/
+    dataset_card_path: data_registry/dataset_cards/elliptic.md
+    adapter_class: cetra_aml.data.adapters.EllipticAdapter
+
+  - <<: *defaults
+    id: elliptic_plus_plus
+    local_folder: Elliptic++
+    source_txt_path: data/Elliptic++/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS_OBSERVED_SCHEMA
+    preparation_status: PARTIAL
+    canonical_name: Elliptic++
+    aliases: [Elliptic Plus Plus]
+    primary_source: https://github.com/git-disl/EllipticPlusPlus
+    citation: Bellei et al. (2023), Demystifying Fraudulent Transactions and Illicit Nodes, arXiv:2306.06108
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: PENDING_VERIFICATION
+    raw_format: multiple CSV transaction, address, and edge tables
+    graph_unit: Bitcoin transaction/address/entity multi-graph
+    node_types: [transaction, address, user entity]
+    edge_types: [transaction flow, address interaction, address-transaction]
+    task_type: transaction and address illicit classification
+    label_semantics: Source transaction and address classes; exact release domains remain pending local verification.
+    timestamp_semantics: block/time fields are preserved without alignment assumptions.
+    feature_groups: [transaction features, address behavioural features]
+    intended_project_role: Independent behavioural and temporal validation; never automatically concatenated with Elliptic.
+    expected_scale: Paper reports over 822000 address nodes and 1.27M temporal interactions; not a local observation.
+    known_limitations: [Exact snapshot, checksums, licence, schema compatibility, and label coverage await local verification.]
+    raw_data_path: data/raw/elliptic_plus_plus/
+    processed_data_path: data/processed/elliptic_plus_plus/
+    dataset_card_path: data_registry/dataset_cards/elliptic_plus_plus.md
+    adapter_class: cetra_aml.data.adapters.EllipticPlusPlusAdapter
+
+  - <<: *defaults
+    id: amlsim
+    local_folder: AMLSim
+    source_txt_path: data/AMLSim/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS
+    preparation_status: PREPARED
+    canonical_name: AMLSim
+    aliases: [AML Sim, IBM AMLSim]
+    primary_source: https://github.com/IBM/AMLSim
+    citation: Suzumura and Kanezashi (2021), AMLSim
+    access_status: DOWNLOAD_AVAILABLE
+    licence_status: Apache-2.0 software; generated-data terms PENDING_VERIFICATION
+    raw_format: generated CSV tables
+    graph_unit: synthetic account/transaction graph
+    node_types: [account]
+    edge_types: [directed synthetic transaction]
+    task_type: suspicious transaction and source-defined typology analysis
+    label_semantics: Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output.
+    timestamp_semantics: simulator step or generated timestamp
+    feature_groups: [account attributes, transaction attributes, scenario provenance]
+    intended_project_role: Controlled synthetic typology evidence and out-of-distribution evaluation.
+    expected_scale: Configurable; no official simulator scenario was generated locally.
+    known_limitations: [Synthetic realism, simulator commit not pinned locally, generated-data terms pending.]
+    download_method_placeholder: Clone IBM/AMLSim, pin a commit, verify dependencies and terms, then execute a tracked configuration.
+    raw_data_path: data/raw/amlsim/
+    processed_data_path: data/processed/amlsim/
+    dataset_card_path: data_registry/dataset_cards/amlsim.md
+    adapter_class: cetra_aml.data.adapters.AMLSimAdapter
+    availability_blocker: Official simulator was not cloned or executed; only explicit CETRA contract fixtures are tested.
+
+  - <<: *defaults
+    id: ibm_aml_synthetic
+    local_folder: IBM AML
+    source_txt_path: data/IBM AML/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS_OBSERVED_SCHEMA
+    preparation_status: PARTIAL
+    canonical_name: IBM Transactions for Anti Money Laundering (AML)
+    aliases: [IBM AML, IBM AML-Data]
+    primary_source: https://github.com/IBM/AML-Data
+    alternate_sources: [https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml]
+    citation: Altman et al. (2023), Realistic Synthetic Financial Transactions for AML Models
+    access_status: CREDENTIALS_REQUIRED
+    licence_status: CDLA-Sharing-1.0 for the data
+    raw_format: CSV transaction tables
+    graph_unit: synthetic bank-account transaction multigraph
+    node_types: [bank account]
+    edge_types: [directed synthetic financial transaction]
+    task_type: laundering transaction classification
+    label_semantics: Is Laundering is preserved; typologies are exposed only when source-supplied.
+    timestamp_semantics: source timestamp
+    feature_groups: [bank and account identifiers, paid/received amounts and currencies, payment format]
+    intended_project_role: Synthetic laundering-pattern and motif evaluation, separate from AMLSim.
+    expected_scale: Multiple size/illicit-ratio variants; exact selected snapshot is not local.
+    known_limitations: [Synthetic virtual world, pattern fields vary by release, Kaggle credentials required.]
+    raw_data_path: data/raw/ibm_aml_synthetic/
+    processed_data_path: data/processed/ibm_aml_synthetic/
+    dataset_card_path: data_registry/dataset_cards/ibm_aml_synthetic.md
+    adapter_class: cetra_aml.data.adapters.IBMAmlSyntheticAdapter
+    availability_blocker: Kaggle authentication and local storage are required; no raw file or checksum is present.
+
+  - <<: *defaults
+    id: elliptic2
+    local_folder: Elliptic2
+    source_txt_path: null
+    local_status: BLOCKED_SCHEMA
+    raw_validation_status: FAIL_ZERO_BYTE_PARTIAL_FILE
+    preparation_status: BLOCKED_SCHEMA
+    canonical_name: Elliptic2
+    aliases: [Elliptic 2]
+    primary_source: https://github.com/MITIBMxGraph/Elliptic2
+    citation: Bellei et al. (2024), The Shape of Money Laundering, arXiv:2404.19109
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: Apache-2.0 repository; dataset terms PENDING_VERIFICATION
+    raw_format: five CSV tables
+    graph_unit: labeled Bitcoin cluster subgraph in a background graph
+    node_types: [Bitcoin cluster]
+    edge_types: [directed background transaction]
+    task_type: suspicious-subgraph classification
+    label_semantics: Suspicious and licit labels apply to subgraphs, not inferred node labels.
+    timestamp_semantics: Preserve only source-provided temporal fields.
+    feature_groups: [background nodes, background edges, subgraph membership, subgraph labels]
+    intended_project_role: Disjoint-subgraph research in explicit metadata, fixture, subset, and full modes.
+    expected_scale: Paper reports 122K labeled subgraphs, 49M background nodes, and 196M edges; not a local observation.
+    compute_risk: HIGH
+    known_limitations: [Extreme storage and memory, full data absent, source preprocessing code includes splits that Phase 2 does not run.]
+    raw_data_path: data/raw/elliptic2/
+    processed_data_path: data/processed/elliptic2/
+    dataset_card_path: data_registry/dataset_cards/elliptic2.md
+    adapter_class: cetra_aml.data.adapters.Elliptic2Adapter
+    availability_blocker: Full-scale data, data terms, checksum, and storage approval are unavailable locally.
+
+  - <<: *defaults
+    id: ethereum_fraud
+    local_folder: Ethereum
+    source_txt_path: data/Ethereum/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: BLOCKED_VALIDATION_DUPLICATE_CONFLICTING_LABEL
+    preparation_status: BLOCKED_VALIDATION
+    canonical_name: Detection of illicit accounts over the Ethereum blockchain
+    aliases: [Ethereum illicit account dataset, Ethereum fraud dataset]
+    primary_source: https://doi.org/10.34894/GKAQYN
+    alternate_sources: [https://www.kaggle.com/datasets/vagifa/ethereum-frauddetection-dataset]
+    citation: Farrugia, Ellul and Azzopardi (2020), Expert Systems with Applications 150:113318
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: PENDING_VERIFICATION
+    raw_format: account-level feature CSV
+    graph_unit: Ethereum account row
+    node_types: [Ethereum account]
+    edge_types: [NOT_APPLICABLE_IN_SELECTED_RELEASE]
+    task_type: illicit-account classification
+    label_semantics: Community-flagged illicit versus selected normal accounts; label provenance must remain attached.
+    timestamp_semantics: Aggregated time-derived account features; no native transaction timeline assumed.
+    feature_groups: [account transaction-history aggregates, Ether and ERC20 aggregates]
+    intended_project_role: Account-oriented Ethereum domain stress test; not cross-chain evidence.
+    expected_scale: University metadata reports 2179 illicit and 2502 normal accounts; not a local observation.
+    known_limitations: [Preselected account population, no native transaction edges, licence and raw checksum pending.]
+    raw_data_path: data/raw/ethereum_fraud/
+    processed_data_path: data/processed/ethereum_fraud/
+    dataset_card_path: data_registry/dataset_cards/ethereum_fraud.md
+    adapter_class: cetra_aml.data.adapters.EthereumFraudAdapter
+    availability_blocker: Dataset file, terms, and checksum have not been acquired locally.
+
+  - <<: *defaults
+    id: amlworld
+    local_folder: null
+    source_txt_path: null
+    local_status: BLOCKED_ACCESS
+    raw_validation_status: NOT_RUN_NO_LOCAL_RELEASE
+    preparation_status: BLOCKED_ACCESS
+    canonical_name: AMLworld
+    aliases: [AMLWorld, AMLworld HI-Small]
+    primary_source: https://doi.org/10.1007/s44196-024-00720-4
+    citation: Lu and Wang (2024), Graph Contrastive Pre-training for Anti-money Laundering
+    source_status: SOURCE_DERIVED_EXPECTATION
+    access_status: BLOCKED_ACCESS
+    licence_status: PENDING_VERIFICATION
+    raw_format: PENDING_VERIFICATION
+    graph_unit: synthetic transaction-node graph; exact unit PENDING_VERIFICATION
+    node_types: [PENDING_VERIFICATION]
+    edge_types: [directed transaction relation expected from paper]
+    task_type: AML node classification expected from paper
+    label_semantics: HI/LI dataset descriptions and illegal activity labels remain source-derived expectations.
+    timestamp_semantics: PENDING_VERIFICATION
+    feature_groups: [PENDING_VERIFICATION]
+    intended_project_role: Conditional external contrastive-pretraining validation only.
+    expected_scale: Paper describes small, medium, and large HI/LI variants; no local observation.
+    known_limitations: [No authoritative dataset download, schema, or licence was verified.]
+    download_method_placeholder: No lawful acquisition command is available; retain BLOCKED_ACCESS pending author/source evidence.
+    raw_data_path: data/raw/amlworld/
+    processed_data_path: data/processed/amlworld/
+    dataset_card_path: data_registry/dataset_cards/amlworld.md
+    adapter_class: cetra_aml.data.adapters.AMLworldAdapter
+    availability_blocker: The cited paper describes AMLworld but does not establish an authoritative obtainable release or licence.
+
+  - <<: *defaults
+    id: ieee_cis
+    local_folder: IEEE-CIS
+    source_txt_path: data/IEEE-CIS/Source.txt
+    local_status: BLOCKED_SCHEMA
+    raw_validation_status: FAIL_REQUIRED_TRAIN_TABLES_ABSENT
+    preparation_status: BLOCKED_SCHEMA
+    canonical_name: IEEE-CIS Fraud Detection
+    aliases: [IEEE-CIS, Vesta fraud dataset]
+    primary_source: https://www.kaggle.com/competitions/ieee-fraud-detection
+    citation: IEEE Computational Intelligence Society and Vesta Corporation (2019)
+    access_status: CREDENTIALS_REQUIRED
+    licence_status: Kaggle competition rules; acceptance required
+    raw_format: transaction and identity CSV tables
+    graph_unit: tabular card-not-present transaction row
+    node_types: [NOT_APPLICABLE_PHASE_2]
+    edge_types: [NOT_APPLICABLE_PHASE_2]
+    task_type: transaction fraud classification
+    label_semantics: isFraud applies to transaction rows.
+    timestamp_semantics: TransactionDT relative offset; not treated as a wall-clock timestamp without source evidence.
+    feature_groups: [transaction, card/address, anonymized C/D/M/V, identity/device]
+    intended_project_role: Structured financial-fraud baseline; not cryptocurrency AML.
+    expected_scale: Competition-scale tabular dataset; no local observation.
+    known_limitations: [Kaggle rules and credentials, identity rows are missing for many transactions, no native graph.]
+    raw_data_path: data/raw/ieee_cis/
+    processed_data_path: data/processed/ieee_cis/
+    dataset_card_path: data_registry/dataset_cards/ieee_cis.md
+    adapter_class: cetra_aml.data.adapters.IEEECISAdapter
+    availability_blocker: Kaggle credentials and rule acceptance are required; no local files or checksums.
+
+  - <<: *defaults
+    id: paysim
+    local_folder: PaySim
+    source_txt_path: data/PaySim/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS_OBSERVED_SCHEMA
+    preparation_status: PARTIAL_BLOCKED_LICENSE
+    canonical_name: PaySim
+    aliases: [PaySim1, PaySim synthetic financial dataset]
+    primary_source: https://github.com/EdgarLopezPhD/PaySim
+    alternate_sources: [https://www.kaggle.com/datasets/ealaxi/paysim1]
+    citation: Lopez-Rojas, Elmir and Axelsson (2016), PaySim
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: GPL-3.0 simulator; dataset terms PENDING_VERIFICATION
+    raw_format: CSV transaction log
+    graph_unit: synthetic mobile-money transaction row
+    node_types: [NOT_APPLICABLE_PHASE_2]
+    edge_types: [future account graph not constructed in Phase 2]
+    task_type: transaction fraud classification
+    label_semantics: isFraud and isFlaggedFraud remain separate source fields.
+    timestamp_semantics: step is a simulation time step.
+    feature_groups: [transaction type and amount, origin/destination identifiers, before/after balances]
+    intended_project_role: Synthetic pipeline validation; never cryptocurrency AML performance evidence.
+    expected_scale: PaySim1 sample release; no local observation.
+    known_limitations: [Synthetic mobile-money domain, sample terms and checksum pending.]
+    raw_data_path: data/raw/paysim/
+    processed_data_path: data/processed/paysim/
+    dataset_card_path: data_registry/dataset_cards/paysim.md
+    adapter_class: cetra_aml.data.adapters.PaySimAdapter
+
+  - <<: *defaults
+    id: yelpchi
+    local_folder: CARE-GNN
+    source_txt_path: data/CARE-GNN/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS_MATLAB_METADATA
+    preparation_status: PARTIAL_BLOCKED_LICENSE
+    canonical_name: YelpChi
+    aliases: [Yelp Chi]
+    primary_source: https://github.com/YingtongDou/CARE-GNN
+    citation: Rayana and Akoglu (2015), Collective Opinion Spam Detection
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: PENDING_VERIFICATION
+    raw_format: MATLAB benchmark file
+    graph_unit: review-node multi-relational fraud graph
+    node_types: [review]
+    edge_types: [review-user-review, review-product-review, review-star-review]
+    task_type: review spam classification
+    label_semantics: Yelp filter-derived review labels; not AML labels.
+    timestamp_semantics: No temporal protocol is assumed in Phase 2.
+    feature_groups: [review features, separate relation matrices]
+    intended_project_role: Cross-domain camouflage, imbalance, and relation-aggregation robustness only.
+    expected_scale: Benchmark source scale; no local observation.
+    known_limitations: [Cross-domain near-ground-truth labels, licence and checksum pending.]
+    raw_data_path: data/raw/yelpchi/
+    processed_data_path: data/processed/yelpchi/
+    dataset_card_path: data_registry/dataset_cards/yelpchi.md
+    adapter_class: cetra_aml.data.adapters.YelpChiAdapter
+
+  - <<: *defaults
+    id: amazon_fraud_graph
+    local_folder: CARE-GNN
+    source_txt_path: data/CARE-GNN/Source.txt
+    local_status: CHECKSUM_VERIFIED
+    raw_validation_status: PASS_MATLAB_METADATA
+    preparation_status: PARTIAL_BLOCKED_LICENSE
+    canonical_name: Amazon Fraud
+    aliases: [Amazon review fraud graph, CARE-GNN Amazon]
+    primary_source: https://github.com/YingtongDou/CARE-GNN
+    citation: McAuley and Leskovec (2013); CARE-GNN benchmark packaging
+    access_status: MANUAL_DOWNLOAD_REQUIRED
+    licence_status: PENDING_VERIFICATION
+    raw_format: MATLAB benchmark file
+    graph_unit: user-node multi-relational review graph
+    node_types: [user]
+    edge_types: [user-product-user, user-star-user, user-review-text-user]
+    task_type: fraudulent-user classification
+    label_semantics: Benchmark fraud labels; not AML labels.
+    timestamp_semantics: No temporal protocol is assumed in Phase 2.
+    feature_groups: [user/review features, separate relation matrices]
+    intended_project_role: Cross-domain camouflage, imbalance, and relation-aggregation robustness only.
+    expected_scale: CARE-GNN benchmark variant; no local observation.
+    known_limitations: [Must not be conflated with generic Amazon review dumps, licence and checksum pending.]
+    raw_data_path: data/raw/amazon_fraud_graph/
+    processed_data_path: data/processed/amazon_fraud_graph/
+    dataset_card_path: data_registry/dataset_cards/amazon_fraud_graph.md
+    adapter_class: cetra_aml.data.adapters.AmazonFraudGraphAdapter

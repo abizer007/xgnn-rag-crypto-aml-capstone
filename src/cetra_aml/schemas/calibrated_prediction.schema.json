@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/calibrated_prediction/1.0.0",
+  "title": "Calibrated Prediction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "prediction_id",
+    "raw_risk_score",
+    "calibrated_probability",
+    "calibrator_id",
+    "decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "prediction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "raw_risk_score": {
+      "type": "number"
+    },
+    "calibrated_probability": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "calibrator_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "enum": [
+        "SELECT",
+        "REVIEW",
+        "ABSTAIN"
+      ]
+    }
+  }
+}
