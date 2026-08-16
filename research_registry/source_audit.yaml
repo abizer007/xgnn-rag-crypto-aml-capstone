@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-audit_date: "2026-08-02"
+audit_date: "2026-08-16"
 authority_order:
   - docs/canonical_200_point_plan.md
   - research_sources/papers/*.pdf
@@ -198,3 +198,27 @@ observations:
     resolution: >-
       Retain BLOCKED_SCHEMA and do not derive labels, timestamps, amounts, or graph entities
       from the submission template.
+  - id: SRC-018
+    severity: licence
+    sources:
+      - research_sources/papers/
+      - research_registry/evidence_matrix.yaml
+    issue: >-
+      Third-party literature PDFs were tracked in earlier repository history, but public
+      availability and research use do not establish redistribution permission.
+    resolution: >-
+      Remove publisher-paper copies from the current Git index without deleting local files,
+      ignore future paper PDFs, and publish bibliographic metadata, verified DOIs, source
+      references and original evidence notes instead. Historical Git objects remain and any
+      complete purge requires a separately authorized history rewrite.
+  - id: SRC-019
+    severity: licence
+    sources:
+      - LICENSE
+      - pyproject.toml
+    issue: >-
+      The repository contains an Apache-2.0 licence text while package metadata previously used
+      a non-standard research-only licence phrase.
+    resolution: >-
+      Align software package metadata with the existing Apache-2.0 licence. Dataset, corpus,
+      literature and other third-party terms remain separate and are not granted by that licence.

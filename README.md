@@ -1,154 +1,325 @@
 # CETRA-AML
 
-CETRA-AML is a 24-phase research and engineering program for **Contrastive,
-Explainable, Temporal and Retrieval-Aligned Graph Learning for Cryptocurrency
-Anti-Money Laundering**.
+### Contrastive, Explainable, Temporal and Retrieval-Aligned Graph Learning for Cryptocurrency Anti-Money Laundering
 
-This repository has completed the **Phase 1 research contract**, retains the documented
-mixed Phase 2 real-data state, implements **Phase 3 P015-P019**, preserves the non-GNN
-**Phase 4 P020-P021** baseline system, completes **Phase 5 P022-P025** with sparse
-static GNN baselines, implements **Phase 6 P026-P028** causal temporal, paper-inspired
-wavelet-temporal, and contrastively pretrained transaction-risk models, and completes
-**Phase 7 P029-P033** with the in-house CETRA-MoTIF research candidate. Local files are discovered
-through role-aware aliases, checksummed without modifying raw data, and assigned only
-the operations their observed schemas support. AMLSim has a validated real-local
-end-to-end Phase 3 artifact chain. Other datasets remain honestly partial, blocked, or
-unsupported where licences, labels, schemas, or required files are unresolved. AMLSim
-is the only current model-ready dataset. The full Phase 5 single-seed random and temporal
-AMLSim matrix is recorded with strict train-edge-only message passing. Phase 6 preserves
-the account-embedding to transaction-edge-risk contract and orders native simulator events
-by timestamp then transaction ID with prediction before state update. Phase 7 adds bounded
-source-alert subgraphs, verified account↔transaction-event relations, causal motif roles,
-camouflage consistency, transaction/subgraph risk, and source-verified typology supervision.
-No retrieval index, generated investigation report or dashboard is implemented.
+CETRA-AML is a 24-phase research program for leakage-safe anti-money-laundering analysis
+over cryptocurrency and financial transaction graphs. It studies classical baselines, static and
+causal temporal GNNs, laundering motifs, multi-resolution subgraph learning, class imbalance,
+explainability, calibrated decision support, and—at later stages—evidence-grounded regulatory
+retrieval and investigator-oriented reporting.
 
-## Datasets
+The verified repository boundary is **Phase 7 / P033**. The implemented system currently provides
+the data, graph, benchmark, temporal-learning, and CETRA-MoTIF candidate-architecture foundation.
+Class-imbalance treatment, formal explanation benchmarks, calibration, RAG, generated reports,
+and the investigator dashboard remain planned.
 
-This table is synchronized with `data_registry/datasets.yaml`,
-`data_registry/dataset_roles.yaml`, local `Source.txt` files, and prepared manifests.
-“Prepared” means a validated real-local artifact, not a fixture.
-The deterministic full role/source view is [generated here](docs/dataset_catalog.md).
+> **Research progress and phase reports:** [`docs/phases/`](docs/phases/README.md)
+>
+> **Current project status:** [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md)
+>
+> **Latest authoritative handoff:** [`docs/phase_7_report.md`](docs/phase_7_report.md)
 
-| Dataset | Role | Domain / origin | Local status | Source | Documentation |
-|---|---|---|---|---|---|
-| Elliptic Data Set | Primary transaction-node benchmark | Bitcoin AML / real | Raw discovered + checksummed; preparation partial (licence pending) | [Kaggle](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set?resource=download) | [card](data_registry/dataset_cards/elliptic.md) |
-| Elliptic++ | Secondary multi-view benchmark | Bitcoin AML / real | Nine data tables discovered + checksummed; preparation partial | [GitHub](https://github.com/git-disl/EllipticPlusPlus) | [card](data_registry/dataset_cards/elliptic_plus_plus.md) |
-| AMLSim Example Dataset | Motif/scenario benchmark | Financial AML / simulated | Raw validated; real-local preparation and Phase 3 pass | [Kaggle](https://www.kaggle.com/datasets/anshankul/ibm-amlsim-example-dataset), [upstream](https://github.com/IBM/AMLSim) | [card](data_registry/dataset_cards/amlsim.md) |
-| IBM Transactions for Anti Money Laundering (AML) | Laundering-pattern benchmark | Financial AML / synthetic | Six variants discovered + checksummed; scalable preparation pending | [Kaggle](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml) | [card](data_registry/dataset_cards/ibm_aml_synthetic.md) |
-| Elliptic2 | Large-scale subgraph benchmark | Bitcoin AML / real | Blocked schema: only one zero-byte, misnamed partial data file | [Kaggle](https://www.kaggle.com/datasets/ellipticco/elliptic2-data-set) | [card](data_registry/dataset_cards/elliptic2.md) |
-| Detection of illicit accounts over the Ethereum blockchain | Account robustness benchmark | Ethereum fraud / real | Blocked validation: duplicate IDs include one contradictory label | [Dataverse](https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/GKAQYN) | [card](data_registry/dataset_cards/ethereum_fraud.md) |
-| IEEE-CIS Fraud Detection | Tabular transfer benchmark | Payment fraud / real benchmark | Blocked schema: submission template only | [Kaggle](https://www.kaggle.com/competitions/ieee-fraud-detection/data) | [card](data_registry/dataset_cards/ieee_cis.md) |
-| PaySim | Transaction/graph robustness benchmark | Mobile-money fraud / synthetic | Raw discovered + checksummed; preparation partial | [Kaggle](https://www.kaggle.com/datasets/ealaxi/paysim1) | [card](data_registry/dataset_cards/paysim.md) |
-| YelpChi | Cross-domain graph robustness | Review spam / real benchmark | MAT graph discovered + schema profiled; licence pending | [GitHub](https://github.com/YingtongDou/CARE-GNN/tree/master) | [card](data_registry/dataset_cards/yelpchi.md) |
-| Amazon Fraud | Cross-domain graph robustness | Review fraud / real benchmark | MAT graph discovered + schema profiled; licence pending | [GitHub](https://github.com/YingtongDou/CARE-GNN/tree/master) | [card](data_registry/dataset_cards/amazon_fraud_graph.md) |
+## Abstract
 
-### Auxiliary data
+Cryptocurrency AML detection is a rare-event graph-learning problem in which pseudonymous
+entities, multi-transaction dependencies, evolving laundering behavior, incomplete labels, and
+operational false-positive costs complicate ordinary supervised classification. CETRA-AML builds
+a reproducible research stack around immutable data partitions, train-visible graph views, causal
+event processing, motif-aware subgraphs, rare-event metrics, and machine-readable experiment
+lineage. Phases 1–7 establish and evaluate classical, static-graph, causal-temporal, wavelet,
+contrastive, and dual-resolution motif-temporal models on the validated local AMLSim example.
+Phase 7's CETRA-MoTIF candidate records stronger single-seed transaction ranking than its frozen
+Phase 6 reference, while still exhibiting zero illicit recall at a fixed 0.5 threshold. This
+negative decision-level result is retained explicitly and motivates Phase 8 rather than supporting
+a deployment claim.
 
-| Dataset | Role | Domain / origin | Local status | Source | Documentation |
-|---|---|---|---|---|---|
-| Elliptic Illegal Address Inputs | Auxiliary transaction-input/address enrichment | Bitcoin / curated | Discovered + checksummed; linkage and implicit label semantics pending | [Kaggle](https://www.kaggle.com/datasets/hexuezhi/elliptic-illegal-address) | [role analysis](docs/dataset_role_analysis.md#auxiliary-sources) |
-| Labelled Ethereum Addresses | Auxiliary entity/category enrichment | Ethereum / curated | Discovered + checksummed; not fraud ground truth | [Kaggle](https://www.kaggle.com/datasets/hamishhall/labelled-ethereum-addresses) | [role analysis](docs/dataset_role_analysis.md#auxiliary-sources) |
+## Research problem and objectives
 
-## Scientific focus
+The research addresses rare illicit events embedded in dependent, temporal transaction networks.
+It treats leakage, label uncertainty, class imbalance, changing behavior, graph opacity, and human
+interpretability as first-class methodological constraints.
 
-The research investigates whether contrastive temporal graph pretraining improves
-rare illicit-class detection under scarce labels and future-time evaluation;
-whether jointly constrained explanatory subgraphs outperform independent post-hoc
-explainers; and whether explanation-conditioned retrieval yields more relevant,
-defensible evidence than weaker query baselines.
+The program asks:
 
-The dashboard is a downstream engineering deliverable, not the scientific
-contribution.
+1. Can graph models improve transaction-risk ranking over feature-only baselines?
+2. Does predict-before-update causal temporal modeling improve chronological evaluation?
+3. Can motif-aware subgraph learning capture laundering structure missed by event-only models?
+4. Which imbalance mechanisms recover actionable minority-class decisions without test leakage?
+5. Can stable graph explanations support investigator-relevant evidence review?
+6. Can calibrated graph outputs drive grounded regulatory retrieval and reporting?
 
-## Phase 7 quick start
+The first three questions have implementation evidence through Phase 7, but only within the stated
+single-seed and AMLSim limitations. Questions 4–6 remain future work.
 
-Python 3.11 is required. CUDA is not required.
+## Current research contributions
 
-```bash
-python -m pip install -e ".[phase4,phase5,phase6,phase7,dev]"
-make format-check
-make lint
-make typecheck
-make test
-make validate-plan
-make validate-datasets
-make validate-evidence
-make validate-data-contracts
-make validate-data-fixtures
-make test-data
-make dataset-cards
-make phase2-report
-make validate-phase2
-make smoke
-make validate-phase4
-make test-phase4
-make validate-phase5
-make test-phase5
-make validate-phase6
-make test-phase6
-make validate-phase7
-make test-phase7
+- A capability-aware dataset registry that fails closed on absent, contradictory, or legally
+  unresolved evidence.
+- Immutable random, temporal, subgraph-disjoint, and typology-held-out split manifests with
+  fingerprints and leakage audits.
+- Sparse GCN, GraphSAGE, GAT, GIN, and Skip-GCN benchmarks under a common transaction-risk
+  contract.
+- Predict-before-update temporal GNN and bounded-history transformer implementations with causal
+  event ordering.
+- A causal Haar wavelet-temporal representation and label-free NT-Xent pretraining pipeline.
+- **CETRA-MoTIF**, an in-house candidate architecture for bounded motif-temporal, heterogeneous,
+  transaction/subgraph dual-resolution learning and camouflage stress testing.
+- Schema-validated experiment lineage covering configs, splits, seeds, fingerprints, checkpoints,
+  metrics, failures, elapsed time, and resource peaks.
+
+These are repository contributions, not claims of global algorithmic novelty or state-of-the-art
+performance.
+
+## Current key findings
+
+All values below are frozen AMLSim test evidence from a single configured seed. PR-AUC is the
+primary ranking metric because illicit events are extremely rare. Precision, recall, and F1 use
+the fixed threshold 0.5; no statistical-significance test has been performed.
+
+### Static vs temporal foundation
+
+| Phase | Model | Split | PR-AUC | ROC-AUC | Illicit precision | Illicit recall | Illicit F1 |
+|---:|---|---|---:|---:|---:|---:|---:|
+| 5 | GIN | Random | 0.005941 | 0.756509 | 0.000000 | 0.000000 | 0.000000 |
+| 5 | GAT | Temporal | 0.007390 | 0.832625 | 0.000000 | 0.000000 | 0.000000 |
+| 6 | Temporal GNN | Random | 0.010383 | 0.920664 | 0.000000 | 0.000000 | 0.000000 |
+| 6 | Temporal GNN | Temporal | 0.039350 | 0.965618 | 0.000000 | 0.000000 | 0.000000 |
+| 6 | Temporal transformer | Temporal | 0.036221 | 0.966189 | 0.000000 | 0.000000 | 0.000000 |
+| 6 | Wavelet-temporal | Temporal | 0.010736 | 0.871015 | 0.000000 | 0.000000 | 0.000000 |
+| 6 | Contrastively pretrained temporal | Temporal | 0.012244 | 0.930180 | 0.000000 | 0.000000 | 0.000000 |
+
+### Phase 7 candidate architecture
+
+| Model | Split | PR-AUC | ROC-AUC | Illicit precision | Illicit recall | Illicit F1 |
+|---|---|---:|---:|---:|---:|---:|
+| CETRA-MoTIF | Random | 0.193767 | 0.959235 | 0.000000 | 0.000000 | 0.000000 |
+| Frozen Phase 6 Temporal GNN | Random | 0.010383 | 0.920664 | 0.000000 | 0.000000 | 0.000000 |
+| CETRA-MoTIF | Temporal | 0.333865 | 0.974215 | 0.000000 | 0.000000 | 0.000000 |
+| Frozen Phase 6 Temporal GNN | Temporal | 0.039350 | 0.965618 | 0.000000 | 0.000000 | 0.000000 |
+
+The recorded Phase 7 temporal run produced a PR-AUC increase of 0.294515 over its frozen Phase 6
+reference. This is a single-seed observation, not evidence of statistical significance. Both
+models predict no illicit transactions at threshold 0.5. Phase 7 subgraph classification also
+shows weak temporal discrimination (PR-AUC 0.488109; ROC-AUC 0.436667) and near-all-positive
+threshold behavior. The evidence therefore motivates imbalance and decision-governance research
+rather than a final performance claim. Full metrics and negative findings remain in the
+[Phase 7 report](docs/phase_7_report.md).
+
+## Implemented and planned architecture
+
+```mermaid
+flowchart LR
+    A["AML data sources"] --> B["Validation and immutable splits"]
+    B --> C["Graph and causal temporal features"]
+    C --> D["Classical and hybrid baselines"]
+    C --> E["Static sparse GNNs"]
+    C --> F["Causal temporal models"]
+    E --> G["CETRA-MoTIF candidate — Phase 7"]
+    F --> G
+    G --> H["Future — imbalance benchmark"]
+    H --> I["Future — explainability"]
+    I --> J["Future — calibration and governance"]
+    J --> K["Future — regulatory RAG"]
+    K --> L["Future — investigation reports and platform"]
 ```
 
-On Windows without GNU Make, run the command bodies from the `Makefile` directly.
+## Leakage-control methodology
 
-Inspect and operate on local data without downloading anything:
+Financial graph evaluation can be invalidated when future transactions influence training
+features, graph topology, preprocessing, or model state. CETRA-AML therefore enforces:
 
-```bash
-python -m cetra_aml.data list
-python -m cetra_aml.data status
-python -m cetra_aml.data describe elliptic
-python -m cetra_aml.data inspect elliptic --max-rows 5
-python -m cetra_aml.data discover
-python -m cetra_aml.data inspect-sources
-python -m cetra_aml.data verify-raw
-python -m cetra_aml.data build-splits --dataset amlsim
-python -m cetra_aml.data audit-splits --dataset amlsim
-python -m cetra_aml.data build-graph --dataset amlsim
-python -m cetra_aml.data validate-graph --dataset amlsim
-python -m cetra_aml.data build-structural-features --dataset amlsim
-python -m cetra_aml.data build-temporal-features --dataset amlsim
-python -m cetra_aml.data detect-motifs --dataset amlsim
-python -m cetra_aml.data validate-phase3
-python -m cetra_aml.evaluation run --profile smoke --model logistic_regression --feature-view F1 --split stratified_random
-python -m cetra_aml.evaluation run-suite --profile smoke
-python -m cetra_aml.models list
-python -m cetra_aml.models train --dataset amlsim --model gcn --split amlsim_stratified_random_v1 --profile smoke
-python -m cetra_aml.models artifacts --validate
-python -m cetra_aml.models train --dataset amlsim --model temporal_gnn --split amlsim_temporal_v1 --profile smoke
-python -m cetra_aml.models train --dataset amlsim --model temporal_transformer --split amlsim_temporal_v1 --profile smoke
-python -m cetra_aml.models train --dataset amlsim --model wavelet_temporal --split amlsim_temporal_v1 --profile smoke
-python -m cetra_aml.models pretrain --dataset amlsim --model contrastive_temporal --split amlsim_temporal_v1 --profile smoke
-python -m cetra_aml.models build-subgraphs --dataset amlsim
-python -m cetra_aml.models train --dataset amlsim --model cetra_motif --split amlsim_temporal_v1 --profile smoke
-python -m cetra_aml.models evaluate-camouflage --dataset amlsim --model cetra_motif --split amlsim_temporal_v1
+- immutable, versioned, checksum-tracked split manifests;
+- random, chronological, subgraph-disjoint, and typology-held-out protocols;
+- train-only fitted normalization, imputation, feature selection, and semantic views;
+- split-visible topology and train-edge-only message passing where applicable;
+- native event ordering by timestamp and then transaction ID;
+- prediction before temporal state update;
+- bounded past-only histories and causal feature construction;
+- no full-future structural statistics in strict temporal runs;
+- adversarial tests that append future records and require earlier outputs to remain unchanged;
+- a Phase 7 test firewall that permits development selection on validation evidence only.
+
+Unknown labels are never mapped to benign automatically, and test or validation statistics never
+influence training preprocessing.
+
+## Datasets and availability
+
+Raw presence does not imply model readiness or redistribution permission. The status below follows
+the [dataset registry](data_registry/datasets.yaml), [dataset cards](data_registry/dataset_cards/),
+and current source audit.
+
+| Dataset | Research role | Current status | Source / blocker |
+|---|---|---|---|
+| Elliptic | Primary Bitcoin transaction-node benchmark | `PARTIAL` | [Source](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set?resource=download); licence and scalable preparation pending |
+| Elliptic++ | Multi-view transfer benchmark | `PARTIAL` | [Source](https://github.com/git-disl/EllipticPlusPlus); snapshot/licence and scalable preparation pending |
+| AMLSim Example Dataset | Canonical motif/scenario benchmark | Model-ready with provenance caveat | [Kaggle](https://www.kaggle.com/datasets/anshankul/ibm-amlsim-example-dataset), [upstream](https://github.com/IBM/AMLSim); downloaded example is not a new commit-pinned simulation |
+| IBM Transactions for AML | Synthetic laundering-pattern benchmark | `PARTIAL` | [Source](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml); multi-variant preparation pending |
+| Elliptic2 | Large-scale suspicious-subgraph benchmark | `BLOCKED_SCHEMA` | [Source](https://www.kaggle.com/datasets/ellipticco/elliptic2-data-set); required tables absent locally |
+| Ethereum illicit accounts | Account robustness benchmark | `BLOCKED_VALIDATION` | [Source](https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/GKAQYN); contradictory duplicate label |
+| AMLworld | Conditional external synthetic benchmark | `BLOCKED_ACCESS` | Authoritative downloadable release and licence unavailable |
+| IEEE-CIS | Tabular transfer benchmark | `BLOCKED_SCHEMA` | [Source](https://www.kaggle.com/competitions/ieee-fraud-detection/data); training tables absent |
+| PaySim | Mobile-money robustness benchmark | `PARTIAL` | [Source](https://www.kaggle.com/datasets/ealaxi/paysim1); preparation pending |
+| YelpChi | Cross-domain graph robustness | `PARTIAL` | [Source](https://github.com/YingtongDou/CARE-GNN/tree/master); licence/prepared export pending |
+| Amazon Fraud | Cross-domain graph robustness | `PARTIAL` | [Source](https://github.com/YingtongDou/CARE-GNN/tree/master); licence/prepared export pending |
+| Elliptic Illegal Address Inputs | Auxiliary transaction/address enrichment | `PARTIAL` | [Source](https://www.kaggle.com/datasets/hexuezhi/elliptic-illegal-address); linkage and label semantics pending |
+| Labelled Ethereum Addresses | Auxiliary entity/category enrichment | `PARTIAL` | [Source](https://www.kaggle.com/datasets/hamishhall/labelled-ethereum-addresses); not fraud ground truth |
+
+> **Data availability:** Raw datasets are not redistributed by this repository unless
+> redistribution is explicitly permitted. Users must obtain data from original sources and comply
+> with applicable licences and terms. See the [dataset catalog](docs/dataset_catalog.md) and
+> [acquisition guidance](docs/dataset_acquisition.md).
+
+## Repository structure
+
+```text
+.
+├── .github/                 # Continuous-integration workflows
+├── configs/                 # Versioned data, feature, motif, and model configurations
+├── data_registry/           # Dataset cards, roles, checksums, and immutable split metadata
+├── docs/                    # Research reports, methods, status, and phase landing pages
+│   └── phases/              # GitHub-facing Phase 1–7 index
+├── evaluation_registry/     # Frozen metrics, artifacts, hypotheses, and failure evidence
+├── planning/                # Authoritative machine-readable P001–P200 ledger
+├── research_registry/       # Literature evidence matrix and source-conflict audit
+├── scripts/                 # Generators, freezing utilities, and fail-closed validators
+├── src/cetra_aml/           # Typed data, evaluation, model, and schema packages
+├── tests/                   # Offline CPU-compatible contract and regression tests
+├── README.md
+└── pyproject.toml
 ```
 
-On a host with the validated local AMLSim example, `make phase3-amlsim` is the bounded,
-deterministic CPU reproduction command for preparation through leakage auditing. Use
-`make phase3-check` for the complete Phase 1–4 regression gate.
+Local raw data, generated arrays, checkpoints, environments, caches, and third-party paper copies
+are intentionally outside the publication surface.
 
-Phase 4 resource profiles are versioned under `configs/models/phase4/`; Phase 5 smoke
-and full profiles are under `configs/models/phase5/`. Smoke and
-development outputs are explicitly subsampled and must not be reported as full-data
-results. See `docs/phase_4_model_readiness.md`, `docs/phase_4_baselines.md`, and the
-Phase 5 handoff in `docs/phase_5_report.md`. Phase 6 profiles are under
-`configs/models/phase6/`; its authoritative handoff is `docs/phase_6_report.md`. Phase 7
-profiles and the frozen test firewall are under `configs/models/phase7/`; its architecture
-and authoritative handoff are `docs/cetra_motif_architecture.md` and `docs/phase_7_report.md`.
+## Reproducibility
 
-See `docs/dataset_acquisition.md` and `data/README.md` before placing any source file.
+Python 3.11 is the primary supported environment. CUDA is not required for the default tests.
 
-## Sources and authority
+```powershell
+git clone https://github.com/abizer007/xgnn-rag-crypto-aml-capstone.git
+cd xgnn-rag-crypto-aml-capstone
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -e ".[phase4,phase5,phase6,phase7,dev]"
+```
 
-The authoritative implementation backlog is
-`docs/canonical_200_point_plan.md`. Original paper PDFs are primary academic
-evidence, `research_sources/references_sheet.pdf` is a secondary synthesis, and
-`research_sources/capstone_scope.pdf` is the approved framing document. Source
-conflicts are recorded in `research_registry/source_audit.yaml`.
+Run the complete offline regression gate:
 
-## Safety boundary
+```powershell
+.\.venv\Scripts\python.exe -m ruff format --check src tests scripts
+.\.venv\Scripts\python.exe -m ruff check src tests scripts
+.\.venv\Scripts\python.exe -m mypy src
+.\.venv\Scripts\python.exe -m pytest
+.\.venv\Scripts\python.exe scripts\validate_master_plan.py
+.\.venv\Scripts\python.exe scripts\render_master_plan.py --check
+.\.venv\Scripts\python.exe scripts\validate_dataset_registry.py
+.\.venv\Scripts\python.exe scripts\validate_evidence_matrix.py
+.\.venv\Scripts\python.exe scripts\validate_phase3.py
+.\.venv\Scripts\python.exe scripts\validate_phase4.py
+.\.venv\Scripts\python.exe scripts\validate_phase5.py
+.\.venv\Scripts\python.exe scripts\validate_phase6.py
+.\.venv\Scripts\python.exe scripts\validate_phase7.py
+.\.venv\Scripts\python.exe -m pytest tests\test_smoke_graph.py -q
+```
 
-Outputs are risk-prioritization aids for human investigation. They are not proof
-of criminal conduct, legal conclusions, regulatory certification, identity claims,
-or authorization for enforcement action.
+On systems with GNU Make, `make all` runs the corresponding repository gate. Real-data commands
+require lawfully obtained local inputs and are documented in
+[`docs/dataset_acquisition.md`](docs/dataset_acquisition.md). Smoke model execution can be started
+with `python -m cetra_aml.models train ... --profile smoke`; frozen canonical Phase 7 tests must
+remain behind the documented test firewall.
+
+## Experiment reproducibility
+
+Each registered run records its configuration and feature fingerprints, dataset/split identifiers,
+seed, environment, hardware, metrics, elapsed time, resource peaks, artifact paths, and failure
+state. Frozen evidence is under [`evaluation_registry/`](evaluation_registry/). The artifact writers
+validate before publication and fail closed on incomplete lineage.
+
+## Development roadmap
+
+The canonical backlog contains 200 tasks across 24 phases. The table is intentionally concise;
+see the [generated master plan](docs/master_execution_plan.md) and
+[`planning/master_work_breakdown.yaml`](planning/master_work_breakdown.yaml) for task-level detail.
+
+| Phase | Tasks | Theme | Status |
+|---:|---|---|---|
+| 1 | P001–P005 | Research foundation and contracts | Complete |
+| 2 | P006–P014 | Dataset integration | Mixed / documented blockers |
+| 3 | P015–P019 | Leakage-safe graph pipeline | Complete |
+| 4 | P020–P021 | Classical and hybrid baselines | Complete |
+| 5 | P022–P025 | Static sparse GNN benchmark | Complete |
+| 6 | P026–P028 | Causal temporal and contrastive learning | Complete |
+| 7 | P029–P033 | CETRA-MoTIF candidate architecture | Complete |
+| 8 | P034–P042 | Class imbalance and data scarcity | Next / planned |
+| 9 | P043–P051 | Post-hoc graph explainability | Planned |
+| 10 | P052–P059 | Joint explanatory graph masks | Planned |
+| 11 | P060–P068 | Confidence and decision governance | Planned |
+| 12 | P069–P078 | AML knowledge-corpus definition | Planned |
+| 13 | P079–P083 | Corpus parsing and chunking | Planned |
+| 14 | P084–P093 | Embedding and retrieval infrastructure | Planned |
+| 15 | P094–P102 | Explanation-conditioned retrieval | Planned |
+| 16 | P103–P108 | Retrieval evaluation | Planned |
+| 17 | P109–P115 | Grounded LLM evaluation | Planned |
+| 18 | P116–P126 | Report grounding and claim safety | Planned |
+| 19 | P127–P137 | Full CETRA-AML integration | Planned |
+| 20 | P138–P150 | Investigator platform | Planned |
+| 21 | P151–P168 | Unified research evaluation | Planned |
+| 22 | P169–P185 | Ablation and comparative studies | Planned |
+| 23 | P186–P193 | Publication artifacts and delivery | Planned |
+| 24 | P194–P200 | Final audits and release | Planned |
+
+## Current limitations
+
+- AMLSim is synthetic and is the only fully model-ready dataset.
+- The local AMLSim example is not evidence of a newly executed, commit-pinned simulator release.
+- Other datasets retain acquisition, licence, schema, scale, or label blockers.
+- Phase 5–7 canonical evidence is single-seed; no confidence interval or significance study exists.
+- Severe class imbalance causes negative-class transaction collapse at threshold 0.5.
+- Phase 7 subgraph and typology heads show their own opposite/class-collapse failure modes.
+- Explainability benchmarks, calibration, abstention, governance, RAG, LLM reporting, and the
+  investigator dashboard are not implemented.
+- No current output is validated for deployment or autonomous decision-making.
+
+## Documentation and evidence
+
+- [Documentation portal](docs/README.md)
+- [Phase index](docs/phases/README.md)
+- [Project status](docs/PROJECT_STATUS.md)
+- [Phase 7 report](docs/phase_7_report.md)
+- [CETRA-MoTIF architecture](docs/cetra_motif_architecture.md)
+- [Dataset catalog](docs/dataset_catalog.md)
+- [Evidence matrix](research_registry/evidence_matrix.yaml)
+- [Experiment evidence](evaluation_registry/)
+- [Master execution plan](docs/master_execution_plan.md)
+
+Third-party literature PDFs are not distributed in the current repository tree. Citation metadata,
+DOIs where verified, source references, and original evidence notes are retained in the
+[evidence matrix](research_registry/evidence_matrix.yaml). Historical Git objects may still contain
+earlier paper copies; any complete history purge is a separate, explicitly destructive operation.
+
+## Responsible use
+
+Model scores are investigative risk indicators. A suspicious motif or high model score is not
+proof of money laundering, identity, intent, criminal conduct, or regulatory non-compliance.
+Outputs must not independently determine criminal or legal conclusions. Human analyst review,
+source verification, documented uncertainty, due process, privacy controls, and dataset licensing
+obligations remain necessary.
+
+## Citation
+
+The project does not claim a published paper or DOI. Cite the software using
+[`CITATION.cff`](CITATION.cff) or the following neutral entry:
+
+```bibtex
+@software{cetra_aml,
+  author  = {{CETRA-AML Research Team}},
+  title   = {CETRA-AML: Contrastive, Explainable, Temporal and Retrieval-Aligned Graph Learning for Cryptocurrency Anti-Money Laundering},
+  version = {0.7.0},
+  url     = {https://github.com/abizer007/xgnn-rag-crypto-aml-capstone}
+}
+```
+
+## Licence
+
+Repository software is provided under the [Apache License 2.0](LICENSE). Dataset, literature,
+corpus, and third-party artefact licences apply separately and may impose additional restrictions.
