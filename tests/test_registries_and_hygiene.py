@@ -43,13 +43,17 @@ def test_no_raw_or_proprietary_dataset_files_are_present() -> None:
             assert not [
                 path for path in directory.rglob("*") if path.is_file() and path.name != ".gitkeep"
             ]
+    searchable = [
+        path
+        for child in ROOT.iterdir()
+        if child.name not in {".venv", ".git", "data", "artifacts"}
+        for path in ([child] if child.is_file() else child.rglob("*"))
+    ]
     assert not [
         path
-        for path in ROOT.rglob("*")
+        for path in searchable
         if path.is_file()
-        and not {".venv", ".git", "data", "split_indices"}.intersection(
-            path.relative_to(ROOT).parts
-        )
+        and "split_indices" not in path.relative_to(ROOT).parts
         and path.suffix.lower() in forbidden_suffixes
     ]
 

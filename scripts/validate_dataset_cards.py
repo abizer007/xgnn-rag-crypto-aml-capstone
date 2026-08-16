@@ -9,27 +9,26 @@ from cetra_aml.data.registry import dataset_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 TERMS = (
-    "Local status",
+    "Internal ID",
+    "Purpose in CETRA-AML",
     "Source",
-    "citation",
-    "Release",
-    "Access",
     "licence",
-    "Raw",
-    "Checksums",
-    "Graph unit",
-    "task",
-    "Labels",
-    "unknown",
-    "Temporal",
-    "Features",
-    "Scale",
-    "Intended",
-    "Prohibited",
+    "Acquisition",
+    "Local storage policy",
+    "Raw schema",
+    "unit of analysis",
+    "Graph semantics",
+    "Feature",
+    "Label",
+    "timestamp",
+    "Class imbalance",
     "Limitations",
-    "Commands",
-    "Artifacts",
-    "REAL DATA NOT VALIDATED",
+    "leakage risks",
+    "Adapter",
+    "validation",
+    "Checksum status",
+    "Expected later use",
+    "Ethical",
 )
 
 
@@ -46,7 +45,7 @@ def main() -> int:
         print("\n".join(errors), file=sys.stderr)
         return 1
     print(
-        "Dataset cards valid: 11/11 contain Phase 2 status, provenance, semantics, commands and blockers."
+        "Dataset cards valid: 11/11 contain provenance, lifecycle, semantics, leakage, validation, checksums and responsible-use fields."
     )
     return 0
 

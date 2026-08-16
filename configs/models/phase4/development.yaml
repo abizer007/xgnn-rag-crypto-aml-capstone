@@ -1,0 +1,26 @@
+schema_version: 1.0.0
+profile: development
+result_scope: DEVELOPMENT_SUBSAMPLE_NOT_FULL_DATA
+seed: 42
+row_limits: {train: 250000, validation: 75000, test: 75000}
+resources: {n_jobs: 2}
+suite:
+  - {model: dummy_most_frequent, feature_view: F1, split: stratified_random}
+  - {model: dummy_stratified, feature_view: F1, split: stratified_random}
+  - {model: logistic_regression, feature_view: F1, split: stratified_random}
+  - {model: logistic_regression_balanced, feature_view: F1, split: stratified_random}
+  - {model: linear_sgd_margin, feature_view: F1, split: stratified_random}
+  - {model: decision_tree, feature_view: F1, split: stratified_random}
+  - {model: random_forest, feature_view: F1, split: stratified_random}
+  - {model: extra_trees, feature_view: F1, split: stratified_random}
+  - {model: histogram_gradient_boosting, feature_view: F1, split: stratified_random}
+  - {model: logistic_hybrid, feature_view: F6, split: stratified_random}
+  - {model: random_forest_hybrid, feature_view: F6, split: stratified_random}
+  - {model: histogram_gradient_boosting_hybrid, feature_view: F6, split: stratified_random}
+  - {model: mlp_transaction, feature_view: F1, split: stratified_random}
+  - {model: mlp_structural, feature_view: F2, split: stratified_random}
+  - {model: mlp_temporal, feature_view: F3, split: temporal}
+  - {model: mlp_hybrid, feature_view: F6, split: stratified_random}
+  - {model: mlp_two_stage_logistic, feature_view: F6, split: stratified_random}
+  - {model: logistic_temporal, feature_view: F3, split: temporal}
+  - {model: dummy_most_frequent, feature_view: F1, split: temporal}

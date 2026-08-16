@@ -1,0 +1,37 @@
+schema_version: 1.0.0
+registry_id: amlsim_phase7_subgraphs_v1
+dataset_id: amlsim
+source_alert_count: 391
+matched_non_alert_count: 391
+split_counts:
+  train: {source_alert: 273, matched_non_alert: 273}
+  validation: {source_alert: 58, matched_non_alert: 58}
+  test: {source_alert: 60, matched_non_alert: 60}
+statistics:
+  edge_count_mean: 4.396419437340153
+  edge_count_p95: 5.0
+  edge_count_maximum: 5
+  node_count_mean: 5.158567774936062
+  node_count_p95: 6.0
+  node_count_maximum: 6
+  native_step_span_mean: 3.227621483375959
+overlap_audit:
+  status: PASS
+  train_validation: {shared_accounts: 215, shared_transactions: 0, shared_edges: 0}
+  train_test: {shared_accounts: 206, shared_transactions: 0, shared_edges: 0}
+  validation_test: {shared_accounts: 67, shared_transactions: 0, shared_edges: 0}
+  source_alert_negative_transaction_overlap: 0
+  entity_disjoint_claimed: false
+negative_sampling:
+  algorithm: bounded_deterministic_temporal_window_lexicographic_size_match
+  seed: 42
+  edge_count_match: exact
+  prediction_used: false
+  test_labels_used: false
+artifacts:
+  source_alerts:
+    path: data/prepared/amlsim/phase7_subgraphs/source_alert_subgraphs.jsonl
+    sha256: f3458491fb45a5768c077874ba4a43e9f156a305069bb894e5df356a95541dca
+  matched_negatives:
+    path: data/prepared/amlsim/phase7_subgraphs/matched_non_alert_subgraphs.jsonl
+    sha256: fbe819e2927232ed6e8a78d48aa50b508960203225958663b2f1855787688fa0

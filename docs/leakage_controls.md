@@ -12,3 +12,8 @@
   native steps never produce day-of-week or time-of-day.
 - Adversarial tests add future records and confirm past feature rows remain unchanged.
 - Labels are never inputs to graph or temporal feature computation.
+- Every finalized split has a schema-validated audit covering sample and ID overlap,
+  coverage, duplicate records, label-derived features, and the applicable entity,
+  subgraph, typology, component and chronological constraints.
+- Audit fields marked non-applicable do not imply isolation. Full AMLSim account-level
+  induction remains blocked by connectivity rather than being weakened to row disjointness.

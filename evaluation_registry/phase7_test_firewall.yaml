@@ -1,0 +1,16 @@
+schema_version: 1.0.0
+status: CANONICAL_TEST_EXECUTED
+frozen_config_id: phase7-canonical-a4adeffb59cc
+test_accessed_before_freeze: false
+selection_metric: validation_illicit_pr_auc
+allowed_canonical_splits:
+- amlsim_stratified_random_v1
+- amlsim_temporal_v1
+canonical_test_evaluations:
+- experiment_id: phase7-canonical-full-cetra_motif-amlsim_stratified_random_v1-s42-b01db6387e
+  split_id: amlsim_stratified_random_v1
+- experiment_id: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  split_id: amlsim_temporal_v1
+secondary_post_freeze_evaluations:
+- experiment_id: phase7-secondary-typology-held-out-amlsim-s42
+  split_id: amlsim_typology_held_out_v1

@@ -1,0 +1,67 @@
+schema_version: 1.0.0
+phase: 7
+claims:
+- claim_id: C7.1
+  statement: temporal context improves transaction ranking
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - frozen_phase6_temporal_reference
+  - canonical_phase7_temporal_test
+  evidence_ids: &id001
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase6-full-temporal_gnn-amlsim_temporal_v1-s42-0f790e78d8
+  limitations:
+  - single seed
+  - AMLSim synthetic data
+  later_validation_required: true
+- claim_id: C7.2
+  statement: subgraph context improves transaction ranking
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - v1_validation
+  - v5_canonical_test
+  evidence_ids: *id001
+  limitations:
+  - bounded local graph
+  - account overlap across subgraph splits
+  later_validation_required: true
+- claim_id: C7.3
+  statement: motif-role fusion contributes additional validation signal
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - full_v5_validation
+  - without_motif_validation
+  evidence_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-ffc5734ab4
+  limitations:
+  - deterministic structural roles are risk indicators
+  - not laundering labels
+  later_validation_required: true
+- claim_id: C7.4
+  statement: camouflage consistency reduces matched perturbation degradation
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - consistency_variant_robustness
+  - no_consistency_variant_robustness
+  evidence_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-470c7183c5
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  limitations:
+  - four bounded in-repository perturbations only
+  later_validation_required: true
+- claim_id: C7.5
+  statement: multi-task learning improves structural discrimination
+  status: INCONCLUSIVE
+  required_experiments:
+  - full_v5_validation
+  - without_auxiliary_losses_validation
+  evidence_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-e06db0e336
+  - phase7-secondary-typology-held-out-amlsim-s42
+  limitations:
+  - two verified source typologies
+  - alert semantics are not legal proof
+  later_validation_required: true

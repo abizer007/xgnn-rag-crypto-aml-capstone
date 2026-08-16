@@ -1,0 +1,41 @@
+schema_version: 1.0.0
+phase: 4
+storage_policy:
+  tracked_aggregate_evidence: evaluation_registry/phase4_smoke_evidence.json
+  local_experiment_records: experiments/registry/phase4-*.json
+  local_models_preprocessors_predictions: artifacts/phase4/
+  large_artifacts_committed: false
+  rationale: Models, checkpoints, fitted preprocessors and prediction arrays are reproducible local artifacts and remain ignored; only checksummed aggregate smoke evidence is tracked.
+artifacts:
+  - artifact_identifier: phase4_model_readiness_v1
+    kind: model_readiness_registry
+    path: evaluation_registry/phase4_model_readiness.yaml
+    status: TRACKED_CONTRACT
+  - artifact_identifier: amlsim_prediction_task_v1
+    kind: prediction_task_contract
+    path: evaluation_registry/prediction_tasks/amlsim_transaction_alert_membership_v1.yaml
+    status: TRACKED_CONTRACT
+  - artifact_identifier: amlsim_feature_views_v1
+    kind: feature_view_registry
+    path: evaluation_registry/feature_views/amlsim.yaml
+    status: TRACKED_CONTRACT
+  - artifact_identifier: phase4_model_search_v1
+    kind: bounded_model_and_search_configuration
+    path: configs/models/phase4/models.yaml
+    sha256: 9a1c1fd71b9398e5ef4fd18769cba1fbef1d4d7f1ec6fecb6c7ff0b94378b063
+    status: TRACKED_CONFIGURATION
+  - artifact_identifier: phase4_smoke_profile_v1
+    kind: resource_profile
+    path: configs/models/phase4/smoke.yaml
+    sha256: e971509f899475b8b3311e44ea28a43f5180891997120734342504c2fc4b0223
+    status: TRACKED_CONFIGURATION
+  - artifact_identifier: phase4_smoke_evidence_v1
+    kind: aggregate_experiment_evidence
+    path: evaluation_registry/phase4_smoke_evidence.json
+    sha256: e397d87fd8ae7b515cd2a9d2e7af8e31b3587d58f909c4d3f9c711415f9071f0
+    status: TRACKED_SMOKE_NOT_FULL_DATA
+    result_count: 19
+  - artifact_identifier: phase4_local_run_artifacts
+    kind: models_preprocessors_predictions_and_full_experiment_records
+    path: artifacts/phase4/ and experiments/registry/
+    status: LOCAL_IGNORED_REGENERABLE

@@ -1,0 +1,95 @@
+schema_version: 1.0.0
+search_policy: deterministic_bounded_validation_only
+selection_metric: illicit_pr_auc
+models:
+  dummy_most_frequent:
+    implementation: dummy_most_frequent
+    feature_view: F1
+    candidates: [{}]
+  dummy_stratified:
+    implementation: dummy_stratified
+    feature_view: F1
+    candidates: [{}]
+  logistic_regression:
+    implementation: logistic_regression
+    feature_view: F1
+    candidates:
+      - {C: 1.0, class_weight: null, max_iter: 300}
+      - {C: 0.1, class_weight: null, max_iter: 300}
+  logistic_regression_balanced:
+    implementation: logistic_regression
+    feature_view: F1
+    candidates:
+      - {C: 1.0, class_weight: balanced, max_iter: 300}
+      - {C: 0.1, class_weight: balanced, max_iter: 300}
+  linear_sgd_margin:
+    implementation: linear_sgd_margin
+    feature_view: F1
+    candidates:
+      - {alpha: 0.0001, class_weight: balanced, max_iter: 500}
+  decision_tree:
+    implementation: decision_tree
+    feature_view: F1
+    candidates:
+      - {max_depth: 5, min_samples_leaf: 20, class_weight: balanced}
+  random_forest:
+    implementation: random_forest
+    feature_view: F1
+    candidates:
+      - {n_estimators: 40, max_depth: 8, min_samples_leaf: 10, class_weight: balanced, max_features: sqrt}
+  extra_trees:
+    implementation: extra_trees
+    feature_view: F1
+    candidates:
+      - {n_estimators: 40, max_depth: 8, min_samples_leaf: 10, class_weight: balanced, max_features: sqrt}
+  histogram_gradient_boosting:
+    implementation: histogram_gradient_boosting
+    feature_view: F1
+    candidates:
+      - {max_iter: 60, max_leaf_nodes: 15, learning_rate: 0.08, class_weight: balanced, l2_regularization: 0.1}
+  logistic_hybrid:
+    implementation: logistic_regression
+    feature_view: F6
+    candidates:
+      - {C: 1.0, class_weight: balanced, max_iter: 300}
+  random_forest_hybrid:
+    implementation: random_forest
+    feature_view: F6
+    candidates:
+      - {n_estimators: 40, max_depth: 8, min_samples_leaf: 10, class_weight: balanced, max_features: sqrt}
+  histogram_gradient_boosting_hybrid:
+    implementation: histogram_gradient_boosting
+    feature_view: F6
+    candidates:
+      - {max_iter: 60, max_leaf_nodes: 15, learning_rate: 0.08, class_weight: balanced, l2_regularization: 0.1}
+  logistic_temporal:
+    implementation: logistic_regression
+    feature_view: F3
+    candidates:
+      - {C: 1.0, class_weight: balanced, max_iter: 300}
+  mlp_transaction:
+    implementation: feed_forward_mlp
+    feature_view: F1
+    candidates:
+      - {hidden_dims: [32, 16], activation: relu, dropout: 0.2, normalization: layer_norm, optimizer: adamw, learning_rate: 0.001, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: false, device: cpu}
+      - {hidden_dims: [64, 16], activation: gelu, dropout: 0.25, normalization: layer_norm, optimizer: adamw, learning_rate: 0.0005, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: true, device: cpu}
+  mlp_structural:
+    implementation: feed_forward_mlp
+    feature_view: F2
+    candidates:
+      - {hidden_dims: [32, 16], activation: relu, dropout: 0.2, normalization: layer_norm, optimizer: adamw, learning_rate: 0.001, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: true, device: cpu}
+  mlp_temporal:
+    implementation: feed_forward_mlp
+    feature_view: F3
+    candidates:
+      - {hidden_dims: [32, 16], activation: relu, dropout: 0.2, normalization: layer_norm, optimizer: adamw, learning_rate: 0.001, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: true, device: cpu}
+  mlp_hybrid:
+    implementation: feed_forward_mlp
+    feature_view: F6
+    candidates:
+      - {hidden_dims: [64, 32], activation: relu, dropout: 0.25, normalization: layer_norm, optimizer: adamw, learning_rate: 0.001, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: true, device: cpu}
+  mlp_two_stage_logistic:
+    implementation: feed_forward_encoder_plus_logistic
+    feature_view: F6
+    candidates:
+      - {hidden_dims: [64, 16], activation: relu, dropout: 0.25, normalization: layer_norm, optimizer: adamw, learning_rate: 0.001, weight_decay: 0.0001, batch_size: 256, maximum_epochs: 5, early_stopping_patience: 2, gradient_clip: 1.0, weighted_loss: true, device: cpu}

@@ -10,7 +10,7 @@ from typing import Any, cast
 import jsonschema
 import yaml
 
-from cetra_aml.data.integrity import sha256_file
+from cetra_aml.data.integrity import sha256_file, stable_sha256
 from cetra_aml.data.local import discover_local_datasets, inspect_sources
 from cetra_aml.data.motifs import load_motif_library, validate_motif_library
 from cetra_aml.data.real_pipeline import validate_amlsim_splits
@@ -78,18 +78,59 @@ def main() -> int:
     if "D:\\Capstone" in readme or "D:/Capstone" in readme:
         raise ValueError("README exposes an absolute local repository path")
 
-    prepared_manifest = _json("data/prepared/amlsim/manifest.json")
-    for name, expected in prepared_manifest["prepared_checksums"].items():
-        if sha256_file(ROOT / "data/prepared/amlsim" / name) != expected:
-            raise ValueError(f"prepared AMLSim checksum mismatch: {name}")
-
-    split_result = validate_amlsim_splits()
-    if not split_result["valid"]:
-        raise ValueError(f"invalid AMLSim splits: {split_result['issues']}")
-    _validate_checksum_manifest(
-        "data/prepared/amlsim/graph/manifest.json",
-        "data/prepared/amlsim/graph/account_transaction_graph.npz",
+    feature_registry = yaml.safe_load(
+        (ROOT / "data_registry/features.yaml").read_text(encoding="utf-8")
     )
+    feature_schema = _json("src/cetra_aml/schemas/feature_registry.schema.json")
+    jsonschema.Draft202012Validator(feature_schema).validate(feature_registry)
+    feature_ids = [record["feature_id"] for record in feature_registry["features"]]
+    if len(feature_ids) != len(set(feature_ids)):
+        raise ValueError("duplicate Phase 3 feature identifier")
+
+    artifact_registry = yaml.safe_load(
+        (ROOT / "evaluation_registry/phase3_artifacts.yaml").read_text(encoding="utf-8")
+    )
+    artifact_schema = _json("src/cetra_aml/schemas/phase3_artifact_registry.schema.json")
+    jsonschema.Draft202012Validator(artifact_schema).validate(artifact_registry)
+    artifact_ids: list[str] = []
+    for artifact in artifact_registry["artifacts"]:
+        artifact_ids.append(str(artifact["artifact_id"]))
+        artifact_path = ROOT / str(artifact["path"])
+        if not artifact_path.is_file() or sha256_file(artifact_path) != artifact["checksum"]:
+            raise ValueError(f"Phase 3 artifact registry checksum mismatch: {artifact_path}")
+    if len(artifact_ids) != len(set(artifact_ids)):
+        raise ValueError("duplicate Phase 3 artifact identifier")
+
+    split_schema = _json("src/cetra_aml/schemas/split_manifest.schema.json")
+    leakage_schema = _json("src/cetra_aml/schemas/leakage_audit.schema.json")
+    split_directory = ROOT / "data_registry/split_indices/amlsim"
+    split_manifests = sorted(split_directory.glob("amlsim_*_v1.json"))
+    for split_path in split_manifests:
+        jsonschema.Draft202012Validator(split_schema).validate(
+            json.loads(split_path.read_text(encoding="utf-8"))
+        )
+        audit_path = split_path.with_suffix(".leakage.json")
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        jsonschema.Draft202012Validator(leakage_schema).validate(audit)
+        unsigned = {key: value for key, value in audit.items() if key != "audit_fingerprint"}
+        if stable_sha256(unsigned) != audit["audit_fingerprint"] or audit["passed"] is not True:
+            raise ValueError(f"invalid leakage audit: {audit_path}")
+
+    real_amlsim_available = (ROOT / "data/prepared/amlsim/transactions.npz").is_file()
+    if real_amlsim_available:
+        prepared_manifest = _json("data/prepared/amlsim/manifest.json")
+        for name, expected in prepared_manifest["prepared_checksums"].items():
+            if sha256_file(ROOT / "data/prepared/amlsim" / name) != expected:
+                raise ValueError(f"prepared AMLSim checksum mismatch: {name}")
+        split_result = validate_amlsim_splits()
+        if not split_result["valid"]:
+            raise ValueError(f"invalid AMLSim splits: {split_result['issues']}")
+    graph_artifact = ROOT / "data/prepared/amlsim/graph/account_transaction_graph.npz"
+    if graph_artifact.is_file():
+        _validate_checksum_manifest(
+            "data/prepared/amlsim/graph/manifest.json",
+            "data/prepared/amlsim/graph/account_transaction_graph.npz",
+        )
     _validate_schema(
         "data/prepared/amlsim/graph/manifest.json",
         "src/cetra_aml/schemas/prepared_graph_manifest.schema.json",
@@ -102,40 +143,47 @@ def main() -> int:
         "data/prepared/amlsim/temporal_features/manifest.json",
         "src/cetra_aml/schemas/temporal_feature_manifest.schema.json",
     )
-    _validate_checksum_manifest(
-        "data/prepared/amlsim/structural_features/manifest.json",
-        "data/prepared/amlsim/structural_features/node_features.npz",
-    )
-    _validate_checksum_manifest(
-        "data/prepared/amlsim/temporal_features/manifest.json",
-        "data/prepared/amlsim/temporal_features/transaction_features.npz",
-    )
-    _validate_checksum_manifest(
-        "data/prepared/amlsim/motifs/manifest.json",
-        "data/prepared/amlsim/motifs/matches.jsonl",
-    )
+    for manifest_relative, artifact_relative in (
+        (
+            "data/prepared/amlsim/structural_features/manifest.json",
+            "data/prepared/amlsim/structural_features/node_features.npz",
+        ),
+        (
+            "data/prepared/amlsim/temporal_features/manifest.json",
+            "data/prepared/amlsim/temporal_features/transaction_features.npz",
+        ),
+        (
+            "data/prepared/amlsim/motifs/manifest.json",
+            "data/prepared/amlsim/motifs/matches.jsonl",
+        ),
+    ):
+        if (ROOT / artifact_relative).is_file():
+            _validate_checksum_manifest(manifest_relative, artifact_relative)
     motif_result = validate_motif_library(load_motif_library())
     if motif_result["valid"] is not True:
         raise ValueError(f"invalid motif library: {motif_result['issues']}")
     motif_schema = _json("src/cetra_aml/schemas/motif_match.schema.json")
     motif_validator = jsonschema.Draft202012Validator(motif_schema)
     motif_path = ROOT / "data/prepared/amlsim/motifs/matches.jsonl"
-    for line in motif_path.read_text(encoding="utf-8").splitlines():
-        motif_validator.validate(json.loads(line))
+    if motif_path.is_file():
+        for line in motif_path.read_text(encoding="utf-8").splitlines():
+            motif_validator.validate(json.loads(line))
     report = (ROOT / "docs/phase_3_report.md").read_text(encoding="utf-8")
     required_report_facts = [
         "P001\u2013P019 status",
         str(summary["file_count"]),
         f"{summary['byte_size']:,}",
         "No models were trained",
-        "Phase 4 was not started",
+        "Existing Phase 4",
     ]
     if any(fact not in report for fact in required_report_facts):
         raise ValueError("Phase 3 report is missing a required consistency fact")
 
     print(
         f"Phase 3 validation passed: {len(identifiers)} roles, "
-        f"{len(entries)} raw inventory records, AMLSim artifacts and motif library valid."
+        f"{len(entries)} raw inventory records, {len(split_manifests)} immutable splits, "
+        f"{len(feature_ids)} features, {len(artifact_ids)} artifacts and motif library valid; "
+        f"real AMLSim validation={'executed' if real_amlsim_available else 'skipped (not local)'}."
     )
     return 0
 

@@ -1,0 +1,23 @@
+schema_version: 1.0.0
+dataset_id: amlsim
+prediction_task: amlsim_transaction_alert_membership_v1
+prediction_unit: directed_transaction_edge
+feature_fingerprint: 86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6
+node_features:
+  - {name: train_snapshot_log_in_degree, origin: structural, safety: recomputed_from_permitted_training_edges_only}
+  - {name: train_snapshot_log_out_degree, origin: structural, safety: recomputed_from_permitted_training_edges_only}
+  - {name: train_snapshot_log_weighted_in_degree, origin: structural, safety: recomputed_from_permitted_training_edges_only}
+  - {name: train_snapshot_log_weighted_out_degree, origin: structural, safety: recomputed_from_permitted_training_edges_only}
+edge_features:
+  - {name: log_amount, origin: source_native, safety: available_at_transaction_prediction}
+  - {name: timestamp, origin: source_native_temporal, safety: direct_event_time_train_standardized}
+  - {name: tx_type, origin: source_native, safety: available_at_transaction_prediction}
+preprocessing: fixed log1p where declared, then train-only standardization
+graph_policy: STRICT_TRAIN_EDGES_ONLY
+excluded:
+  - labels, alert IDs, motif matches, split assignment and identifiers
+  - full-public-graph PageRank, component IDs/sizes and global structural statistics
+  - future-derived temporal fields
+split_authorization:
+  amlsim_stratified_random_v1: training transactions are the only message-passing edges
+  amlsim_temporal_v1: training transactions through native timestamp 139 are the only message-passing edges

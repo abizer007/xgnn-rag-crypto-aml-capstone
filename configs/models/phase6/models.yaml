@@ -1,0 +1,44 @@
+schema_version: 1.0.0
+framework: pytorch_bounded_causal_event_history
+common:
+  layers: 1
+  hidden_dim: 16
+  head_hidden_dim: 16
+  history_size: 4
+  history_signal_dim: 4
+  time_encoding_dim: 4
+  dropout: 0.2
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip: 1.0
+  event_batch_size: 16384
+  weighted_loss: false
+  device: cpu
+  threshold: 0.5
+  event_order: timestamp_then_transaction_id
+  state_policy: predict_before_update_ephemeral_per_run
+  history_strategy: bounded_last_k_account_events
+models:
+  temporal_gnn:
+    encoder: gated_recurrent_bounded_history
+  temporal_transformer:
+    encoder: sparse_bounded_history_transformer
+    attention_heads: 2
+    neighborhood_event_sampling_limit: 4
+  wavelet_temporal:
+    encoder: paper_inspired_causal_haar_bounded_history_transformer
+    attention_heads: 2
+    wavelet_level: 2
+    wavelet_padding_rule: left_zero
+    wavelet_bands: [coarse_component, temporal_scale_detail_components]
+    wavelet_normalization: orthonormal_sqrt2
+  contrastive_temporal:
+    encoder: gated_recurrent_bounded_history
+    contrastive_objective: symmetric_nt_xent
+    temperature: 0.2
+    projection_dim: 16
+    feature_mask_probability: 0.1
+    event_dropout_probability: 0.1
+    history_truncation_probability: 0.1
+    frozen_encoder: false

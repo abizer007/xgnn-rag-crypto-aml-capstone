@@ -9,35 +9,35 @@ metrics:
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: precision
   name: precision
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: recall
   name: recall
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: illicit_f1
   name: illicit F1
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: f2
   name: F2
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: precision_fixed_recall
   name: precision at fixed recall
   family: predictive
@@ -58,35 +58,113 @@ metrics:
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: mcc
   name: MCC
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: balanced_accuracy
   name: balanced accuracy
   family: predictive
   direction: maximize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
+- id: subgraph_pr_auc
+  name: source-alert subgraph PR-AUC
+  family: predictive
+  direction: maximize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_SOURCE_ALERT_BINARY
+- id: typology_macro_f1
+  name: source-verified typology macro F1
+  family: predictive
+  direction: maximize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_CLOSED_SET_ONLY
+- id: per_class_precision_recall_f1
+  name: source-verified typology per-class precision recall and F1
+  family: predictive
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_CLOSED_SET_ONLY
+- id: unseen_typology_risk_stress
+  name: held-out source-typology binary risk stress
+  family: predictive
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_NO_UNSEEN_CLASS_SUCCESS_CLAIM
+- id: relative_pr_auc_drop
+  name: relative PR-AUC degradation under matched perturbation
+  family: robustness
+  direction: minimize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_CAMOUFLAGE
+- id: prediction_rank_correlation
+  name: clean versus perturbed prediction-rank correlation
+  family: robustness
+  direction: maximize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_CAMOUFLAGE
+- id: relation_specific_parameter_count
+  name: relation-specific encoder parameter count
+  family: operational
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_7_HETEROGENEOUS_ENCODER
 - id: confusion_matrix
   name: confusion matrix
   family: predictive
   direction: diagnostic
   primary_eligible: false
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: accuracy
   name: accuracy
   family: predictive
   direction: diagnostic_only
   primary_eligible: false
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_DIAGNOSTIC_ONLY
+
+- id: specificity
+  name: specificity
+  family: predictive
+  direction: maximize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
+- id: false_positive_rate
+  name: false-positive rate
+  family: predictive
+  direction: minimize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
+- id: false_negative_rate
+  name: false-negative rate
+  family: predictive
+  direction: minimize
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
+- id: support_by_class
+  name: support by class
+  family: predictive
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_4_BINARY
 - id: mean_rolling_fold_performance
   name: mean rolling-fold performance
   family: temporal
@@ -359,28 +437,28 @@ metrics:
   direction: minimize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4
 - id: peak_ram
   name: peak RAM
   family: operational
   direction: minimize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_PYTHON_TRACEMALLOC_SCOPE
 - id: peak_vram
   name: peak VRAM
   family: operational
   direction: minimize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4_ZERO_FOR_CPU_RUNS
 - id: inference_latency
   name: inference latency
   family: operational
   direction: minimize
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
-  implementation_status: NOT_IMPLEMENTED_PHASE_1
+  implementation_status: IMPLEMENTED_PHASE_4
 - id: retrieval_latency
   name: retrieval latency
   family: operational

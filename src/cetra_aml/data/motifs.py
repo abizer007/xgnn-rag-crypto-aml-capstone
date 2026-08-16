@@ -6,7 +6,7 @@ import hashlib
 from collections import defaultdict
 from collections.abc import Iterable
 from pathlib import Path
-from typing import Any
+from typing import Any, cast
 
 import yaml
 
@@ -75,6 +75,7 @@ def _result(
     edge_ids: Iterable[str],
     *,
     evidence: JsonRecord,
+    parameters: JsonRecord | None = None,
     detector_version: str = "1.0.0",
 ) -> JsonRecord:
     node_list, edge_list = sorted(set(nodes)), sorted(set(edge_ids))
@@ -85,6 +86,8 @@ def _result(
         "node_ids": node_list,
         "edge_ids": edge_list,
         "evidence": evidence,
+        "parameters": parameters or {},
+        "time_range": None,
         "detector_version": detector_version,
         "configuration_version": "1.0.0",
         "interpretation": RISK_DISCLAIMER,
@@ -96,6 +99,7 @@ def detect_motifs(
     *,
     minimum_degree: int = 3,
     maximum_cycle_length: int = 8,
+    minimum_chain_hops: int = 3,
     rapid_delay: float = 3600.0,
     structuring_threshold: float = 10_000.0,
 ) -> JsonRecord:
@@ -240,6 +244,63 @@ def detect_motifs(
                     continue
                 if target not in path:
                     stack.append((target, [*path, target], next_edges))
+    seen_chains: set[tuple[str, ...]] = set()
+    for chain_start in all_nodes:
+        chain_stack: list[tuple[str, list[str], list[str], list[float]]] = [
+            (chain_start, [chain_start], [], [])
+        ]
+        while chain_stack:
+            node, path, edge_path, amounts = chain_stack.pop()
+            if len(edge_path) >= minimum_chain_hops:
+                key = tuple(path)
+                if key not in seen_chains:
+                    seen_chains.add(key)
+                    matches.append(
+                        _result(
+                            "transfer_chain",
+                            path,
+                            edge_path,
+                            evidence={"hop_count": len(edge_path)},
+                            parameters={"minimum_hops": minimum_chain_hops},
+                        )
+                    )
+                    decreasing = all(
+                        amounts[index] > amounts[index + 1] for index in range(len(amounts) - 1)
+                    )
+                    side_outputs = all(
+                        len(outgoing[intermediate]) >= 2 for intermediate in path[1:-1]
+                    )
+                    if decreasing and side_outputs:
+                        matches.append(
+                            _result(
+                                "peeling_chain",
+                                path,
+                                edge_path,
+                                evidence={
+                                    "hop_count": len(edge_path),
+                                    "strictly_decreasing_amounts": True,
+                                    "intermediate_side_outputs": True,
+                                },
+                                parameters={"minimum_hops": minimum_chain_hops},
+                            )
+                        )
+                continue
+            for edge in reversed(sorted(outgoing[node], key=lambda item: str(item["edge_id"]))):
+                target = str(edge["destination_node"])
+                if target in path:
+                    continue
+                try:
+                    amount = float(edge.get("amount", float("nan")))
+                except (TypeError, ValueError):
+                    amount = float("nan")
+                chain_stack.append(
+                    (
+                        target,
+                        [*path, target],
+                        [*edge_path, str(edge["edge_id"])],
+                        [*amounts, amount],
+                    )
+                )
     for node in all_nodes:
         for received in incoming[node]:
             if not isinstance(received.get("timestamp"), (int, float)):
@@ -257,6 +318,18 @@ def detect_motifs(
                             evidence={"inter_event_delay": delay},
                         )
                     )
+    edge_lookup = {str(edge["edge_id"]): edge for edge in edges}
+    for match in matches:
+        timestamps = [
+            float(edge_lookup[edge_id]["timestamp"])
+            for edge_id in cast(list[str], match["edge_ids"])
+            if isinstance(edge_lookup[edge_id].get("timestamp"), (int, float))
+        ]
+        match["time_range"] = (
+            {"minimum": min(timestamps), "maximum": max(timestamps), "semantics": "source"}
+            if timestamps
+            else None
+        )
     unique = {str(match["motif_instance_id"]): match for match in matches}
     ordered = [unique[key] for key in sorted(unique)]
     return {
@@ -266,5 +339,10 @@ def detect_motifs(
         "risk_statement": RISK_DISCLAIMER,
         "match_count": len(ordered),
         "matches": ordered,
-        "unsupported_placeholders": ["bridge_hop", "cross_chain_transition"],
+        "unsupported_placeholders": [
+            "bridge_hop",
+            "cross_chain_transition",
+            "chain_hopping",
+            "exchange_cashout",
+        ],
     }

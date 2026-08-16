@@ -1,0 +1,77 @@
+{
+  "artifacts": {
+    "matched_negatives": {
+      "path": "data/prepared/amlsim/phase7_subgraphs/matched_non_alert_subgraphs.jsonl",
+      "sha256": "fbe819e2927232ed6e8a78d48aa50b508960203225958663b2f1855787688fa0"
+    },
+    "source_alerts": {
+      "path": "data/prepared/amlsim/phase7_subgraphs/source_alert_subgraphs.jsonl",
+      "sha256": "f3458491fb45a5768c077874ba4a43e9f156a305069bb894e5df356a95541dca"
+    }
+  },
+  "dataset_id": "amlsim",
+  "extraction_seconds": 4.736654500011355,
+  "fingerprint": "3f69ea15f177bd03d508ea2fe6865768fba4820d885b712ba6054b9c0f4d1f79",
+  "matched_non_alert_count": 391,
+  "negative_sampling": {
+    "account_count_match": "minimum_absolute_difference_over_96_candidates",
+    "algorithm": "bounded_deterministic_temporal_window_lexicographic_size_match",
+    "edge_count_match": "exact",
+    "native_step_span_match": "secondary_minimum_absolute_difference",
+    "negative_edge_reuse_allowed": false,
+    "prediction_used": false,
+    "source_alert_transactions_allowed": false,
+    "test_labels_used": false
+  },
+  "overlap_audit": {
+    "account_overlap_allowed_but_quantified": true,
+    "entity_disjoint_claimed": false,
+    "source_alert_matched_negative_transaction_overlap": 0,
+    "split_pair_overlap": {
+      "train__test": {
+        "shared_account_count": 206,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      },
+      "train__validation": {
+        "shared_account_count": 215,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      },
+      "validation__test": {
+        "shared_account_count": 67,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      }
+    },
+    "status": "PASS",
+    "transaction_overlap_prohibited": true
+  },
+  "registry_id": "amlsim_phase7_subgraphs_v1",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "source_alert_count": 391,
+  "split_counts": {
+    "test": {
+      "matched_non_alert": 60,
+      "source_alert": 60
+    },
+    "train": {
+      "matched_non_alert": 273,
+      "source_alert": 273
+    },
+    "validation": {
+      "matched_non_alert": 58,
+      "source_alert": 58
+    }
+  },
+  "statistics": {
+    "edge_count_maximum": 5,
+    "edge_count_mean": 4.396419437340153,
+    "edge_count_p95": 5.0,
+    "native_step_span_mean": 3.227621483375959,
+    "node_count_maximum": 6,
+    "node_count_mean": 5.158567774936062,
+    "node_count_p95": 6.0
+  }
+}

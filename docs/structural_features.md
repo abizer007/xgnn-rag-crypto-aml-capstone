@@ -11,3 +11,7 @@ component size, PageRank and fan-in/out scores. Strong components, clustering, H
 bridge approximation and two-hop counts are explicitly not materialized at full scale.
 The full-public-graph artifact is descriptive and is not authorized for temporal model
 training; split-visible recomputation is required later.
+
+The full artifact records two weak components and one isolated node. The formal registry
+in `data_registry/features.yaml` classifies PageRank and other global topology features as
+potentially leaky unless recomputed on train-only or causal snapshots.

@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 from typing import Any, cast
 
+from cetra_aml.data.integrity import sha256_file
 from cetra_aml.data.local import (
     discover_local_datasets,
     inspect_sources,
@@ -17,7 +18,7 @@ from cetra_aml.data.local import (
     validate_integrity_registry,
 )
 from cetra_aml.data.models import JsonRecord
-from cetra_aml.data.motifs import validate_motif_library
+from cetra_aml.data.motifs import load_motif_library, validate_motif_library
 from cetra_aml.data.real_pipeline import (
     build_amlsim_graph,
     build_amlsim_splits,
@@ -55,10 +56,13 @@ def parser() -> argparse.ArgumentParser:
         "prepare-all",
         "validate-all",
         "validate-phase3",
+        "phase3-status",
+        "list-motifs",
     ):
         sub.add_parser(command)
     for command in (
         "describe",
+        "inspect",
         "acquire",
         "verify",
         "extract",
@@ -68,7 +72,10 @@ def parser() -> argparse.ArgumentParser:
         "fingerprint",
         "build-splits",
         "validate-splits",
+        "audit-splits",
         "build-graph",
+        "inspect-graph",
+        "validate-graph",
         "build-structural-features",
         "build-temporal-features",
         "detect-motifs",
@@ -76,6 +83,9 @@ def parser() -> argparse.ArgumentParser:
         child = sub.add_parser(command)
         child.add_argument("dataset_positional", nargs="?", choices=dataset_ids())
         child.add_argument("--dataset", choices=dataset_ids())
+        if command == "inspect":
+            child.add_argument("--max-rows", type=int, default=5)
+            child.add_argument("--max-files", type=int, default=50)
     return value
 
 
@@ -103,6 +113,26 @@ def _unsupported(dataset_id: str, operation: str, reason: str) -> tuple[object, 
         "status": "UNSUPPORTED",
         "reason": reason,
     }, 0
+
+
+def _phase3_unavailable(dataset_id: str, operation: str, reason: str) -> tuple[object, int]:
+    """Return a fail-closed blocker for invalid/unavailable data, else unsupported."""
+    role = next(role for role in role_records() if role["canonical_identifier"] == dataset_id)
+    status = str(role["integration_status"])
+    if status.startswith("BLOCKED"):
+        reason_code = (
+            "DATASET_NOT_ACQUIRED"
+            if status in {"BLOCKED_ACCESS", "BLOCKED_ACQUISITION"}
+            else f"DATASET_{status}"
+        )
+        return {
+            "dataset_id": dataset_id,
+            "operation": operation,
+            "status": status,
+            "reason_code": reason_code,
+            "reason": reason,
+        }, 1
+    return _unsupported(dataset_id, operation, reason)
 
 
 def _real_prepare(dataset_id: str, *, force: bool) -> JsonRecord:
@@ -180,7 +210,7 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
             "results": results,
             "failure_count": failures,
         }, 1 if failures else 0
-    if command == "validate-phase3":
+    if command in {"validate-phase3", "phase3-status"}:
         discovery = discover_local_datasets(args.raw_root)
         sources = inspect_sources(args.raw_root)
         motifs = validate_motif_library()
@@ -194,6 +224,13 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
             for section in cast(dict[str, dict[str, object]], result).values()
         )
         return {"valid": valid, **result}, 0 if valid else 1
+    if command == "list-motifs":
+        library = load_motif_library()
+        return {
+            "schema_version": library["schema_version"],
+            "risk_statement": library["risk_statement"],
+            "motifs": library["motifs"],
+        }, 0
     dataset_id = _dataset(args)
     if command == "prepare" and not args.fixture:
         result = _real_prepare(dataset_id, force=args.force)
@@ -201,7 +238,7 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
     if command == "build-splits":
         if dataset_id == "amlsim":
             return build_amlsim_splits(force=args.force), 0
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id,
             command,
             "No validated local role-specific split builder for this dataset snapshot.",
@@ -210,27 +247,60 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
         if dataset_id == "amlsim":
             result = validate_amlsim_splits()
             return result, 0 if result["valid"] is True else 1
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id, command, "No generated split artifact exists for this dataset."
+        )
+    if command == "audit-splits":
+        if dataset_id == "amlsim":
+            root = Path("data_registry/split_indices/amlsim")
+            reports = [
+                json.loads(path.read_text(encoding="utf-8"))
+                for path in sorted(root.glob("*.leakage.json"))
+            ]
+            valid = bool(reports) and all(report.get("passed") is True for report in reports)
+            return {"dataset_id": dataset_id, "valid": valid, "reports": reports}, 0 if valid else 1
+        return _phase3_unavailable(
+            dataset_id, command, "No finalized split leakage audit exists for this dataset."
         )
     if command == "build-graph":
         if dataset_id == "amlsim":
             return build_amlsim_graph(force=args.force), 0
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id,
             command,
             "The selected role is blocked, tabular-only, auxiliary, or not yet prepared.",
         )
+    if command in {"inspect-graph", "validate-graph"}:
+        if dataset_id == "amlsim":
+            manifest_path = Path("data/prepared/amlsim/graph/manifest.json")
+            graph_path = Path("data/prepared/amlsim/graph/account_transaction_graph.npz")
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if command == "inspect-graph":
+                return {"metadata_only": True, **manifest}, 0
+            actual = sha256_file(graph_path)
+            valid = actual == manifest["checksum"]
+            return {
+                "dataset_id": dataset_id,
+                "graph_id": manifest["graph_id"],
+                "valid": valid,
+                "expected_checksum": manifest["checksum"],
+                "actual_checksum": actual,
+                "metadata_only": True,
+                "graph_validation": manifest.get("validation", {}),
+            }, 0 if valid else 1
+        return _phase3_unavailable(
+            dataset_id, command, "No validated prepared graph exists for this dataset."
+        )
     if command == "build-structural-features":
         if dataset_id == "amlsim":
             return build_amlsim_structural_features(force=args.force), 0
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id, command, "No validated prepared graph exists for this dataset."
         )
     if command == "build-temporal-features":
         if dataset_id == "amlsim":
             return build_amlsim_temporal_features(force=args.force), 0
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id,
             command,
             "No validated causal event timeline is prepared for this dataset.",
@@ -238,7 +308,7 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
     if command == "detect-motifs":
         if dataset_id == "amlsim":
             return detect_amlsim_motifs(force=args.force), 0
-        return _unsupported(
+        return _phase3_unavailable(
             dataset_id,
             command,
             "No validated motif-compatible prepared graph exists for this dataset.",
@@ -246,6 +316,8 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
     adapter = _adapter(args, dataset_id)
     if command == "describe":
         return adapter.describe(), 0
+    if command == "inspect":
+        return adapter.inspect(max_rows=args.max_rows, max_files=args.max_files), 0
     if command == "acquire":
         result = adapter.acquire(offline=args.offline, dry_run=args.dry_run)
         return result, 0 if result.get("outcome") == "ALREADY_LOCAL" else 2

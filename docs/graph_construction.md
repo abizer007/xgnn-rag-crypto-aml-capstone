@@ -13,3 +13,7 @@ Ethereum and incomplete IEEE-CIS remain non-graph in the validated local state.
 
 The generated AMLSim graph contains 10,000 nodes and 1,323,234 directed weighted edges.
 Its NPZ arrays avoid duplicating identifiers and are linked to the split index by TX_ID.
+Vectorized validation found zero duplicate node IDs, zero duplicate edge IDs, zero missing
+endpoints, 181 natural self-loops, 1,254,287 repeated source/destination multi-edges, one
+isolated account, complete timestamp coverage and no non-finite amounts. Natural self-loops
+and transaction multi-edges are preserved; no model-specific self-loops are added.

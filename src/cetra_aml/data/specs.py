@@ -18,7 +18,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("elliptic_txs_features.csv", "elliptic_txs_edgelist.csv", "elliptic_txs_classes.csv"),
         "Bitcoin transaction node",
         "REAL_BLOCKCHAIN_DERIVED",
-        "Kaggle access and dataset-specific permitted-use terms require user acceptance; no local raw files.",
+        "Local raw tables are checksum-registered and schema-profiled; dataset-specific permitted-use terms and scalable preparation remain pending.",
         C(True, True, True, True, False, False, False, True, False, False, False, True),
     ),
     "elliptic_plus_plus": DatasetSpec(
@@ -37,10 +37,13 @@ SPECS: dict[str, DatasetSpec] = {
             "wallets_features.csv",
             "wallets_classes.csv",
             "AddrAddr_edgelist.csv",
+            "AddrTx_edgelist.csv",
+            "TxAddr_edgelist.csv",
+            "wallets_features_classes_combined.csv",
         ),
         "Bitcoin transaction/address/entity multi-graph",
         "REAL_BLOCKCHAIN_DERIVED",
-        "Repository is public but exact release checksum and dataset terms remain pending local acquisition.",
+        "Nine local tables are checksum-registered and schema-profiled; exact release identity, licence terms, and scalable preparation remain pending.",
         C(True, True, True, True, False, False, False, True, True, True, False, True),
     ),
     "amlsim": DatasetSpec(
@@ -55,7 +58,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("accounts.csv", "transactions.csv", "alerts.csv"),
         "Synthetic account/transaction graph",
         "SYNTHETIC",
-        "Official simulator was not cloned or executed; only CETRA contract fixtures are validated.",
+        "A local downloaded example is validated, but it is not a new commit-pinned simulator execution and generated-data terms remain pending.",
         C(True, True, True, True, True, False, True, False, True, True, True, False, True),
     ),
     "ibm_aml_synthetic": DatasetSpec(
@@ -70,7 +73,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("HI-Small_Trans.csv", "HI-Small_accounts.csv", "HI-Small_Patterns.txt"),
         "Synthetic bank-account transaction multigraph",
         "SYNTHETIC",
-        "Kaggle credentials are required and no local raw archive is present.",
+        "Six local variants are checksum-registered; scalable multi-variant preparation remains pending.",
         C(True, True, True, False, True, False, True, False, True, True, False, False, True),
         (
             "https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml",
@@ -125,7 +128,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("Complete.csv",),
         "Ethereum account row",
         "REAL_BLOCKCHAIN_DERIVED",
-        "University repository exposes metadata; download terms/checksum and local data remain unresolved.",
+        "The local account table is checksummed but fails closed on duplicate addresses including one contradictory label; licence terms remain pending.",
         C(False, False, False, True, False, False, False, False, False, False, False, True),
         ("https://www.kaggle.com/datasets/vagifa/ethereum-frauddetection-dataset",),
     ),
@@ -171,7 +174,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("PS_20174392719_1491204439457_log.csv",),
         "Synthetic mobile-money transaction row",
         "SYNTHETIC",
-        "Sample is hosted on Kaggle; dataset-specific reuse terms/checksum and local file remain unresolved.",
+        "The local PaySim CSV is checksum-registered and schema-profiled; dataset-specific reuse terms and scalable preparation remain pending.",
         C(False, False, True, False, True, False, False, False, True, True, False, False, True),
     ),
     "yelpchi": DatasetSpec(
@@ -186,7 +189,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("YelpChi.mat",),
         "Review node multi-relational graph",
         "CROSS_DOMAIN_REAL_REVIEW",
-        "Benchmark source is public but upstream data licence and local checksum are not verified.",
+        "The local YelpChi MAT file is checksum-registered and metadata-profiled; upstream licence terms and prepared export remain pending.",
         C(True, False, False, True, False, False, False, False, False, True),
     ),
     "amazon_fraud_graph": DatasetSpec(
@@ -201,7 +204,7 @@ SPECS: dict[str, DatasetSpec] = {
         ("Amazon.mat",),
         "User node multi-relational review graph",
         "CROSS_DOMAIN_REAL_REVIEW",
-        "The intended CARE-GNN benchmark is identified, but upstream terms and local checksum are unresolved.",
+        "The local Amazon MAT file is checksum-registered and metadata-profiled; upstream licence terms and prepared export remain pending.",
         C(True, False, False, True, False, False, False, False, False, True),
     ),
 }

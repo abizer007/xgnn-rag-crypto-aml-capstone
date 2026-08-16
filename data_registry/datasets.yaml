@@ -19,6 +19,11 @@ defaults: &defaults
   known_limitations: [Real data is not locally acquired or validated.]
   download_method_placeholder: Use the dataset-specific acquisition command and follow documented source terms.
   checksum_placeholder: NOT_AVAILABLE_NO_LOCAL_RAW_DATA
+  acquisition_status: NOT_AVAILABLE_LOCALLY
+  checksum_status: NOT_AVAILABLE
+  schema_status: NOT_INSPECTED
+  adapter_status: IMPLEMENTED_FIXTURE_TESTED
+  real_data_validation_status: NOT_RUN
   availability_blocker: Real source files and checksums are not locally available.
   ethical_notes: Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.
 
@@ -28,6 +33,10 @@ datasets:
     local_folder: Elliptic
     source_txt_path: data/Elliptic/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: RAW_SCHEMA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS
     preparation_status: PARTIAL_BLOCKED_LICENSE
     canonical_name: Elliptic Data Set
@@ -57,6 +66,10 @@ datasets:
     local_folder: Elliptic++
     source_txt_path: data/Elliptic++/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: RAW_SCHEMA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS_OBSERVED_SCHEMA
     preparation_status: PARTIAL
     canonical_name: Elliptic++
@@ -86,6 +99,10 @@ datasets:
     local_folder: AMLSim
     source_txt_path: data/AMLSim/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT_DOWNLOADED_EXAMPLE
+    checksum_status: SHA256_VERIFIED
+    schema_status: RAW_AND_PREPARED_SCHEMA_VALIDATED
+    real_data_validation_status: PASS_LOCAL_EXAMPLE
     raw_validation_status: PASS
     preparation_status: PREPARED
     canonical_name: AMLSim
@@ -117,6 +134,10 @@ datasets:
     local_folder: IBM AML
     source_txt_path: data/IBM AML/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT_SIX_VARIANTS
+    checksum_status: SHA256_VERIFIED
+    schema_status: RAW_SCHEMA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS_OBSERVED_SCHEMA
     preparation_status: PARTIAL
     canonical_name: IBM Transactions for Anti Money Laundering (AML)
@@ -146,8 +167,12 @@ datasets:
   - <<: *defaults
     id: elliptic2
     local_folder: Elliptic2
-    source_txt_path: null
+    source_txt_path: data/Elliptic2/Source.txt
     local_status: BLOCKED_SCHEMA
+    acquisition_status: PARTIAL_INVALID_ZERO_BYTE
+    checksum_status: SHA256_REGISTERED_ZERO_BYTE
+    schema_status: FAIL_REQUIRED_TABLES_ABSENT
+    real_data_validation_status: BLOCKED_SCHEMA
     raw_validation_status: FAIL_ZERO_BYTE_PARTIAL_FILE
     preparation_status: BLOCKED_SCHEMA
     canonical_name: Elliptic2
@@ -172,13 +197,17 @@ datasets:
     processed_data_path: data/processed/elliptic2/
     dataset_card_path: data_registry/dataset_cards/elliptic2.md
     adapter_class: cetra_aml.data.adapters.Elliptic2Adapter
-    availability_blocker: Full-scale data, data terms, checksum, and storage approval are unavailable locally.
+    availability_blocker: The provenance URL is present, but full-scale data, data terms, required-table checksums, and storage approval are unavailable locally.
 
   - <<: *defaults
     id: ethereum_fraud
     local_folder: Ethereum
     source_txt_path: data/Ethereum/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: FAIL_DUPLICATE_CONFLICTING_LABEL
+    real_data_validation_status: FAILED_CLOSED
     raw_validation_status: BLOCKED_VALIDATION_DUPLICATE_CONFLICTING_LABEL
     preparation_status: BLOCKED_VALIDATION
     canonical_name: Detection of illicit accounts over the Ethereum blockchain
@@ -210,6 +239,10 @@ datasets:
     local_folder: null
     source_txt_path: null
     local_status: BLOCKED_ACCESS
+    acquisition_status: NOT_AVAILABLE_LOCALLY
+    checksum_status: NOT_AVAILABLE
+    schema_status: NOT_AVAILABLE
+    real_data_validation_status: BLOCKED_ACCESS
     raw_validation_status: NOT_RUN_NO_LOCAL_RELEASE
     preparation_status: BLOCKED_ACCESS
     canonical_name: AMLworld
@@ -242,6 +275,10 @@ datasets:
     local_folder: IEEE-CIS
     source_txt_path: data/IEEE-CIS/Source.txt
     local_status: BLOCKED_SCHEMA
+    acquisition_status: PARTIAL_SUBMISSION_TEMPLATE_ONLY
+    checksum_status: SHA256_VERIFIED_PRESENT_FILES
+    schema_status: FAIL_REQUIRED_TRAIN_TABLES_ABSENT
+    real_data_validation_status: BLOCKED_SCHEMA
     raw_validation_status: FAIL_REQUIRED_TRAIN_TABLES_ABSENT
     preparation_status: BLOCKED_SCHEMA
     canonical_name: IEEE-CIS Fraud Detection
@@ -272,6 +309,10 @@ datasets:
     local_folder: PaySim
     source_txt_path: data/PaySim/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: RAW_SCHEMA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS_OBSERVED_SCHEMA
     preparation_status: PARTIAL_BLOCKED_LICENSE
     canonical_name: PaySim
@@ -302,6 +343,10 @@ datasets:
     local_folder: CARE-GNN
     source_txt_path: data/CARE-GNN/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: MATLAB_METADATA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS_MATLAB_METADATA
     preparation_status: PARTIAL_BLOCKED_LICENSE
     canonical_name: YelpChi
@@ -331,6 +376,10 @@ datasets:
     local_folder: CARE-GNN
     source_txt_path: data/CARE-GNN/Source.txt
     local_status: CHECKSUM_VERIFIED
+    acquisition_status: RAW_FILES_PRESENT
+    checksum_status: SHA256_VERIFIED
+    schema_status: MATLAB_METADATA_INSPECTED
+    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
     raw_validation_status: PASS_MATLAB_METADATA
     preparation_status: PARTIAL_BLOCKED_LICENSE
     canonical_name: Amazon Fraud

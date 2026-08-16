@@ -33,6 +33,15 @@ class DatasetLifecycle(StrEnum):
     BLOCKED_VALIDATION = "BLOCKED_VALIDATION"
 
 
+class DatasetDiscoveryState(StrEnum):
+    """Filesystem-only discovery states that do not imply scientific readiness."""
+
+    ABSENT = "ABSENT"
+    PARTIAL = "PARTIAL"
+    PRESENT = "PRESENT"
+    INVALID = "INVALID"
+
+
 _TRANSITIONS: dict[DatasetLifecycle, frozenset[DatasetLifecycle]] = {
     DatasetLifecycle.REFERENCED_NOT_ACQUIRED: frozenset(
         {
@@ -153,3 +162,36 @@ class DatasetSpec:
         """Return a JSON-compatible record."""
         value = asdict(self)
         return value
+
+
+@dataclass(frozen=True, slots=True)
+class DatasetInspection:
+    """Bounded metadata-first inspection result for a raw dataset directory."""
+
+    dataset_id: str
+    discovery_state: DatasetDiscoveryState
+    raw_directory: str
+    required_files: tuple[str, ...]
+    present_files: tuple[str, ...]
+    missing_files: tuple[str, ...]
+    files: tuple[JsonRecord, ...]
+    max_rows_per_file: int
+    max_files: int
+
+    def to_dict(self) -> JsonRecord:
+        """Return a JSON-compatible record without materializing raw datasets."""
+        return {
+            "schema_version": "1.0.0",
+            "dataset_id": self.dataset_id,
+            "discovery_state": self.discovery_state.value,
+            "raw_directory": self.raw_directory,
+            "required_files": list(self.required_files),
+            "present_files": list(self.present_files),
+            "missing_files": list(self.missing_files),
+            "files": list(self.files),
+            "bounded": True,
+            "limits": {
+                "max_rows_per_file": self.max_rows_per_file,
+                "max_files": self.max_files,
+            },
+        }

@@ -1,0 +1,6 @@
+schema_version: 1.0.0
+profile: smoke
+result_scope: SMOKE_SUBSAMPLE_NOT_FULL_DATA
+seed: 42
+row_limits: {train: 10000, validation: 5000, test: 5000}
+training: {maximum_epochs: 2, early_stopping_patience: 1}

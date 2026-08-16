@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/feature_view_registry/1.0.0",
+  "type": "object",
+  "required": ["schema_version", "dataset_identifier", "prediction_task", "feature_views"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "dataset_identifier": {"type": "string", "minLength": 1},
+    "prediction_task": {"type": "string", "minLength": 1},
+    "feature_views": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["feature_view_identifier", "version", "name", "status", "source_artifacts", "features", "excluded_features", "leakage_analysis", "preprocessing_requirements", "temporal_causality_status", "eligible_split_strategies", "configuration_hash"],
+        "properties": {
+          "feature_view_identifier": {"pattern": "^F[0-7]$"},
+          "version": {"type": "string"},
+          "name": {"type": "string"},
+          "status": {"enum": ["AVAILABLE", "UNSUPPORTED"]},
+          "reason": {"type": "string"},
+          "source_artifacts": {"type": "array"},
+          "features": {"type": "array"},
+          "excluded_features": {"type": "array"},
+          "leakage_analysis": {"type": "string", "minLength": 1},
+          "preprocessing_requirements": {"type": "array"},
+          "temporal_causality_status": {"type": "string"},
+          "eligible_split_strategies": {"type": "array"},
+          "configuration_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

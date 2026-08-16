@@ -1,0 +1,24 @@
+schema_version: 1.0.0
+policy_id: cetra-aml-phase6-causal-features-v1
+dataset_id: amlsim
+node_features: [constant_account_bias]
+current_transaction_features: [log_amount, log_native_timestamp, tx_type]
+history_features:
+  - endpoint_direction
+  - log_amount
+  - tx_type
+  - native_step_delta
+ordering: timestamp_ascending_then_transaction_id_ascending
+preprocessing: fixed_log1p_only_no_fitted_statistics
+history_policy: bounded_last_k_account_events_predict_before_update
+random_split_updates: training_assigned_events_only
+temporal_split_training_cutoff: 139
+temporal_split_evaluation_state: prior_observed_transaction_features_with_labels_hidden
+wavelet_policy: rolling_past_only_orthonormal_haar_components
+pretraining_policy: training_events_only_no_validation_or_test_events
+forbidden:
+  - future_events
+  - current_event_pre_prediction_state_update
+  - validation_or_test_labels
+  - full_graph_pagerank_or_components
+  - validation_or_test_fit_statistics

@@ -37,7 +37,7 @@
   "properties": {
     "schema_version": {
       "type": "string",
-      "const": "1.0.0"
+      "enum": ["1.0.0", "2.0.0"]
     },
     "experiment_id": {
       "type": "string",
@@ -145,6 +145,51 @@
         "FAILED",
         "ABORTED"
       ]
+    },
+    "prepared_artifact_checksum": {"type": "string", "minLength": 1},
+    "split_checksum": {"type": "string", "minLength": 1},
+    "feature_view_checksum": {"type": "string", "minLength": 1},
+    "preprocessing_hash": {"type": "string", "minLength": 1},
+    "model_configuration_hash": {"type": "string", "minLength": 1},
+    "model_family": {"type": "string", "minLength": 1},
+    "end_time": {"type": "string", "minLength": 1},
+    "training_runtime_seconds": {"type": "number", "minimum": 0},
+    "peak_ram_scope": {"type": "string", "minLength": 1},
+    "profile": {"enum": ["smoke", "development", "full"]},
+    "full_data_result": {"type": "boolean"},
+    "partition_metadata": {"type": "object"},
+    "unknown_labels": {"type": "object"},
+    "candidate_trials": {"type": "array", "items": {"type": "object"}},
+    "selected_parameters": {"type": "object"},
+    "early_stopping": {"type": "object"},
+    "artifacts": {"type": "object"},
+    "phase_boundary": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"schema_version": {"const": "2.0.0"}}},
+      "then": {
+        "required": [
+          "prepared_artifact_checksum",
+          "split_checksum",
+          "feature_view_checksum",
+          "preprocessing_hash",
+          "model_configuration_hash",
+          "model_family",
+          "end_time",
+          "training_runtime_seconds",
+          "peak_ram_scope",
+          "profile",
+          "full_data_result",
+          "partition_metadata",
+          "unknown_labels",
+          "candidate_trials",
+          "selected_parameters",
+          "early_stopping",
+          "artifacts",
+          "phase_boundary"
+        ]
+      }
     }
-  }
+  ]
 }

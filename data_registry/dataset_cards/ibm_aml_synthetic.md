@@ -1,18 +1,20 @@
 # IBM Transactions for Anti Money Laundering (AML) — Dataset Card
 
-- Local status: **PARTIAL**; six transaction variants, six account tables and six source pattern files are local and checksummed. Full scalable preparation is not yet complete.
-- Names: IBM Transactions for AML; IBM AML; IBM AML-Data.
-- Source/citation: **VERIFIED FACT** — `IBM/AML-Data` and its improved Kaggle release; Altman et al. (2023).
-- Release: improved Kaggle variants; selected archive snapshot **PENDING VERIFICATION**.
-- Access/licence: Kaggle authentication/manual acceptance; **VERIFIED FACT** — data is CDLA-Sharing-1.0, repository code is Apache-2.0.
-- Raw files/checksums: selected HI-Small transaction CSV expected; **LOCAL OBSERVATION** — absent, no checksum.
-- Graph unit/task: synthetic bank-account directed multigraph; laundering transaction classification.
-- Labels: preserve `Is Laundering`; preserve bank/account, timestamp, amounts, currencies, and payment format. Typologies are exposed only when source-supplied.
-- Unknown policy: unknown/absent labels are never benign. Temporal semantics preserve source timestamps. Features preserve bank/account identifiers, amounts, currencies, and payment formats.
-- Pattern semantics: fan-in/out, gather/scatter, cycle, bipartite, stack, and random structures are **PENDING VERIFICATION** for the selected release; Phase 2 adds no heuristic motif labels.
-- Scale/class distribution: **NOT AVAILABLE LOCALLY**.
-- Intended/permitted: synthetic laundering-pattern and motif evaluation after acquisition.
-- Prohibited: conflation with AMLSim or characterization as real transactions.
-- Limitations/ethics: synthetic virtual world and release-dependent fields.
-- Commands: `python -m cetra_aml.data acquire ibm_aml_synthetic`; `python -m cetra_aml.data validate ibm_aml_synthetic`.
-- Artifacts/validation: tracked fixture marker only; **REAL DATA NOT VALIDATED** due credentials/raw absence.
+- **Internal ID / version:** `ibm_aml_synthetic`; improved multi-variant release, exact local snapshot `PENDING_VERIFICATION`.
+- **Purpose in CETRA-AML:** synthetic laundering-pattern, typology, and motif benchmark independent from AMLSim.
+- **Source / original reference:** local `Source.txt` records the Kaggle release; Altman et al. (2023); upstream `IBM/AML-Data`.
+- **Licence:** data CDLA-Sharing-1.0; repository code Apache-2.0.
+- **Acquisition / verification status:** six transaction variants, six account tables, six pattern files, and provenance are present and SHA-256 verified; scalable multi-variant preparation remains partial.
+- **Local storage policy:** 41.6 GB of raw source files remain ignored under `data/IBM AML/`.
+- **Raw schema / unit of analysis:** transaction, account/entity, and source pattern files; transaction edge is the natural classification unit.
+- **Graph semantics:** bank/account composites are nodes and payments are directed edges; variants are never merged implicitly.
+- **Feature semantics:** timestamps, bank/account IDs, paid/received amounts and currencies, and payment format are preserved.
+- **Label / timestamp semantics:** `Is Laundering` remains source-defined; pattern headings are typologies only when parsed from source pattern files; timestamps lack an asserted timezone.
+- **Class imbalance:** not recomputed across all six variants in Phase 2.
+- **Known limitations / leakage risks:** synthetic-world assumptions, duplicate `Account` column names, entity repetition, pattern/variant leakage, timezone ambiguity, and scale.
+- **Adapter / validation:** `IBMAmlSyntheticAdapter`; duplicate account headers are reported and disambiguated by source position, bounded transaction iteration and fixture parsing pass.
+- **Checksum status:** `SHA256_VERIFIED` for all 19 local files.
+- **Expected later use:** variant-specific synthetic pattern evaluation after scalable preparation; never evidence about real transactions.
+- **Ethical / responsible use:** synthetic labels must not be applied to real entities.
+
+Commands: `python -m cetra_aml.data inspect ibm_aml_synthetic --max-rows 5`; `python -m cetra_aml.data validate ibm_aml_synthetic`.

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/prediction_task/1.0.0",
+  "type": "object",
+  "required": ["schema_version", "task_identifier", "dataset_identifier", "observation_unit", "identifier_column", "target_column", "positive_class_meaning", "negative_class_meaning", "excluded_labels", "unknown_label_policy", "split_identifiers", "feature_set_identifiers", "primary_metric", "secondary_metrics", "threshold_policy", "limitations"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "task_identifier": {"type": "string", "minLength": 1},
+    "dataset_identifier": {"type": "string", "minLength": 1},
+    "observation_unit": {"type": "string", "minLength": 1},
+    "identifier_column": {"type": "string", "minLength": 1},
+    "target_column": {"type": "string", "minLength": 1},
+    "positive_class_meaning": {"type": "string", "minLength": 1},
+    "negative_class_meaning": {"type": "string", "minLength": 1},
+    "excluded_labels": {"type": "array"},
+    "unknown_label_policy": {"type": "string", "minLength": 1},
+    "split_identifiers": {"type": "array", "minItems": 1},
+    "feature_set_identifiers": {"type": "array", "minItems": 1},
+    "primary_metric": {"const": "illicit_pr_auc"},
+    "secondary_metrics": {"type": "array", "minItems": 1},
+    "threshold_policy": {"type": "object"},
+    "limitations": {"type": "array", "minItems": 1}
+  },
+  "additionalProperties": false
+}

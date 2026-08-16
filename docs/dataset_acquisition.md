@@ -4,7 +4,7 @@ The repository never downloads a source merely because a URL is public. Acquisit
 verified identity, applicable terms, required filenames, local storage, and checksums. Use
 `python -m cetra_aml.data discover` and `python -m cetra_aml.data status` for the local view.
 
-The 2026-08-02 discovery found 53 dataset-folder files totaling 45,515,849,967 bytes; every file has a
+The current discovery contains 54 dataset-folder files totaling 45,515,850,028 bytes; every file has a
 SHA-256 entry in `data_registry/checksums/raw/local_raw_files.jsonl`. The current role and
 source matrix is generated in `docs/dataset_catalog.md`.
 
@@ -13,7 +13,7 @@ source matrix is generated in `docs/dataset_catalog.md`.
 | AMLSim | Kaggle example plus `IBM/AMLSim` | Prepared and validated; generator commit/data terms pending |
 | Elliptic / Elliptic++ | Declared local `Source.txt` URLs | Complete-looking raw tables checksummed; preparation pending |
 | IBM AML | Kaggle dataset | Six transaction variants checksummed; scalable preparation pending |
-| Elliptic2 | No local source declaration | Blocked: sole CSV is zero bytes |
+| Elliptic2 | Local Kaggle provenance URL | Blocked: sole data CSV is zero bytes and all five required tables are absent |
 | Ethereum | DOI `10.34894/GKAQYN` | Blocked: conflicting labels for one duplicate address |
 | IEEE-CIS | Official Kaggle competition | Blocked: only submission template is local |
 | AMLworld | GCPAL paper description | Blocked: no local folder or verified release |

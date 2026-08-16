@@ -1,0 +1,72 @@
+{
+  "code_version": "phase3-1.1.0",
+  "configuration_checksum": "17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918",
+  "constraints": {
+    "entity_disjoint": false,
+    "label_stratified": false,
+    "subgraph_disjoint": false,
+    "temporal_ordered": true,
+    "typology_disjoint": false
+  },
+  "created_by": "cetra_aml.data.split_registry",
+  "dataset_fingerprint": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "dataset_id": "amlsim",
+  "immutable": true,
+  "partitions": {
+    "test": {
+      "array": "temporal",
+      "count": 200118,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 274,
+        "non_fraud": 199844
+      },
+      "selector": 2,
+      "time_range": {
+        "maximum": 199,
+        "minimum": 170
+      }
+    },
+    "train": {
+      "array": "temporal",
+      "count": 923579,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 1167,
+        "non_fraud": 922412
+      },
+      "selector": 0,
+      "time_range": {
+        "maximum": 139,
+        "minimum": 0
+      }
+    },
+    "validation": {
+      "array": "temporal",
+      "count": 199537,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 278,
+        "non_fraud": 199259
+      },
+      "selector": 1,
+      "time_range": {
+        "maximum": 169,
+        "minimum": 140
+      }
+    }
+  },
+  "schema_version": "1.1.0",
+  "seed": 42,
+  "source": {
+    "adapter_version": "3.0.0",
+    "checksum_manifest": "data_registry/checksums/raw/summary.yaml"
+  },
+  "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+  "split_id": "amlsim_temporal_v1",
+  "strategy": "TEMPORAL",
+  "unknown_label_policy": "NOT_APPLICABLE_NO_UNKNOWN_LABELS"
+}

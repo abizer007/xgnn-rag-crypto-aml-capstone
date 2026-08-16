@@ -148,7 +148,7 @@ observations:
       - data_registry/dataset_roles.yaml
     issue: >-
       Phase 2 documentation said real source files were absent. The 2026-08-02 local
-      workspace contains 54 inventoried files totaling 45,515,852,357 bytes across ten
+      workspace contains 54 inventoried files totaling 45,515,850,028 bytes across ten
       dataset folders plus two auxiliary sources.
     resolution: >-
       Preserve Phase 2 as historical context; use the raw checksum and dataset-role
@@ -168,12 +168,13 @@ observations:
     severity: integrity
     sources:
       - data/Elliptic2/background_edges-selected-columns.csv
+      - data/Elliptic2/Source.txt
     issue: >-
       The only local Elliptic2 file is zero bytes, does not match the registered five-table
-      contract, and the folder has no source.txt.
+      contract, and therefore cannot be validated despite the later-added Kaggle provenance URL.
     resolution: >-
-      Record the physical file and its empty SHA-256 digest, retain BLOCKED_SCHEMA, and do
-      not claim subgraph integration or extract/generated labels.
+      Record the provenance and physical file with exact SHA-256 digests, retain
+      BLOCKED_SCHEMA, and do not claim subgraph integration or extract/generated labels.
   - id: SRC-016
     severity: provenance
     sources:

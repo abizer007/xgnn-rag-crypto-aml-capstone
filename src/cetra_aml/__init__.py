@@ -1,3 +1,3 @@
-"""CETRA-AML research contracts and validated dataset-adapter utilities."""
+"""CETRA-AML research contracts and causal graph-learning foundations."""
 
-__version__ = "0.2.0"
+__version__ = "0.7.0"

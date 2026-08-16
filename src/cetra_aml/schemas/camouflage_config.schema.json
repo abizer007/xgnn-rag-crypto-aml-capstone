@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/camouflage_config.schema.json",
+  "title": "Phase 7 camouflage policy",
+  "type": "object",
+  "required": ["schema_version", "policy_id", "raw_data_mutated", "target_label_mutated", "default_probability", "perturbations", "excluded"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "policy_id": {"type": "string", "minLength": 1},
+    "raw_data_mutated": {"const": false},
+    "target_label_mutated": {"const": false},
+    "default_probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "perturbations": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "object", "required": ["simulates", "fields_changed", "information_effect", "causal_validity", "split_validity"]}},
+    "excluded": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

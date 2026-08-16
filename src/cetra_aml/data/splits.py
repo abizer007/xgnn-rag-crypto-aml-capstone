@@ -239,6 +239,47 @@ def group_aware_split(
     return result
 
 
+def subgraph_disjoint_split(
+    records: Sequence[dict[str, Any]],
+    *,
+    subgraph_field: str = "subgraph_id",
+    isolation: str = "SUBGRAPH_ID_DISJOINT",
+    config: SplitConfig | None = None,
+) -> JsonRecord:
+    """Assign complete subgraphs to one partition with an explicit isolation claim."""
+    supported = {
+        "SUBGRAPH_ID_DISJOINT",
+        "NODE_DISJOINT_SUBGRAPH",
+        "ENTITY_DISJOINT_SUBGRAPH",
+    }
+    if isolation not in supported:
+        raise ValueError(f"unsupported subgraph isolation policy: {isolation}")
+    if any(record.get(subgraph_field) is None for record in records):
+        raise ValueError(f"subgraph split requires {subgraph_field} on every record")
+    if isolation == "SUBGRAPH_ID_DISJOINT":
+        result = group_aware_split(records, subgraph_field, config)
+    else:
+        overlap_field = "nodes" if isolation == "NODE_DISJOINT_SUBGRAPH" else "entities"
+        transformed = [
+            {
+                **record,
+                "entities": [
+                    f"subgraph:{record[subgraph_field]}",
+                    *[str(value) for value in record.get(overlap_field, [])],
+                ],
+            }
+            for record in records
+        ]
+        result = entity_disjoint_split(transformed, config)
+    result["strategy"] = "subgraph_disjoint"
+    result["subgraph_field"] = subgraph_field
+    result["isolation"] = isolation
+    result["split_identifier"] = stable_sha256(
+        {key: value for key, value in result.items() if key != "split_identifier"}
+    )
+    return result
+
+
 def typology_held_out_split(
     records: Sequence[dict[str, Any]], held_out: str, *, validation_typology: str | None = None
 ) -> JsonRecord:

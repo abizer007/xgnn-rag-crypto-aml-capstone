@@ -1,0 +1,115 @@
+{
+  "best_epoch": 4,
+  "checkpoint_sha256": "c672ba853b9d03498c36f160f90ea7c77aa7b2b7e75676c0fce14fda841b3209",
+  "configuration_checksum": "a4adeffb59ccca626b8c626256e504e2d36ded822868b312d3786239df875ea9",
+  "experiment_id": "phase7-secondary-typology-held-out-amlsim-s42",
+  "frozen_config_id": "phase7-canonical-a4adeffb59cc",
+  "limitations": [
+    "fan_in has zero source examples in held-out training",
+    "embedding distance has no calibrated OOD threshold",
+    "single seed and synthetic AMLSim data"
+  ],
+  "ordinary_supervised_unseen_class_metric": "NOT_APPLICABLE",
+  "phase": 7,
+  "representation_stress": {
+    "distance": "euclidean_in_frozen_width_subgraph_embedding_space",
+    "held_out_test_typology": "fan_in",
+    "known_train_typology": "cycle",
+    "mean_distance_to_known_cycle_centroid": 0.8193734884262085,
+    "ood_threshold_selected": false,
+    "standard_deviation": 0.1440095752477646
+  },
+  "risk_metrics_on_unseen_typology_alerts_and_matched_negatives": {
+    "accuracy": 0.5301507537688442,
+    "balanced_accuracy": 0.5301507537688442,
+    "confusion_matrix": {
+      "fn": 6,
+      "fp": 181,
+      "tn": 18,
+      "tp": 193
+    },
+    "f1": 0.6736474694589878,
+    "f2": 0.8247863247863247,
+    "false_negative_rate": 0.03015075376884422,
+    "false_positive_rate": 0.9095477386934674,
+    "illicit_f1": 0.6736474694589878,
+    "illicit_pr_auc": 0.48538391557030325,
+    "inference_runtime_seconds": 0.04042469999694731,
+    "mcc": 0.1266600992762247,
+    "negative_prediction_count": 24,
+    "positive_prediction_count": 374,
+    "precision": 0.516042780748663,
+    "primary_metric": "illicit_pr_auc",
+    "recall": 0.9698492462311558,
+    "roc_auc": 0.5190020454028939,
+    "score_kind": "source_alert_subgraph_probability",
+    "score_summary": {
+      "maximum": 0.541802167892456,
+      "mean": 0.507493088967237,
+      "minimum": 0.4952734112739563,
+      "quantiles": {
+        "q01": 0.4977104690670967,
+        "q50": 0.5074447393417358,
+        "q99": 0.5189482682943343
+      },
+      "standard_deviation": 0.004769882161081943
+    },
+    "specificity": 0.09045226130653267,
+    "support_by_class": {
+      "negative": 199,
+      "positive": 199
+    },
+    "threshold": 0.5,
+    "threshold_policy": "fixed_default_no_test_optimization",
+    "total_predictions": 398
+  },
+  "schema_version": "1.0.0",
+  "selection_role": "POST_FREEZE_SECONDARY_STRESS_ONLY",
+  "source_typology_counts": {
+    "test": {
+      "cycle": 0,
+      "fan_in": 199,
+      "unavailable_matched_negative": 199
+    },
+    "train": {
+      "cycle": 164,
+      "fan_in": 0,
+      "unavailable_matched_negative": 164
+    },
+    "validation": {
+      "cycle": 28,
+      "fan_in": 0,
+      "unavailable_matched_negative": 28
+    }
+  },
+  "split_id": "amlsim_typology_held_out_v1",
+  "status": "SUCCEEDED",
+  "subgraph_overlap_audit": {
+    "account_overlap_allowed_but_quantified": true,
+    "entity_disjoint_claimed": false,
+    "source_alert_matched_negative_transaction_overlap": 0,
+    "split_pair_overlap": {
+      "train__test": {
+        "shared_account_count": 380,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      },
+      "train__validation": {
+        "shared_account_count": 81,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      },
+      "validation__test": {
+        "shared_account_count": 69,
+        "shared_edge_count": 0,
+        "shared_transaction_count": 0
+      }
+    },
+    "status": "PASS",
+    "transaction_overlap_prohibited": true
+  },
+  "test_influenced_selection": false,
+  "test_only_source_typology": "fan_in",
+  "training_seconds": 172.18922369999927,
+  "unseen_class_success_claimed": false
+}

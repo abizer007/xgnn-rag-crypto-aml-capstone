@@ -13,5 +13,17 @@
   "schema_version": "1.0.0",
   "source_file_provenance": "data/AMLSim/transactions.csv",
   "split_visibility_metadata": "join edge_ids to data_registry/split_indices/amlsim/indices.npz",
+  "validation": {
+    "duplicate_edge_ids": 0,
+    "duplicate_node_ids": 0,
+    "isolated_node_count": 1,
+    "mapping_reversible": true,
+    "missing_edge_endpoints": 0,
+    "multi_edge_count": 1254287,
+    "non_finite_amount_count": 0,
+    "self_loop_count": 181,
+    "status": "PASS",
+    "timestamp_coverage_count": 1323234
+  },
   "weighted": true
 }

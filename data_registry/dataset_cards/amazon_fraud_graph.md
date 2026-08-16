@@ -1,17 +1,19 @@
-# Amazon Fraud — Dataset Card
+# Amazon Fraud Graph — Dataset Card
 
-- Local status: **PARTIAL**; `Amazon.mat` is local and checksummed with observed 11,944-node sparse relation matrices; licence and prepared export remain pending.
-- Names: Amazon Fraud; Amazon review fraud graph; CARE-GNN Amazon.
-- Source/citation: **VERIFIED FACT** — CARE-GNN benchmark packaging; McAuley and Leskovec (2013) provenance.
-- Release/access/licence: exact MATLAB benchmark snapshot and upstream terms **PENDING VERIFICATION**.
-- Raw files/checksums: `Amazon.mat`; absent/no checksum.
-- Graph unit/task/labels: user node; fraudulent-user classification; benchmark fraud labels are not AML labels.
-- Unknown policy: unknown/ambiguous values are preserved.
-- Temporal: no temporal semantics assumed in Phase 2.
-- Nodes/edges/features: user features; user-product-user, user-star-user, and user-review-text-user relations remain separate.
-- Scale/class distribution: **NOT AVAILABLE LOCALLY**.
-- Intended/permitted: camouflage, imbalance, relation aggregation, and cross-domain robustness.
-- Prohibited: conflation with generic Amazon product-review dumps or cryptocurrency AML evidence.
-- Limitations/ethics: benchmark packaging provenance, class imbalance, licence and exact label semantics pending.
-- Commands: `python -m cetra_aml.data prepare amazon_fraud_graph`; `python -m cetra_aml.data validate amazon_fraud_graph`.
-- Artifacts/validation: two-relation source-structure fixture; **REAL DATA NOT VALIDATED**.
+- **Internal ID / version:** `amazon_fraud_graph`; CARE-GNN MATLAB benchmark snapshot, exact version `PENDING_VERIFICATION`.
+- **Purpose in CETRA-AML:** cross-domain fraud-graph, camouflage, imbalance, and relation-aggregation robustness.
+- **Source / original reference:** local `Source.txt` records `YingtongDou/CARE-GNN`; McAuley and Leskovec (2013) provenance.
+- **Licence:** upstream data terms `PENDING_VERIFICATION`.
+- **Acquisition / verification status:** `Amazon.mat` is local, SHA-256 verified, and metadata-profiled; prepared export remains partial.
+- **Local storage policy:** MAT source stays ignored under `data/CARE-GNN/`.
+- **Raw schema / unit of analysis:** MATLAB v5 sparse matrices; one node is an Amazon user in the benchmark representation.
+- **Graph semantics:** user-product-user, user-star-user, and user-review-text-user relations remain separate.
+- **Feature / label / timestamp semantics:** benchmark user/review features and fraud labels; no temporal meaning is assumed from observed variables.
+- **Class imbalance:** local profile records 11,944 nodes; this card does not invent a class distribution.
+- **Known limitations / leakage risks:** non-AML domain, benchmark-packaging provenance, relation overlap, user/product leakage, no time field, and licence uncertainty.
+- **Adapter / validation:** `AmazonFraudGraphAdapter`; relation-faithful fixture and MAT metadata inspection pass; real prepared validation remains partial.
+- **Checksum status:** `SHA256_VERIFIED` for `Amazon.mat` and the shared provenance file.
+- **Expected later use:** general graph-fraud robustness only; never cryptocurrency AML evidence.
+- **Ethical / responsible use:** benchmark labels are not proof of wrongdoing.
+
+Commands: `python -m cetra_aml.data inspect amazon_fraud_graph`; `python -m cetra_aml.data validate amazon_fraud_graph`.

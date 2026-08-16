@@ -1,0 +1,69 @@
+schema_version: 1.0.0
+framework: pytorch_causal_dual_resolution
+common:
+  layers: 1
+  hidden_dim: 16
+  fusion_dim: 16
+  head_hidden_dim: 16
+  history_size: 4
+  history_signal_dim: 4
+  time_encoding_dim: 4
+  attention_heads: 1
+  dropout: 0.2
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip: 1.0
+  event_batch_size: 16384
+  weighted_loss: false
+  device: cpu
+  threshold: 0.5
+  event_order: timestamp_then_transaction_id
+  state_policy: predict_before_update_ephemeral_per_run
+  maximum_hops: 2
+  maximum_events: 8
+  maximum_accounts: 10
+  camouflage_probability: 0.15
+  embedding_export_limit: 10000
+  typology_classes: 2
+models:
+  subgraph_temporal_baseline:
+    active_channels: [temporal, subgraph]
+    pooling: attention
+    typology_enabled: false
+    lambda_subgraph: 0.5
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.1
+  hetero_temporal:
+    active_channels: [temporal, relation]
+    pooling: attention
+    typology_enabled: false
+    lambda_subgraph: 0.0
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.0
+  motif_temporal_fusion:
+    active_channels: [temporal, subgraph, motif, relation]
+    pooling: motif_role_gated
+    typology_enabled: false
+    lambda_subgraph: 0.5
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.1
+  motif_temporal_camouflage:
+    active_channels: [temporal, subgraph, motif, relation]
+    pooling: motif_role_gated
+    typology_enabled: false
+    lambda_subgraph: 0.5
+    lambda_typology: 0.0
+    lambda_camouflage: 0.2
+    lambda_cross_scale: 0.1
+  cetra_motif:
+    active_channels: [temporal, subgraph, motif, relation]
+    pooling: motif_role_gated
+    typology_enabled: true
+    lambda_subgraph: 0.5
+    lambda_typology: 0.2
+    lambda_camouflage: 0.2
+    lambda_cross_scale: 0.1

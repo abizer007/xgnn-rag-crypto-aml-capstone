@@ -1,0 +1,11 @@
+schema_version: 1.0.0
+profile: smoke
+result_scope: SMOKE_SUBSAMPLE_NOT_FULL_DATA
+seed: 42
+row_limits: {train: 4096, validation: 2048, test: 2048}
+training:
+  maximum_epochs: 1
+  early_stopping_patience: 1
+  pretraining_epochs: 1
+  pretraining_batch_size: 512
+  pretraining_event_limit: 2048

@@ -1,0 +1,60 @@
+{
+  "code_version": "phase3-1.1.0",
+  "configuration_checksum": "17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918",
+  "constraints": {
+    "entity_disjoint": false,
+    "label_stratified": true,
+    "subgraph_disjoint": false,
+    "temporal_ordered": false,
+    "typology_disjoint": false
+  },
+  "created_by": "cetra_aml.data.split_registry",
+  "dataset_fingerprint": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "dataset_id": "amlsim",
+  "immutable": true,
+  "partitions": {
+    "test": {
+      "array": "stratified_random",
+      "count": 198487,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 259,
+        "non_fraud": 198228
+      },
+      "selector": 2
+    },
+    "train": {
+      "array": "stratified_random",
+      "count": 926263,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 1203,
+        "non_fraud": 925060
+      },
+      "selector": 0
+    },
+    "validation": {
+      "array": "stratified_random",
+      "count": 198484,
+      "ids_checksum": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84",
+      "ids_file": "data_registry/split_indices/amlsim/indices.npz",
+      "label_distribution": {
+        "fraud": 257,
+        "non_fraud": 198227
+      },
+      "selector": 1
+    }
+  },
+  "schema_version": "1.1.0",
+  "seed": 42,
+  "source": {
+    "adapter_version": "3.0.0",
+    "checksum_manifest": "data_registry/checksums/raw/summary.yaml"
+  },
+  "split_fingerprint": "2449508fb73f45fe96b0a1fed908971d54b6e05c3e10d5d1786c2d076f6aca3b",
+  "split_id": "amlsim_stratified_random_v1",
+  "strategy": "RANDOM_STRATIFIED",
+  "unknown_label_policy": "NOT_APPLICABLE_NO_UNKNOWN_LABELS"
+}

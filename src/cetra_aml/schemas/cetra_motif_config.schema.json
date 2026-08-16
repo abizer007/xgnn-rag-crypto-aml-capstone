@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/cetra_motif_config.schema.json",
+  "title": "Frozen CETRA-MoTIF configuration",
+  "type": "object",
+  "required": ["schema_version", "frozen_config_id", "status", "model_name", "selection_metric", "selected_development_trial_id", "model_configuration", "model_configuration_fingerprint", "test_accessed_before_freeze", "primary_endpoint", "canonical_test_evaluation_count"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "frozen_config_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["TEST_READY", "CANONICAL_TEST_EXECUTED"]},
+    "model_name": {"const": "cetra_motif"},
+    "human_name": {"const": "CETRA-MoTIF"},
+    "selection_metric": {"const": "validation_illicit_pr_auc"},
+    "selected_development_trial_id": {"type": "string"},
+    "selected_validation_pr_auc": {"type": "number"},
+    "model_configuration": {"type": "object"},
+    "model_configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "test_accessed_before_freeze": {"const": false},
+    "primary_endpoint": {"const": "amlsim_temporal_v1_transaction_illicit_pr_auc"},
+    "canonical_test_evaluation_count": {"type": "integer", "minimum": 0, "maximum": 2},
+    "frozen_at": {"type": "string"}
+  },
+  "additionalProperties": false
+}

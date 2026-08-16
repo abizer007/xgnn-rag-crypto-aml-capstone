@@ -1,0 +1,147 @@
+schema_version: 1.0.0
+registry_id: cetra-aml-phase3-features-v1
+features:
+  - feature_id: derived_structural_in_degree
+    name: In-degree
+    category: STRUCTURAL
+    input_semantics: Directed canonical edges
+    graph_semantics: Account or transaction node
+    temporal_semantics: Snapshot-specific
+    dtype: int64
+    derivation: Count visible incoming edges, preserving multi-edges
+    split_safety: TRAIN_ONLY_TOPOLOGY
+    causal_safety: Safe only on the declared visible-edge snapshot
+    applicable_datasets: [amlsim, elliptic, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Number of visible incoming transactions or fund-flow edges.
+  - feature_id: derived_structural_out_degree
+    name: Out-degree
+    category: STRUCTURAL
+    input_semantics: Directed canonical edges
+    graph_semantics: Account or transaction node
+    temporal_semantics: Snapshot-specific
+    dtype: int64
+    derivation: Count visible outgoing edges, preserving multi-edges
+    split_safety: TRAIN_ONLY_TOPOLOGY
+    causal_safety: Safe only on the declared visible-edge snapshot
+    applicable_datasets: [amlsim, elliptic, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Number of visible outgoing transactions or fund-flow edges.
+  - feature_id: derived_structural_pagerank
+    name: PageRank
+    category: STRUCTURAL
+    input_semantics: Directed canonical graph
+    graph_semantics: Global topology
+    temporal_semantics: Snapshot-specific
+    dtype: float64
+    derivation: Fixed-iteration deterministic directed PageRank
+    split_safety: POTENTIALLY_LEAKY
+    causal_safety: Unavailable as model input unless recomputed on train-only or causal snapshots
+    applicable_datasets: [amlsim, elliptic, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Global centrality; full-graph values are descriptive only.
+  - feature_id: derived_temporal_previous_outgoing_interval
+    name: Time since previous outgoing event
+    category: TEMPORAL
+    input_semantics: Source-supplied ordered transactions
+    graph_semantics: Directed transaction event
+    temporal_semantics: Previous-record-only
+    dtype: float64
+    derivation: Current timestamp minus previous stable outgoing timestamp
+    split_safety: TEMPORAL_CAUSAL
+    causal_safety: Never reads a later timestamp or later stable tie identifier
+    applicable_datasets: [amlsim, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Causal outgoing inter-arrival time.
+  - feature_id: derived_temporal_rolling_count
+    name: Rolling transaction count
+    category: TEMPORAL
+    input_semantics: Source-supplied ordered transactions
+    graph_semantics: Directed transaction event
+    temporal_semantics: Configured fixed-width or event-count window
+    dtype: int64
+    derivation: Count earlier stable events inside the configured window
+    split_safety: TEMPORAL_CAUSAL
+    causal_safety: Current event is excluded; later records cannot contribute
+    applicable_datasets: [amlsim, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Direction-specific recent activity count.
+  - feature_id: derived_motif_indicator
+    name: Motif candidate indicator
+    category: MOTIF
+    input_semantics: Canonical graph edge set
+    graph_semantics: Structural or temporal pattern membership
+    temporal_semantics: Detector-specific
+    dtype: bool
+    derivation: Deterministic configured motif detector
+    split_safety: TRAIN_ONLY_TOPOLOGY
+    causal_safety: Depends on the detector input snapshot and declared time window
+    applicable_datasets: [amlsim, elliptic, elliptic_plus_plus, ibm_aml_synthetic, paysim]
+    description: Investigative pattern candidate; never an illicit label or proof of laundering.
+  - feature_id: phase6_endpoint_direction
+    name: Historical endpoint direction
+    category: TEMPORAL
+    input_semantics: Prior account transaction event
+    graph_semantics: Outgoing is 1 and incoming is -1 for the historical account endpoint
+    temporal_semantics: Strictly before current event in timestamp then transaction-ID order
+    dtype: float32
+    derivation: Direction recorded only after the historical event prediction cutoff
+    split_safety: TEMPORAL_CAUSAL
+    causal_safety: Current and future events are absent
+    applicable_datasets: [amlsim]
+    description: Direction channel in the bounded Phase 6 account-event history.
+  - feature_id: phase6_constant_account_bias
+    name: Constant-safe account bias
+    category: SOURCE
+    input_semantics: One constant value for every account
+    graph_semantics: Account endpoint without snapshot topology or future-derived identity statistics
+    temporal_semantics: Time invariant
+    dtype: float32
+    derivation: Deterministic constant value 1.0
+    split_safety: LOCAL_NODE_ONLY
+    causal_safety: Contains no event, label, degree or fitted statistic
+    applicable_datasets: [amlsim]
+    description: Safe base channel; Phase 6 account differentiation comes from causal event history.
+  - feature_id: phase6_fixed_transaction_inputs
+    name: Fixed-transform current transaction inputs
+    category: SOURCE
+    input_semantics: Current event amount, native timestamp and transaction type
+    graph_semantics: Directed transaction event
+    temporal_semantics: Direct current-event fields only
+    dtype: float32
+    derivation: log1p(amount), log1p(native timestamp), and raw transaction type with no fitted statistics
+    split_safety: LOCAL_NODE_ONLY
+    causal_safety: Uses no earlier or later dataset-wide statistics
+    applicable_datasets: [amlsim]
+    description: Direct transaction-risk-head inputs under the fixed Phase 6 causal preprocessing policy.
+  - feature_id: phase6_native_step_delta
+    name: Native-step delta
+    category: TEMPORAL
+    input_semantics: Current native simulator step minus a permitted prior event step
+    graph_semantics: Relative timing in bounded account history
+    temporal_semantics: Non-negative native simulation-step difference; no physical-time unit
+    dtype: float32
+    derivation: current_timestamp - historical_timestamp
+    split_safety: TEMPORAL_CAUSAL
+    causal_safety: Uses only a permitted earlier event timestamp
+    applicable_datasets: [amlsim]
+    description: Input to deterministic sinusoidal time encoding without conversion to hours or days.
+  - feature_id: phase6_causal_haar_components
+    name: Causal Haar temporal-scale components
+    category: TEMPORAL
+    input_semantics: Left-zero-padded bounded account-event history
+    graph_semantics: Coarse and detail components of permitted historical activity channels
+    temporal_semantics: Rolling past-only event window
+    dtype: float32
+    derivation: Orthonormal pairwise Haar decomposition over the bounded causal window
+    split_safety: TEMPORAL_CAUSAL
+    causal_safety: The transform input contains no current or future event
+    applicable_datasets: [amlsim]
+    description: Paper-inspired temporal-scale representation; coefficients are not frequency in Hz.
+  - feature_id: phase6_contrastive_event_context
+    name: Contrastive causal event context
+    category: LEARNED_REPRESENTATION
+    input_semantics: Two augmented views of the same permitted causal endpoint histories
+    graph_semantics: Source and destination temporal context for a transaction event
+    temporal_semantics: Training-period events only
+    dtype: float32
+    derivation: Label-independent feature masking, bounded event dropout and history truncation followed by temporal encoding
+    split_safety: TRAIN_ONLY_TOPOLOGY
+    causal_safety: Validation and test events are excluded from pretraining
+    applicable_datasets: [amlsim]
+    description: Projection-head input for Phase 6 NT-Xent pretraining; fraud labels are not consumed.

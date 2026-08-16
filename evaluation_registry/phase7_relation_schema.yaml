@@ -1,0 +1,22 @@
+schema_version: 1.0.0
+schema_id: amlsim_account_transaction_event_v1
+node_types:
+  account:
+    source_semantics: AMLSim account identifier
+  transaction_event:
+    source_semantics: AMLSim transaction row
+relation_types:
+  account__sends__transaction_event:
+    source_type: account
+    destination_type: transaction_event
+    meaning: source account named by SENDER_ACCOUNT_ID
+  transaction_event__received_by__account:
+    source_type: transaction_event
+    destination_type: account
+    meaning: destination account named by RECEIVER_ACCOUNT_ID
+transaction_type_policy:
+  observed_source_categories: [TRANSFER]
+  interpretation: source categorical feature only
+  aml_semantics_inferred: false
+fabricated_entity_types: false
+sparse_only: true

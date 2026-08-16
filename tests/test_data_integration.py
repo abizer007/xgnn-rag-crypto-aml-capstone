@@ -17,14 +17,26 @@ def test_real_local_dataset_status_is_specific(dataset_id: str) -> None:
         assert role["integration_status"] == "BLOCKED_ACCESS"
         return
     local = project_root() / "data" / str(folder)
-    assert local.is_dir(), f"{dataset_id}: configured local folder is absent"
+    if not local.is_dir():
+        assert role["integration_status"] in {
+            "PARTIAL",
+            "BLOCKED_ACCESS",
+            "BLOCKED_SCHEMA",
+            "BLOCKED_VALIDATION",
+        }
+        return
     adapter = adapter_for(dataset_id)
     detection = adapter.detect_local_files()
     if detection["complete"] is True:
         validation = adapter.validate_raw()
         assert isinstance(validation["valid"], bool)
     else:
-        assert role["integration_status"] in {"BLOCKED_SCHEMA", "PARTIAL"}
+        assert role["integration_status"] in {
+            "BLOCKED_ACCESS",
+            "BLOCKED_SCHEMA",
+            "BLOCKED_VALIDATION",
+            "PARTIAL",
+        }
         assert detection["missing"]
 
 
@@ -33,8 +45,8 @@ def test_complete_raw_checksum_registry_matches_local_snapshot() -> None:
     registry = project_root() / "data_registry/checksums/raw/local_raw_files.jsonl"
     assert registry.is_file()
     rows = [json.loads(line) for line in registry.read_text(encoding="utf-8").splitlines()]
-    assert len(rows) == 53
+    assert len(rows) == 54
     assert all(len(row["sha256"]) == 64 for row in rows)
-    assert sum(row["byte_size"] for row in rows) == 45_515_849_967
+    assert sum(row["byte_size"] for row in rows) == 45_515_850_028
     zero = [row["relative_path"] for row in rows if row["zero_byte"]]
     assert zero == ["Elliptic2/background_edges-selected-columns.csv"]

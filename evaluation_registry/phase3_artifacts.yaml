@@ -1,0 +1,147 @@
+schema_version: 1.0.0
+registry_id: cetra-aml-phase3-artifacts-v1
+artifacts:
+  - artifact_id: amlsim-stratified-random-split-v1
+    artifact_type: SPLIT_MANIFEST
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_stratified_random_v1.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: f47136730098aa43592dc4bed992fe4599a956cb4a8e287ffc32b2de62a919ed
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-prepared-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-temporal-split-v1
+    artifact_type: SPLIT_MANIFEST
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_temporal_v1.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: 7974909b4a5ae3b65764f705930a7f993694e6c55befe3dc9f4c49e5689b4246
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-prepared-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-subgraph-disjoint-split-v1
+    artifact_type: SPLIT_MANIFEST
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_subgraph_disjoint_v1.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: f9a210c9db5d8e45f26020e173bebe79bc22f5dc9a7a5f27dae826d8f01261ba
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-alert-typologies-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-typology-held-out-split-v1
+    artifact_type: SPLIT_MANIFEST
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_typology_held_out_v1.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: f998223d22acbb2e9fc3d61fb7d5882d73c916e0a6829867e30c28cc4887926d
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-alert-typologies-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-stratified-random-leakage-v1
+    artifact_type: LEAKAGE_AUDIT
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_stratified_random_v1.leakage.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: 86b0c16c118382ec8a889ac3b3768d3d29a7b6d139f5f895bf7b613440e72427
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-stratified-random-split-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-temporal-leakage-v1
+    artifact_type: LEAKAGE_AUDIT
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_temporal_v1.leakage.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: 57807ff2e12cd5a4021f9f0cd26a8fdd46317cc2d6f6243c425c5d47712d0d4d
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-temporal-split-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-subgraph-disjoint-leakage-v1
+    artifact_type: LEAKAGE_AUDIT
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_subgraph_disjoint_v1.leakage.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: a324c85968e2a799734ba8e0704e05277a0a321ca1beea78f94e5b39c975c9de
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-subgraph-disjoint-split-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-typology-held-out-leakage-v1
+    artifact_type: LEAKAGE_AUDIT
+    dataset_id: amlsim
+    path: data_registry/split_indices/amlsim/amlsim_typology_held_out_v1.leakage.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918
+    schema_version: 1.1.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: 5254416f4eef444683f875ec86da2533b3e3671e78340813ae61c21cc8173794
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-typology-held-out-split-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-account-transaction-graph-v1
+    artifact_type: GRAPH_MANIFEST
+    dataset_id: amlsim
+    path: data/prepared/amlsim/graph/manifest.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: b94e8063f6bcaf203c5447f0f49541fff25a2a2c330b8eb72dae74404b750940
+    schema_version: 1.0.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: f2a635d26f57f69a15ab3652f3c6695161a489145f5c79fadf5596e060484d68
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-prepared-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-structural-features-v1
+    artifact_type: STRUCTURAL_FEATURE_MANIFEST
+    dataset_id: amlsim
+    path: data/prepared/amlsim/structural_features/manifest.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: b94e8063f6bcaf203c5447f0f49541fff25a2a2c330b8eb72dae74404b750940
+    schema_version: 1.0.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: a83edf7369c475918fd88c445e03ef19d85358f9cc8a153886303b30568aba7b
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-account-transaction-graph-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-temporal-features-v1
+    artifact_type: TEMPORAL_FEATURE_MANIFEST
+    dataset_id: amlsim
+    path: data/prepared/amlsim/temporal_features/manifest.json
+    source_fingerprint: fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6
+    config_fingerprint: 53c8232804fa4a4bd394ae29ecd9a3414cbde610794ed7e5de4731c1f0ded24d
+    schema_version: 1.0.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: 462e18a04b0bfbd3e526b015f1f617f00bf2edf230c280146502d09ce3cf4cde
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-prepared-v1, amlsim-temporal-split-v1]
+    git_commit: WORKTREE_UNCOMMITTED
+  - artifact_id: amlsim-motif-matches-v1
+    artifact_type: MOTIF_MANIFEST
+    dataset_id: amlsim
+    path: data/prepared/amlsim/motifs/manifest.json
+    source_fingerprint: 2afddc306ebd623ef3f83449b289815b8647182f00c3cbf2ed73195e2786568c
+    config_fingerprint: b78c3c24cb9272e65e7fb9eed7328e2f5805b8dd278248e3239d1d9312b5c4ca
+    schema_version: 1.0.0
+    created_at: '2026-08-13T17:29:06Z'
+    checksum: fa30424591738159d2d32fd8eaf0d7b94aa2b45b91b468c2e3da24fc2c9d7537
+    producer: cetra_aml.data.real_pipeline
+    dependencies: [amlsim-alert-typologies-v1]
+    git_commit: WORKTREE_UNCOMMITTED

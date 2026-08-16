@@ -1,0 +1,268 @@
+schema_version: 1.0.0
+phase: 4
+eligibility_rule: prepared artifact, manifest, checksums, target, split, model-ready features, label provenance and dataset role must all pass
+datasets:
+  - dataset_identifier: elliptic
+    dataset_role: primary transaction-node benchmark
+    local_integration_status: PARTIAL
+    prepared_artifact_available: false
+    supervised_prediction_unit: transaction node
+    target_label: source illicit/licit/unknown class
+    positive_class: illicit
+    negative_class: licit
+    unknown_label_policy: exclude unknown from supervised loss and metrics; never map to licit
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    missing_value_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    identifier_columns_excluded_from_learning: [txId]
+    high_cardinality_columns_excluded_or_encoded: [txId]
+    leakage_sensitive_fields: [unknown labels, aggregated neighbour features, time step]
+    phase4_eligible: false
+    unsupported_reason: PARTIAL_PREPARATION_AND_LICENCE_PENDING
+  - dataset_identifier: elliptic_plus_plus
+    dataset_role: multi-view secondary benchmark
+    local_integration_status: PARTIAL
+    prepared_artifact_available: false
+    supervised_prediction_unit: transaction or address node, task not yet prepared
+    target_label: source transaction/address class
+    positive_class: illicit
+    negative_class: licit
+    unknown_label_policy: exclude unknown from supervised loss and metrics; never map to licit
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    missing_value_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    identifier_columns_excluded_from_learning: [txId, address]
+    high_cardinality_columns_excluded_or_encoded: [txId, address]
+    leakage_sensitive_fields: [cross-view identity, block/time fields, unknown labels]
+    phase4_eligible: false
+    unsupported_reason: PARTIAL_PREPARATION_AND_LICENCE_PENDING
+  - dataset_identifier: amlsim
+    dataset_role: motif-validation and scenario benchmark
+    local_integration_status: PREPARED_PHASE3_COMPLETE
+    prepared_artifact_available: true
+    supervised_prediction_unit: transaction edge
+    target_label: fraud
+    positive_class: source transaction is a member of a source-defined AMLSim alert
+    negative_class: source transaction is not a member of a source-defined AMLSim alert
+    unknown_label_policy: exclude unknown from supervised loss and metrics; local prepared count is zero
+    label_provenance: data/AMLSim/transactions.csv:IS_FRAUD linked to data/AMLSim/alerts.csv by TX_ID and ALERT_ID during Phase 3 preparation
+    feature_groups_available: [minimal_transaction, full_transaction, structural, causal_temporal, transaction_structural, transaction_temporal, full_hybrid]
+    structural_features_available: true
+    temporal_features_available: true
+    motif_derived_features_available: false
+    eligible_split_strategies: [stratified_random, temporal]
+    split_counts:
+      stratified_random: {train: 926263, validation: 198484, test: 198487}
+      temporal: {train: 923579, validation: 199537, test: 200118}
+    class_distribution_by_split:
+      stratified_random:
+        train: {positive: 1203, negative: 925060}
+        validation: {positive: 257, negative: 198227}
+        test: {positive: 259, negative: 198228}
+      temporal:
+        train: {positive: 1167, negative: 922412}
+        validation: {positive: 278, negative: 199259}
+        test: {positive: 274, negative: 199844}
+    missing_value_status: previous incoming/outgoing intervals are causally missing for first observed events and require train-only imputation; direct and structural arrays have no registered missing values
+    categorical_feature_status: TX_TYPE is prepared as a stable uint8 code and is constant in this snapshot; the train-only preprocessor detects and removes constants
+    identifier_columns_excluded_from_learning: [TX_ID, ACCOUNT_ID, CUSTOMER_ID, ALERT_ID, source_index, target_index]
+    high_cardinality_columns_excluded_or_encoded: [TX_ID, ACCOUNT_ID, CUSTOMER_ID, ALERT_ID]
+    leakage_sensitive_fields: [IS_FRAUD, ALERT_ID, ALERT_TYPE, split assignments, full-public-graph structural features in temporal experiments, motif matches scoped to source alerts]
+    phase4_eligible: true
+    unsupported_reason: null
+  - dataset_identifier: ibm_aml_synthetic
+    dataset_role: synthetic laundering-pattern benchmark
+    local_integration_status: PARTIAL_SCALABLE_PREPARATION_PENDING
+    prepared_artifact_available: false
+    supervised_prediction_unit: transaction edge
+    target_label: Is Laundering
+    positive_class: source-labelled laundering transaction
+    negative_class: source-labelled non-laundering transaction
+    unknown_label_policy: exclude absent/unknown labels; never map to non-laundering
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    missing_value_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    identifier_columns_excluded_from_learning: [bank-account composite, Entity ID]
+    high_cardinality_columns_excluded_or_encoded: [bank-account composite, Entity ID]
+    leakage_sensitive_fields: [Is Laundering, source pattern files, future timestamps]
+    phase4_eligible: false
+    unsupported_reason: SCALABLE_PREPARATION_PENDING_FOR_41_6_GB_FAMILY
+  - dataset_identifier: elliptic2
+    dataset_role: large-scale subgraph benchmark
+    local_integration_status: BLOCKED_SCHEMA
+    prepared_artifact_available: false
+    supervised_prediction_unit: subgraph
+    target_label: UNAVAILABLE_LOCALLY
+    positive_class: UNAVAILABLE_LOCALLY
+    negative_class: UNAVAILABLE_LOCALLY
+    unknown_label_policy: preserve unknown; no supervised use
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE
+    categorical_feature_status: UNAVAILABLE
+    identifier_columns_excluded_from_learning: []
+    high_cardinality_columns_excluded_or_encoded: []
+    leakage_sensitive_fields: [overlapping subgraphs]
+    phase4_eligible: false
+    unsupported_reason: ZERO_BYTE_MISNAMED_PARTIAL_FILE
+  - dataset_identifier: ethereum_fraud
+    dataset_role: account-classification robustness benchmark
+    local_integration_status: BLOCKED_VALIDATION
+    prepared_artifact_available: false
+    supervised_prediction_unit: account row
+    target_label: FLAG
+    positive_class: community-flagged illicit account
+    negative_class: selected normal account
+    unknown_label_policy: preserve unknown; contradictory labels block preparation
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE_BLOCKED_VALIDATION
+    missing_value_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    identifier_columns_excluded_from_learning: [Address]
+    high_cardinality_columns_excluded_or_encoded: [Address]
+    leakage_sensitive_fields: [FLAG, duplicate addresses, aggregate lifetime fields]
+    phase4_eligible: false
+    unsupported_reason: CONTRADICTORY_DUPLICATE_ADDRESS_LABELS
+  - dataset_identifier: amlworld
+    dataset_role: conditional external benchmark
+    local_integration_status: BLOCKED_ACCESS
+    prepared_artifact_available: false
+    supervised_prediction_unit: PENDING_VERIFICATION
+    target_label: PENDING_VERIFICATION
+    positive_class: PENDING_VERIFICATION
+    negative_class: PENDING_VERIFICATION
+    unknown_label_policy: preserve unknown; no supervised use
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE
+    categorical_feature_status: UNAVAILABLE
+    identifier_columns_excluded_from_learning: []
+    high_cardinality_columns_excluded_or_encoded: []
+    leakage_sensitive_fields: []
+    phase4_eligible: false
+    unsupported_reason: NO_AUTHORITATIVE_LOCAL_RELEASE
+  - dataset_identifier: ieee_cis
+    dataset_role: tabular financial-fraud transfer benchmark
+    local_integration_status: BLOCKED_SCHEMA
+    prepared_artifact_available: false
+    supervised_prediction_unit: transaction row
+    target_label: isFraud
+    positive_class: source-labelled fraud transaction
+    negative_class: source-labelled non-fraud transaction
+    unknown_label_policy: exclude unknown; never map to non-fraud
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE
+    categorical_feature_status: UNAVAILABLE
+    identifier_columns_excluded_from_learning: [TransactionID]
+    high_cardinality_columns_excluded_or_encoded: [TransactionID]
+    leakage_sensitive_fields: [isFraud, split labels, TransactionDT]
+    phase4_eligible: false
+    unsupported_reason: ONLY_SUBMISSION_TEMPLATE_LOCAL
+  - dataset_identifier: paysim
+    dataset_role: synthetic transaction and graph robustness benchmark
+    local_integration_status: PARTIAL
+    prepared_artifact_available: false
+    supervised_prediction_unit: transaction edge
+    target_label: isFraud
+    positive_class: source-labelled fraud transaction
+    negative_class: source-labelled non-fraud transaction
+    unknown_label_policy: exclude unknown; never map to non-fraud
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_ARTIFACT
+    identifier_columns_excluded_from_learning: [nameOrig, nameDest]
+    high_cardinality_columns_excluded_or_encoded: [nameOrig, nameDest]
+    leakage_sensitive_fields: [isFraud, isFlaggedFraud, future balances]
+    phase4_eligible: false
+    unsupported_reason: PARTIAL_PREPARATION_AND_DATASET_TERMS_PENDING
+  - dataset_identifier: yelpchi
+    dataset_role: cross-domain graph robustness benchmark
+    local_integration_status: PARTIAL
+    prepared_artifact_available: false
+    supervised_prediction_unit: review node
+    target_label: Yelp filter label
+    positive_class: filtered review
+    negative_class: unfiltered review
+    unknown_label_policy: exclude absent/ambiguous labels
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE_NO_PREPARED_EXPORT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_EXPORT
+    identifier_columns_excluded_from_learning: [matrix row index]
+    high_cardinality_columns_excluded_or_encoded: [matrix row index]
+    leakage_sensitive_fields: [benchmark label, relation projection]
+    phase4_eligible: false
+    unsupported_reason: PREPARED_EXPORT_AND_LICENCE_PENDING
+  - dataset_identifier: amazon_fraud_graph
+    dataset_role: cross-domain graph robustness benchmark
+    local_integration_status: PARTIAL
+    prepared_artifact_available: false
+    supervised_prediction_unit: user node
+    target_label: benchmark fraudulent-user label
+    positive_class: source-labelled fraudulent user
+    negative_class: source-labelled non-fraudulent user
+    unknown_label_policy: exclude absent/ambiguous labels
+    feature_groups_available: []
+    structural_features_available: false
+    temporal_features_available: false
+    motif_derived_features_available: false
+    eligible_split_strategies: []
+    split_counts: {train: 0, validation: 0, test: 0}
+    class_distribution_by_split: UNAVAILABLE
+    missing_value_status: UNAVAILABLE_NO_PREPARED_EXPORT
+    categorical_feature_status: UNAVAILABLE_NO_PREPARED_EXPORT
+    identifier_columns_excluded_from_learning: [matrix row index]
+    high_cardinality_columns_excluded_or_encoded: [matrix row index]
+    leakage_sensitive_fields: [benchmark label, relation projection]
+    phase4_eligible: false
+    unsupported_reason: PREPARED_EXPORT_AND_LICENCE_PENDING

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import math
 from collections import Counter, defaultdict, deque
 from collections.abc import Iterable, Sequence
 from typing import Any, cast
@@ -38,6 +39,7 @@ def account_transaction_graph(
                 "node_id": source,
                 "node_type": "account",
                 "dataset_id": dataset_id,
+                "original_entity_identifier": source,
                 "source_file_provenance": source_file,
             },
         )
@@ -48,6 +50,7 @@ def account_transaction_graph(
                 "node_id": target,
                 "node_type": "account",
                 "dataset_id": dataset_id,
+                "original_entity_identifier": target,
                 "source_file_provenance": source_file,
             },
         )
@@ -375,3 +378,111 @@ def connected_components(graph: JsonRecord) -> list[set[str]]:
                     queue.append(neighbor)
         components.append(current)
     return components
+
+
+def validate_graph(graph: JsonRecord) -> JsonRecord:
+    """Validate canonical graph integrity without mutating or symmetrizing the graph."""
+    raw_nodes = graph.get("nodes")
+    raw_edges = graph.get("edges")
+    if not isinstance(raw_nodes, list) or not isinstance(raw_edges, list):
+        return {
+            "schema_version": "1.0.0",
+            "valid": False,
+            "issues": [{"code": "GRAPH_TABLES_MISSING", "severity": "BLOCKER"}],
+        }
+    nodes = [node for node in raw_nodes if isinstance(node, dict)]
+    edges = [edge for edge in raw_edges if isinstance(edge, dict)]
+    node_ids = [str(node.get("node_id")) for node in nodes]
+    edge_ids = [str(edge.get("edge_id")) for edge in edges]
+    node_set = set(node_ids)
+    issues: list[JsonRecord] = []
+    duplicate_nodes = len(node_ids) - len(node_set)
+    duplicate_edges = len(edge_ids) - len(set(edge_ids))
+    if duplicate_nodes:
+        issues.append(
+            {"code": "DUPLICATE_NODE_ID", "severity": "BLOCKER", "count": duplicate_nodes}
+        )
+    if duplicate_edges:
+        issues.append(
+            {"code": "DUPLICATE_EDGE_ID", "severity": "BLOCKER", "count": duplicate_edges}
+        )
+    missing_endpoints = 0
+    self_loops = 0
+    pairs: Counter[tuple[str, str]] = Counter()
+    incident = Counter[str]()
+    non_finite = 0
+    timestamp_count = 0
+    for edge in edges:
+        source = str(edge.get("source_node"))
+        target = str(edge.get("destination_node"))
+        if source not in node_set or target not in node_set:
+            missing_endpoints += 1
+        if source == target:
+            self_loops += 1
+        pairs[(source, target)] += 1
+        incident[source] += 1
+        incident[target] += 1
+        if edge.get("timestamp") is not None:
+            timestamp_count += 1
+        for value in edge.values():
+            if isinstance(value, float) and not math.isfinite(value):
+                non_finite += 1
+    for node in nodes:
+        for value in node.values():
+            if isinstance(value, float) and not math.isfinite(value):
+                non_finite += 1
+    if missing_endpoints:
+        issues.append(
+            {
+                "code": "MISSING_EDGE_ENDPOINT",
+                "severity": "BLOCKER",
+                "count": missing_endpoints,
+            }
+        )
+    if non_finite:
+        issues.append({"code": "NON_FINITE_VALUE", "severity": "ERROR", "count": non_finite})
+    directed = graph.get("directed") is True
+    direction_violations = sum(
+        1 for edge in edges if directed and edge.get("direction") != "directed"
+    )
+    if direction_violations:
+        issues.append(
+            {
+                "code": "EDGE_DIRECTION_MISMATCH",
+                "severity": "BLOCKER",
+                "count": direction_violations,
+            }
+        )
+    reversible = all(
+        str(node.get("original_entity_identifier", node.get("node_id"))) == str(node.get("node_id"))
+        for node in nodes
+    )
+    if not reversible:
+        issues.append({"code": "NODE_MAPPING_NOT_REVERSIBLE", "severity": "BLOCKER"})
+    components = connected_components(graph) if not missing_endpoints else []
+    label_count = sum(node.get("label") is not None for node in nodes) + sum(
+        edge.get("label") is not None for edge in edges
+    )
+    multi_edges = sum(count - 1 for count in pairs.values() if count > 1)
+    return {
+        "schema_version": "1.0.0",
+        "graph_id": graph.get("graph_id"),
+        "valid": not issues,
+        "issues": issues,
+        "node_count": len(nodes),
+        "edge_count": len(edges),
+        "duplicate_node_ids": duplicate_nodes,
+        "duplicate_edge_ids": duplicate_edges,
+        "missing_edge_endpoints": missing_endpoints,
+        "directed": directed,
+        "direction_violations": direction_violations,
+        "self_loop_count": self_loops,
+        "multi_edge_count": multi_edges,
+        "isolated_node_count": sum(incident[node] == 0 for node in node_ids),
+        "connected_component_count": len(components),
+        "component_sizes": sorted((len(component) for component in components), reverse=True),
+        "label_coverage_count": label_count,
+        "timestamp_coverage_count": timestamp_count,
+        "non_finite_value_count": non_finite,
+        "mapping_reversible": reversible,
+    }

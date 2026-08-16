@@ -1,0 +1,51 @@
+{
+  "code_version": "phase3-1.1.0",
+  "configuration_checksum": "17c6ed660322a7aa3519f23eb3459ddd611d3e26d2dfbea22a677f4b4a792918",
+  "constraints": {
+    "entity_disjoint": false,
+    "label_stratified": false,
+    "subgraph_disjoint": true,
+    "temporal_ordered": false,
+    "typology_disjoint": true
+  },
+  "created_by": "cetra_aml.data.split_registry",
+  "dataset_fingerprint": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+  "dataset_id": "amlsim",
+  "immutable": true,
+  "partitions": {
+    "test": {
+      "array": "assignments",
+      "count": 199,
+      "ids_checksum": "46eedc7bf24c78723bbea82ce32fe3d03ef3a1bcfb3d1b60414c5fc9fd17ffac",
+      "ids_file": "data_registry/split_indices/amlsim/typology_holdout.json",
+      "label_distribution": {},
+      "selector": 2
+    },
+    "train": {
+      "array": "assignments",
+      "count": 164,
+      "ids_checksum": "46eedc7bf24c78723bbea82ce32fe3d03ef3a1bcfb3d1b60414c5fc9fd17ffac",
+      "ids_file": "data_registry/split_indices/amlsim/typology_holdout.json",
+      "label_distribution": {},
+      "selector": 0
+    },
+    "validation": {
+      "array": "assignments",
+      "count": 28,
+      "ids_checksum": "46eedc7bf24c78723bbea82ce32fe3d03ef3a1bcfb3d1b60414c5fc9fd17ffac",
+      "ids_file": "data_registry/split_indices/amlsim/typology_holdout.json",
+      "label_distribution": {},
+      "selector": 1
+    }
+  },
+  "schema_version": "1.1.0",
+  "seed": 42,
+  "source": {
+    "adapter_version": "3.0.0",
+    "checksum_manifest": "data_registry/checksums/raw/summary.yaml"
+  },
+  "split_fingerprint": "36739e2db70440899d0cab80a7ecebcd5fe72372b25e165450b47c81e3af088c",
+  "split_id": "amlsim_typology_held_out_v1",
+  "strategy": "TYPOLOGY_HELD_OUT",
+  "unknown_label_policy": "NOT_APPLICABLE_NO_UNKNOWN_LABELS"
+}

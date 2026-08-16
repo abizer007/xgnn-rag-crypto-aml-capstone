@@ -1,17 +1,19 @@
 # Elliptic2 — Dataset Card
 
-- Local status: **BLOCKED_SCHEMA**; the only local file is zero bytes, misnamed relative to the five-table contract, and no `Source.txt` is present.
-- Name/aliases: Elliptic2; Elliptic 2.
-- Source/citation: **VERIFIED FACT** — `MITIBMxGraph/Elliptic2`; Bellei et al. (2024), arXiv:2404.19109.
-- Release/version: 2024 release; exact archive snapshot **PENDING VERIFICATION**.
-- Access/licence: manual Elliptic download. Repository is Apache-2.0; dataset terms **PENDING VERIFICATION**.
-- Raw files: `background_edges.csv`, `background_nodes.csv`, `connected_components.csv`, `edges.csv`, `nodes.csv`.
-- Checksums/local scale: none/no rows. **SOURCE-DERIVED EXPECTATION** — 122K labeled subgraphs, 49M background clusters, 196M edges.
-- Graph unit/task/labels: suspicious or licit labeled subgraphs within a directed background graph; labels never inferred onto members. Unknown labels remain unknown.
-- Temporal/features: preserve only provided fields; unavailable node/edge features remain unavailable.
-- Modes: metadata, tiny fixture, subset, and full. Full mode estimates disk, uses chunks/streaming, and never loads the graph into GPU memory.
-- Intended/permitted: scalable subgraph research after later disjoint splits.
-- Prohibited: claiming full integration from fixture/metadata, running upstream split-producing preprocessors in Phase 2, or splitting overlaps.
-- Limitations/ethics: storage, background leakage, severe imbalance, and commercial source provenance.
-- Commands: `python -m cetra_aml.data prepare elliptic2`; `python -m cetra_aml.data validate elliptic2`.
-- Artifacts/validation: fixture contains overlapping labeled subgraphs and directed background edges; **REAL DATA NOT VALIDATED**.
+- **Internal ID / version:** `elliptic2`; 2024 release expectation, local snapshot invalid/incomplete.
+- **Purpose in CETRA-AML:** scalable suspicious-subgraph benchmark with background-graph context.
+- **Source / original reference:** local `Source.txt` records the Elliptic2 Kaggle page; Bellei et al. (2024), arXiv:2404.19109; code reference `MITIBMxGraph/Elliptic2`.
+- **Licence:** repository code Apache-2.0; dataset terms `PENDING_VERIFICATION`.
+- **Acquisition / verification status:** blocked. The only data file is zero-byte, misnamed, and does not provide any of the five required tables.
+- **Local storage policy:** raw files stay ignored under `data/Elliptic2/`; full processing requires explicit storage approval.
+- **Raw schema / unit of analysis:** expected background nodes/edges, labeled nodes/edges, and connected-component membership; subgraph is the classification unit.
+- **Graph semantics:** labeled subgraphs sit in a directed background graph; labels are never inferred onto member nodes.
+- **Feature / label / timestamp semantics:** preserve only supplied fields; unavailable locally and therefore `PENDING_VERIFICATION`.
+- **Class imbalance:** source-reported severe imbalance is not restated as a local measurement.
+- **Known limitations / leakage risks:** extreme scale, overlapping subgraphs, background leakage, storage pressure, and incomplete acquisition.
+- **Adapter / validation:** `Elliptic2Adapter`; metadata, fixture, subset, and full modes; bounded iterators for nodes, edges, and subgraphs; storage estimation; fixture tests. Real-data validation is `BLOCKED_SCHEMA`.
+- **Checksum status:** provenance will be SHA-256 registered; the zero-byte data file is explicitly flagged and is not evidence of acquisition.
+- **Expected later use:** not ready for P015-P019 until all required tables, terms, checksums, and scale approval are verified.
+- **Ethical / responsible use:** subgraph labels are risk annotations, not proof of wrongdoing.
+
+Commands: `python -m cetra_aml.data inspect elliptic2 --max-rows 5`; `python -m cetra_aml.data validate elliptic2`.

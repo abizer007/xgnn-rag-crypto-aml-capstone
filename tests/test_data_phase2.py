@@ -57,6 +57,9 @@ def test_registry_resolves_exactly_eleven_dedicated_adapters(tmp_path: Path) -> 
 def test_all_adapters_implement_common_protocol(tmp_path: Path) -> None:
     operations = {
         "describe",
+        "metadata",
+        "discover",
+        "inspect",
         "source_manifest",
         "required_raw_files",
         "detect_local_files",
@@ -76,6 +79,7 @@ def test_all_adapters_implement_common_protocol(tmp_path: Path) -> None:
         "status",
         "clean_interim",
         "fingerprint",
+        "load",
     }
     for key in EXPECTED:
         adapter = configured_adapter(key, tmp_path)
@@ -225,6 +229,67 @@ def test_cli_list_status_and_validation_failure(
     assert main(["--raw-root", str(tmp_path / "raw"), "status"]) == 0
     assert len(json.loads(capsys.readouterr().out)) == 11
     assert main(["--raw-root", str(tmp_path / "raw"), "validate", "elliptic"]) == 1
+
+
+def test_bounded_inspection_reports_presence_headers_and_limits(tmp_path: Path) -> None:
+    adapter = configured_adapter("paysim", tmp_path)
+    adapter.raw_directory.mkdir(parents=True)
+    path = adapter.raw_directory / adapter.required_raw_files()[0]
+    path.write_text(
+        "step,type,amount,nameOrig,oldbalanceOrg,newbalanceOrig,nameDest,oldbalanceDest,newbalanceDest,isFraud,isFlaggedFraud\n"
+        "1,TRANSFER,10,C1,10,0,C2,0,10,1,0\n"
+        "2,PAYMENT,2,C2,10,8,M1,0,2,0,0\n",
+        encoding="utf-8",
+    )
+    result = adapter.inspect(max_rows=1)
+    assert result["discovery_state"] == "PRESENT"
+    assert result["bounded"] is True
+    assert result["limits"]["max_rows_per_file"] == 1  # type: ignore[index]
+    assert result["files"][0]["sampled_rows"] == 1  # type: ignore[index]
+
+
+def test_known_ibm_duplicate_account_header_is_reported_without_silent_loss(
+    tmp_path: Path,
+) -> None:
+    adapter = configured_adapter("ibm_aml_synthetic", tmp_path)
+    adapter.raw_directory.mkdir(parents=True)
+    (adapter.raw_directory / "HI-Small_Trans.csv").write_text(
+        "Timestamp,From Bank,Account,To Bank,Account,Amount Received,Receiving Currency,Amount Paid,Payment Currency,Payment Format,Is Laundering\n"
+        "2022-09-01T00:00:00,B1,A1,B2,A2,10,USD,10,USD,Wire,1\n",
+        encoding="utf-8",
+    )
+    (adapter.raw_directory / "HI-Small_accounts.csv").write_text(
+        "Bank Name,Bank ID,Account Number,Entity ID,Entity Name\nB1,1,A1,E1,N1\n",
+        encoding="utf-8",
+    )
+    (adapter.raw_directory / "HI-Small_Patterns.txt").write_text(
+        "TEST FIXTURE - NOT RESEARCH DATA\n", encoding="utf-8"
+    )
+    validation = adapter.validate_raw()
+    assert validation["valid"] is True
+    assert any(item["code"] == "KNOWN_DUPLICATE_COLUMN_NAME" for item in validation["issues"])
+    row = adapter.iter_transactions(max_rows=1)[0]  # type: ignore[attr-defined]
+    assert row["Account"] == "A1"
+    assert row["Account.1"] == "A2"
+
+
+def test_elliptic2_streaming_api_is_bounded(tmp_path: Path) -> None:
+    adapter = configured_adapter("elliptic2", tmp_path)
+    assert isinstance(adapter, Elliptic2Adapter)
+    adapter.raw_directory.mkdir(parents=True)
+    tables = {
+        "background_nodes.csv": "node_id,feature\nn1,1\nn2,2\n",
+        "background_edges.csv": "source,target\nn1,n2\nn2,n1\n",
+        "connected_components.csv": "subgraph_id,node_id\ns1,n1\ns1,n2\n",
+        "edges.csv": "subgraph_id,source,target\ns1,n1,n2\n",
+        "nodes.csv": "subgraph_id,node_id,label\ns1,n1,suspicious\n",
+    }
+    for filename, content in tables.items():
+        (adapter.raw_directory / filename).write_text(content, encoding="utf-8")
+    assert len(adapter.iter_nodes(max_rows=1)) == 1
+    assert len(adapter.iter_edges(max_rows=1)) == 1
+    assert len(adapter.iter_subgraphs(max_rows=1)) == 1
+    assert adapter.inspect(max_rows=1)["limits"] == {"max_rows_per_file": 1, "max_files": 50}
 
 
 def test_real_synthetic_and_cross_domain_provenance_validation() -> None:

@@ -1,0 +1,29 @@
+schema_version: 1.0.0
+policy_id: phase7_causal_motif_role_v1
+ordering: timestamp_ascending_then_transaction_id_ascending
+prediction_update_order: predict_before_update
+maximum_hops: 2
+maximum_events: 8
+maximum_accounts: 10
+role_dimension: 10
+roles:
+  potential_collector: destination has at least two distinct prior incoming counterparties
+  potential_disperser: source has at least two distinct prior outgoing counterparties
+  intermediate_relay: source has a prior incoming event
+  repeated_counterparty: current destination appeared in bounded source history
+  chain_interior: source has prior incoming and outgoing events
+  chain_endpoint: source has prior incoming and no prior outgoing event
+  cycle_participant: current edge closes a bounded historical path from destination to source
+  rapid_pass_through_participant: source prior incoming occurred within two native steps
+  hub: source/destination bounded context contains at least three distinct counterparties
+  spoke: destination has prior incoming context and the current context is not a hub
+label_policy:
+  source_alert_subgraph_target: SOURCE_ALERT_SUBGRAPH
+  matched_negative_target: MATCHED_NON_ALERT_SUBGRAPH
+  verified_typologies: [cycle, fan_in]
+  motif_detector_output_used_as_label: false
+  future_alert_membership_used: false
+feature_safety:
+  future_events_visible: false
+  fitted_statistics: none
+  test_statistics_used_for_training: false

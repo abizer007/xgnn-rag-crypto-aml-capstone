@@ -68,14 +68,17 @@ def causal_transaction_features(
     transactions: Sequence[dict[str, Any]],
     *,
     windows: Sequence[float],
+    event_count_windows: Sequence[int] = (),
     wall_clock: bool,
     timezone: str | None = None,
 ) -> JsonRecord:
-    """Compute previous-event-only rolling features with stable tie ordering."""
+    """Compute previous-event-only fixed-width and event-count rolling features."""
     if wall_clock and not timezone:
         raise ValueError("wall-clock features require an explicit timezone")
     if not windows or any(window <= 0 for window in windows):
         raise ValueError("temporal windows must be positive")
+    if any(window <= 0 for window in event_count_windows):
+        raise ValueError("event-count windows must be positive")
     normalized: list[dict[str, Any]] = []
     for row in transactions:
         normalized.append(
@@ -91,6 +94,8 @@ def causal_transaction_features(
     first_activity: dict[str, float] = {}
     last_incoming: dict[str, float] = {}
     last_outgoing: dict[str, float] = {}
+    incoming_events: dict[str, deque[tuple[float, float, str]]] = defaultdict(deque)
+    outgoing_events: dict[str, deque[tuple[float, float, str]]] = defaultdict(deque)
     rows: list[JsonRecord] = []
     dataset_start = normalized[0]["_time"] if normalized else 0.0
     for row in normalized:
@@ -130,6 +135,18 @@ def causal_transaction_features(
                     features[f"{prefix}_{key}"] = value
                 features[f"{prefix}_unique_counterparties"] = len({item[2] for item in history})
                 features[f"{prefix}_velocity"] = len(history) / window
+        for window in sorted(event_count_windows):
+            for direction, history in (
+                ("outgoing", outgoing_events[source]),
+                ("incoming", incoming_events[target]),
+            ):
+                selected = list(history)[-window:]
+                prefix = f"last_{window}_events_{direction}"
+                features[f"{prefix}_count"] = len(selected)
+                features[f"{prefix}_amount"] = sum(value for _, value, _ in selected)
+                features[f"{prefix}_unique_counterparties"] = len(
+                    {counterparty for _, _, counterparty in selected}
+                )
         if wall_clock:
             moment = datetime.fromtimestamp(current, tz=UTC)
             features["time_of_day_hour_utc"] = moment.hour
@@ -138,6 +155,8 @@ def causal_transaction_features(
         for window in windows:
             outgoing[source][window].append((current, amount, target))
             incoming[target][window].append((current, amount, source))
+        outgoing_events[source].append((current, amount, target))
+        incoming_events[target].append((current, amount, source))
         last_outgoing[source] = current
         last_incoming[target] = current
     return {
@@ -148,6 +167,7 @@ def causal_transaction_features(
         "wall_clock": wall_clock,
         "timezone": timezone if wall_clock else "NOT_APPLICABLE",
         "windows": sorted(windows),
+        "event_count_windows": sorted(event_count_windows),
         "features": rows,
     }
 

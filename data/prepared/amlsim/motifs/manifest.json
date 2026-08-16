@@ -1,15 +1,16 @@
 {
   "alert_count": 391,
-  "checksum": "a3864f874550c46c19b2255d4231d3b67dad3c57a071e2756a571fd7b2881c48",
-  "configuration_checksum": "67322db5f80c5db94939975c6cc88d44c8594f502e8270575a66847cc6046882",
+  "checksum": "9a2fe76f526ea955a8193a3068b2a8ddaf8c9a7c6ad339a04dacc383c3fc4920",
+  "configuration_checksum": "b78c3c24cb9272e65e7fb9eed7328e2f5805b8dd278248e3239d1d9312b5c4ca",
   "dataset_id": "amlsim",
   "input_checksum": "2afddc306ebd623ef3f83449b289815b8647182f00c3cbf2ed73195e2786568c",
-  "match_count": 1003,
+  "match_count": 1922,
   "matched_motif_distribution": {
     "directed_cycle": 183,
     "fan_in": 196,
     "hub_and_spoke": 190,
-    "rapid_pass_through": 434
+    "rapid_pass_through": 434,
+    "transfer_chain": 919
   },
   "risk_statement": "Motif matches are risk indicators for human review, never proof of laundering, fraud, or criminality.",
   "schema_version": "1.0.0",
@@ -20,6 +21,8 @@
   },
   "unsupported_placeholders": [
     "bridge_hop",
-    "cross_chain_transition"
+    "cross_chain_transition",
+    "chain_hopping",
+    "exchange_cashout"
   ]
 }

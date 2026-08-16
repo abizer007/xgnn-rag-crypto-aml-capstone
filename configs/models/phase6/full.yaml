@@ -1,0 +1,11 @@
+schema_version: 1.0.0
+profile: full
+result_scope: FULL_REGISTERED_AMLSIM_SINGLE_SEED_TEMPORAL_FOUNDATION
+seed: 42
+row_limits: {train: null, validation: null, test: null}
+training:
+  maximum_epochs: 2
+  early_stopping_patience: 1
+  pretraining_epochs: 1
+  pretraining_batch_size: 4096
+  pretraining_event_limit: null

@@ -153,8 +153,8 @@ roles:
     display_name: Elliptic2
     local_folder: Elliptic2
     aliases: [Elliptic 2]
-    source_urls: []
-    source_txt_path: null
+    source_urls: [https://www.kaggle.com/datasets/ellipticco/elliptic2-data-set]
+    source_txt_path: data/Elliptic2/Source.txt
     domain: cryptocurrency AML
     network: Bitcoin
     currency_or_asset: BTC
@@ -183,7 +183,7 @@ roles:
     schema_identifier: elliptic2_expected_csv
     licence_status: repository Apache-2.0; dataset terms PENDING_VERIFICATION
     integration_status: BLOCKED_SCHEMA
-    limitations: [zero-byte partial acquisition, missing source.txt, required tables absent, extreme scale]
+    limitations: [zero-byte partial acquisition, required tables absent, exact release and data terms pending, extreme scale]
 
   - canonical_identifier: ethereum_fraud
     display_name: Detection of illicit accounts over the Ethereum blockchain

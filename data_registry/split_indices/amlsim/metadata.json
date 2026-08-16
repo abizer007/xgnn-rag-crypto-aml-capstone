@@ -55,6 +55,12 @@
   "schema_version": "1.0.0",
   "seed": 42,
   "setting": "transductive for random/temporal; typology OOD for source ALERT_TYPE holdout",
+  "split_manifests": [
+    "amlsim_stratified_random_v1.json",
+    "amlsim_temporal_v1.json",
+    "amlsim_subgraph_disjoint_v1.json",
+    "amlsim_typology_held_out_v1.json"
+  ],
   "storage": {
     "encoding": {
       "0": "train",

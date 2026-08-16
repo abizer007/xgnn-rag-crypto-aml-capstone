@@ -1,0 +1,101 @@
+schema_version: 1.0.0
+dataset_identifier: amlsim
+prediction_task: amlsim_transaction_alert_membership_v1
+feature_views:
+  - feature_view_identifier: F0
+    version: 1.0.0
+    name: minimal_transaction
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz]
+    features: [amount]
+    excluded_features: [fraud, alert_id, tx_id, source_index, target_index, source filename, split assignment]
+    leakage_analysis: amount is present at transaction prediction time; no label, identifier or post-event field
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: CAUSAL
+    eligible_split_strategies: [stratified_random, temporal]
+    configuration_hash: c7d93e04c01b7e567cf9f6e3e6b45a240111c3fb0e6000184586817d717fb66c
+  - feature_view_identifier: F1
+    version: 1.0.0
+    name: full_transaction
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz]
+    features: [amount, timestamp, tx_type]
+    excluded_features: [fraud, alert_id, tx_id, source_index, target_index, source filename, split assignment]
+    leakage_analysis: direct fields only; tx_type is a prepared source code and constant detection is mandatory
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: CAUSAL
+    eligible_split_strategies: [stratified_random, temporal]
+    configuration_hash: 4558f041f3b3a8d8fb019118de99e15e1c905587e2829f9450df4ecb3dad05bb
+  - feature_view_identifier: F2
+    version: 1.0.0
+    name: structural_only
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz, data/prepared/amlsim/structural_features/node_features.npz]
+    features: [source_in_degree, source_out_degree, source_total_degree, source_weighted_in_degree, source_weighted_out_degree, source_unique_predecessor_count, source_unique_successor_count, source_component_size, source_pagerank, source_fan_in_score, source_fan_out_score, destination_in_degree, destination_out_degree, destination_total_degree, destination_weighted_in_degree, destination_weighted_out_degree, destination_unique_predecessor_count, destination_unique_successor_count, destination_component_size, destination_pagerank, destination_fan_in_score, destination_fan_out_score]
+    excluded_features: [weak_component_id, node_ids, fraud, alert_id, tx_id, source_index, target_index]
+    leakage_analysis: label-free full-public-graph endpoints are allowed only for the registered transductive random split and refused for temporal training
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: NON_CAUSAL_FULL_PUBLIC_GRAPH
+    eligible_split_strategies: [stratified_random]
+    configuration_hash: 8f343b2b9ee4d0b0be813bea10cb8c65e3aae5cd0d0ee4f3f92838f6fda9bf13
+  - feature_view_identifier: F3
+    version: 1.0.0
+    name: causal_temporal_only
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/temporal_features/transaction_features.npz]
+    features: [previous_outgoing, previous_incoming, rolling_outgoing_count_w1, rolling_outgoing_count_w6, rolling_outgoing_count_w24, rolling_outgoing_count_w48, rolling_outgoing_count_w168, rolling_incoming_count_w1, rolling_incoming_count_w6, rolling_incoming_count_w24, rolling_incoming_count_w48, rolling_incoming_count_w168]
+    excluded_features: [future records, calendar fields, tx_id]
+    leakage_analysis: Phase 3 manifest is causal; stable order is timestamp then TX_ID and future_records_used is false
+    preprocessing_requirements: [train-only median imputation for first-event intervals, train-only standardization, constant detection]
+    temporal_causality_status: CAUSAL
+    eligible_split_strategies: [stratified_random, temporal]
+    configuration_hash: 424c9fabcd13d3bde10c9b06feabf7e7d336036eeb90705d1dbdcb2058e79c7b
+  - feature_view_identifier: F4
+    version: 1.0.0
+    name: transaction_plus_structural
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz, data/prepared/amlsim/structural_features/node_features.npz]
+    features: [F1, F2]
+    excluded_features: [all F1 and F2 exclusions]
+    leakage_analysis: inherits F2 full-public-graph restriction
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: NON_CAUSAL_FULL_PUBLIC_GRAPH
+    eligible_split_strategies: [stratified_random]
+    configuration_hash: 0cb77832ffce99419df63764e34b7dff86d51bf44225ae8593fe09edf36f504d
+  - feature_view_identifier: F5
+    version: 1.0.0
+    name: transaction_plus_temporal
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz, data/prepared/amlsim/temporal_features/transaction_features.npz]
+    features: [F1, F3]
+    excluded_features: [all F1 and F3 exclusions]
+    leakage_analysis: direct transaction fields plus Phase 3 causal temporal fields
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: CAUSAL
+    eligible_split_strategies: [stratified_random, temporal]
+    configuration_hash: 8a535d21a49a460cc0aa8e4e650a8262c8372b8942437e5a5b4f43a1b96fc5e7
+  - feature_view_identifier: F6
+    version: 1.0.0
+    name: full_hybrid_feature_graph
+    status: AVAILABLE
+    source_artifacts: [data/prepared/amlsim/transactions.npz, data/prepared/amlsim/structural_features/node_features.npz, data/prepared/amlsim/temporal_features/transaction_features.npz]
+    features: [F1, F2, F3]
+    excluded_features: [all F1 F2 and F3 exclusions, motif matches]
+    leakage_analysis: non-GNN concatenation; inherits F2 full-public-graph temporal prohibition
+    preprocessing_requirements: [train-only median imputation, train-only standardization, constant detection]
+    temporal_causality_status: NON_CAUSAL_FULL_PUBLIC_GRAPH
+    eligible_split_strategies: [stratified_random]
+    configuration_hash: 195fa6cb545ed0a4e56977cfdff689fe9ec17a448310b927eba8a20b2c6f67c1
+  - feature_view_identifier: F7
+    version: 1.0.0
+    name: motif_augmented_hybrid
+    status: UNSUPPORTED
+    reason: AMLSim Phase 3 motif detection was scoped to source-defined alert subgraphs, so presence and counts encode target membership and are not prediction-time-safe features
+    source_artifacts: [data/prepared/amlsim/motifs/matches.jsonl]
+    features: []
+    excluded_features: [all motif matches from the current source-alert-scoped artifact]
+    leakage_analysis: fail closed; heuristic motif matches are risk indicators and never supervised illicit labels
+    preprocessing_requirements: []
+    temporal_causality_status: UNSUPPORTED
+    eligible_split_strategies: []
+    configuration_hash: 04fdf9235f9c6874fd4b5bc889a9a4e107defe91eaddba0210d0e48a43e520f3

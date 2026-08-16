@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/research_claims_phase7.schema.json",
+  "title": "Phase 7 candidate research claims",
+  "type": "object",
+  "required": ["schema_version", "phase", "claims"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 7},
+    "claims": {"type": "array", "minItems": 5, "items": {"type": "object", "required": ["claim_id", "statement", "status", "required_experiments", "evidence_ids", "limitations", "later_validation_required"], "properties": {"claim_id": {"pattern": "^C7\\.[1-5]$"}, "statement": {"type": "string"}, "status": {"enum": ["HYPOTHESIS", "SUPPORTED_SINGLE_SEED", "NOT_SUPPORTED", "INCONCLUSIVE"]}, "required_experiments": {"type": "array", "items": {"type": "string"}}, "evidence_ids": {"type": "array", "items": {"type": "string"}}, "limitations": {"type": "array", "items": {"type": "string"}}, "later_validation_required": {"const": true}}, "additionalProperties": false}}
+  },
+  "additionalProperties": false
+}

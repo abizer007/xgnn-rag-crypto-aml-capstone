@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cetra-aml.local/schemas/leakage_audit/1.0.0",
-  "title": "Leakage Audit",
+  "$id": "https://cetra-aml.local/schemas/leakage_audit/1.1.0",
+  "title": "Machine-readable split leakage audit",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -14,40 +14,55 @@
     "overlap_detected"
   ],
   "properties": {
-    "schema_version": {
-      "type": "string",
-      "const": "1.0.0"
-    },
-    "audit_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "dataset_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "split_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "passed": {
-      "type": "boolean"
-    },
+    "schema_version": {"enum": ["1.0.0", "1.1.0"]},
+    "audit_id": {"type": "string", "minLength": 1},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "split_id": {"type": "string", "minLength": 1},
+    "passed": {"type": "boolean"},
+    "status": {"enum": ["PASS", "FAIL"]},
     "checks": {
       "type": "array",
       "items": {
-        "type": "object"
+        "type": "object",
+        "required": ["code", "severity", "applicable", "count", "passed"],
+        "properties": {
+          "code": {"type": "string", "minLength": 1},
+          "severity": {"enum": ["INFO", "WARNING", "ERROR", "BLOCKER"]},
+          "applicable": {"type": "boolean"},
+          "count": {"type": "integer", "minimum": 0},
+          "passed": {"type": "boolean"}
+        },
+        "additionalProperties": true
       }
     },
-    "overlap_detected": {
-      "type": "boolean"
-    },
-    "failures": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
+    "overlap_detected": {"type": "boolean"},
+    "failures": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "sample_overlap": {"type": "integer", "minimum": 0},
+    "entity_overlap": {"type": "integer", "minimum": 0},
+    "subgraph_overlap": {"type": "integer", "minimum": 0},
+    "typology_overlap": {"type": "integer", "minimum": 0},
+    "duplicate_record_overlap": {"type": "integer", "minimum": 0},
+    "time_violations": {"type": "integer", "minimum": 0},
+    "temporal_ranges": {"type": "object"},
+    "audit_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"schema_version": {"const": "1.1.0"}}},
+      "then": {
+        "required": [
+          "status",
+          "failures",
+          "sample_overlap",
+          "entity_overlap",
+          "subgraph_overlap",
+          "typology_overlap",
+          "duplicate_record_overlap",
+          "time_violations",
+          "temporal_ranges",
+          "audit_fingerprint"
+        ]
       }
     }
-  }
+  ]
 }

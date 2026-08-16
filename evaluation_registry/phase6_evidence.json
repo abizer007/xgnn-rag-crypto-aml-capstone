@@ -1,0 +1,646 @@
+{
+  "claim_limits": [
+    "Single-seed functionality evidence is not a final comparative study.",
+    "Accuracy is diagnostic only; illicit PR-AUC is primary.",
+    "The wavelet model is paper-inspired and not an exact reproduction.",
+    "In-batch negatives can include latent false negatives.",
+    "No general superiority, calibration, explanation, or significance claim is made."
+  ],
+  "phase": 6,
+  "run_count": 8,
+  "runs": [
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "518d9bec263c094b77763e5bf151aa4cfe7bba8d9d4b674fe5c90c045093faed",
+      "contrastive_pretraining": {
+        "augmentations": {
+          "event_dropout_probability": 0.1,
+          "feature_mask_probability": 0.1,
+          "history_truncation_probability": 0.1
+        },
+        "checkpoint_path": "artifacts\\phase6\\phase6-full-contrastive_temporal-amlsim_stratified_random_v1-s42-8157a8f681\\pretrained_encoder.pt",
+        "checkpoint_sha256": "675fdd109168e9a2ad7643ed56c3a5bf0a6071a345015af68bb198b36f35d55f",
+        "event_count": 926263,
+        "false_negative_risk": "different_events_may_share_latent_behavior",
+        "history": [
+          {
+            "epoch": 1,
+            "pretraining_loss": 6.233118278208423
+          }
+        ],
+        "labels_consumed": false,
+        "maximum_timestamp": 199,
+        "negative_pair": "other_event_contexts_in_same_batch",
+        "objective": "symmetric_nt_xent",
+        "positive_pair": "two_augmented_views_of_same_causal_event_context",
+        "projection_dimension": 16,
+        "runtime_seconds": 89.20796139992308,
+        "temperature": 0.2
+      },
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 110.6687518999679,
+      "encoder_parameter_count": 1856,
+      "experiment_id": "phase6-full-contrastive_temporal-amlsim_stratified_random_v1-s42-8157a8f681",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "73cd7da125acab87d0536bef32d4b114a587af8270cea8a1b38bb36eab684054",
+      "model_name": "contrastive_temporal",
+      "parameter_count": 2961,
+      "peak_ram_megabytes": 22.097003936767578,
+      "performance": {
+        "history_events_per_second": 55919.88782589849,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 306064.65588523645,
+        "training_events_per_second": 97312.9357494082,
+        "validation_inference_events_per_second": 311685.8318250609
+      },
+      "pretraining_runtime_seconds": 89.20796139992308,
+      "source_record_sha256": "02a8b763facc27875e082c54d9da1748be5d516a4836583a41640b4753782175",
+      "split_fingerprint": "2449508fb73f45fe96b0a1fed908971d54b6e05c3e10d5d1786c2d076f6aca3b",
+      "split_id": "amlsim_stratified_random_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P028",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "actual_positive_count": 259,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.007584874667564995,
+        "loss": 0.009699292047845188,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.8892386544786811,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        }
+      },
+      "training_runtime_seconds": 19.03679080004804,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "b3c794e3c14126b56ebf06718381cac42a98c91a7da63d04f7dd69049d942218",
+      "contrastive_pretraining": {
+        "augmentations": {
+          "event_dropout_probability": 0.1,
+          "feature_mask_probability": 0.1,
+          "history_truncation_probability": 0.1
+        },
+        "checkpoint_path": "artifacts\\phase6\\phase6-full-contrastive_temporal-amlsim_temporal_v1-s42-bc09a33bd1\\pretrained_encoder.pt",
+        "checkpoint_sha256": "8dd2d96ceb33d4665a298292d0e35fdb59906271525e0b03b383a7d728ba42d3",
+        "event_count": 923579,
+        "false_negative_risk": "different_events_may_share_latent_behavior",
+        "history": [
+          {
+            "epoch": 1,
+            "pretraining_loss": 6.273617305110084
+          }
+        ],
+        "labels_consumed": false,
+        "maximum_timestamp": 139,
+        "negative_pair": "other_event_contexts_in_same_batch",
+        "objective": "symmetric_nt_xent",
+        "positive_pair": "two_augmented_views_of_same_causal_event_context",
+        "projection_dimension": 16,
+        "runtime_seconds": 101.27851909992751,
+        "temperature": 0.2
+      },
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 123.04465140006505,
+      "encoder_parameter_count": 1856,
+      "experiment_id": "phase6-full-contrastive_temporal-amlsim_temporal_v1-s42-bc09a33bd1",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "73cd7da125acab87d0536bef32d4b114a587af8270cea8a1b38bb36eab684054",
+      "model_name": "contrastive_temporal",
+      "parameter_count": 2961,
+      "peak_ram_megabytes": 22.215192794799805,
+      "performance": {
+        "history_events_per_second": 55722.50846536984,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 315991.42273254576,
+        "training_events_per_second": 94472.61033664357,
+        "validation_inference_events_per_second": 318279.71329064696
+      },
+      "pretraining_runtime_seconds": 101.27851909992751,
+      "source_record_sha256": "6823ea428f4cb746ccb58ea8c824157fdc8ef0c966ec171a9fc5053553dab1b2",
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+      "split_id": "amlsim_temporal_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P028",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "actual_positive_count": 274,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.012243568069713297,
+        "loss": 0.0098993359587679,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.9301798559810959,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        }
+      },
+      "training_runtime_seconds": 19.55231250007637,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "a6525f8233daed34bb27804a892ff12261f36167a4067a055e3f5b8393812693",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 50.1885987999849,
+      "encoder_parameter_count": 1856,
+      "experiment_id": "phase6-full-temporal_gnn-amlsim_stratified_random_v1-s42-d4a39391df",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "c6e1b041a10a4a8680b5ac496d0ee6b0cff953731309ac1aeb5762716b241e74",
+      "model_name": "temporal_gnn",
+      "parameter_count": 2961,
+      "peak_ram_megabytes": 73.47037029266357,
+      "performance": {
+        "history_events_per_second": 55799.519905586974,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 182268.8456988026,
+        "training_events_per_second": 58102.41189685896,
+        "validation_inference_events_per_second": 188872.01961986496
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "16a8c6e70f55b0f7b5b2dac3afa9eac68fa927d61bc85e45240e05cb08019131",
+      "split_fingerprint": "2449508fb73f45fe96b0a1fed908971d54b6e05c3e10d5d1786c2d076f6aca3b",
+      "split_id": "amlsim_stratified_random_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P026",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "actual_positive_count": 259,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.010383044115780643,
+        "loss": 0.009611761822446037,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.9206637117603278,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        }
+      },
+      "training_runtime_seconds": 31.883805499994196,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "cd63ce72a402f9c371aca97be191bffd886b6324dcaadc4127e40027a05640ef",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 29.921923699905165,
+      "encoder_parameter_count": 1856,
+      "experiment_id": "phase6-full-temporal_gnn-amlsim_temporal_v1-s42-0f790e78d8",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "c6e1b041a10a4a8680b5ac496d0ee6b0cff953731309ac1aeb5762716b241e74",
+      "model_name": "temporal_gnn",
+      "parameter_count": 2961,
+      "peak_ram_megabytes": 22.111727714538574,
+      "performance": {
+        "history_events_per_second": 44219.51086593918,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 219553.73053537754,
+        "training_events_per_second": 68281.90384365853,
+        "validation_inference_events_per_second": 240987.61720312174
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "69fc7f9a3051d7b79bc64c184a1b7c6bceab80c7710927eedb2cec237734a059",
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+      "split_id": "amlsim_temporal_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P026",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "actual_positive_count": 274,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.03935036504537743,
+        "loss": 0.010309611735634735,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.965618337412671,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        }
+      },
+      "training_runtime_seconds": 27.05194049992133,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "570fbce781d6c88f85dfae676cc8d8d905db53227cf0d0feb16a5969d7012b3e",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 73.14171930006705,
+      "encoder_parameter_count": 2448,
+      "experiment_id": "phase6-full-temporal_transformer-amlsim_stratified_random_v1-s42-1bd79384bb",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "f02ed1002282f9de12dc54e21cb27db4e74f71120a7befe532ca8704c791403e",
+      "model_name": "temporal_transformer",
+      "parameter_count": 3553,
+      "peak_ram_megabytes": 21.8915376663208,
+      "performance": {
+        "history_events_per_second": 47728.59167146395,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 190848.90248519907,
+        "training_events_per_second": 26665.59059623304,
+        "validation_inference_events_per_second": 196027.77200395972
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "1f597efbfd0d3a65d55f5faa79c3b81f71bf4de2c1c4244b1b3c7778053326c0",
+      "split_fingerprint": "2449508fb73f45fe96b0a1fed908971d54b6e05c3e10d5d1786c2d076f6aca3b",
+      "split_id": "amlsim_stratified_random_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P026",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "actual_positive_count": 259,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.010273447483889765,
+        "loss": 0.009773121154973412,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.9036808010868185,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        }
+      },
+      "training_runtime_seconds": 69.47252840001602,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "8beb1510c428f65749d74fba00cbe6ec537ffe849877feca27297626db80fcdd",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 60.947491400060244,
+      "encoder_parameter_count": 2448,
+      "experiment_id": "phase6-full-temporal_transformer-amlsim_temporal_v1-s42-34bfedea4b",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "f02ed1002282f9de12dc54e21cb27db4e74f71120a7befe532ca8704c791403e",
+      "model_name": "temporal_transformer",
+      "parameter_count": 3553,
+      "peak_ram_megabytes": 22.07133674621582,
+      "performance": {
+        "history_events_per_second": 51553.00046816706,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 202317.5560078246,
+        "training_events_per_second": 31936.207848521593,
+        "validation_inference_events_per_second": 191266.15421292518
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "adb39aab5558e8a41fdd98dfe299c2499130fb9aac2c2762103d92fdf2d980b1",
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+      "split_id": "amlsim_temporal_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P026",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "actual_positive_count": 274,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.036220777000392855,
+        "loss": 0.01031757838351155,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.96618873670368,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        }
+      },
+      "training_runtime_seconds": 57.838989799958654,
+      "wavelet_policy": null
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "c0284ad2ecfeb83a13aebfd08b8764d96c419b5d1ccde3d02ab283e3cacc4ad4",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 59.486992500023916,
+      "encoder_parameter_count": 2448,
+      "experiment_id": "phase6-full-wavelet_temporal-amlsim_stratified_random_v1-s42-bb29ec1c7f",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "ccbc161fe3838271fa2a94769cbf8227420a959e380498b0e8682210edc8c3da",
+      "model_name": "wavelet_temporal",
+      "parameter_count": 3553,
+      "peak_ram_megabytes": 21.938258171081543,
+      "performance": {
+        "history_events_per_second": 56436.626334067165,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 115347.80047093141,
+        "training_events_per_second": 33293.08021300315,
+        "validation_inference_events_per_second": 163458.35596861024
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "a98cd77bfe6902d4abdf5a4f51666a240b11dc5fcb9420eaecf7b2998d7644e7",
+      "split_fingerprint": "2449508fb73f45fe96b0a1fed908971d54b6e05c3e10d5d1786c2d076f6aca3b",
+      "split_id": "amlsim_stratified_random_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P027",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "actual_positive_count": 259,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.004503460072621524,
+        "loss": 0.009958633776316592,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.8201610964263062,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        }
+      },
+      "training_runtime_seconds": 55.64297409995925,
+      "wavelet_policy": {
+        "causal_window": true,
+        "history_length": 4,
+        "level": 2,
+        "normalization": "orthonormal_sqrt2",
+        "padding_rule": "left_zero",
+        "representation_dimension": 28,
+        "selected_bands": [
+          "coarse_component",
+          "temporal_scale_detail_components"
+        ]
+      }
+    },
+    {
+      "best_epoch": 2,
+      "checkpoint_sha256": "9bc50ce89245a18e9957c67df434c8bdb1629245804c35cc89aaf17a9fccc244",
+      "contrastive_pretraining": null,
+      "device": {
+        "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+        "cuda_available": false,
+        "requested": "cpu",
+        "resolved": "cpu"
+      },
+      "elapsed_time_seconds": 57.03170040005352,
+      "encoder_parameter_count": 2448,
+      "experiment_id": "phase6-full-wavelet_temporal-amlsim_temporal_v1-s42-af12816329",
+      "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+      "full_data_result": true,
+      "leakage_status": "PASS",
+      "model_configuration_checksum": "ccbc161fe3838271fa2a94769cbf8227420a959e380498b0e8682210edc8c3da",
+      "model_name": "wavelet_temporal",
+      "parameter_count": 3553,
+      "peak_ram_megabytes": 21.850894927978516,
+      "performance": {
+        "history_events_per_second": 52719.91495443363,
+        "logical_temporal_state_bytes": 640000,
+        "test_inference_events_per_second": 177896.72447615978,
+        "training_events_per_second": 34188.935525927904,
+        "validation_inference_events_per_second": 193619.9360116268
+      },
+      "pretraining_runtime_seconds": 0.0,
+      "source_record_sha256": "2a36433fe663a7ebe5609202a5418fdca5dd92c3f08acdb7c15e38f021aefa51",
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+      "split_id": "amlsim_temporal_v1",
+      "status": "SUCCEEDED",
+      "task_id": "P027",
+      "temporal_policy": {
+        "batch_policy": "precomputed_causally_isolated_histories",
+        "event_cutoff": "strictly_before_current_event_in_canonical_order",
+        "history_strategy": "bounded_last_k_account_events",
+        "maximum_history": 4,
+        "ordering": "timestamp_ascending_then_transaction_id_ascending",
+        "prediction_update_order": "predict_before_update",
+        "random_split_state_updates": "training_assigned_events_only",
+        "state_lifetime": "new_local_state_per_loader_call",
+        "temporal_split_evaluation_state": "prior_observed_transaction_features_labels_hidden",
+        "temporal_split_training_cutoff": 139
+      },
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "actual_positive_count": 274,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f1": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.010736057040007367,
+        "loss": 0.010174181162263327,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "roc_auc": 0.8710148477856523,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        }
+      },
+      "training_runtime_seconds": 54.0279470999958,
+      "wavelet_policy": {
+        "causal_window": true,
+        "history_length": 4,
+        "level": 2,
+        "normalization": "orthonormal_sqrt2",
+        "padding_rule": "left_zero",
+        "representation_dimension": 28,
+        "selected_bands": [
+          "coarse_component",
+          "temporal_scale_detail_components"
+        ]
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "FULL_REGISTERED_AMLSIM_SINGLE_SEED_TEMPORAL_FOUNDATION",
+  "seed": 42
+}

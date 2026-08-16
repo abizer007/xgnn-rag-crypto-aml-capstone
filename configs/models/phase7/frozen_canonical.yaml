@@ -1,0 +1,52 @@
+schema_version: 1.0.0
+frozen_config_id: phase7-canonical-a4adeffb59cc
+status: CANONICAL_TEST_EXECUTED
+model_name: cetra_motif
+human_name: CETRA-MoTIF
+selection_metric: validation_illicit_pr_auc
+selected_development_trial_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+selected_validation_pr_auc: 0.002723501433930047
+model_configuration:
+  layers: 1
+  hidden_dim: 16
+  fusion_dim: 16
+  head_hidden_dim: 16
+  history_size: 4
+  history_signal_dim: 4
+  time_encoding_dim: 4
+  attention_heads: 1
+  dropout: 0.2
+  optimizer: adamw
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip: 1.0
+  event_batch_size: 16384
+  weighted_loss: false
+  device: cpu
+  threshold: 0.5
+  event_order: timestamp_then_transaction_id
+  state_policy: predict_before_update_ephemeral_per_run
+  maximum_hops: 2
+  maximum_events: 8
+  maximum_accounts: 10
+  camouflage_probability: 0.15
+  embedding_export_limit: 10000
+  typology_classes: 2
+  active_channels:
+  - temporal
+  - subgraph
+  - motif
+  - relation
+  pooling: motif_role_gated
+  typology_enabled: true
+  lambda_subgraph: 0.5
+  lambda_typology: 0.2
+  lambda_camouflage: 0.2
+  lambda_cross_scale: 0.1
+  maximum_epochs: 5
+  early_stopping_patience: 2
+model_configuration_fingerprint: a4adeffb59ccca626b8c626256e504e2d36ded822868b312d3786239df875ea9
+test_accessed_before_freeze: false
+primary_endpoint: amlsim_temporal_v1_transaction_illicit_pr_auc
+canonical_test_evaluation_count: 2
+frozen_at: '2026-08-16T06:04:44.863143+00:00'

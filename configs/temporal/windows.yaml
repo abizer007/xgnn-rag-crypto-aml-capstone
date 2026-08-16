@@ -2,5 +2,6 @@ schema_version: 1.0.0
 amlsim:
   timestamp_semantics: native_simulator_step
   windows: [1, 6, 24, 48, 168]
+  supported_event_count_windows: [5, 20, 100]
   tie_policy: timestamp_then_transaction_id
   causal: true

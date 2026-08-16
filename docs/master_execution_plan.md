@@ -13,7 +13,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Status: complete
 - Owner role: principal_research_software_architect
 - Dependencies: none
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P001: Research Scope and Success-Criteria Finalization.
 - Acceptance: The deliverable for 'Research Scope and Success-Criteria Finalization' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
@@ -203,7 +203,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P015: Leakage-Safe Random, Temporal and Inductive Split Registry.
 - Acceptance: The deliverable for 'Leakage-Safe Random, Temporal and Inductive Split Registry' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: src/cetra_aml/data/splits.py, data_registry/split_indices/amlsim/metadata.json, docs/split_methodology.md, docs/leakage_controls.md, tests/test_phase3.py
+- Artifact evidence: src/cetra_aml/data/splits.py, src/cetra_aml/data/split_registry.py, src/cetra_aml/data/leakage.py, src/cetra_aml/schemas/split_manifest.schema.json, src/cetra_aml/schemas/leakage_audit.schema.json, data_registry/split_indices/amlsim/metadata.json, data_registry/split_indices/amlsim/amlsim_stratified_random_v1.json, data_registry/split_indices/amlsim/amlsim_temporal_v1.json, evaluation_registry/phase3_artifacts.yaml, docs/split_methodology.md, docs/leakage_controls.md, tests/test_phase3.py
 
 ### P016 — Disjoint-Subgraph and Typology-Held-Out Split Creation
 
@@ -216,7 +216,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P016: Disjoint-Subgraph and Typology-Held-Out Split Creation.
 - Acceptance: The deliverable for 'Disjoint-Subgraph and Typology-Held-Out Split Creation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: src/cetra_aml/data/splits.py, data_registry/split_indices/amlsim/typology_holdout.json, docs/split_methodology.md, tests/test_phase3.py
+- Artifact evidence: src/cetra_aml/data/splits.py, data_registry/split_indices/amlsim/subgraph_disjoint.json, data_registry/split_indices/amlsim/amlsim_subgraph_disjoint_v1.json, data_registry/split_indices/amlsim/typology_holdout.json, data_registry/split_indices/amlsim/amlsim_typology_held_out_v1.json, docs/amlsim_phase3_split_report.md, docs/split_methodology.md, tests/test_phase3.py
 
 ### P017 — Graph Construction and Structural Feature Engineering
 
@@ -229,7 +229,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P017: Graph Construction and Structural Feature Engineering.
 - Acceptance: The deliverable for 'Graph Construction and Structural Feature Engineering' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: src/cetra_aml/data/graphs.py, src/cetra_aml/schemas/canonical_graph.schema.json, src/cetra_aml/schemas/structural_feature_manifest.schema.json, data/prepared/amlsim/graph/manifest.json, data/prepared/amlsim/structural_features/manifest.json, docs/graph_construction.md, docs/structural_features.md, tests/test_phase3.py
+- Artifact evidence: src/cetra_aml/data/graphs.py, src/cetra_aml/schemas/canonical_graph.schema.json, src/cetra_aml/schemas/structural_feature_manifest.schema.json, src/cetra_aml/schemas/feature_registry.schema.json, data_registry/features.yaml, data/prepared/amlsim/graph/manifest.json, data/prepared/amlsim/structural_features/manifest.json, docs/graph_construction.md, docs/structural_features.md, tests/test_phase3.py
 
 ### P018 — Temporal Feature and Transaction-Window Engineering
 
@@ -255,7 +255,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P019: Laundering Motif and Typology Library Development.
 - Acceptance: The deliverable for 'Laundering Motif and Typology Library Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: src/cetra_aml/data/motifs.py, configs/motifs/library.yaml, data/prepared/amlsim/motifs/manifest.json, docs/motif_library.md, tests/test_phase3.py
+- Artifact evidence: src/cetra_aml/data/motifs.py, src/cetra_aml/schemas/motif_match.schema.json, configs/motifs/library.yaml, data/prepared/amlsim/motifs/manifest.json, docs/motif_library.md, tests/test_phase3.py
 
 ## Phase 4
 
@@ -263,27 +263,27 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 20
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_model_engineer
 - Dependencies: P019
 - Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Metrics: illicit_pr_auc, illicit_f1, precision, recall, f2, roc_auc, mcc, balanced_accuracy, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P020: Classical Machine-Learning Baselines.
 - Acceptance: The deliverable for 'Classical Machine-Learning Baselines' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/evaluation/classical.py, src/cetra_aml/evaluation/preprocessing.py, evaluation_registry/phase4_model_readiness.yaml, evaluation_registry/phase4_smoke_evidence.json, docs/phase_4_report.md, tests/test_phase4.py
 
 ### P021 — MLP and Hybrid Feature-Graph Baselines
 
 - Canonical number: 21
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_model_engineer
 - Dependencies: P020
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, precision, recall, f2, roc_auc, mcc, balanced_accuracy, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P021: MLP and Hybrid Feature-Graph Baselines.
 - Acceptance: The deliverable for 'MLP and Hybrid Feature-Graph Baselines' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/mlp.py, src/cetra_aml/evaluation/neural.py, src/cetra_aml/evaluation/phase4.py, evaluation_registry/feature_views/amlsim.yaml, evaluation_registry/phase4_smoke_evidence.json, docs/phase_4_report.md, tests/test_phase4.py
 
 ## Phase 5
 
@@ -291,53 +291,53 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 22
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_gnn_engineer
 - Dependencies: P021
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P022: GCN Baseline Development.
 - Acceptance: The deliverable for 'GCN Baseline Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/gnn.py, src/cetra_aml/evaluation/phase5.py, evaluation_registry/phase5_evidence.json, docs/phase_5_report.md, tests/test_phase5.py
 
 ### P023 — GraphSAGE Baseline Development
 
 - Canonical number: 23
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_gnn_engineer
 - Dependencies: P022
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P023: GraphSAGE Baseline Development.
 - Acceptance: The deliverable for 'GraphSAGE Baseline Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/gnn.py, configs/models/phase5/models.yaml, evaluation_registry/phase5_evidence.json, docs/phase_5_report.md, tests/test_phase5.py
 
 ### P024 — GAT Baseline Development
 
 - Canonical number: 24
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_gnn_engineer
 - Dependencies: P023
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P024: GAT Baseline Development.
 - Acceptance: The deliverable for 'GAT Baseline Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/gnn.py, configs/models/phase5/models.yaml, evaluation_registry/phase5_evidence.json, docs/phase_5_report.md, tests/test_phase5.py
 
 ### P025 — GIN and Skip-GCN Baseline Development
 
 - Canonical number: 25
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: baseline_gnn_engineer
 - Dependencies: P024
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P025: GIN and Skip-GCN Baseline Development.
 - Acceptance: The deliverable for 'GIN and Skip-GCN Baseline Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/gnn.py, src/cetra_aml/evaluation/phase5.py, evaluation_registry/phase5_evidence.json, docs/phase_5_report.md, tests/test_phase5.py
 
 ## Phase 6
 
@@ -345,40 +345,40 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 26
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: temporal_graph_model_engineer
 - Dependencies: P025
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P026: Temporal GNN and Graph Transformer Development.
 - Acceptance: The deliverable for 'Temporal GNN and Graph Transformer Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/temporal.py, src/cetra_aml/evaluation/temporal_data.py, src/cetra_aml/evaluation/phase6.py, configs/models/phase6/models.yaml, evaluation_registry/phase6_evidence.json, docs/phase_6_report.md, tests/test_phase6.py
 
 ### P027 — Wavelet-Temporal Graph Model Development
 
 - Canonical number: 27
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: wavelet_temporal_model_engineer
 - Dependencies: P026
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P027: Wavelet-Temporal Graph Model Development.
 - Acceptance: The deliverable for 'Wavelet-Temporal Graph Model Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/temporal.py, configs/models/phase6/models.yaml, evaluation_registry/phase6_evidence.json, evaluation_registry/phase6_feature_policy.yaml, docs/phase_6_report.md, tests/test_phase6.py
 
 ### P028 — Contrastive Graph Pretraining
 
 - Canonical number: 28
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: contrastive_graph_pretraining_engineer
 - Dependencies: P027
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget, precision, recall, roc_auc, confusion_matrix
 - Expected output: Versioned, reviewable artifact(s) for P028: Contrastive Graph Pretraining.
 - Acceptance: The deliverable for 'Contrastive Graph Pretraining' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/models/temporal.py, src/cetra_aml/evaluation/phase6.py, configs/models/phase6/models.yaml, evaluation_registry/phase6_evidence.json, docs/phase_6_report.md, tests/test_phase6.py
 
 ## Phase 7
 
@@ -386,66 +386,66 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 29
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: graph_ml_researcher
 - Dependencies: P028
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, roc_auc, balanced_accuracy
 - Expected output: Versioned, reviewable artifact(s) for P029: Subgraph Classification Model Development.
 - Acceptance: The deliverable for 'Subgraph Classification Model Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase7_subgraph_registry.yaml, src/cetra_aml/evaluation/phase7_data.py, evaluation_registry/phase7_evidence.json
 
 ### P030 — Heterogeneous and Multi-Relational GNN Development
 
 - Canonical number: 30
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: graph_ml_researcher
 - Dependencies: P029
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, roc_auc, relation_specific_parameter_count
 - Expected output: Versioned, reviewable artifact(s) for P030: Heterogeneous and Multi-Relational GNN Development.
 - Acceptance: The deliverable for 'Heterogeneous and Multi-Relational GNN Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase7_relation_schema.yaml, src/cetra_aml/models/cetra_motif.py, evaluation_registry/phase7_evidence.json
 
 ### P031 — Camouflage-Robust Graph Learning
 
 - Canonical number: 31
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: graph_ml_researcher
 - Dependencies: P030
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, relative_pr_auc_drop, prediction_rank_correlation
 - Expected output: Versioned, reviewable artifact(s) for P031: Camouflage-Robust Graph Learning.
 - Acceptance: The deliverable for 'Camouflage-Robust Graph Learning' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: configs/models/phase7/camouflage.yaml, evaluation_registry/phase7_evidence.json, evaluation_registry/research_hypotheses_phase7.yaml
 
 ### P032 — Dual Node-Risk and Subgraph-Risk Prediction
 
 - Canonical number: 32
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: graph_ml_researcher
 - Dependencies: P031
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: illicit_pr_auc, illicit_f1, subgraph_pr_auc
 - Expected output: Versioned, reviewable artifact(s) for P032: Dual Node-Risk and Subgraph-Risk Prediction.
 - Acceptance: The deliverable for 'Dual Node-Risk and Subgraph-Risk Prediction' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: configs/models/phase7/frozen_canonical.yaml, src/cetra_aml/models/cetra_motif.py, evaluation_registry/phase7_evidence.json
 
 ### P033 — Laundering-Typology Prediction Head
 
 - Canonical number: 33
 - Category: Detection and Benchmarking
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: graph_ml_researcher
 - Dependencies: P032
-- Datasets: none declared
-- Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
+- Datasets: amlsim
+- Metrics: typology_macro_f1, per_class_precision_recall_f1, unseen_typology_risk_stress
 - Expected output: Versioned, reviewable artifact(s) for P033: Laundering-Typology Prediction Head.
 - Acceptance: The deliverable for 'Laundering-Typology Prediction Head' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase7_feature_policy.yaml, evaluation_registry/phase7_evidence.json, evaluation_registry/research_claims_phase7.yaml
 
 ## Phase 8
 

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase5_evidence/1.0.0",
+  "title": "Tracked Phase 5 Aggregate Evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "scope", "seed", "run_count", "runs", "claim_limits"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 5},
+    "scope": {"const": "FULL_REGISTERED_AMLSIM_SINGLE_SEED_BASELINES"},
+    "seed": {"const": 42},
+    "run_count": {"const": 10},
+    "runs": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "experiment_id", "source_record_sha256", "task_id", "model_name", "split_id",
+          "status", "full_data_result", "parameter_count", "best_epoch",
+          "elapsed_time_seconds", "checkpoint_sha256", "dataset_checksum",
+          "prepared_artifact_checksum", "graph_manifest_fingerprint",
+          "model_configuration_checksum", "feature_fingerprint",
+          "split_fingerprint", "leakage_status", "test_metrics"
+        ]
+      }
+    },
+    "claim_limits": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+  }
+}

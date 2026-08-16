@@ -1,0 +1,8 @@
+schema_version: 1.0.0
+profile: smoke
+result_scope: BOUNDED_FIXTURE_AND_1000_EVENT_SMOKE
+seed: 42
+row_limits: {train: 1000, validation: 1000, test: 1000}
+training:
+  maximum_epochs: 1
+  early_stopping_patience: 1

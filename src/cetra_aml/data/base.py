@@ -2,14 +2,21 @@
 
 from __future__ import annotations
 
+import csv
 import json
 import shutil
+from collections import Counter
+from collections.abc import Iterator
 from pathlib import Path
-from typing import cast
+from typing import ClassVar, cast
+
+import yaml
 
 from cetra_aml.data.fixtures import fixture_for
 from cetra_aml.data.integrity import file_manifest, safe_extract, sha256_file, stable_sha256
 from cetra_aml.data.models import (
+    DatasetDiscoveryState,
+    DatasetInspection,
     DatasetLifecycle,
     DatasetSpec,
     JsonRecord,
@@ -24,6 +31,11 @@ SCHEMA_VERSION = "1.0.0"
 
 class BaseDatasetAdapter:
     """Implement shared local detection, integrity, preparation, and load operations."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {}
+    HEADERLESS_FILES: ClassVar[frozenset[str]] = frozenset()
+    ALLOWED_DUPLICATE_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {}
+    MAX_EAGER_PREPARE_BYTES: ClassVar[int] = 256 * 1024 * 1024
 
     def __init__(
         self,
@@ -46,6 +58,11 @@ class BaseDatasetAdapter:
     def dataset_name(self) -> str:
         """Return the registry identifier."""
         return self.spec.dataset_id
+
+    @property
+    def dataset_id(self) -> str:
+        """Return the stable project-internal dataset identifier."""
+        return self.dataset_name
 
     @property
     def dataset_version(self) -> str:
@@ -80,6 +97,10 @@ class BaseDatasetAdapter:
             "blocker": self.spec.blocker,
         }
 
+    def metadata(self) -> JsonRecord:
+        """Return common metadata and source state through the unified interface."""
+        return {**self.describe(), "source": self.source_manifest()}
+
     def source_manifest(self) -> JsonRecord:
         """Return authoritative and alternate sources with access and licence state."""
         return {
@@ -98,19 +119,138 @@ class BaseDatasetAdapter:
         """Return source filenames required for the selected dataset track."""
         return self.spec.required_files
 
-    def detect_local_files(self) -> JsonRecord:
+    def detect_local_files(self, path: Path | None = None) -> JsonRecord:
         """Report required-file presence without claiming acquisition."""
-        present = [
-            name for name in self.spec.required_files if (self.raw_directory / name).is_file()
-        ]
+        directory = path or self.raw_directory
+        present = [name for name in self.spec.required_files if (directory / name).is_file()]
         missing = [name for name in self.spec.required_files if name not in present]
         return {
             "dataset_id": self.dataset_name,
-            "raw_directory": self.raw_directory.as_posix(),
+            "raw_directory": directory.as_posix(),
             "present": present,
             "missing": missing,
             "complete": not missing,
         }
+
+    def discover(self, path: Path | None = None) -> JsonRecord:
+        """Discover an optional raw directory without reading dataset contents."""
+        detection = self.detect_local_files(path)
+        present = cast(list[str], detection["present"])
+        missing = cast(list[str], detection["missing"])
+        directory = Path(str(detection["raw_directory"]))
+        all_files = (
+            sorted(item.name for item in directory.iterdir() if item.is_file())
+            if directory.is_dir()
+            else []
+        )
+        provenance_names = {
+            "source.txt",
+            "readme.txt",
+            "readme.md",
+            "manifest.txt",
+            "metadata.json",
+        }
+        unexpected = [
+            name
+            for name in all_files
+            if name not in self.spec.required_files and name.lower() not in provenance_names
+        ]
+        inspected_names = sorted(set(present) | set(unexpected))
+        zero_byte = [name for name in inspected_names if (directory / name).stat().st_size == 0]
+        if zero_byte:
+            state = DatasetDiscoveryState.INVALID
+        elif not present and not unexpected:
+            state = DatasetDiscoveryState.ABSENT
+        elif missing or unexpected:
+            state = DatasetDiscoveryState.PARTIAL
+        else:
+            state = DatasetDiscoveryState.PRESENT
+        return {
+            **detection,
+            "discovery_state": state.value,
+            "unexpected_data_files": unexpected,
+            "zero_byte": zero_byte,
+        }
+
+    def _inspect_file(self, path: Path, *, max_rows: int) -> JsonRecord:
+        record: JsonRecord = {
+            "path": path.name,
+            "bytes": path.stat().st_size,
+            "suffix": path.suffix.lower(),
+            "zero_byte": path.stat().st_size == 0,
+        }
+        if path.suffix.lower() not in {".csv", ".tsv", ".txt"} or path.stat().st_size == 0:
+            record["sampled_rows"] = 0
+            return record
+        delimiter = "\t" if path.suffix.lower() == ".tsv" else ","
+        with path.open("r", encoding="utf-8-sig", newline="") as stream:
+            reader = csv.reader(stream, delimiter=delimiter)
+            first = next(reader, [])
+            headerless = path.name in self.HEADERLESS_FILES
+            header = [] if headerless else first
+            sampled = 1 if headerless and first else 0
+            for _ in reader:
+                sampled += 1
+                if sampled >= max_rows:
+                    break
+        duplicates = sorted(name for name, count in Counter(header).items() if count > 1)
+        record.update(
+            {
+                "header": header if header else "SOURCE_HAS_NO_HEADER",
+                "column_count": len(first),
+                "duplicate_columns": duplicates,
+                "sampled_rows": sampled,
+                "row_count_complete": False,
+            }
+        )
+        return record
+
+    def inspect(
+        self,
+        path: Path | None = None,
+        *,
+        max_rows: int = 5,
+        max_files: int = 50,
+    ) -> JsonRecord:
+        """Inspect file metadata and bounded CSV headers/rows without eager loading."""
+        if max_rows <= 0 or max_files <= 0:
+            raise ValueError("inspection limits must be positive")
+        discovery = self.discover(path)
+        directory = Path(str(discovery["raw_directory"]))
+        inspection_names = sorted(
+            set(cast(list[str], discovery["present"]))
+            | set(cast(list[str], discovery["unexpected_data_files"]))
+        )
+        files = tuple(
+            self._inspect_file(directory / name, max_rows=max_rows)
+            for name in inspection_names[:max_files]
+        )
+        return DatasetInspection(
+            dataset_id=self.dataset_name,
+            discovery_state=DatasetDiscoveryState(str(discovery["discovery_state"])),
+            raw_directory=directory.as_posix(),
+            required_files=self.spec.required_files,
+            present_files=tuple(cast(list[str], discovery["present"])),
+            missing_files=tuple(cast(list[str], discovery["missing"])),
+            files=files,
+            max_rows_per_file=max_rows,
+            max_files=max_files,
+        ).to_dict()
+
+    def iter_csv_rows(self, filename: str, *, max_rows: int | None = None) -> Iterator[JsonRecord]:
+        """Stream a declared CSV table with an optional hard row bound."""
+        if filename not in self.required_raw_files():
+            raise ValueError(f"undeclared raw table for {self.dataset_name}: {filename}")
+        if max_rows is not None and max_rows <= 0:
+            raise ValueError("max_rows must be positive when supplied")
+        path = self.raw_directory / filename
+        if not path.is_file():
+            raise FileNotFoundError(path)
+        with path.open("r", encoding="utf-8-sig", newline="") as stream:
+            for index, row in enumerate(csv.DictReader(stream)):
+                if max_rows is not None and index >= max_rows:
+                    break
+                yield {str(key): value for key, value in row.items() if key is not None}
 
     def acquire(self, *, offline: bool = False, dry_run: bool = False) -> JsonRecord:
         """Return an acquisition plan or blocker; never bypass credentials or terms."""
@@ -147,6 +287,52 @@ class BaseDatasetAdapter:
         """Verify raw files against a tracked or locally generated manifest."""
         manifest_path = self.manifest_root / f"{self.dataset_name}.raw.json"
         if not manifest_path.is_file():
+            project = Path(__file__).resolve().parents[3]
+            central = project / "data_registry/checksums/raw/local_raw_files.jsonl"
+            project_data = project / "data"
+            try:
+                relative_directory = self.raw_directory.resolve().relative_to(
+                    project_data.resolve()
+                )
+            except ValueError:
+                relative_directory = None
+            if relative_directory is not None and central.is_file():
+                entries = [
+                    json.loads(line)
+                    for line in central.read_text(encoding="utf-8").splitlines()
+                    if line
+                ]
+                by_path = {str(entry.get("relative_path")): entry for entry in entries}
+                central_issues: list[JsonRecord] = []
+                checked = 0
+                for filename in self.spec.required_files:
+                    relative = (relative_directory / filename).as_posix()
+                    entry = by_path.get(relative)
+                    path = self.raw_directory / filename
+                    if entry is None:
+                        central_issues.append(
+                            {
+                                "level": "file",
+                                "code": "CHECKSUM_ENTRY_MISSING",
+                                "message": relative,
+                                "severity": "error",
+                            }
+                        )
+                    elif not path.is_file() or sha256_file(path) != entry.get("sha256"):
+                        central_issues.append(
+                            {
+                                "level": "file",
+                                "code": "CHECKSUM_MISMATCH",
+                                "message": relative,
+                                "severity": "error",
+                            }
+                        )
+                    else:
+                        checked += 1
+                result = report(self.dataset_name, "checksum", central_issues)
+                result["checked_file_count"] = checked
+                result["manifest"] = central.relative_to(project).as_posix()
+                return result
             return report(
                 self.dataset_name,
                 "checksum",
@@ -201,7 +387,47 @@ class BaseDatasetAdapter:
 
     def validate_raw(self) -> JsonRecord:
         """Run file-level validation against the declared source contract."""
-        return validate_files(self.raw_root, self.spec, raw_directory=self.raw_directory)
+        result = validate_files(self.raw_root, self.spec, raw_directory=self.raw_directory)
+        issues = cast(list[JsonRecord], result["issues"])
+        if result["valid"] is True:
+            inspection = self.inspect(max_rows=1)
+            for file_record in cast(list[JsonRecord], inspection["files"]):
+                filename = str(file_record["path"])
+                duplicates = cast(list[str], file_record.get("duplicate_columns", []))
+                allowed = self.ALLOWED_DUPLICATE_COLUMNS.get(filename, frozenset())
+                unexpected = sorted(set(duplicates) - allowed)
+                if unexpected:
+                    issues.append(
+                        {
+                            "level": "schema",
+                            "code": "DUPLICATE_COLUMN_NAME",
+                            "message": f"{filename}: {unexpected}",
+                            "severity": "error",
+                        }
+                    )
+                for duplicate in sorted(set(duplicates) & allowed):
+                    issues.append(
+                        {
+                            "level": "schema",
+                            "code": "KNOWN_DUPLICATE_COLUMN_NAME",
+                            "message": f"{filename}: {duplicate}; adapter resolves by source position",
+                            "severity": "warning",
+                        }
+                    )
+                header = file_record.get("header")
+                required = self.REQUIRED_COLUMNS.get(filename, frozenset())
+                if isinstance(header, list):
+                    missing = sorted(required - set(str(value) for value in header))
+                    if missing:
+                        issues.append(
+                            {
+                                "level": "schema",
+                                "code": "MISSING_REQUIRED_COLUMN",
+                                "message": f"{filename}: {missing}",
+                                "severity": "error",
+                            }
+                        )
+        return report(self.dataset_name, "raw", issues)
 
     def prepare(self, *, fixture: bool = False, force: bool = False) -> JsonRecord:
         """Prepare verified local raw files or an explicit deterministic contract fixture."""
@@ -224,6 +450,18 @@ class BaseDatasetAdapter:
                     "dataset_id": self.dataset_name,
                     "status": "BLOCKED_CHECKSUM",
                     "validation": checksum_validation,
+                }
+            required_bytes = sum(
+                (self.raw_directory / name).stat().st_size for name in self.spec.required_files
+            )
+            if required_bytes > self.MAX_EAGER_PREPARE_BYTES:
+                return {
+                    "schema_version": SCHEMA_VERSION,
+                    "dataset_id": self.dataset_name,
+                    "status": "BLOCKED_SCALE",
+                    "required_bytes": required_bytes,
+                    "max_eager_prepare_bytes": self.MAX_EAGER_PREPARE_BYTES,
+                    "blocker": "Eager canonical JSON preparation is disabled; use a dataset-specific streaming preparation pipeline.",
                 }
             real_payload = self.prepare_real_payload()
             if real_payload is None:
@@ -333,6 +571,21 @@ class BaseDatasetAdapter:
         value = self._load_payload().get("metadata", {})
         return cast(JsonRecord, value)
 
+    def load(self, component: str = "metadata") -> object:
+        """Load one canonical handoff component through the unified interface."""
+        loaders = {
+            "metadata": self.load_metadata,
+            "nodes": self.load_nodes,
+            "edges": self.load_edges,
+            "labels": self.load_labels,
+            "subgraphs": self.load_subgraphs,
+            "typologies": self.load_typologies,
+        }
+        try:
+            return loaders[component]()
+        except KeyError as exc:
+            raise ValueError(f"unsupported canonical component: {component}") from exc
+
     def _load_or_na(self, key: str, capability: bool, reason: str) -> object:
         if not capability:
             return NotApplicable(key, reason)
@@ -435,10 +688,36 @@ class BaseDatasetAdapter:
             state = DatasetLifecycle.DOWNLOAD_AVAILABLE
         else:
             state = DatasetLifecycle.REFERENCED_NOT_ACQUIRED
+        registry_fields: JsonRecord = {}
+        registry_path = Path(__file__).resolve().parents[3] / "data_registry/datasets.yaml"
+        if registry_path.is_file():
+            registry = yaml.safe_load(registry_path.read_text(encoding="utf-8"))
+            records = registry.get("datasets", []) if isinstance(registry, dict) else []
+            record = next(
+                (
+                    item
+                    for item in records
+                    if isinstance(item, dict) and item.get("id") == self.dataset_name
+                ),
+                {},
+            )
+            for key in (
+                "source_status",
+                "licence_status",
+                "acquisition_status",
+                "checksum_status",
+                "schema_status",
+                "adapter_status",
+                "real_data_validation_status",
+            ):
+                if key in record:
+                    registry_fields[key] = record[key]
         return {
             "dataset_id": self.dataset_name,
             "lifecycle": state.value,
-            "real_data_ready": False,
+            **registry_fields,
+            "integration_complete": registry_fields.get("real_data_validation_status")
+            == "PASS_LOCAL_EXAMPLE",
             "local": local,
             "blocker": self.spec.blocker,
         }

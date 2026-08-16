@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase4_smoke_evidence/1.0.0",
+  "type": "object",
+  "required": ["schema_version", "phase", "scope", "dataset_identifier", "prediction_task", "seed", "row_limits", "result_count", "results", "limitations", "phase_boundary", "evidence_checksum"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 4},
+    "scope": {"const": "DETERMINISTIC_SUBSAMPLED_SMOKE_EVIDENCE_NOT_FULL_DATA_RESULTS"},
+    "dataset_identifier": {"const": "amlsim"},
+    "prediction_task": {"type": "string"},
+    "seed": {"type": "integer", "minimum": 0},
+    "row_limits": {"type": "object"},
+    "result_count": {"const": 19},
+    "results": {
+      "type": "array",
+      "minItems": 19,
+      "maxItems": 19,
+      "items": {
+        "type": "object",
+        "required": ["experiment_id", "model", "model_family", "feature_view", "split", "seed", "full_data_result", "validation_illicit_pr_auc", "test_illicit_pr_auc", "test_illicit_f1", "test_recall", "test_precision", "test_support", "partition_metadata", "configuration_checksum", "preprocessing_hash", "result_record_checksum"]
+      }
+    },
+    "limitations": {"type": "array", "minItems": 1},
+    "phase_boundary": {"const": "NO_GRAPH_MESSAGE_PASSING_NO_CALIBRATION_NO_EXPLAINERS"},
+    "evidence_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": false
+}

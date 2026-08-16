@@ -1,67 +1,148 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://cetra-aml.local/schemas/split_manifest/1.0.0",
-  "title": "Split Manifest",
+  "$id": "https://cetra-aml.local/schemas/split_manifest/1.1.0",
+  "title": "Versioned immutable split manifest",
   "type": "object",
   "additionalProperties": false,
   "required": [
     "schema_version",
     "split_id",
     "dataset_id",
-    "dataset_checksum",
-    "protocol",
-    "train_indices_checksum",
-    "validation_indices_checksum",
-    "test_indices_checksum",
     "unknown_label_policy",
     "immutable"
   ],
   "properties": {
-    "schema_version": {
-      "type": "string",
-      "const": "1.0.0"
+    "schema_version": {"enum": ["1.0.0", "1.1.0"]},
+    "split_id": {"type": "string", "minLength": 1},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "dataset_checksum": {"type": "string", "minLength": 1},
+    "dataset_fingerprint": {"type": "string", "minLength": 1},
+    "protocol": {"type": "string", "minLength": 1},
+    "strategy": {
+      "enum": [
+        "RANDOM_STRATIFIED",
+        "TEMPORAL",
+        "INDUCTIVE_ENTITY",
+        "SUBGRAPH_DISJOINT",
+        "TYPOLOGY_HELD_OUT",
+        "ROLLING_TEMPORAL"
+      ]
     },
-    "split_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "dataset_id": {
-      "type": "string",
-      "minLength": 1
-    },
-    "dataset_checksum": {
-      "type": "string",
-      "minLength": 1
-    },
-    "protocol": {
-      "type": "string",
-      "minLength": 1
-    },
-    "train_indices_checksum": {
-      "type": "string",
-      "minLength": 1
-    },
-    "validation_indices_checksum": {
-      "type": "string",
-      "minLength": 1
-    },
-    "test_indices_checksum": {
-      "type": "string",
-      "minLength": 1
-    },
-    "unknown_label_policy": {
-      "type": "string",
-      "minLength": 1
-    },
-    "allowed_transductive_information": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
+    "seed": {"type": "integer"},
+    "configuration_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["checksum_manifest", "adapter_version"],
+      "properties": {
+        "checksum_manifest": {"type": "string", "minLength": 1},
+        "adapter_version": {"type": "string", "minLength": 1}
       }
     },
-    "immutable": {
-      "const": true
+    "partitions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["train", "validation", "test"],
+      "properties": {
+        "train": {"$ref": "#/$defs/partition"},
+        "validation": {"$ref": "#/$defs/partition"},
+        "test": {"$ref": "#/$defs/partition"}
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "required": [
+        "label_stratified",
+        "entity_disjoint",
+        "subgraph_disjoint",
+        "temporal_ordered",
+        "typology_disjoint"
+      ],
+      "properties": {
+        "label_stratified": {"type": "boolean"},
+        "entity_disjoint": {"type": "boolean"},
+        "subgraph_disjoint": {"type": "boolean"},
+        "temporal_ordered": {"type": "boolean"},
+        "typology_disjoint": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "unknown_label_policy": {
+      "enum": [
+        "EXCLUDE_FROM_SUPERVISED_TARGET",
+        "KEEP_AS_GRAPH_CONTEXT",
+        "SEMI_SUPERVISED_CONTEXT_ONLY",
+        "NOT_APPLICABLE_NO_UNKNOWN_LABELS"
+      ]
+    },
+    "code_version": {"type": "string", "minLength": 1},
+    "created_by": {"type": "string", "minLength": 1},
+    "split_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "train_indices_checksum": {"type": "string", "minLength": 1},
+    "validation_indices_checksum": {"type": "string", "minLength": 1},
+    "test_indices_checksum": {"type": "string", "minLength": 1},
+    "allowed_transductive_information": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "immutable": {"const": true}
+  },
+  "$defs": {
+    "partition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["count", "ids_file", "ids_checksum"],
+      "properties": {
+        "count": {"type": "integer", "minimum": 0},
+        "ids_file": {"type": "string", "minLength": 1},
+        "ids_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "array": {"type": "string", "minLength": 1},
+        "selector": {"type": ["integer", "string"]},
+        "label_distribution": {
+          "type": "object",
+          "additionalProperties": {"type": "integer", "minimum": 0}
+        },
+        "time_range": {
+          "type": "object",
+          "required": ["minimum", "maximum"],
+          "properties": {
+            "minimum": {"type": ["number", "string", "null"]},
+            "maximum": {"type": ["number", "string", "null"]}
+          },
+          "additionalProperties": false
+        }
+      }
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"schema_version": {"const": "1.0.0"}}},
+      "then": {
+        "required": [
+          "dataset_checksum",
+          "protocol",
+          "train_indices_checksum",
+          "validation_indices_checksum",
+          "test_indices_checksum"
+        ]
+      }
+    },
+    {
+      "if": {"properties": {"schema_version": {"const": "1.1.0"}}},
+      "then": {
+        "required": [
+          "dataset_fingerprint",
+          "strategy",
+          "seed",
+          "configuration_checksum",
+          "source",
+          "partitions",
+          "constraints",
+          "code_version",
+          "created_by",
+          "split_fingerprint"
+        ]
+      }
+    }
+  ]
 }

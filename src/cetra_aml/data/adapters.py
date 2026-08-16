@@ -6,8 +6,10 @@ import csv
 import json
 import random
 import shutil
-from collections.abc import Sequence
+from collections import Counter
+from collections.abc import Iterator, Sequence
 from pathlib import Path
+from typing import ClassVar
 
 from cetra_aml.data.base import BaseDatasetAdapter
 from cetra_aml.data.fixtures import fixture_for
@@ -15,9 +17,24 @@ from cetra_aml.data.integrity import stable_sha256
 from cetra_aml.data.models import JsonRecord
 
 
-def _dict_rows(path: Path) -> list[dict[str, str]]:
+def _iter_dict_rows(path: Path, *, max_rows: int | None = None) -> Iterator[JsonRecord]:
     with path.open("r", encoding="utf-8-sig", newline="") as stream:
-        return list(csv.DictReader(stream))
+        reader = csv.reader(stream)
+        source_header = next(reader, [])
+        counts: Counter[str] = Counter()
+        header: list[str] = []
+        for name in source_header:
+            occurrence = counts[name]
+            header.append(name if occurrence == 0 else f"{name}.{occurrence}")
+            counts[name] += 1
+        for index, row in enumerate(reader):
+            if max_rows is not None and index >= max_rows:
+                break
+            yield dict(zip(header, row, strict=False))
+
+
+def _dict_rows(path: Path) -> list[JsonRecord]:
+    return list(_iter_dict_rows(path))
 
 
 def _canonical_shell(adapter: BaseDatasetAdapter) -> JsonRecord:
@@ -45,6 +62,38 @@ def _canonical_shell(adapter: BaseDatasetAdapter) -> JsonRecord:
 
 class EllipticAdapter(BaseDatasetAdapter):
     """Preserve Elliptic transaction IDs, directed flow, time steps, and unknowns."""
+
+    HEADERLESS_FILES: ClassVar[frozenset[str]] = frozenset({"elliptic_txs_features.csv"})
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "elliptic_txs_edgelist.csv": frozenset({"txId1", "txId2"}),
+        "elliptic_txs_classes.csv": frozenset({"txId", "class"}),
+    }
+
+    def iter_nodes(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded sample of raw Elliptic transaction-node rows."""
+        if max_rows <= 0:
+            raise ValueError("max_rows must be positive")
+        result: list[JsonRecord] = []
+        path = self.raw_directory / "elliptic_txs_features.csv"
+        with path.open("r", encoding="utf-8-sig", newline="") as stream:
+            for index, row in enumerate(csv.reader(stream)):
+                if index >= max_rows:
+                    break
+                result.append(
+                    {
+                        "id": row[0],
+                        "time_step": int(float(row[1])),
+                        "feature_count": len(row) - 1,
+                    }
+                )
+        return result
+
+    def iter_edges(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded sample of directed Elliptic edges."""
+        return [
+            {"source": row["txId1"], "target": row["txId2"], "directed": True}
+            for row in self.iter_csv_rows("elliptic_txs_edgelist.csv", max_rows=max_rows)
+        ]
 
     def feature_count_note(self) -> JsonRecord:
         """Document the source's 166-feature versus 167-column ambiguity."""
@@ -93,7 +142,7 @@ class EllipticAdapter(BaseDatasetAdapter):
             values = list(class_row.values())
             if len(values) < 2:
                 continue
-            source_label = values[1]
+            source_label = str(values[1])
             mapped = {"1": "illicit", "2": "licit", "unknown": "unknown"}.get(
                 source_label.lower(), "unknown"
             )
@@ -124,6 +173,21 @@ class EllipticAdapter(BaseDatasetAdapter):
 class EllipticPlusPlusAdapter(BaseDatasetAdapter):
     """Keep Elliptic++ transaction, address, and entity representations independent."""
 
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "txs_features.csv": frozenset({"txId", "Time step"}),
+        "txs_classes.csv": frozenset({"txId", "class"}),
+        "txs_edgelist.csv": frozenset({"txId1", "txId2"}),
+        "wallets_features.csv": frozenset({"address", "Time step"}),
+        "wallets_classes.csv": frozenset({"address", "class"}),
+        "AddrAddr_edgelist.csv": frozenset({"input_address", "output_address"}),
+        "AddrTx_edgelist.csv": frozenset({"input_address", "txId"}),
+        "TxAddr_edgelist.csv": frozenset({"txId", "output_address"}),
+    }
+
+    def iter_table(self, filename: str, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded sample from one declared Elliptic++ view."""
+        return list(self.iter_csv_rows(filename, max_rows=max_rows))
+
     def compare_with_elliptic(self) -> JsonRecord:
         """Report compatibility without authorizing concatenation."""
         return {
@@ -144,6 +208,26 @@ class EllipticPlusPlusAdapter(BaseDatasetAdapter):
 
 class AMLSimAdapter(BaseDatasetAdapter):
     """Represent AMLSim output and create deterministic CETRA-only smoke scenarios."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "accounts.csv": frozenset({"ACCOUNT_ID", "CUSTOMER_ID"}),
+        "transactions.csv": frozenset(
+            {"TX_ID", "SENDER_ACCOUNT_ID", "RECEIVER_ACCOUNT_ID", "TIMESTAMP", "IS_FRAUD"}
+        ),
+        "alerts.csv": frozenset({"ALERT_ID", "ALERT_TYPE", "TX_ID", "TIMESTAMP"}),
+    }
+
+    def iter_accounts(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded account sample without loading the simulation."""
+        return list(self.iter_csv_rows("accounts.csv", max_rows=max_rows))
+
+    def iter_transactions(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded transaction sample preserving source fields."""
+        return list(self.iter_csv_rows("transactions.csv", max_rows=max_rows))
+
+    def iter_alerts(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded alert/typology sample preserving ALERT_TYPE."""
+        return list(self.iter_csv_rows("alerts.csv", max_rows=max_rows))
 
     def generate_contract_scenario(
         self, output_root: Path, *, size: str = "tiny", seed: int = 7
@@ -194,6 +278,33 @@ class AMLSimAdapter(BaseDatasetAdapter):
 
 class IBMAmlSyntheticAdapter(BaseDatasetAdapter):
     """Adapt IBM AML-Data separately from AMLSim and retain source labels."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "HI-Small_Trans.csv": frozenset(
+            {
+                "Timestamp",
+                "From Bank",
+                "Account",
+                "To Bank",
+                "Amount Received",
+                "Receiving Currency",
+                "Amount Paid",
+                "Payment Currency",
+                "Payment Format",
+                "Is Laundering",
+            }
+        ),
+        "HI-Small_accounts.csv": frozenset({"Bank ID", "Account Number", "Entity ID"}),
+    }
+    ALLOWED_DUPLICATE_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "HI-Small_Trans.csv": frozenset({"Account"})
+    }
+
+    def iter_transactions(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded source transaction sample with duplicate headers disambiguated."""
+        if max_rows <= 0:
+            raise ValueError("max_rows must be positive")
+        return list(_iter_dict_rows(self.raw_directory / "HI-Small_Trans.csv", max_rows=max_rows))
 
     def prepare_real_payload(self) -> JsonRecord:
         """Parse the verified IBM AML transaction columns without typology inference."""
@@ -259,6 +370,22 @@ class Elliptic2Adapter(BaseDatasetAdapter):
 
     MODES = ("metadata", "fixture", "subset", "full")
 
+    def iter_table(self, filename: str, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded row sample from one Elliptic2 table."""
+        return list(self.iter_csv_rows(filename, max_rows=max_rows))
+
+    def iter_nodes(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return bounded background-node rows; never materialize the full graph."""
+        return self.iter_table("background_nodes.csv", max_rows=max_rows)
+
+    def iter_edges(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return bounded background-edge rows; never materialize the full graph."""
+        return self.iter_table("background_edges.csv", max_rows=max_rows)
+
+    def iter_subgraphs(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return bounded connected-component/subgraph membership rows."""
+        return self.iter_table("connected_components.csv", max_rows=max_rows)
+
     def estimate_preparation(
         self, *, mode: str, row_count: int, average_row_bytes: int = 128
     ) -> JsonRecord:
@@ -283,6 +410,10 @@ class Elliptic2Adapter(BaseDatasetAdapter):
 
 class EthereumFraudAdapter(BaseDatasetAdapter):
     """Preserve account-oriented Ethereum semantics and source label provenance."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "Complete.csv": frozenset({"Address", "FLAG"})
+    }
 
     def prepare_real_payload(self) -> JsonRecord:
         """Parse account rows while preserving every original source feature name."""
@@ -339,6 +470,13 @@ class AMLworldAdapter(BaseDatasetAdapter):
 
 class IEEECISAdapter(BaseDatasetAdapter):
     """Keep IEEE-CIS natively tabular and merge identity only on TransactionID."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "train_transaction.csv": frozenset(
+            {"TransactionID", "TransactionDT", "TransactionAmt", "isFraud"}
+        ),
+        "train_identity.csv": frozenset({"TransactionID"}),
+    }
 
     def merge_identity(
         self, transactions: Sequence[JsonRecord], identities: Sequence[JsonRecord]
@@ -407,6 +545,16 @@ class IEEECISAdapter(BaseDatasetAdapter):
 
 class PaySimAdapter(BaseDatasetAdapter):
     """Preserve PaySim transaction and fraud flags as synthetic mobile-money data."""
+
+    REQUIRED_COLUMNS: ClassVar[dict[str, frozenset[str]]] = {
+        "PS_20174392719_1491204439457_log.csv": frozenset(
+            {"step", "type", "amount", "nameOrig", "nameDest", "isFraud", "isFlaggedFraud"}
+        )
+    }
+
+    def iter_transactions(self, *, max_rows: int = 1_000) -> Sequence[JsonRecord]:
+        """Return a bounded PaySim transaction sample without graph fabrication."""
+        return list(self.iter_csv_rows("PS_20174392719_1491204439457_log.csv", max_rows=max_rows))
 
     def prepare_real_payload(self) -> JsonRecord:
         """Parse PaySim1 rows without graph construction or source-field loss."""

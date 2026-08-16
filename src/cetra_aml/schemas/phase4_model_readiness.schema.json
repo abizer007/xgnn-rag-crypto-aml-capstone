@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase4_model_readiness/1.0.0",
+  "type": "object",
+  "required": ["schema_version", "phase", "eligibility_rule", "datasets"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 4},
+    "eligibility_rule": {"type": "string", "minLength": 1},
+    "datasets": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["dataset_identifier", "dataset_role", "local_integration_status", "prepared_artifact_available", "supervised_prediction_unit", "target_label", "positive_class", "negative_class", "unknown_label_policy", "feature_groups_available", "structural_features_available", "temporal_features_available", "motif_derived_features_available", "eligible_split_strategies", "split_counts", "class_distribution_by_split", "missing_value_status", "categorical_feature_status", "identifier_columns_excluded_from_learning", "high_cardinality_columns_excluded_or_encoded", "leakage_sensitive_fields", "phase4_eligible", "unsupported_reason"],
+        "properties": {
+          "dataset_identifier": {"type": "string", "minLength": 1},
+          "dataset_role": {"type": "string", "minLength": 1},
+          "local_integration_status": {"type": "string", "minLength": 1},
+          "prepared_artifact_available": {"type": "boolean"},
+          "supervised_prediction_unit": {"type": "string", "minLength": 1},
+          "target_label": {"type": "string", "minLength": 1},
+          "positive_class": {"type": "string", "minLength": 1},
+          "negative_class": {"type": "string", "minLength": 1},
+          "unknown_label_policy": {"type": "string", "minLength": 1},
+          "label_provenance": {"type": "string"},
+          "feature_groups_available": {"type": "array"},
+          "structural_features_available": {"type": "boolean"},
+          "temporal_features_available": {"type": "boolean"},
+          "motif_derived_features_available": {"type": "boolean"},
+          "eligible_split_strategies": {"type": "array"},
+          "split_counts": {"type": "object"},
+          "class_distribution_by_split": {},
+          "missing_value_status": {},
+          "categorical_feature_status": {},
+          "identifier_columns_excluded_from_learning": {"type": "array"},
+          "high_cardinality_columns_excluded_or_encoded": {"type": "array"},
+          "leakage_sensitive_fields": {"type": "array"},
+          "phase4_eligible": {"type": "boolean"},
+          "unsupported_reason": {"type": ["string", "null"]}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

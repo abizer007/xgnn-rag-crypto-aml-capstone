@@ -1,0 +1,83 @@
+{
+  "audit_fingerprint": "d51d3ad20ff5ebfa0a5cfa2f78309c2269d41f27898bb3be4da3a3978a6ab9a6",
+  "audit_id": "amlsim_stratified_random_v1:leakage-audit",
+  "checks": [
+    {
+      "applicable": true,
+      "code": "SAMPLE_OVERLAP",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": true,
+      "code": "DUPLICATE_ID",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": true,
+      "code": "COVERAGE_MISMATCH",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": false,
+      "code": "ENTITY_OVERLAP",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": false,
+      "code": "SUBGRAPH_OVERLAP",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": false,
+      "code": "TYPOLOGY_OVERLAP",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": true,
+      "code": "DUPLICATE_RECORD_OVERLAP",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": true,
+      "code": "LABEL_DERIVED_FEATURE",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    },
+    {
+      "applicable": false,
+      "code": "TIME_INVERSION",
+      "count": 0,
+      "passed": true,
+      "severity": "BLOCKER"
+    }
+  ],
+  "dataset_id": "amlsim",
+  "duplicate_record_overlap": 0,
+  "entity_overlap": 0,
+  "failures": [],
+  "overlap_detected": false,
+  "passed": true,
+  "sample_overlap": 0,
+  "schema_version": "1.1.0",
+  "split_id": "amlsim_stratified_random_v1",
+  "status": "PASS",
+  "subgraph_overlap": 0,
+  "temporal_ranges": {},
+  "time_violations": 0,
+  "typology_overlap": 0
+}

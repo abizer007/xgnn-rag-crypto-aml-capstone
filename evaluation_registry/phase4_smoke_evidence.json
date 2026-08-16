@@ -1,0 +1,974 @@
+{
+  "dataset_identifier": "amlsim",
+  "evidence_checksum": "348b9c840b5ce6eb9b0726b93d201b6ac0eb0575ba74b3aa5277c39071bb76a8",
+  "limitations": [
+    "These runs validate implementation and reproducibility contracts; they are not full-data benchmark claims.",
+    "The rare positive support in each sampled validation/test partition is very small.",
+    "No probability output is calibrated.",
+    "No five-seed or formal statistical protocol was run."
+  ],
+  "phase": 4,
+  "phase_boundary": "NO_GRAPH_MESSAGE_PASSING_NO_CALIBRATION_NO_EXPLAINERS",
+  "prediction_task": "amlsim_transaction_alert_membership_v1",
+  "result_count": 19,
+  "results": [
+    {
+      "configuration_checksum": "378aa8cd52b2b81aacacac81f8ad3dfd86e7088af6cac3bb568a3e96631db99e",
+      "experiment_id": "phase4-smoke-decision_tree-f1-stratified_random-s42-485a2cd66e",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "decision_tree",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "1f38052d47542819a756571ba8c65378cdd4615526ed1b35b65d9b0edbe99933",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.021352313167259787,
+      "test_illicit_pr_auc": 0.030020779220779215,
+      "test_precision": 0.010948905109489052,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.003106805074971165
+    },
+    {
+      "configuration_checksum": "f2f3d35f3a59517f33c2cb8c5e3b164aa6dc6bb903be5d9e1c4824f989dae950",
+      "experiment_id": "phase4-smoke-dummy_most_frequent-f1-stratified_random-s42-efa0b79ec1",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "dummy_most_frequent",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "afc29216570ed3511869e86174c289d4f234869653b794ce1e9a39f769e8a1e1",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0014,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0012
+    },
+    {
+      "configuration_checksum": "121990a30a0ccea19d466165fd8910904aac2562786243a5067d2d5243606f61",
+      "experiment_id": "phase4-smoke-dummy_most_frequent-f1-temporal-s42-bccec15a23",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "dummy_most_frequent",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 200118,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 923579,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 199537,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "d0f6b52119fedd8e52ea9f0f25d13a3a942c8b124758df057bac347855683d39",
+      "result_record_checksum": "35908b1015382e024973f13003f6369d3e845f61d51c16e28e414204734250ee",
+      "seed": 42,
+      "split": "temporal",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0014,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0014
+    },
+    {
+      "configuration_checksum": "9ccbd1610211ad3fe43b19fbd8f3c90cef81720bd45d35aea32dc68e0352090b",
+      "experiment_id": "phase4-smoke-dummy_stratified-f1-stratified_random-s42-bb31f9dd4c",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "dummy_stratified",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "19c873bd26165f80c2eeb91330077dc312eb0b2bdb7912f6923be1316168ac62",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0014,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0012
+    },
+    {
+      "configuration_checksum": "64c6512f75842cee8b3b1189f754872a90340a219edd58d1991bf238b5bb901c",
+      "experiment_id": "phase4-smoke-extra_trees-f1-stratified_random-s42-5a8d254e0f",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "extra_trees",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "aaf100a27bda5bc32c8f96197dee80490f8e11d264bd981ba1c65ad233149d93",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.002793296089385475,
+      "test_illicit_pr_auc": 0.003569985248825111,
+      "test_precision": 0.0014035087719298245,
+      "test_recall": 0.2857142857142857,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0017257887188336
+    },
+    {
+      "configuration_checksum": "62c37a8f85d7d0e9837e5422620c5101c178d8401a2414aa6ec75a477faa86ef",
+      "experiment_id": "phase4-smoke-histogram_gradient_boosting-f1-stratified_random-s42-5013f4fb27",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "histogram_gradient_boosting",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "20df7b5a2ea5a4c3b54225f5429875551dfa3f4a9b306ca335238144225d175d",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.1875,
+      "test_illicit_pr_auc": 0.12343273872037497,
+      "test_precision": 0.12,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.023774854551741147
+    },
+    {
+      "configuration_checksum": "e7bc546f5927b43e17fc743fdb40f79c86a0684008f43958993901e4a20e399d",
+      "experiment_id": "phase4-smoke-histogram_gradient_boosting_hybrid-f6-stratified_random-s42-efe00a5fbd",
+      "feature_view": "F6",
+      "full_data_result": false,
+      "model": "histogram_gradient_boosting_hybrid",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "dbf3bc75d2549643b588be7cc8642e6a31956bd8f19a6797d6fb852dc6f45aed",
+      "result_record_checksum": "c0d9bce2ba5b16fb7cbde91322e6987dd950924b7406096642e2b54d4c624e05",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.46153846153846156,
+      "test_illicit_pr_auc": 0.5595384390315266,
+      "test_precision": 0.5,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.13008112601765853
+    },
+    {
+      "configuration_checksum": "ad4e740473091b1141c39b581a5a406c51004e82ca7bd5eb1fcc43f7a4254394",
+      "experiment_id": "phase4-smoke-linear_sgd_margin-f1-stratified_random-s42-8a3b85be5d",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "linear_sgd_margin",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "3e27646bc2d2845d8c69ac6ab5b296458c50dc2a032c59b73646a3c256bcbf42",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0014,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0012
+    },
+    {
+      "configuration_checksum": "a6e921b0d93029aca2a05d6072200fee55cdc56bc99c3d77cf3b58b1b01641d7",
+      "experiment_id": "phase4-smoke-logistic_hybrid-f6-stratified_random-s42-c262295a65",
+      "feature_view": "F6",
+      "full_data_result": false,
+      "model": "logistic_hybrid",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "dbf3bc75d2549643b588be7cc8642e6a31956bd8f19a6797d6fb852dc6f45aed",
+      "result_record_checksum": "1ad7ad68b758c6026ff96c01978b3008cbca4b67f059135320186278985feb16",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.025974025974025976,
+      "test_illicit_pr_auc": 0.05726612901032353,
+      "test_precision": 0.013392857142857142,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.035628798278662895
+    },
+    {
+      "configuration_checksum": "8b74069beb7a6772921c56aeb489137a58fd56cce3db738de7edac2efd58f3bf",
+      "experiment_id": "phase4-smoke-logistic_regression-f1-stratified_random-s42-762c0d5b18",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "logistic_regression",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "3db321f56538a8be6fded0a0ca1f325253f1f8216b7b82f70f01894fcfb79f2a",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0014921355245854314,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.00128735655425973
+    },
+    {
+      "configuration_checksum": "5f98d8f9e7063a26b3b8cf1dc602990cd991e7f38bca4505acb8bfd3ce7843c5",
+      "experiment_id": "phase4-smoke-logistic_regression_balanced-f1-stratified_random-s42-40ef92cd15",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "logistic_regression_balanced",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "50bec1c66467874dbf4142ca49385660c552c26618952cd2215ecd9e2f4f0d59",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0036923076923076922,
+      "test_illicit_pr_auc": 0.0015009316777893809,
+      "test_precision": 0.001854140914709518,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0012974748921657443
+    },
+    {
+      "configuration_checksum": "0356c32bf5ce0de9cf6ca4147dac4b55ae65bf1c24de4dbc4939bbae6208cda5",
+      "experiment_id": "phase4-smoke-logistic_temporal-f3-temporal-s42-0870033123",
+      "feature_view": "F3",
+      "full_data_result": false,
+      "model": "logistic_temporal",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 200118,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 923579,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 199537,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "e95b4bca073058adc172b3d713d0393ab930bcc7fe5d78369f8bd273527e315f",
+      "result_record_checksum": "95dd181cd5f4718989fc0386568fbc54793581ed921621b14ba5685326f510fb",
+      "seed": 42,
+      "split": "temporal",
+      "test_illicit_f1": 0.02710027100271003,
+      "test_illicit_pr_auc": 0.018376236674286315,
+      "test_precision": 0.013812154696132596,
+      "test_recall": 0.7142857142857143,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.009373960860626399
+    },
+    {
+      "configuration_checksum": "40bcb823e9757f36655f3dcfa59fa9bc269787fde8b683166fcda7a0adbdf596",
+      "experiment_id": "phase4-smoke-mlp_hybrid-f6-stratified_random-s42-62a602622a",
+      "feature_view": "F6",
+      "full_data_result": false,
+      "model": "mlp_hybrid",
+      "model_family": "feed_forward_non_gnn",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "dbf3bc75d2549643b588be7cc8642e6a31956bd8f19a6797d6fb852dc6f45aed",
+      "result_record_checksum": "b09c9683bf7a820c2814262c9488b37dbdfbab38463c7e2cb448786bda9d68d9",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.00611611850234318,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.001982375428036564
+    },
+    {
+      "configuration_checksum": "67407501443f754735f2129f1d25aabeba1f5ba85e7cf21f80ae05a721638275",
+      "experiment_id": "phase4-smoke-mlp_structural-f2-stratified_random-s42-7a9c6ce153",
+      "feature_view": "F2",
+      "full_data_result": false,
+      "model": "mlp_structural",
+      "model_family": "feed_forward_non_gnn",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "17c2e374ea9af31e43cec37fa5002235f2bf7b7bb0a9e52c26cefe09dc4e6520",
+      "result_record_checksum": "3d25660b56181989e9ce73d73a4e8fc5c2c8207d622d4877eeab05688bb2f864",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.006802949226971809,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.010887733646358089
+    },
+    {
+      "configuration_checksum": "e149f7cf6865265b64bb2de1b63310d759e3854e5a46ca2a5ec7413c3d6258be",
+      "experiment_id": "phase4-smoke-mlp_temporal-f3-temporal-s42-b0b8b53519",
+      "feature_view": "F3",
+      "full_data_result": false,
+      "model": "mlp_temporal",
+      "model_family": "feed_forward_non_gnn",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 200118,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 923579,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 199537,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "e95b4bca073058adc172b3d713d0393ab930bcc7fe5d78369f8bd273527e315f",
+      "result_record_checksum": "7178527400b4ba6e9b83b8776a9280bcea53d15f202a972adeee90e625a61835",
+      "seed": 42,
+      "split": "temporal",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.005506411903760657,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.001987725990344572
+    },
+    {
+      "configuration_checksum": "dcc719ff13db241c70df6cea9dc580f493c3eff0f5471ce77c4edc29af84adc5",
+      "experiment_id": "phase4-smoke-mlp_transaction-f1-stratified_random-s42-adaab89f7c",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "mlp_transaction",
+      "model_family": "feed_forward_non_gnn",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "bfe46a517b18d9df7db11130870de628f883b42ea317bab79400929a0ca5ad92",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.0,
+      "test_illicit_pr_auc": 0.0030509769982303334,
+      "test_precision": 0.0,
+      "test_recall": 0.0,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0028114364208777273
+    },
+    {
+      "configuration_checksum": "33f18f9df2d0994043f5b14da2a1d68d65a4a5c142168d236bf266e2ea95ab84",
+      "experiment_id": "phase4-smoke-mlp_two_stage_logistic-f6-stratified_random-s42-5623ef77ba",
+      "feature_view": "F6",
+      "full_data_result": false,
+      "model": "mlp_two_stage_logistic",
+      "model_family": "feed_forward_non_gnn",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "dbf3bc75d2549643b588be7cc8642e6a31956bd8f19a6797d6fb852dc6f45aed",
+      "result_record_checksum": "f08b3cfb75fea57b80f4b257b9aae5ee0278a670ace7e91965076e3eef924a16",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.009868421052631578,
+      "test_illicit_pr_auc": 0.019700242395887534,
+      "test_precision": 0.004991680532445923,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0010074080517118546
+    },
+    {
+      "configuration_checksum": "8125cb88c961b8014bb49796e4b6da068583f65b37ceb6067e3d7663a24a2fdf",
+      "experiment_id": "phase4-smoke-random_forest-f1-stratified_random-s42-144e829113",
+      "feature_view": "F1",
+      "full_data_result": false,
+      "model": "random_forest",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "6048a064b448ee3bcf28898f0f63ec14aacf79e37d1efbdba916e7a32faed7a8",
+      "result_record_checksum": "f1c666a0ad82f9c2fdb35242b9713ea679457c38e6c4ab2f1b9772cd617649df",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.09836065573770492,
+      "test_illicit_pr_auc": 0.3740095238095238,
+      "test_precision": 0.05555555555555555,
+      "test_recall": 0.42857142857142855,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.07216941113775645
+    },
+    {
+      "configuration_checksum": "e5ff225bea67ca4fd58d44775128c99025e6ca86b6cc9265a85b7667116e3cd6",
+      "experiment_id": "phase4-smoke-random_forest_hybrid-f6-stratified_random-s42-6f5d58b76b",
+      "feature_view": "F6",
+      "full_data_result": false,
+      "model": "random_forest_hybrid",
+      "model_family": "classical_tabular",
+      "partition_metadata": {
+        "test": {
+          "class_distribution": {
+            "negative": 4993,
+            "positive": 7
+          },
+          "original_rows": 198487,
+          "sampled": true,
+          "used_rows": 5000
+        },
+        "train": {
+          "class_distribution": {
+            "negative": 9987,
+            "positive": 13
+          },
+          "original_rows": 926263,
+          "sampled": true,
+          "used_rows": 10000
+        },
+        "validation": {
+          "class_distribution": {
+            "negative": 4994,
+            "positive": 6
+          },
+          "original_rows": 198484,
+          "sampled": true,
+          "used_rows": 5000
+        }
+      },
+      "preprocessing_hash": "dbf3bc75d2549643b588be7cc8642e6a31956bd8f19a6797d6fb852dc6f45aed",
+      "result_record_checksum": "658c5986bfb4cf6ebfa2de378ad4128c79901e077fd229dc0d6a002977822ca2",
+      "seed": 42,
+      "split": "stratified_random",
+      "test_illicit_f1": 0.2,
+      "test_illicit_pr_auc": 0.23500227842333105,
+      "test_precision": 0.3333333333333333,
+      "test_recall": 0.14285714285714285,
+      "test_support": {
+        "negative": 4993,
+        "positive": 7
+      },
+      "validation_illicit_pr_auc": 0.0687958469835005
+    }
+  ],
+  "row_limits": {
+    "test": 5000,
+    "train": 10000,
+    "validation": 5000
+  },
+  "schema_version": "1.0.0",
+  "scope": "DETERMINISTIC_SUBSAMPLED_SMOKE_EVIDENCE_NOT_FULL_DATA_RESULTS",
+  "seed": 42
+}

@@ -1,0 +1,37 @@
+schema_version: 1.0.0
+registry_id: cetra-aml-phase6-artifacts-v1
+phase: 6
+scope: P026_P028_TEMPORAL_FOUNDATION_ONLY
+canonical_dataset: amlsim
+canonical_splits: [amlsim_stratified_random_v1, amlsim_temporal_v1]
+models:
+  temporal_gnn:
+    task_id: P026
+    implementation: src/cetra_aml/models/temporal.py
+    policy: bounded causal history with gated recurrent encoding
+  temporal_transformer:
+    task_id: P026
+    implementation: src/cetra_aml/models/temporal.py
+    policy: sparse attention restricted to each event's bounded prior history
+  wavelet_temporal:
+    task_id: P027
+    implementation: src/cetra_aml/models/temporal.py
+    policy: paper-inspired rolling causal Haar window, not an exact paper reproduction
+  contrastive_temporal:
+    task_id: P028
+    implementation: src/cetra_aml/models/temporal.py
+    policy: label-independent NT-Xent pretraining on training-period event contexts
+contracts:
+  data_loader: src/cetra_aml/evaluation/temporal_data.py
+  experiment_runner: src/cetra_aml/evaluation/phase6.py
+  experiment_schema: src/cetra_aml/schemas/phase6_experiment.schema.json
+  evidence_schema: src/cetra_aml/schemas/phase6_evidence.schema.json
+  model_configuration: configs/models/phase6/models.yaml
+  tests: tests/test_phase6.py
+  validator: scripts/validate_phase6.py
+  report: docs/phase_6_report.md
+evidence:
+  aggregate: evaluation_registry/phase6_evidence.json
+  local_run_records: experiments/registry/phase6-full-*.json
+  checkpoints: artifacts/phase6/phase6-full-*/best.pt
+  status: COMPLETE_8_OF_8_FULL_AMLSIM_RUNS

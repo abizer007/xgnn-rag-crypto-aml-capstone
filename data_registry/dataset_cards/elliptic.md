@@ -1,19 +1,20 @@
 # Elliptic Data Set — Dataset Card
 
-- Local status: **PARTIAL**; all three real CSVs are discovered and SHA-256 registered, but licence terms and scalable full-feature preparation remain pending.
-- Name and aliases: Elliptic Data Set; Elliptic; Elliptic Bitcoin Dataset.
-- Source and citation: **VERIFIED FACT** — Kaggle `ellipticco/elliptic-data-set`; Weber et al. (2019), arXiv:1908.02591.
-- Release/version: **VERIFIED FACT** — 2019 publication release; local archive version **PENDING VERIFICATION**.
-- Access and licence: manual Kaggle acquisition; dataset-specific permitted-use terms **PENDING VERIFICATION**.
-- Raw files: `elliptic_txs_features.csv`, `elliptic_txs_edgelist.csv`, `elliptic_txs_classes.csv`.
-- Checksums and scale: **LOCAL OBSERVATION** — all raw files are checksummed and the local schema matches the three-table release. Source-reported scale remains separate until full preparation.
-- Graph unit/task: Bitcoin transaction node; directed-flow illicit/licit classification.
-- Labels/unknown policy: licit, illicit, and unknown remain distinct; unknown is never benign.
-- Temporal/node/edge semantics: 49 discrete time steps; transaction nodes; directed payment-flow edges.
-- Features: 94 local values (including time step) plus 72 aggregated values. The **166-versus-167** ambiguity is explicit: 166 feature values plus the transaction identifier yield 167 raw columns; secondary sources sometimes count the time/index differently.
-- Intended role/permitted experiments: primary chronological, label-scarcity, and explanation benchmark after Phase 3 splits.
-- Prohibited interpretations: labels are not proof of criminality; no real-data readiness or cross-chain claim.
-- Limitations/ethical concerns: unknown denominator, source labelling, related-transaction leakage, and licence constraints.
-- Commands for preparation/validation: `python -m cetra_aml.data prepare elliptic`; `python -m cetra_aml.data validate elliptic`.
-- Generated artifacts: fixture only at user-selected processed root; tracked marker `tests/fixtures/datasets/elliptic.json`.
-- Real-data validation: **REAL DATA NOT VALIDATED**. Blocker: raw files, accepted terms, and checksums are absent.
+- **Internal ID / version:** `elliptic`; 2019 publication release, exact local archive snapshot `PENDING_VERIFICATION`.
+- **Purpose in CETRA-AML:** primary real-world Bitcoin transaction-node benchmark for later chronological, label-scarcity, and explanation experiments.
+- **Source / original reference:** local `Source.txt` records the Elliptic Kaggle release; Weber et al. (2019), arXiv:1908.02591.
+- **Licence:** dataset-specific permitted-use terms `PENDING_VERIFICATION`; local presence does not establish reuse permission.
+- **Acquisition / verification status:** three required CSVs are locally present, SHA-256 verified, and schema-profiled; scalable canonical preparation is partial.
+- **Local storage policy:** raw CSVs remain under ignored `data/Elliptic/`; checksums live in `data_registry/checksums/raw/`.
+- **Raw schema / unit of analysis:** headerless feature rows, directed edge list, and class table; one node is a Bitcoin transaction.
+- **Graph semantics:** directed transaction-flow edges; original transaction IDs and orphan references must be preserved and checked.
+- **Feature semantics:** 94 local values including time step plus 72 aggregated values. The explicit 166-versus-167 ambiguity is that the source describes 166 feature values while the identifier makes 167 raw columns.
+- **Label / timestamp semantics:** source values `1=illicit`, `2=licit`, and `unknown`; unknown is never benign. Time is one of 49 discrete steps.
+- **Class imbalance:** substantial unknown and minority-illicit populations are source-known concerns; no uncomputed local counts are asserted here.
+- **Known limitations / leakage risks:** source labelling, precomputed neighbourhood aggregates, related transactions, duplicate entities, and temporal leakage.
+- **Adapter / validation:** `EllipticAdapter`; bounded inspection, directed-edge parsing, label decoding, fixture tests, checksum verification, and real raw-schema profiling pass.
+- **Checksum status:** `SHA256_VERIFIED` for all three required raw tables plus the provenance file.
+- **Expected later use:** P015-P019 only after licence resolution and scalable preparation; no split or graph artifact is created by this card.
+- **Ethical / responsible use:** labels prioritize investigation and are not proof of criminal conduct.
+
+Commands: `python -m cetra_aml.data inspect elliptic --max-rows 5`; `python -m cetra_aml.data validate elliptic`.

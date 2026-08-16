@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+phase: 7
+scope: FULL_REGISTERED_AMLSIM_SINGLE_SEED_CETRA_MOTIF
+canonical_experiment_ids:
+- phase7-canonical-full-cetra_motif-amlsim_stratified_random_v1-s42-b01db6387e
+- phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+development_experiment_ids:
+- phase7-development-development-subgraph_temporal_baseline-amlsim_temporal_v1-s42-4a5b59754c
+- phase7-development-development-hetero_temporal-amlsim_temporal_v1-s42-568edbd21c
+- phase7-development-development-motif_temporal_fusion-amlsim_temporal_v1-s42-2324b829ce
+- phase7-development-development-motif_temporal_camouflage-amlsim_temporal_v1-s42-ee64b34507
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-ffc5734ab4
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-1a52b53a23
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a0a665ab0f
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-470c7183c5
+- phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-e06db0e336
+evidence_path: evaluation_registry/phase7_evidence.json
+frozen_config_path: configs/models/phase7/frozen_canonical.yaml
+test_firewall_path: evaluation_registry/phase7_test_firewall.yaml
+subgraph_registry_path: evaluation_registry/phase7_subgraph_registry.yaml

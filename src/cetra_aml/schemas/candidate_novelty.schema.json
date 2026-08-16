@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/candidate_novelty.schema.json",
+  "title": "Candidate novelty ledger",
+  "type": "object",
+  "required": ["schema_version", "phase", "global_novelty_claim", "components"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 7},
+    "global_novelty_claim": {"const": false},
+    "components": {"type": "array", "minItems": 6, "items": {"type": "object", "required": ["component_name", "mathematical_description", "why_introduced", "closest_known_approach", "difference", "literature_audit_still_required", "implementation_file", "evidence_experiment"], "properties": {"component_name": {"type": "string"}, "mathematical_description": {"type": "string"}, "why_introduced": {"type": "string"}, "closest_known_approach": {"type": "string"}, "difference": {"type": "string"}, "literature_audit_still_required": {"const": true}, "implementation_file": {"type": "string"}, "evidence_experiment": {"type": ["string", "null"]}}, "additionalProperties": false}}
+  },
+  "additionalProperties": false
+}

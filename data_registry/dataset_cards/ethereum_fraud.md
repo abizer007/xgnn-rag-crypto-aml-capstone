@@ -1,16 +1,20 @@
-# Detection of illicit accounts over the Ethereum blockchain — Dataset Card
+# Detection of Illicit Accounts over the Ethereum Blockchain — Dataset Card
 
-- Local status: **BLOCKED_VALIDATION**; the full account CSV is local and checksummed, but five duplicate addresses include one contradictory illicit/licit label.
-- Aliases: Ethereum illicit account dataset; Ethereum fraud dataset.
-- Source/citation/release: **VERIFIED FACT** — University of Groningen DOI `10.34894/GKAQYN`, made available 2021; Farrugia, Ellul and Azzopardi (2020).
-- Access/licence: manual university/Kaggle acquisition; dataset reuse terms **PENDING VERIFICATION**.
-- Raw files/checksums: account feature CSV expected; **LOCAL OBSERVATION** — absent/no checksum.
-- Graph unit/task: Ethereum account row and illicit-account classification, not UTXO transaction-node classification.
-- Labels/unknown policy: community-flagged illicit versus selected normal accounts; label provenance is mandatory and unknown is never benign.
-- Temporal/nodes/edges/assets: aggregate transaction-history features on accounts; no native directed transaction edge file in the selected release; Ether/ERC20 aggregates preserved where supplied.
-- Features/scale: 42 account features. **SOURCE-DERIVED EXPECTATION** — 2,179 illicit and 2,502 normal accounts in the university metadata; local distribution unavailable.
-- Intended/permitted: Ethereum account-oriented domain stress test after later splits.
-- Prohibited: cross-chain claims, transaction-level labels, inferred edges, or proof-of-crime language.
-- Limitations/ethics: selected/undersampled population, community labels, account privacy/provenance, licence pending.
-- Commands: `python -m cetra_aml.data prepare ethereum_fraud`; `python -m cetra_aml.data validate ethereum_fraud`.
-- Artifacts/validation: account-faithful fixture only; **REAL DATA NOT VALIDATED**.
+- **Internal ID / version:** `ethereum_fraud`; 2021 account-feature release.
+- **Purpose in CETRA-AML:** account-oriented Ethereum domain-shift and class-imbalance stress test.
+- **Source / original reference:** local `Source.txt` records DOI `10.34894/GKAQYN`; Farrugia, Ellul and Azzopardi (2020).
+- **Licence:** reuse terms `PENDING_VERIFICATION`.
+- **Acquisition / verification status:** `Complete.csv`, source readme/manifest, and provenance are present and SHA-256 verified; validation fails closed.
+- **Local storage policy:** raw files remain ignored under `data/Ethereum/`.
+- **Raw schema / unit of analysis:** one row per Ethereum address with account-history aggregate features and `FLAG` label.
+- **Graph semantics:** no native transaction edge table exists in the selected release; Ethereum is account-based, not Bitcoin UTXO-based.
+- **Feature semantics:** Ether/ERC20 and activity aggregates are preserved with original names; duplicate header names are reported.
+- **Label / timestamp semantics:** community flag `1=illicit`, `0=normal`; no event timeline, only aggregate duration features.
+- **Class imbalance:** source metadata reports 2,179 illicit and 2,502 normal accounts; this is source metadata, not a recomputed clean local distribution.
+- **Known limitations / leakage risks:** selected population, global-history aggregates, duplicate addresses, duplicate ERC20 header, account identity leakage, and no native edges.
+- **Adapter / validation:** `EthereumFraudAdapter`; fixture parsing passes, but real preparation fails on five duplicate addresses including one contradictory `0/1` label.
+- **Checksum status:** `SHA256_VERIFIED` for all four local files.
+- **Expected later use:** not ready for downstream splitting until source adjudication resolves the contradictory label and licence terms.
+- **Ethical / responsible use:** community flags are not legal findings and must retain provenance.
+
+Commands: `python -m cetra_aml.data inspect ethereum_fraud --max-rows 5`; `python -m cetra_aml.data validate ethereum_fraud`.

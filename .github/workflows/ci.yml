@@ -21,4 +21,11 @@ jobs:
       - run: make validate-plan
       - run: make validate-datasets
       - run: make validate-evidence
+      - run: make validate-phase2
+      - run: make dataset-catalog
+      - run: make validate-phase3
+      - run: make validate-phase4
+      - run: make validate-phase5
+      - run: make validate-phase6
+      - run: make validate-phase7
       - run: make smoke

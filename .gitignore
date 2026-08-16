@@ -23,6 +23,8 @@ Thumbs.db
 .env.*
 !.env.example
 *.log
+*.pem
+*.key
 credentials/
 secrets/
 *credential*.json
@@ -53,6 +55,36 @@ data/**/*.credential*
 !data/manifests/
 !data/manifests/README.md
 !data/manifests/*.example.json
+
+# Local dataset trees: retain only lawful source/provenance notes.
+data/AMLSim/**
+!data/AMLSim/Source.txt
+data/CARE-GNN/**
+!data/CARE-GNN/Source.txt
+data/Elliptic/**
+!data/Elliptic/Source.txt
+data/Elliptic Illegal address/**
+!data/Elliptic Illegal address/Source.txt
+data/Elliptic++/**
+!data/Elliptic++/Source.txt
+data/Elliptic2/**
+!data/Elliptic2/Source.txt
+data/Ethereum/**
+!data/Ethereum/Source.txt
+data/IBM AML/**
+!data/IBM AML/Source.txt
+data/IEEE-CIS/**
+!data/IEEE-CIS/Source.txt
+data/Labelled Ethereum Addresses/**
+!data/Labelled Ethereum Addresses/Source.txt
+data/PaySim/**
+!data/PaySim/Source.txt
+
+# Prepared data is local; lightweight manifests and README files are publishable.
+data/prepared/**/*
+!data/prepared/**/
+!data/prepared/**/manifest.json
+!data/prepared/**/README.md
 data_registry/raw/
 data_registry/processed/
 data_registry/split_indices/*
@@ -60,6 +92,9 @@ data_registry/split_indices/*
 !data_registry/split_indices/amlsim/
 !data_registry/split_indices/amlsim/metadata.json
 !data_registry/split_indices/amlsim/typology_holdout.json
+!data_registry/split_indices/amlsim/subgraph_disjoint.json
+!data_registry/split_indices/amlsim/amlsim_*_v1.json
+!data_registry/split_indices/amlsim/amlsim_*_v1.leakage.json
 data_registry/checksums/*
 !data_registry/checksums/.gitkeep
 !data_registry/checksums/raw/
@@ -73,6 +108,8 @@ reports/*
 !reports/.gitkeep
 
 # Models, indexes, and large binaries
+checkpoints/
+models/checkpoints/
 *.pt
 *.pth
 *.ckpt
@@ -87,3 +124,16 @@ reports/*
 *.pkl
 *.joblib
 *.bin
+
+# Temporary/runtime output
+tmp/
+temp/
+logs/
+.ipynb_checkpoints/
+*.db
+*.sqlite
+*.sqlite3
+
+# Third-party literature copies remain local unless redistribution is established.
+research_sources/papers/**/*.pdf
+research_sources/papers/*.pdf

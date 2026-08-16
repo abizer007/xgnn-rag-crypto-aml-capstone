@@ -1,0 +1,23 @@
+schema_version: 1.0.0
+task_identifier: amlsim_transaction_alert_membership_v1
+dataset_identifier: amlsim
+observation_unit: directed transaction edge
+identifier_column: TX_ID
+target_column: fraud
+positive_class_meaning: transaction is a member of a source-defined AMLSim alert according to IS_FRAUD and the prepared alert linkage
+negative_class_meaning: transaction is not a member of a source-defined AMLSim alert according to IS_FRAUD
+excluded_labels: [unknown, ambiguous]
+unknown_label_policy: exclude from supervised loss, class weights and supervised metrics; retain only as context if a future prepared contract supports it
+split_identifiers: [stratified_random, temporal]
+feature_set_identifiers: [F0, F1, F2, F3, F4, F5, F6]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc, specificity, false_positive_rate, false_negative_rate, confusion_matrix, support_by_class]
+threshold_policy:
+  probabilistic_binary: 0.5
+  signed_decision_score: 0.0
+  calibration: PROHIBITED_PHASE_4
+limitations:
+  - Positive meaning is alert membership, not independently adjudicated laundering ground truth.
+  - Local data is a synthetic downloaded example and not a newly executed commit-pinned AMLSim run.
+  - Motif matches are not target labels.
+  - Full-public-graph structural features are prohibited for temporal experiments.

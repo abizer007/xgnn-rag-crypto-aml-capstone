@@ -1,0 +1,58 @@
+schema_version: 1.0.0
+phase: 7
+hypotheses:
+- hypothesis_id: H7.1
+  rationale: Bounded causal transaction-centered context may support rare-event discrimination
+    beyond a single event history.
+  independent_variable: causal subgraph channel enabled versus frozen Phase 6 Temporal
+    GNN
+  dependent_metric: temporal-split transaction illicit PR-AUC
+  required_comparison: CETRA-MoTIF and V1 against frozen temporal_gnn evidence
+  status: SUPPORTED_SINGLE_SEED
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase6-full-temporal_gnn-amlsim_temporal_v1-s42-0f790e78d8
+- hypothesis_id: H7.2
+  rationale: Structural role and temporal context may be complementary signals.
+  independent_variable: causal motif-role fusion enabled versus temporal-only or motif-removed
+    variants
+  dependent_metric: validation transaction illicit PR-AUC
+  required_comparison: full V5 against without_motif and without_subgraph validation
+    trials
+  status: SUPPORTED_SINGLE_SEED
+  evidence_artifact_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-ffc5734ab4
+- hypothesis_id: H7.3
+  rationale: Explicit verified account-to-event relation functions may retain direction-specific
+    structure.
+  independent_variable: relation-aware heterogeneous encoder enabled
+  dependent_metric: validation transaction illicit PR-AUC
+  required_comparison: V2 and full V5 against without_relation validation trial
+  status: NOT_SUPPORTED
+  evidence_artifact_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a0a665ab0f
+- hypothesis_id: H7.4
+  rationale: Matched clean/camouflaged consistency may reduce degradation under bounded
+    information removal.
+  independent_variable: Jensen-Shannon camouflage-consistency coefficient
+  dependent_metric: relative perturbed transaction illicit PR-AUC drop
+  required_comparison: V4/full versus without_camouflage_consistency under matched
+    budgets
+  status: SUPPORTED_SINGLE_SEED
+  evidence_artifact_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-470c7183c5
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- hypothesis_id: H7.5
+  rationale: Source-alert and verified typology supervision may strengthen the shared
+    representation.
+  independent_variable: subgraph, typology, and cross-scale auxiliary losses enabled
+  dependent_metric: validation transaction and subgraph illicit PR-AUC
+  required_comparison: full V5 versus without_auxiliary_losses validation trial
+  status: INCONCLUSIVE
+  evidence_artifact_ids:
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  - phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-e06db0e336
+  - phase7-secondary-typology-held-out-amlsim-s42

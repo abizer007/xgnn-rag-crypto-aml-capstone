@@ -1,0 +1,35 @@
+schema_version: 1.0.0
+policy_id: phase7_causal_camouflage_v1
+raw_data_mutated: false
+target_label_mutated: false
+default_probability: 0.15
+perturbations:
+  historical_edge_masking:
+    simulates: partial concealment or absence of historical interactions
+    fields_changed: [source_history_mask, destination_history_mask]
+    information_effect: removes
+    causal_validity: permitted_history_only
+    split_validity: within_existing_partition
+  feature_attenuation:
+    simulates: weakened non-label amount and source-type signals
+    fields_changed: [historical_log_amount, historical_source_transaction_type]
+    information_effect: attenuates
+    causal_validity: permitted_history_only
+    split_validity: within_existing_partition
+  relation_masking:
+    simulates: partially unavailable typed relation context
+    fields_changed: [relation_summary]
+    information_effect: removes
+    causal_validity: permitted_history_only
+    split_validity: within_existing_partition
+  history_truncation:
+    simulates: missing oldest permitted records
+    fields_changed: [oldest_source_history, oldest_destination_history]
+    information_effect: removes
+    causal_validity: permitted_history_only
+    split_validity: within_existing_partition
+excluded:
+  - future transaction insertion
+  - label modification
+  - raw-data mutation
+  - arbitrary Gaussian noise

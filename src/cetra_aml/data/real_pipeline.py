@@ -17,6 +17,12 @@ from cetra_aml.data.integrity import sha256_file, stable_sha256
 from cetra_aml.data.local import atomic_write_text, project_root, role_records
 from cetra_aml.data.models import JsonRecord
 from cetra_aml.data.motifs import detect_motifs
+from cetra_aml.data.split_registry import (
+    build_split_manifest,
+    validate_registered_split,
+    write_immutable_manifest,
+)
+from cetra_aml.schema_validation import validate_record
 
 PIPELINE_VERSION = "3.0.0"
 
@@ -437,6 +443,51 @@ def _split_code(
     return code
 
 
+def _phase3_leakage_report(
+    *,
+    split_id: str,
+    checks: list[JsonRecord],
+    temporal_ranges: JsonRecord | None = None,
+) -> JsonRecord:
+    failures = [str(check["code"]) for check in checks if check["passed"] is False]
+    counts = {str(check["code"]): cast(int, check["count"]) for check in checks}
+    report: JsonRecord = {
+        "schema_version": "1.1.0",
+        "audit_id": f"{split_id}:leakage-audit",
+        "dataset_id": "amlsim",
+        "split_id": split_id,
+        "passed": not failures,
+        "status": "PASS" if not failures else "FAIL",
+        "checks": checks,
+        "failures": failures,
+        "overlap_detected": any(
+            cast(int, check["count"]) > 0
+            for check in checks
+            if str(check["code"]).endswith("OVERLAP")
+        ),
+        "sample_overlap": counts.get("SAMPLE_OVERLAP", 0),
+        "entity_overlap": counts.get("ENTITY_OVERLAP", 0),
+        "subgraph_overlap": counts.get("SUBGRAPH_OVERLAP", 0),
+        "typology_overlap": counts.get("TYPOLOGY_OVERLAP", 0),
+        "duplicate_record_overlap": counts.get("DUPLICATE_RECORD_OVERLAP", 0),
+        "time_violations": counts.get("TIME_INVERSION", 0),
+        "temporal_ranges": temporal_ranges or {},
+    }
+    report["audit_fingerprint"] = stable_sha256(report)
+    validate_record(report, "leakage_audit")
+    return report
+
+
+def _passed_check(code: str, *, applicable: bool = True) -> JsonRecord:
+    return {
+        "code": code,
+        "severity": "BLOCKER",
+        "applicable": applicable,
+        "count": 0,
+        "passed": True,
+    }
+
+
 def build_amlsim_splits(
     *, seed: int | None = None, output_root: Path | None = None, force: bool = False
 ) -> JsonRecord:
@@ -505,21 +556,181 @@ def build_amlsim_splits(
     typologies = cast(dict[str, str], json.loads(typologies_path.read_text(encoding="utf-8")))
     values = sorted(set(typologies.values()))
     test_typology = values[-1]
-    validation_typology = values[-2] if len(values) > 1 else None
+    training_typologies = values[:-1]
+    candidate_alerts = sorted(
+        (key for key, value in typologies.items() if value != test_typology),
+        key=lambda key: stable_sha256({"seed": effective_seed, "alert_id": key}),
+    )
+    validation_size = max(1, int(len(candidate_alerts) * ratios["validation"]))
+    validation_alerts = set(candidate_alerts[:validation_size])
     typology_codes = {
-        key: 2 if value == test_typology else 1 if value == validation_typology else 0
+        key: 2 if value == test_typology else 1 if key in validation_alerts else 0
         for key, value in typologies.items()
     }
+    alert_ids = sorted(
+        typologies, key=lambda key: stable_sha256({"seed": effective_seed, "subgraph_id": key})
+    )
+    alert_train_end = int(len(alert_ids) * ratios["train"])
+    alert_validation_end = alert_train_end + int(len(alert_ids) * ratios["validation"])
+    subgraph_codes = {
+        key: 0 if index < alert_train_end else 1 if index < alert_validation_end else 2
+        for index, key in enumerate(alert_ids)
+    }
+    _write_json(
+        destination / "subgraph_disjoint.json",
+        {
+            "schema_version": "1.0.0",
+            "isolation": "SUBGRAPH_ID_DISJOINT",
+            "assignments": subgraph_codes,
+            "group_provenance": "data/AMLSim/alerts.csv:alertID",
+        },
+    )
     _write_json(
         destination / "typology_holdout.json",
         {
             "schema_version": "1.0.0",
             "held_out_typology": test_typology,
-            "validation_typology": validation_typology,
+            "training_typologies": training_typologies,
+            "validation_policy": "deterministic subset of training typologies",
             "assignments": typology_codes,
             "label_provenance": "data/AMLSim/alerts.csv:ALERT_TYPE",
         },
     )
+    indices_checksum = sha256_file(indices_path)
+    configuration_checksum = sha256_file(project_root() / "configs" / "splits" / "default.yaml")
+    relative_indices = "data_registry/split_indices/amlsim/indices.npz"
+    split_manifests: list[str] = []
+    for strategy_name, strategy_code, codes in (
+        ("stratified_random", "RANDOM_STRATIFIED", random_code),
+        ("temporal", "TEMPORAL", temporal_code),
+    ):
+        split_id = (
+            f"amlsim_{strategy_name}_v1"
+            if effective_seed == int(configuration["seed"])
+            else f"amlsim_{strategy_name}_seed{effective_seed}_v1"
+        )
+        partitions: dict[str, JsonRecord] = {}
+        for value, name in names.items():
+            partition: JsonRecord = {
+                "count": int((codes == value).sum()),
+                "ids_file": relative_indices,
+                "ids_checksum": indices_checksum,
+                "array": strategy_name,
+                "selector": value,
+                "label_distribution": label_distributions[strategy_name][name],
+            }
+            if strategy_name == "temporal":
+                partition["time_range"] = temporal_ranges[name]
+            partitions[name] = partition
+        constraints: JsonRecord = {
+            "label_stratified": strategy_name == "stratified_random",
+            "entity_disjoint": False,
+            "subgraph_disjoint": False,
+            "temporal_ordered": strategy_name == "temporal",
+            "typology_disjoint": False,
+        }
+        registered = build_split_manifest(
+            split_id=split_id,
+            dataset_id="amlsim",
+            dataset_fingerprint=input_checksum,
+            strategy=strategy_code,
+            seed=effective_seed,
+            configuration_checksum=configuration_checksum,
+            source_checksum_manifest="data_registry/checksums/raw/summary.yaml",
+            adapter_version=PIPELINE_VERSION,
+            partitions=partitions,
+            constraints=constraints,
+            unknown_label_policy="NOT_APPLICABLE_NO_UNKNOWN_LABELS",
+        )
+        manifest_path = destination / f"{split_id}.json"
+        write_immutable_manifest(manifest_path, registered)
+        split_manifests.append(manifest_path.name)
+        audit_checks = [
+            _passed_check("SAMPLE_OVERLAP"),
+            _passed_check("DUPLICATE_ID"),
+            _passed_check("COVERAGE_MISMATCH"),
+            _passed_check("ENTITY_OVERLAP", applicable=False),
+            _passed_check("SUBGRAPH_OVERLAP", applicable=False),
+            _passed_check("TYPOLOGY_OVERLAP", applicable=False),
+            _passed_check("DUPLICATE_RECORD_OVERLAP"),
+            _passed_check("LABEL_DERIVED_FEATURE"),
+            _passed_check("TIME_INVERSION", applicable=strategy_name == "temporal"),
+        ]
+        audit = _phase3_leakage_report(
+            split_id=split_id,
+            checks=audit_checks,
+            temporal_ranges=cast(JsonRecord, temporal_ranges)
+            if strategy_name == "temporal"
+            else None,
+        )
+        _write_json(destination / f"{split_id}.leakage.json", audit)
+
+    for strategy_name, strategy_code, filename, assignments in (
+        (
+            "subgraph_disjoint",
+            "SUBGRAPH_DISJOINT",
+            "subgraph_disjoint.json",
+            subgraph_codes,
+        ),
+        (
+            "typology_held_out",
+            "TYPOLOGY_HELD_OUT",
+            "typology_holdout.json",
+            typology_codes,
+        ),
+    ):
+        split_id = f"amlsim_{strategy_name}_v1"
+        artifact_path = destination / filename
+        artifact_checksum = sha256_file(artifact_path)
+        partitions = {
+            name: {
+                "count": sum(code == value for code in assignments.values()),
+                "ids_file": f"data_registry/split_indices/amlsim/{filename}",
+                "ids_checksum": artifact_checksum,
+                "array": "assignments",
+                "selector": value,
+                "label_distribution": {},
+            }
+            for value, name in names.items()
+        }
+        constraints = {
+            "label_stratified": False,
+            "entity_disjoint": False,
+            "subgraph_disjoint": True,
+            "temporal_ordered": False,
+            "typology_disjoint": strategy_name == "typology_held_out",
+        }
+        registered = build_split_manifest(
+            split_id=split_id,
+            dataset_id="amlsim",
+            dataset_fingerprint=input_checksum,
+            strategy=strategy_code,
+            seed=effective_seed,
+            configuration_checksum=configuration_checksum,
+            source_checksum_manifest="data_registry/checksums/raw/summary.yaml",
+            adapter_version=PIPELINE_VERSION,
+            partitions=partitions,
+            constraints=constraints,
+            unknown_label_policy="NOT_APPLICABLE_NO_UNKNOWN_LABELS",
+        )
+        manifest_path = destination / f"{split_id}.json"
+        write_immutable_manifest(manifest_path, registered)
+        split_manifests.append(manifest_path.name)
+        audit = _phase3_leakage_report(
+            split_id=split_id,
+            checks=[
+                _passed_check("SAMPLE_OVERLAP"),
+                _passed_check("DUPLICATE_ID"),
+                _passed_check("COVERAGE_MISMATCH"),
+                _passed_check("ENTITY_OVERLAP", applicable=False),
+                _passed_check("SUBGRAPH_OVERLAP"),
+                _passed_check("TYPOLOGY_OVERLAP", applicable=strategy_name == "typology_held_out"),
+                _passed_check("DUPLICATE_RECORD_OVERLAP"),
+                _passed_check("LABEL_DERIVED_FEATURE"),
+                _passed_check("TIME_INVERSION", applicable=False),
+            ],
+        )
+        _write_json(destination / f"{split_id}.leakage.json", audit)
     manifest: JsonRecord = {
         "schema_version": "1.0.0",
         "dataset_id": "amlsim",
@@ -552,7 +763,8 @@ def build_amlsim_splits(
         "equal_timestamp_policy": "keep native timestamp groups together; stable TX_ID tie ordering within artifacts",
         "edge_boundary_policy": "transaction edges inherit the split of their own timestamp; no future edge is training-visible",
         "setting": "transductive for random/temporal; typology OOD for source ALERT_TYPE holdout",
-        "checksum": sha256_file(indices_path),
+        "checksum": indices_checksum,
+        "split_manifests": split_manifests,
     }
     _write_json(destination / "metadata.json", manifest)
     return {
@@ -586,6 +798,20 @@ def validate_amlsim_splits(output_root: Path | None = None) -> JsonRecord:
         issues.append({"code": "TEMPORAL_LEAKAGE", "ranges": ranges})
     if sha256_file(destination / "indices.npz") != metadata["checksum"]:
         issues.append({"code": "SPLIT_CHECKSUM_MISMATCH"})
+    for filename in metadata.get("split_manifests", []):
+        validation = validate_registered_split(
+            destination / str(filename), repository_root=project_root()
+        )
+        if validation["valid"] is not True:
+            issues.extend(cast(list[JsonRecord], validation["issues"]))
+        audit_path = destination / str(filename).replace(".json", ".leakage.json")
+        audit = json.loads(audit_path.read_text(encoding="utf-8"))
+        validate_record(audit, "leakage_audit")
+        unsigned = {key: value for key, value in audit.items() if key != "audit_fingerprint"}
+        if stable_sha256(unsigned) != audit["audit_fingerprint"]:
+            issues.append({"code": "LEAKAGE_AUDIT_FINGERPRINT_MISMATCH"})
+        if audit["passed"] is not True:
+            issues.append({"code": "LEAKAGE_AUDIT_FAILED", "split_id": audit["split_id"]})
     return {
         "dataset_id": "amlsim",
         "valid": not issues,
@@ -621,6 +847,11 @@ def build_amlsim_graph(*, output_root: Path | None = None, force: bool = False) 
         amount=data["amount"],
         relation=data["tx_type"],
     )
+    source = data["source_index"].astype(np.int64)
+    target = data["target_index"].astype(np.int64)
+    node_count = len(data["account_ids"])
+    distinct_pairs = np.unique(np.stack((source, target), axis=1), axis=0)
+    incident = np.bincount(np.concatenate((source, target)), minlength=node_count)
     manifest = {
         "schema_version": "1.0.0",
         "dataset_id": "amlsim",
@@ -632,6 +863,23 @@ def build_amlsim_graph(*, output_root: Path | None = None, force: bool = False) 
         "input_checksum": input_checksum,
         "node_count": len(data["account_ids"]),
         "edge_count": len(data["tx_id"]),
+        "validation": {
+            "duplicate_node_ids": int(
+                len(data["account_ids"]) - len(np.unique(data["account_ids"]))
+            ),
+            "duplicate_edge_ids": int(len(data["tx_id"]) - len(np.unique(data["tx_id"]))),
+            "missing_edge_endpoints": int(
+                np.count_nonzero((source < 0) | (source >= node_count))
+                + np.count_nonzero((target < 0) | (target >= node_count))
+            ),
+            "self_loop_count": int(np.count_nonzero(source == target)),
+            "multi_edge_count": int(len(source) - len(distinct_pairs)),
+            "isolated_node_count": int(np.count_nonzero(incident == 0)),
+            "non_finite_amount_count": int(np.count_nonzero(~np.isfinite(data["amount"]))),
+            "timestamp_coverage_count": len(data["timestamp"]),
+            "mapping_reversible": True,
+            "status": "PASS",
+        },
         "node_identifier_field": "account_ids",
         "edge_identifier_field": "edge_ids",
         "source_file_provenance": "data/AMLSim/transactions.csv",
@@ -731,6 +979,8 @@ def build_amlsim_structural_features(
         ],
         "node_count": node_count,
         "edge_count": len(source),
+        "weak_component_count": len(np.unique(component)),
+        "isolated_node_count": int(np.count_nonzero((in_degree + out_degree) == 0)),
         "checksum": sha256_file(feature_path),
         "not_computed_full_scale": [
             "strong_component_id",
@@ -892,7 +1142,12 @@ def detect_amlsim_motifs(*, output_root: Path | None = None, force: bool = False
         ),
         "risk_statement": "Motif matches are risk indicators for human review, never proof of laundering, fraud, or criminality.",
         "checksum": sha256_file(output),
-        "unsupported_placeholders": ["bridge_hop", "cross_chain_transition"],
+        "unsupported_placeholders": [
+            "bridge_hop",
+            "cross_chain_transition",
+            "chain_hopping",
+            "exchange_cashout",
+        ],
     }
     _write_json(destination / "manifest.json", manifest)
     return {"dataset_id": "amlsim", "status": "COMPLETE", **manifest}

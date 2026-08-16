@@ -10,7 +10,7 @@ from cetra_aml.utils.seeding import set_deterministic_seed
 
 
 def test_package_import() -> None:
-    assert cetra_aml.__version__ == "0.2.0"
+    assert cetra_aml.__version__ == "0.7.0"
 
 
 def test_deterministic_seed_utility() -> None:

@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+phase: 5
+storage_policy:
+  tracked_aggregate_evidence: evaluation_registry/phase5_evidence.json
+  local_experiment_records: experiments/registry/phase5-*.json
+  local_checkpoints_predictions: artifacts/phase5/
+  large_artifacts_committed: false
+  rationale: Checkpoints, embeddings and predictions remain ignored; compact checksummed full-run evidence is tracked.
+artifacts:
+  - artifact_identifier: phase5_model_contract_v1
+    kind: sparse_common_model_contract
+    path: src/cetra_aml/models/gnn.py
+    status: TRACKED_IMPLEMENTATION
+  - artifact_identifier: phase5_model_configuration_v1
+    kind: architecture_configuration
+    path: configs/models/phase5/models.yaml
+    status: TRACKED_CONFIGURATION
+  - artifact_identifier: phase5_experiment_schema_v1
+    kind: experiment_schema
+    path: src/cetra_aml/schemas/phase5_experiment.schema.json
+    status: TRACKED_CONTRACT
+  - artifact_identifier: phase5_feature_policy_v1
+    kind: split_safe_feature_contract
+    path: evaluation_registry/phase5_feature_policy.yaml
+    status: TRACKED_CONTRACT
+  - artifact_identifier: phase5_full_evidence_v1
+    kind: aggregate_full_real_local_experiment_evidence
+    path: evaluation_registry/phase5_evidence.json
+    status: TRACKED_FULL_SINGLE_SEED
+    result_count: 10
+  - artifact_identifier: phase5_local_run_artifacts
+    kind: checkpoints_predictions_and_full_experiment_records
+    path: artifacts/phase5/ and experiments/registry/
+    status: LOCAL_IGNORED_REGENERABLE

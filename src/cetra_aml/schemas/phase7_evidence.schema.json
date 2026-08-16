@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase7_evidence.schema.json",
+  "title": "Frozen Phase 7 evidence",
+  "type": "object",
+  "required": ["schema_version", "phase", "scope", "seed", "frozen_config_id", "test_accessed_before_freeze", "canonical_test_evaluation_count", "primary_endpoint", "canonical_runs", "development_trials", "frozen_phase6_references", "primary_effect", "subgraph_dataset", "held_out_typology_stress", "hypothesis_findings", "claim_limits"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 7},
+    "scope": {"const": "FULL_REGISTERED_AMLSIM_SINGLE_SEED_CETRA_MOTIF"},
+    "seed": {"type": "integer"},
+    "frozen_config_id": {"type": "string"},
+    "test_accessed_before_freeze": {"const": false},
+    "canonical_test_evaluation_count": {"const": 2},
+    "primary_endpoint": {"const": "amlsim_temporal_v1_transaction_illicit_pr_auc"},
+    "canonical_runs": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "object"}},
+    "development_trials": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"type": "object"}},
+    "frozen_phase6_references": {"type": "object"},
+    "primary_effect": {"type": "object", "required": ["baseline_pr_auc", "cetra_motif_pr_auc", "absolute_change", "relative_change", "interpretation"]},
+    "subgraph_dataset": {"type": "object"},
+    "held_out_typology_stress": {"type": "object"},
+    "hypothesis_findings": {"type": "array", "minItems": 5, "maxItems": 5},
+    "claim_limits": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

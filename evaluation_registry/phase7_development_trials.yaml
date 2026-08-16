@@ -1,0 +1,950 @@
+schema_version: 1.0.0
+maximum_meaningful_trials: 12
+selection_metric: validation_illicit_pr_auc
+trials:
+- experiment_id: phase7-development-smoke-cetra_motif-amlsim_temporal_v1-s42-b0503b599d
+  model_name: cetra_motif
+  variant: full
+  profile: smoke
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 158c3f4638790f6647a0a77c5acaa4c805383929336fbea87c974d789382aae0
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0010384215991692627
+    roc_auc: 0.03703703703703709
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.4994994994994995
+    mcc: -0.001001001001001001
+    accuracy: 0.998
+    specificity: 0.998998998998999
+    false_positive_rate: 0.001001001001001001
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 998
+      fp: 1
+      fn: 1
+      tp: 0
+    support_by_class:
+      negative: 999
+      positive: 1
+    total_predictions: 1000
+    positive_prediction_count: 1
+    negative_prediction_count: 999
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.4193505644798279
+      maximum: 0.5011593699455261
+      mean: 0.4618841477930546
+      standard_deviation: 0.012247981522593392
+      quantiles:
+        q01: 0.43150127321481707
+        q50: 0.46068891882896423
+        q99: 0.48886842250823975
+    inference_runtime_seconds: 0.010658899991540238
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.33541078169550415
+    roc_auc: 0.14387633769322236
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5296861529350281
+      maximum: 0.5762314200401306
+      mean: 0.5496185231825401
+      standard_deviation: 0.008488439688675598
+      quantiles:
+        q01: 0.5317014306783676
+        q50: 0.5488533079624176
+        q99: 0.565187805891037
+    inference_runtime_seconds: 0.02645710000069812
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-subgraph_temporal_baseline-amlsim_temporal_v1-s42-4a5b59754c
+  model_name: subgraph_temporal_baseline
+  variant: v1
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 858abf30aec01231d4b7da0752dd06584347607d477b6913dde5aac76ebbcbff
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.22906310014759695
+    roc_auc: 0.9179047094503734
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3785817325115204
+      maximum: 0.42738357186317444
+      mean: 0.3886263102978468
+      standard_deviation: 0.009723800125450786
+      quantiles:
+        q01: 0.3801413685083389
+        q50: 0.3832191079854965
+        q99: 0.4156430023908615
+    inference_runtime_seconds: 0.06039980000059586
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.43129650222417587
+    roc_auc: 0.3641498216409037
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5497598648071289
+      maximum: 0.5758431553840637
+      mean: 0.569672245403816
+      standard_deviation: 0.0031201011267453552
+      quantiles:
+        q01: 0.5634972810745239
+        q50: 0.5704697370529175
+        q99: 0.57472183406353
+    inference_runtime_seconds: 0.020378400004119612
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-hetero_temporal-amlsim_temporal_v1-s42-568edbd21c
+  model_name: hetero_temporal
+  variant: v2
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 921cc4436a3808730489385aec01a41db5b197e235bac77ca0af850690279489
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0009713988908332645
+    roc_auc: 0.31443038110497556
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3301137387752533
+      maximum: 0.3923039138317108
+      mean: 0.3517931309729814
+      standard_deviation: 0.010310959889141045
+      quantiles:
+        q01: 0.3351085618138313
+        q50: 0.34859614074230194
+        q99: 0.38089248329401015
+    inference_runtime_seconds: 0.06378599999879953
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.7702684934146518
+    roc_auc: 0.7431629013079667
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5361322164535522
+      maximum: 0.5651643872261047
+      mean: 0.5437171890817839
+      standard_deviation: 0.005390315777809158
+      quantiles:
+        q01: 0.5364961981773376
+        q50: 0.541956216096878
+        q99: 0.5640456110239028
+    inference_runtime_seconds: 0.02032300000428222
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-motif_temporal_fusion-amlsim_temporal_v1-s42-2324b829ce
+  model_name: motif_temporal_fusion
+  variant: v3
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: fd92daa0112e5cd25b1a85c4911e6e8462258f17874b066672826546f126367b
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.002645479797181248
+    roc_auc: 0.6593954750937026
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3507363498210907
+      maximum: 0.3981853425502777
+      mean: 0.3668929312840104
+      standard_deviation: 0.007125501587492328
+      quantiles:
+        q01: 0.3559492623806
+        q50: 0.3647695332765579
+        q99: 0.38883991450071326
+    inference_runtime_seconds: 0.06684509999467991
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.3661266288178341
+    roc_auc: 0.25862068965517243
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5305647253990173
+      maximum: 0.5780110359191895
+      mean: 0.5533071848852881
+      standard_deviation: 0.007659590543233267
+      quantiles:
+        q01: 0.5378444701433182
+        q50: 0.5527755916118622
+        q99: 0.5681393563747406
+    inference_runtime_seconds: 0.022694200000842102
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-motif_temporal_camouflage-amlsim_temporal_v1-s42-ee64b34507
+  model_name: motif_temporal_camouflage
+  variant: v4
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 7f9b67e7cc1963add5d6e7f38d5b683bfdb4c42ead2dffb5b301198c7a9f3046
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0025447465003850126
+    roc_auc: 0.6502603645103144
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.35056784749031067
+      maximum: 0.3979988098144531
+      mean: 0.36676802558451893
+      standard_deviation: 0.0071178215392250785
+      quantiles:
+        q01: 0.35575434535741807
+        q50: 0.36462050676345825
+        q99: 0.388701967895031
+    inference_runtime_seconds: 0.06207079999148846
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.36679347937654105
+    roc_auc: 0.2612960760998811
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5314661264419556
+      maximum: 0.5787017345428467
+      mean: 0.5545786799028002
+      standard_deviation: 0.007695725045180973
+      quantiles:
+        q01: 0.5387549638748169
+        q50: 0.5542392134666443
+        q99: 0.5693848818540573
+    inference_runtime_seconds: 0.026241899991873652
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a9f5453a91
+  model_name: cetra_motif
+  variant: full
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: ce2add54291ca59f637d1c462467ea98c7228b3649dcc1bd4f77ba1b8ca4c576
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.002723501433930047
+    roc_auc: 0.6778776000686676
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.35350069403648376
+      maximum: 0.4015088975429535
+      mean: 0.37074832326173784
+      standard_deviation: 0.007594849834650216
+      quantiles:
+        q01: 0.35915266335010526
+        q50: 0.3685380667448044
+        q99: 0.39297252029180524
+    inference_runtime_seconds: 0.06152920000022277
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.3561028492545919
+    roc_auc: 0.22651605231866825
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5280371904373169
+      maximum: 0.5771423578262329
+      mean: 0.553487429844922
+      standard_deviation: 0.00818912918620021
+      quantiles:
+        q01: 0.5353489369153976
+        q50: 0.5533017516136169
+        q99: 0.5683563411235809
+    inference_runtime_seconds: 0.023820400005206466
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-ffc5734ab4
+  model_name: cetra_motif
+  variant: without_motif
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 9b3543921954097fa20d0a95578a2fbfcf340433e4effbf0a1b5ad25c1ca27c2
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0025065347946735712
+    roc_auc: 0.6286291880060657
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.353828489780426
+      maximum: 0.4044817388057709
+      mean: 0.36956046491861344
+      standard_deviation: 0.008140439929709363
+      quantiles:
+        q01: 0.3574732631444931
+        q50: 0.36720597743988037
+        q99: 0.39404530525207515
+    inference_runtime_seconds: 0.06747819999873172
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.3802336878192771
+    roc_auc: 0.26902497027348393
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5187293887138367
+      maximum: 0.5826883316040039
+      mean: 0.5527148426606737
+      standard_deviation: 0.010445617001645733
+      quantiles:
+        q01: 0.5273950517177581
+        q50: 0.5543925762176514
+        q99: 0.5726411014795303
+    inference_runtime_seconds: 0.023811899998690933
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-1a52b53a23
+  model_name: cetra_motif
+  variant: without_subgraph
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 629e0d3bef1b090a00d88ec9fc25323dbb36a245c3aec5eb50b27971f07b686f
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0008900804122439178
+    roc_auc: 0.2606023432805928
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3718811869621277
+      maximum: 0.46822720766067505
+      mean: 0.4194956911399961
+      standard_deviation: 0.01529198500533724
+      quantiles:
+        q01: 0.38358300626277925
+        q50: 0.4174346476793289
+        q99: 0.4539301162958145
+    inference_runtime_seconds: 0.058843299993895926
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.34755372296496967
+    roc_auc: 0.19441141498216408
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5437366366386414
+      maximum: 0.5903258919715881
+      mean: 0.5621143512684723
+      standard_deviation: 0.008794455156003014
+      quantiles:
+        q01: 0.5450695484876633
+        q50: 0.5604986548423767
+        q99: 0.5794585287570954
+    inference_runtime_seconds: 0.022199800005182624
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-a0a665ab0f
+  model_name: cetra_motif
+  variant: without_relation
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 09449dcf71beb54f179134990c40cf11069e3e303eccdd7bf1c6c3c69f4afac5
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.22189776129820435
+    roc_auc: 0.9089788203484879
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3803158402442932
+      maximum: 0.43559643626213074
+      mean: 0.3934514267846942
+      standard_deviation: 0.010502541250598142
+      quantiles:
+        q01: 0.3822976616024971
+        q50: 0.38885776698589325
+        q99: 0.4210720071196556
+    inference_runtime_seconds: 0.06582350000098813
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.36895344662014734
+    roc_auc: 0.24673008323424497
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5033139586448669
+      maximum: 0.5534033179283142
+      mean: 0.5179386344449274
+      standard_deviation: 0.008606227220148751
+      quantiles:
+        q01: 0.5039209574460983
+        q50: 0.5156405568122864
+        q99: 0.5399208217859268
+    inference_runtime_seconds: 0.024029199994402006
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-470c7183c5
+  model_name: cetra_motif
+  variant: without_camouflage_consistency
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: e1e943b018ccacc3ebe64eb75987393529527570f6d87a321b8b390715c903f4
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.0027208335049737535
+    roc_auc: 0.6770460787960286
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3535342514514923
+      maximum: 0.40157192945480347
+      mean: 0.3707675119638443
+      standard_deviation: 0.0075995379715292025
+      quantiles:
+        q01: 0.35916284263134
+        q50: 0.3685581684112549
+        q99: 0.3930139577388763
+    inference_runtime_seconds: 0.06283349999284837
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.35483354979183596
+    roc_auc: 0.22205707491082047
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5276160836219788
+      maximum: 0.5770831108093262
+      mean: 0.5530818808695366
+      standard_deviation: 0.008261977346276381
+      quantiles:
+        q01: 0.5349337607622147
+        q50: 0.552932471036911
+        q99: 0.5680850386619568
+    inference_runtime_seconds: 0.02188200000091456
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false
+- experiment_id: phase7-development-development-cetra_motif-amlsim_temporal_v1-s42-e06db0e336
+  model_name: cetra_motif
+  variant: without_auxiliary_losses
+  profile: development
+  split_id: amlsim_temporal_v1
+  seed: 42
+  configuration_checksum: 87c0ec50516e2c86e8eab10dd06fcaf4fef1ebd83bd373f4c9c16bdf1663e734
+  validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.002853970666265717
+    roc_auc: 0.6752149437784327
+    precision: 0.0
+    recall: 0.0
+    illicit_f1: 0.0
+    f2: 0.0
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.9986
+    specificity: 1.0
+    false_positive_rate: 0.0
+    false_negative_rate: 1.0
+    confusion_matrix:
+      tn: 19972
+      fp: 0
+      fn: 28
+      tp: 0
+    support_by_class:
+      negative: 19972
+      positive: 28
+    total_predictions: 20000
+    positive_prediction_count: 0
+    negative_prediction_count: 20000
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: illicit_probability
+    score_summary:
+      minimum: 0.3508046865463257
+      maximum: 0.39755675196647644
+      mean: 0.36685735427439214
+      standard_deviation: 0.007066119972192144
+      quantiles:
+        q01: 0.356005662381649
+        q50: 0.3647293746471405
+        q99: 0.38849415242671964
+    inference_runtime_seconds: 0.06225839999387972
+  subgraph_validation_metrics:
+    primary_metric: illicit_pr_auc
+    illicit_pr_auc: 0.3472390142183295
+    roc_auc: 0.19381688466111774
+    precision: 0.5
+    recall: 1.0
+    illicit_f1: 0.6666666666666666
+    f2: 0.8333333333333334
+    balanced_accuracy: 0.5
+    mcc: 0.0
+    accuracy: 0.5
+    specificity: 0.0
+    false_positive_rate: 1.0
+    false_negative_rate: 0.0
+    confusion_matrix:
+      tn: 0
+      fp: 58
+      fn: 0
+      tp: 58
+    support_by_class:
+      negative: 58
+      positive: 58
+    total_predictions: 116
+    positive_prediction_count: 116
+    negative_prediction_count: 0
+    threshold: 0.5
+    threshold_policy: fixed_default_no_test_optimization
+    score_kind: source_alert_subgraph_probability
+    score_summary:
+      minimum: 0.5307295322418213
+      maximum: 0.5876641273498535
+      mean: 0.5590466394506651
+      standard_deviation: 0.00963142294111173
+      quantiles:
+        q01: 0.5383528739213943
+        q50: 0.5590721368789673
+        q99: 0.5764468818902969
+    inference_runtime_seconds: 0.023198400012915954
+    f1: 0.6666666666666666
+  status: SUCCEEDED
+  test_accessed: false

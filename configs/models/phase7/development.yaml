@@ -1,0 +1,8 @@
+schema_version: 1.0.0
+profile: development
+result_scope: VALIDATION_ONLY_CONTROLLED_DEVELOPMENT
+seed: 42
+row_limits: {train: 50000, validation: 20000, test: 1000}
+training:
+  maximum_epochs: 3
+  early_stopping_patience: 2

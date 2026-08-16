@@ -2,14 +2,24 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Deterministic motif match",
   "type": "object",
-  "required": ["schema_version", "motif_id", "motif_instance_id", "node_ids", "edge_ids", "evidence", "interpretation", "detector_version", "configuration_version", "subgraph_id", "source_typology", "label_provenance"],
+  "required": ["schema_version", "motif_id", "motif_instance_id", "node_ids", "edge_ids", "time_range", "evidence", "parameters", "interpretation", "detector_version", "configuration_version", "subgraph_id", "source_typology", "label_provenance"],
   "properties": {
     "schema_version": {"const": "1.0.0"},
     "motif_id": {"type": "string", "minLength": 1},
     "motif_instance_id": {"type": "string", "minLength": 1},
     "node_ids": {"type": "array", "items": {"type": "string"}},
     "edge_ids": {"type": "array", "items": {"type": "string"}},
+    "time_range": {
+      "type": ["object", "null"],
+      "properties": {
+        "minimum": {"type": "number"},
+        "maximum": {"type": "number"},
+        "semantics": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
     "evidence": {"type": "object"},
+    "parameters": {"type": "object"},
     "interpretation": {"type": "string", "minLength": 1},
     "detector_version": {"type": "string", "minLength": 1},
     "configuration_version": {"type": "string", "minLength": 1},

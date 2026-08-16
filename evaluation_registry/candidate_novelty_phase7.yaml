@@ -1,0 +1,62 @@
+schema_version: 1.0.0
+phase: 7
+global_novelty_claim: false
+components:
+- component_name: causal motif-role encoding
+  mathematical_description: r_t is a ten-dimensional deterministic role vector computed
+    only from E_{<t} and the current endpoints.
+  why_introduced: represent where an event sits in bounded suspicious structure
+  closest_known_approach: motif and role feature engineering in graph anomaly detection
+  difference: repository implementation combines cutoff-safe AML-oriented roles with
+    temporal events
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/evaluation/phase7_data.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- component_name: motif-role gated subgraph pooling
+  mathematical_description: alpha_i equals softmax of an MLP over concatenated fused-event
+    and motif-role embeddings.
+  why_introduced: avoid treating every event in a source alert as equally informative
+  closest_known_approach: attention-based graph pooling
+  difference: pooling gate is explicitly conditioned on causal motif-role state
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/models/cetra_motif.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- component_name: event/subgraph dual-resolution fusion
+  mathematical_description: four channel embeddings are combined by per-event learned
+    simplex gates before transaction and subgraph heads.
+  why_introduced: connect fine event ranking with coarse source-alert discrimination
+  closest_known_approach: multi-view gated fusion and hierarchical graph classification
+  difference: verified temporal, local graph, motif-role, and typed-relation channels
+    are fused together
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/models/cetra_motif.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- component_name: camouflage-consistency objective
+  mathematical_description: L_cam is Bernoulli Jensen-Shannon divergence between clean
+    and bounded camouflaged predictions.
+  why_introduced: reduce sensitivity to AML-relevant historical information removal
+  closest_known_approach: consistency regularization and graph robustness training
+  difference: perturbations are causal, split-valid, and structurally documented for
+    AMLSim
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/models/cetra_motif.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- component_name: cross-scale transaction/subgraph consistency
+  mathematical_description: a hinge penalty keeps subgraph probability within a margin-expanded
+    mean-to-soft-top transaction-risk interval.
+  why_introduced: require supporting transaction evidence without forcing equality
+  closest_known_approach: hierarchical and multiple-instance consistency losses
+  difference: bounded interval avoids letting a single event dictate whole-subgraph
+    risk
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/models/cetra_motif.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+- component_name: multi-task temporal/subgraph/typology learning
+  mathematical_description: L equals L_tx plus weighted source-alert, source-typology,
+    camouflage, and cross-scale terms.
+  why_introduced: share representation learning across valid AMLSim supervision resolutions
+  closest_known_approach: multi-task graph representation learning
+  difference: unknown typologies are excluded and detector motifs never become targets
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/models/cetra_motif.py
+  evidence_experiment: phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
