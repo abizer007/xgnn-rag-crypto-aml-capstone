@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: ethereum_account_address_v1
+dataset_identifier: ethereum_fraud
+observation_unit: unique Ethereum account/address
+identifier_column: Address
+target_column: FLAG
+positive_class_meaning: source FLAG 1 account
+negative_class_meaning: source FLAG 0 account
+excluded_labels: [AMBIGUOUS_LABEL, duplicate_identifier_conflict, unknown]
+unknown_label_policy: exclude unknown accounts from supervised loss, weights, and metrics
+split_identifiers: [ethereum_fraud_stratified_address_v1]
+feature_set_identifiers: [ethereum_numeric_account_kpi_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - One source address has contradictory labels and is quarantined without adjudication.
+  - All non-identical duplicate-address rows are conservatively quarantined.
+  - This release supplies account aggregates but no native transaction graph or event timeline.

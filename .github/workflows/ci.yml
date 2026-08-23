@@ -28,4 +28,10 @@ jobs:
       - run: make validate-phase5
       - run: make validate-phase6
       - run: make validate-phase7
+      - run: make validate-phase8
+      - run: make validate-multidata-a
+      - run: make validate-multidata-b
+      - run: make validate-multidata-c
+      - run: make validate-multidata-d
+      - run: make validate-phase9a
       - run: make smoke

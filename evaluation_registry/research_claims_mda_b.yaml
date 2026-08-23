@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+allowed_statuses:
+- CANDIDATE
+- SUPPORTED_SINGLE_SEED
+- NOT_SUPPORTED
+- INCONCLUSIVE
+claims:
+- id: C-B1
+  statement: Temporal modeling improves real Bitcoin ranking
+  status: SUPPORTED_SINGLE_SEED
+  evidence_ids:
+  - mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7
+- id: C-B2
+  statement: CETRA structural and motif fusion improves Elliptic temporal ranking
+  status: NOT_SUPPORTED
+  evidence_ids:
+  - mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6
+- id: C-B3
+  statement: CETRA-RARE transfers to real Bitcoin
+  status: NOT_SUPPORTED
+  evidence_ids:
+  - mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf
+- id: C-B4
+  statement: Random evaluation changes conclusions relative to temporal evaluation
+  status: SUPPORTED_SINGLE_SEED
+  evidence_ids:
+  - mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d
+  - mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f
+- id: C-B5
+  statement: Richer Elliptic++ features change ranking
+  status: INCONCLUSIVE
+  evidence_ids:
+  - mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cetra-aml"
-version = "0.7.0"
-description = "Causal motif-temporal dual-resolution graph-learning research for CETRA-AML"
+version = "0.8.0"
+description = "Causal motif-temporal rare-event graph-learning research for CETRA-AML"
 readme = "README.md"
 requires-python = ">=3.11,<3.13"
 license = {text = "Apache-2.0"}
@@ -23,6 +23,8 @@ phase4 = ["scikit-learn>=1.4,<2", "torch>=2.8,<2.9"]
 phase5 = ["scikit-learn>=1.4,<2", "torch>=2.8,<2.9"]
 phase6 = ["scikit-learn>=1.4,<2", "torch>=2.8,<2.9"]
 phase7 = ["scikit-learn>=1.4,<2", "torch>=2.8,<2.9"]
+phase8 = ["scikit-learn>=1.4,<2", "torch>=2.8,<2.9"]
+explainability = ["shap==0.49.1", "scikit-learn>=1.4,<2", "pandas>=2.2,<4"]
 rag = ["rank-bm25>=0.2.2,<1", "sentence-transformers>=3,<6", "faiss-cpu>=1.8,<2", "chromadb>=0.5,<2"]
 dashboard = ["streamlit>=1.37,<2"]
 dev = [
@@ -69,5 +71,5 @@ packages = ["cetra_aml"]
 exclude = ["scripts/"]
 
 [[tool.mypy.overrides]]
-module = ["joblib", "sklearn", "sklearn.*"]
+module = ["joblib", "shap", "shap.*", "sklearn", "sklearn.*"]
 ignore_missing_imports = true

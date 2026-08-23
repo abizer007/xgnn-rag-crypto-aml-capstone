@@ -1,0 +1,93 @@
+{
+  "adapter_version": "mda-a-1.0.0",
+  "artifacts": [
+    {
+      "artifact": "data/prepared/amazon_fraud_graph/features.npz",
+      "sha256": "b2d68ae324bc7697ae54bd1f82bf767656a57917f3b7ba51f2c9c0a16b38c8ae"
+    },
+    {
+      "artifact": "data/prepared/amazon_fraud_graph/labels.npz",
+      "sha256": "0d47c223bdb1cfec15a2d52529d539c735cf84b18be9c86d8319d1b7ecbea595"
+    },
+    {
+      "artifact": "data/prepared/amazon_fraud_graph/net_upu.npz",
+      "relation": "net_upu",
+      "sha256": "a148a935341439d2fb40a93c4f4774d8c97279234aca4c7fdf116d7340d2f620"
+    },
+    {
+      "artifact": "data/prepared/amazon_fraud_graph/net_usu.npz",
+      "relation": "net_usu",
+      "sha256": "80c7c8f05a5ea9424a3ab776c1dd36e3f7da72c908cbb24d0fdd12a84f458860"
+    },
+    {
+      "artifact": "data/prepared/amazon_fraud_graph/net_uvu.npz",
+      "relation": "net_uvu",
+      "sha256": "2d40b1b0090eec8ac0d3e7cbe5711a8c89d29655d6b78043f1a489463ad156dd"
+    }
+  ],
+  "dataset_id": "amazon_fraud_graph",
+  "feature_count": 25,
+  "feature_nonzero_count": 174488,
+  "fingerprint": "5113f617e696a141d0abaf05de63d5114e44e693416697b5f6e5ddc9d5a6afb5",
+  "labels": {
+    "ambiguous": 0,
+    "negative": 11123,
+    "positive": 821,
+    "unknown": 0
+  },
+  "node_count": 11944,
+  "performance": {
+    "peak_rss": "NOT_MEASURED_PORTABLY",
+    "prepared_bytes": 13258478,
+    "wall_seconds": 6.629647
+  },
+  "preprocessing": {
+    "cross_dataset_pooling": false,
+    "fit_partition": "NO_FITTED_STATISTICS_REQUIRED",
+    "policy": "identity transform on native sparse binary features"
+  },
+  "relations": {
+    "net_upu": 351216,
+    "net_usu": 7132958,
+    "net_uvu": 2073474
+  },
+  "schema_version": "1.0.0",
+  "smoke": {
+    "backward_pass": true,
+    "evidence_role": "NON_SCIENTIFIC_READINESS_SMOKE",
+    "feature_count": 25,
+    "forward_pass": true,
+    "metric_role": "VALIDATION_COMPATIBILITY_ONLY_NO_PUBLICATION_METRIC",
+    "status": "PASS",
+    "test_accessed": false,
+    "train_rows": 64,
+    "validation_rows": 64
+  },
+  "source_raw": [
+    {
+      "byte_size": 222634416,
+      "filename": "Amazon.mat",
+      "sha256": "4b7e3f9cccc62b736792707393ccd74332a1a0592dba128ac6b2989bf1ee9d63"
+    }
+  ],
+  "split_manifests": [
+    "data_registry/split_indices/amazon_fraud_graph/amazon_fraud_graph_inductive_node_v1.json"
+  ],
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "status": "TECHNICALLY_MODEL_READY",
+  "target_contract": {
+    "allowed_context_unit": "partition-permitted native user relations",
+    "ambiguous_label_semantics": "excluded from supervised loss and metrics",
+    "dataset_id": "amazon_fraud_graph",
+    "graph_unit": "user-node multi-relation graph",
+    "label_provenance": "CARE-GNN packaged Amazon benchmark",
+    "label_source": "Amazon.mat:label",
+    "negative_label_semantics": "source benchmark label 0",
+    "positive_label_semantics": "source fraudulent-user benchmark label 1",
+    "target_identifier": "native matrix row index",
+    "target_unit": "user_node",
+    "temporal_unit": "UNAVAILABLE",
+    "unknown_label_semantics": "excluded from supervised loss and metrics"
+  },
+  "view_id": "user_node"
+}

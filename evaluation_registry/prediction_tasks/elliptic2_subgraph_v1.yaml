@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: elliptic2_subgraph_v1
+dataset_identifier: elliptic2
+observation_unit: source-defined connected-component subgraph
+identifier_column: ccId
+target_column: ccLabel
+positive_class_meaning: source suspicious connected-component label
+negative_class_meaning: source licit connected-component label
+excluded_labels: [unknown, ambiguous]
+unknown_label_policy: preserve unknown background context and exclude unavailable component labels from supervision
+split_identifiers: [elliptic2_subgraph_random_v1]
+feature_set_identifiers: [elliptic2_subgraph_counts_smoke_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - Labels apply to subgraphs, not transactions or individual cluster nodes.
+  - The shared raw background graph is disclosed and is not claimed entity-disjoint.
+  - The bounded count view is readiness evidence, not a scientific feature benchmark.

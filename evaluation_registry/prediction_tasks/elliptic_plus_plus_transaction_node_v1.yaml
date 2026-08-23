@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: elliptic_plus_plus_transaction_node_v1
+dataset_identifier: elliptic_plus_plus
+observation_unit: Bitcoin transaction node in the independent Elliptic++ transaction view
+identifier_column: txId
+target_column: class
+positive_class_meaning: source class 1 (illicit transaction)
+negative_class_meaning: source class 2 (licit transaction)
+excluded_labels: [3, unknown, ambiguous]
+unknown_label_policy: retain source class 3 as context and exclude it from supervised loss, weights, and metrics
+split_identifiers: [elliptic_plus_plus_stratified_random_v1, elliptic_plus_plus_temporal_v1]
+feature_set_identifiers: [elliptic_plus_plus_transaction_local_v1, elliptic_plus_plus_transaction_behavioral_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - This task covers only the transaction view; address and bipartite views remain separate contracts.
+  - Elliptic++ is not concatenated with Elliptic and does not inherit its feature semantics.
+  - Behavioral and aggregate temporal safety remains unverified for strict causal experiments.

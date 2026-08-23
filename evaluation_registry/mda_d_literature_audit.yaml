@@ -1,0 +1,54 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+audit_date: '2026-08-22'
+scope: focused primary-source audit; not a systematic novelty review
+sources:
+  - id: LIT-D01
+    title: 'The Shape of Money Laundering: Subgraph Representation Learning on the Blockchain with the Elliptic2 Dataset'
+    year: 2024
+    url: https://arxiv.org/abs/2404.19109
+    lesson: Elliptic2 defines suspicious connected-subgraph classification inside a massive background graph.
+    implementation_relation: LITERATURE_INSPIRED_TASK_PROTOCOL
+  - id: LIT-D02
+    title: Identifying Money Laundering Subgraphs on the Blockchain
+    year: 2024
+    doi: 10.1145/3677052.3698635
+    url: https://arxiv.org/abs/2410.08394
+    lesson: RevTrack and RevClassify establish sender/receiver and boundary information as prior art.
+    implementation_relation: ADAPTED_BASELINE_NOT_EXACT_REPRODUCTION
+  - id: LIT-D03
+    title: GLASS - GNN with Labeling Tricks for Subgraph Representation Learning
+    year: 2022
+    url: https://openreview.net/forum?id=XLxhEjKNbXj
+    lesson: Subgraph membership labeling is established prior art.
+    implementation_relation: LITERATURE_AUDIT_ONLY
+  - id: LIT-D04
+    title: Subgraph Neural Networks
+    year: 2020
+    url: https://arxiv.org/abs/2006.10538
+    lesson: Internal topology, position, and external connectivity can be distinct subgraph channels.
+    implementation_relation: LITERATURE_AUDIT_ONLY
+  - id: LIT-D05
+    title: Sub2Vec - Feature Learning for Subgraphs
+    year: 2018
+    url: https://faculty.cc.gatech.edu/~badityap/papers/sub2vec-pakdd18.pdf
+    lesson: Unsupervised subgraph representations predate Elliptic2.
+    implementation_relation: LITERATURE_AUDIT_ONLY
+  - id: LIT-D06
+    title: Detection of Illicit Accounts over the Ethereum Blockchain
+    year: 2020
+    doi: 10.1016/j.eswa.2020.113318
+    url: https://research.rug.nl/en/publications/detection-of-illicit-accounts-over-the-ethereum-blockchain/
+    lesson: The selected release is an account-history feature task; its paper used XGBoost and did not supply a native edge table in the acquired release.
+    implementation_relation: ADAPTED_PROTOCOL_DIFFERENT_SPLIT_AND_METRICS
+  - id: LIT-D07
+    title: IGT4ETH - An Isotropic Pre-trained Graph Transformer for Ethereum Account Classification
+    year: 2026
+    doi: 10.1609/aaai.v40i28.39536
+    url: https://ojs.aaai.org/index.php/AAAI/article/view/39536
+    lesson: Recent Ethereum work uses transaction topology when an actual topology source is available; that does not authorize fabricating it for this release.
+    implementation_relation: LITERATURE_CONTEXT_ONLY
+missing_exact_item:
+  name: GNNSeg
+  status: PENDING_VERIFICATION
+  rule: No architectural or metric claim is derived from an unverified citation.

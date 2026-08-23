@@ -1,0 +1,39 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+claims:
+- id: C9A-1
+  claim: The frozen Ethereum HGB's predictive evidence is concentrated in a small, correlated subset of account-history fields on this benchmark.
+  status: SUPPORTED_SINGLE_SEED
+  evidence_ids: [H9A.3]
+  limitations: [single_seed, source_constructed_benchmark, correlated_features, no_out_of_dataset_validation]
+  causal_claim: false
+  legal_claim: false
+- id: C9A-2
+  claim: TreeSHAP supplies deterministic local additive probability attributions for the frozen detector within the registered numerical tolerance.
+  status: SUPPORTED_DIAGNOSTIC
+  evidence_ids: [H9A.1]
+  limitations: [additivity_not_human_validation, reference_population_dependent]
+  causal_claim: false
+  legal_claim: false
+- id: C9A-3
+  claim: The global ranking partially aligns with the original Ethereum study's reported important fields.
+  status: SUPPORTED_DIAGNOSTIC
+  evidence_ids: [H9A.4]
+  limitations: [different_model, different_evaluation_protocol, plausibility_only]
+  causal_claim: false
+  legal_claim: false
+- id: C9A-4
+  claim: Global rankings are stable under tested train-background resamples and broadly similar across tested feature-dependence modes, while local top-five sets retain moderate sensitivity.
+  status: SUPPORTED_DIAGNOSTIC
+  evidence_ids: [H9A.2, H9A.5]
+  limitations: [one_model, one_dataset, limited_diagnostic_not_phase10]
+  causal_claim: false
+  legal_claim: false
+- id: C9A-5
+  claim: Every canonical false-positive and false-negative prediction has a privacy-preserving feature-level explanation record.
+  status: SUPPORTED_DIAGNOSTIC
+  evidence_ids: [evaluation_registry/phase9a_local_explanations.json]
+  limitations: [source_labels_not_legal_truth, no_human_usefulness_study]
+  causal_claim: false
+  legal_claim: false
+novelty_claim: NONE_STANDARD_SHAP_AND_TREESHAP

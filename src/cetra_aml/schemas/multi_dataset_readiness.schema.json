@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/multi_dataset_readiness.schema.json",
+  "title": "CETRA-AML multi-dataset model readiness",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "sprint_id", "datasets"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_A"},
+    "datasets": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "dataset_id", "target_unit", "raw_present", "raw_integrity_status", "schema_status",
+          "technical_preparation_status", "prediction_contract_status", "split_status",
+          "feature_contract_status", "leakage_audit_status", "loader_smoke_status",
+          "terms_status", "redistribution_status", "model_execution_status", "technical_status",
+          "prepared_manifest", "split_manifest_ids", "feature_policy_id", "graph_view",
+          "temporal_support", "inductive_support", "motif_support", "cetra_temporal_channel",
+          "cetra_motif_channel", "locked_test", "requires_human_acquisition", "compatibility_level",
+          "unknown_label_policy", "ambiguous_label_policy", "blockers", "warnings", "fingerprint"
+        ],
+        "properties": {
+          "dataset_id": {"type": "string", "minLength": 1},
+          "target_unit": {"type": "string", "minLength": 1},
+          "raw_present": {"type": "boolean"},
+          "raw_integrity_status": {"type": "string", "minLength": 1},
+          "schema_status": {"type": "string", "minLength": 1},
+          "technical_preparation_status": {"type": "string", "minLength": 1},
+          "prediction_contract_status": {"type": "string", "minLength": 1},
+          "split_status": {"type": "string", "minLength": 1},
+          "feature_contract_status": {"type": "string", "minLength": 1},
+          "leakage_audit_status": {"type": "string", "minLength": 1},
+          "loader_smoke_status": {"type": "string", "minLength": 1},
+          "terms_status": {"type": "string", "minLength": 1},
+          "redistribution_status": {"type": "string", "minLength": 1},
+          "model_execution_status": {"type": "string", "minLength": 1},
+          "technical_status": {"type": "string", "minLength": 1},
+          "prepared_manifest": {"type": ["string", "null"]},
+          "split_manifest_ids": {"type": "array", "items": {"type": "string"}},
+          "feature_policy_id": {"type": "string", "minLength": 1},
+          "graph_view": {"type": "string", "minLength": 1},
+          "temporal_support": {"type": "string", "minLength": 1},
+          "inductive_support": {"type": "string", "minLength": 1},
+          "motif_support": {"type": "string", "minLength": 1},
+          "cetra_temporal_channel": {"type": "string", "minLength": 1},
+          "cetra_motif_channel": {"type": "string", "minLength": 1},
+          "locked_test": {"type": "boolean"},
+          "requires_human_acquisition": {"type": "boolean"},
+          "compatibility_level": {"enum": ["LEVEL_0_RAW", "LEVEL_1_PREPARED", "LEVEL_2_SPLIT_READY", "LEVEL_3_LOADER_READY", "LEVEL_4_CETRA_PORTABILITY_READY"]},
+          "unknown_label_policy": {"type": "string", "minLength": 1},
+          "ambiguous_label_policy": {"type": "string", "minLength": 1},
+          "blockers": {"type": "array", "items": {"type": "string"}},
+          "warnings": {"type": "array", "items": {"type": "string"}},
+          "fingerprint": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

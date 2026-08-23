@@ -1,0 +1,154 @@
+{
+  "admission_status": "ADMITTED_FIXTURE_DIAGNOSTIC_ONLY",
+  "cetra_checkpoint_path": "artifacts/phase7/phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33/checkpoint.pt",
+  "cetra_checkpoint_sha256": "8abdc3a8cd69d323a48f72075931d6468c18b881ee8ca5cc900d88db3e90a475",
+  "claim_limit": "fixture_diagnostics_do_not_establish_real_llm_realism_or_model_benefit",
+  "contamination": {
+    "account_id_overlap_count": 0,
+    "admitted_count": 10,
+    "exact_event_sequence_matches": 0,
+    "exact_graph_fingerprint_matches": 0,
+    "feature_vector_equality_count": 0,
+    "near_validation_test_rejection_count": 0,
+    "rejected_count": 0,
+    "rejections": [],
+    "status": "PASS",
+    "synthetic_count": 10,
+    "thresholds": {
+      "combination_rule": "both_feature_and_embedding_thresholds_for_near_copy",
+      "embedding_cosine_similarity": 0.9999,
+      "standardized_feature_distance": 0.001
+    },
+    "transaction_id_overlap_count": 0
+  },
+  "dataset_id": "amlsim",
+  "learned_representation": "frozen_cetra_motif_subgraph_embedding",
+  "phase": 8,
+  "real_llm_training_admission": false,
+  "realism": {
+    "interpretation_limit": "Multiple diagnostics are descriptive; no metric or classifier inability proves realism.",
+    "per_dimension": {
+      "component_count": {
+        "jensen_shannon": 0.003823679260381708,
+        "real_mean": 1.010989010989011,
+        "synthetic_mean": 1.0,
+        "wasserstein": 0.01098901098901099
+      },
+      "density": {
+        "jensen_shannon": 0.3284396483598159,
+        "real_mean": 0.22863247863247865,
+        "synthetic_mean": 0.375,
+        "wasserstein": 0.14636752136752135
+      },
+      "edge_count": {
+        "jensen_shannon": 0.6472759718392762,
+        "real_mean": 4.366300366300366,
+        "synthetic_mean": 3.0,
+        "wasserstein": 1.4542124542124542
+      },
+      "max_in_degree": {
+        "jensen_shannon": 0.31391583839858417,
+        "real_mean": 2.4761904761904763,
+        "synthetic_mean": 2.0,
+        "wasserstein": 0.5283882783882784
+      },
+      "max_out_degree": {
+        "jensen_shannon": 4.2019572307354005e-13,
+        "real_mean": 1.0,
+        "synthetic_mean": 1.0,
+        "wasserstein": 0.0
+      },
+      "mean_in_degree": {
+        "jensen_shannon": 0.013080558384944867,
+        "real_mean": 0.8833943833943834,
+        "synthetic_mean": 0.875,
+        "wasserstein": 0.032687818717230505
+      },
+      "mean_inter_event_delta": {
+        "jensen_shannon": 0.15818360347283644,
+        "real_mean": 1.9050671550671547,
+        "synthetic_mean": 2.0,
+        "wasserstein": 0.2316849816849817
+      },
+      "mean_log_amount": {
+        "jensen_shannon": 0.6931471805524783,
+        "real_mean": 2.1362869153635513,
+        "synthetic_mean": 4.607503438779772,
+        "wasserstein": 2.5045446358968046
+      },
+      "mean_out_degree": {
+        "jensen_shannon": 0.013080558384944867,
+        "real_mean": 0.8833943833943834,
+        "synthetic_mean": 0.875,
+        "wasserstein": 0.032687818717230505
+      },
+      "mean_path_length": {
+        "jensen_shannon": 0.18523186809645675,
+        "real_mean": 1.539133089133089,
+        "synthetic_mean": 1.25,
+        "wasserstein": 0.28913308913308916
+      },
+      "motif_role_cardinality": {
+        "jensen_shannon": 0.6823047287077759,
+        "real_mean": 7.04029304029304,
+        "synthetic_mean": 1.5,
+        "wasserstein": 5.54029304029304
+      },
+      "native_step_span": {
+        "jensen_shannon": 0.5906951782991245,
+        "real_mean": 103.61538461538461,
+        "synthetic_mean": 4.0,
+        "wasserstein": 99.61538461538461
+      },
+      "node_count": {
+        "jensen_shannon": 0.6142908928670148,
+        "real_mean": 4.915750915750916,
+        "synthetic_mean": 3.5,
+        "wasserstein": 1.4377289377289377
+      },
+      "std_in_degree": {
+        "jensen_shannon": 0.3269947195783921,
+        "real_mean": 0.8110420421099247,
+        "synthetic_mean": 0.649519052838329,
+        "wasserstein": 0.16624363432246905
+      },
+      "std_inter_event_delta": {
+        "jensen_shannon": 0.20091633939675474,
+        "real_mean": 0.64117153574911,
+        "synthetic_mean": 0.0,
+        "wasserstein": 0.64117153574911
+      },
+      "std_log_amount": {
+        "jensen_shannon": 0.4304414461463898,
+        "real_mean": 0.0221892466452466,
+        "synthetic_mean": 0.9631561832455627,
+        "wasserstein": 0.9610765064710799
+      },
+      "std_out_degree": {
+        "jensen_shannon": 0.013080558386191996,
+        "real_mean": 0.21907533640765436,
+        "synthetic_mean": 0.21650635094610965,
+        "wasserstein": 0.029930703470545866
+      },
+      "transaction_type_cardinality": {
+        "jensen_shannon": 4.2019572307354005e-13,
+        "real_mean": 1.0,
+        "synthetic_mean": 1.0,
+        "wasserstein": 0.0
+      }
+    },
+    "real_training_positive_count": 273,
+    "status": "QUANTITATIVE_FIXTURE_REALISM_COMPLETE",
+    "summary": {
+      "classifier_two_sample_roc_auc": 1.0,
+      "embedding_mmd": 1.3049520834015844,
+      "mean_nearest_real_cosine_distance": 0.04341442827986673,
+      "mean_nearest_real_embedding_distance": 9.594579573382024,
+      "structural_temporal_event_mmd": 0.8255040093035356
+    },
+    "synthetic_count": 10
+  },
+  "schema_version": "1.0.0",
+  "scope": "DETERMINISTIC_FIXTURE_VERSUS_REAL_TRAINING_SOURCE_ALERT_SUBGRAPHS",
+  "task_id": "P040"
+}

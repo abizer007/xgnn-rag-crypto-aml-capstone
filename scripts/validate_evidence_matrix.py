@@ -40,6 +40,11 @@ def validate() -> list[str]:
     )
     records = doc.get("records", [])
     errors: list[str] = []
+    source_policy = (ROOT / "research_sources/README.md").read_text(encoding="utf-8")
+    third_party_papers_excluded = (
+        "Third-party publisher PDFs under `research_sources/papers/` are intentionally excluded"
+        in source_policy
+    )
     ids = [record.get("id") for record in records]
     if set(ids) != EXPECTED or len(ids) != len(EXPECTED):
         errors.append("evidence records must contain P1-P26 and S1 exactly once")
@@ -50,13 +55,18 @@ def validate() -> list[str]:
                 errors.append(f"{paper_id}: missing {field}; missing metadata must be explicit")
         source = record.get("source_file")
         if isinstance(source, str) and not (ROOT / source).is_file():
-            errors.append(f"{paper_id}: local source file missing: {source}")
+            if not (third_party_papers_excluded and source.startswith("research_sources/papers/")):
+                errors.append(f"{paper_id}: required local source file missing: {source}")
     for group in doc.get("duplicate_file_tracking", []):
         expected_hash = group.get("sha256")
         for filename in group.get("files", []):
             path = ROOT / filename
             if not path.is_file():
-                errors.append(f"duplicate-tracking file missing: {filename}")
+                if not (
+                    third_party_papers_excluded
+                    and str(filename).startswith("research_sources/papers/")
+                ):
+                    errors.append(f"duplicate-tracking file missing: {filename}")
                 continue
             actual = hashlib.sha256(path.read_bytes()).hexdigest().upper()
             if actual != expected_hash:
@@ -76,7 +86,8 @@ def main() -> int:
         print("\n".join(errors), file=sys.stderr)
         return 1
     print(
-        "Evidence matrix valid: P1-P26 and S1 present; source files and duplicate hashes verified."
+        "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy "
+        "verified; local source and duplicate hashes verified where files are lawfully present."
     )
     return 0
 

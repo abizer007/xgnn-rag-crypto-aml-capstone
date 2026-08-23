@@ -38,8 +38,8 @@ roles:
     adapter_identifier: elliptic
     schema_identifier: elliptic_csv_2019
     licence_status: PENDING_VERIFICATION
-    integration_status: PARTIAL
-    limitations: [unknown labels dominate, raw amount is unavailable, licence terms remain pending]
+    integration_status: complete
+    limitations: [unknown labels dominate, raw amount is unavailable, source aggregate temporal safety and licence terms remain pending]
 
   - canonical_identifier: elliptic_plus_plus
     display_name: Elliptic++
@@ -75,7 +75,7 @@ roles:
     schema_identifier: elliptic_plus_plus_repository_csv
     licence_status: PENDING_VERIFICATION
     integration_status: PARTIAL
-    limitations: [not feature-compatible with Elliptic, licence and exact release snapshot remain pending]
+    limitations: [not feature-compatible with Elliptic, address and bipartite view audits plus licence verification remain pending]
 
   - canonical_identifier: amlsim
     display_name: AMLSim Example Dataset
@@ -161,29 +161,29 @@ roles:
     ledger_model: UTXO-derived cluster graph
     origin: real
     research_role: large-scale subgraph benchmark
-    raw_format: expected multi-table CSV; local file is zero bytes and misnamed
+    raw_format: five locally validated CSV tables
     graph_format: labelled subgraphs in a background directed graph
     natural_observation_unit: subgraph
     node_meaning: Bitcoin cluster
     edge_meaning: aggregate transaction relation
     label_target: subgraph
     label_granularity: subgraph
-    label_status: unavailable locally
-    timestamp_availability: unavailable locally
-    amount_availability: unavailable locally
-    entity_identifiers: []
-    subgraph_identifiers: []
+    label_status: binary licit/suspicious labels on 121810 connected-component subgraphs
+    timestamp_availability: unverified for the prepared labeled-subgraph view
+    amount_availability: native background-edge value fields; not materialized in the bounded prepared view
+    entity_identifiers: [clId]
+    subgraph_identifiers: [ccId]
     typology_or_scenario_labels: []
     intended_tasks: [subgraph classification, disjoint-subgraph evaluation]
     supported_split_strategies: [official_subgraph, connected_component_disjoint]
     supported_graph_strategies: [subgraph_classification, background_graph]
     supported_temporal_features: []
-    supported_motif_analysis: BLOCKED_SCHEMA
+    supported_motif_analysis: derivable from source-defined subgraph structure
     adapter_identifier: elliptic2
     schema_identifier: elliptic2_expected_csv
     licence_status: repository Apache-2.0; dataset terms PENDING_VERIFICATION
-    integration_status: BLOCKED_SCHEMA
-    limitations: [zero-byte partial acquisition, required tables absent, exact release and data terms pending, extreme scale]
+    integration_status: complete
+    limitations: [approximately 88.25 GB raw scale, shared background context is not claimed entity-disjoint, temporal support and data terms pending]
 
   - canonical_identifier: ethereum_fraud
     display_name: Detection of illicit accounts over the Ethereum blockchain
@@ -218,8 +218,8 @@ roles:
     adapter_identifier: ethereum_fraud
     schema_identifier: ethereum_complete_csv
     licence_status: PENDING_VERIFICATION
-    integration_status: BLOCKED_VALIDATION
-    limitations: [selected account population, five duplicate addresses including one contradictory illicit/licit label, duplicate ERC20 header names, no native transaction edges, licence pending]
+    integration_status: complete
+    limitations: [selected account population, five duplicate addresses including one contradictory illicit/licit label are quarantined, duplicate ERC20 header names, no native transaction edges, licence pending]
 
   - canonical_identifier: amlworld
     display_name: AMLworld
@@ -362,8 +362,8 @@ roles:
     adapter_identifier: yelpchi
     schema_identifier: care_gnn_yelpchi_mat
     licence_status: PENDING_VERIFICATION
-    integration_status: PARTIAL
-    limitations: [not AML, no temporal fields, upstream data licence pending]
+    integration_status: complete
+    limitations: [not AML evidence, no temporal fields, upstream dataset-file terms pending]
 
   - canonical_identifier: amazon_fraud_graph
     display_name: Amazon Fraud
@@ -398,8 +398,8 @@ roles:
     adapter_identifier: amazon_fraud_graph
     schema_identifier: care_gnn_amazon_mat
     licence_status: PENDING_VERIFICATION
-    integration_status: PARTIAL
-    limitations: [not AML, no temporal fields, upstream data licence pending]
+    integration_status: complete
+    limitations: [not AML evidence, no temporal fields, upstream dataset-file terms pending]
 
   - canonical_identifier: elliptic_illegal_address
     display_name: Elliptic Illegal Address Inputs

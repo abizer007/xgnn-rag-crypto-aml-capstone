@@ -1,0 +1,783 @@
+{
+  "primary_metric": "illicit_pr_auc",
+  "results": [
+    {
+      "artifacts": {
+        "prediction_checksum": "0fae3d355f49b7607a6c2bce6f239498b74cb38d73a2d8a56f64e4dcaa4ae3c7",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-logistic_regression-63902374f951-d4a8e2a5.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": null
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:30:55.187846+00:00",
+      "configuration_fingerprint": "63902374f951a40e306cb1cf9c5c5205aa0f328cf0dd4df66a0761e5902f5a57",
+      "context_regime": "same_account_row_only",
+      "dataset_fingerprint": "55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78",
+      "dataset_id": "ethereum_fraud",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cpu",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-ethereum_fraud-logistic_regression-63902374f951-d4a8e2a5",
+      "feature_fingerprint": "d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.6756756756756757,
+        "balanced_accuracy": 0.6868292682926829,
+        "confusion_matrix": {
+          "fn": 48,
+          "fp": 180,
+          "tn": 195,
+          "tp": 280
+        },
+        "f2": 0.7900677200902935,
+        "false_negative_rate": 0.14634146341463414,
+        "false_positive_rate": 0.48,
+        "illicit_f1": 0.7106598984771574,
+        "illicit_pr_auc": 0.8628613491093083,
+        "inference_runtime_seconds": 0.08384219999425113,
+        "mcc": 0.39196330564312676,
+        "negative_prediction_count": 243,
+        "positive_prediction_count": 460,
+        "positive_prevalence": 0.4665718349928876,
+        "pr_lift_over_prevalence": 1.849364415926353,
+        "precision": 0.6086956521739131,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.8536585365853658,
+        "roc_auc": 0.8726747967479674,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.9994170665740967,
+          "mean": 0.4851676817181984,
+          "minimum": 1.8016322074585775e-35,
+          "quantiles": {
+            "q01": 1.7936783137705125e-15,
+            "q50": 0.545288622379303,
+            "q99": 0.9231610083580021
+          },
+          "standard_deviation": 0.24754101649113938
+        },
+        "specificity": 0.52,
+        "support_by_class": {
+          "negative": 375,
+          "positive": 328
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 703
+      },
+      "model_name": "logistic_regression",
+      "model_provenance": "REPOSITORY_BASELINE",
+      "parameters": {
+        "estimator_parameters": "implementation_specific",
+        "total": 0
+      },
+      "prediction_unit": "ACCOUNT_ADDRESS",
+      "prepared_checksum": "579918e231fc5f16cda386b5ccb1a2188626ea576f490ae005ee8f9eee35dcf1",
+      "runtime": {
+        "inference_seconds": 0.08384219999425113,
+        "oom_count": 0,
+        "peak_allocated_mib": 0.0,
+        "peak_reserved_mib": 0.0,
+        "throughput_per_second": 8384.799063576613
+      },
+      "seed": 42,
+      "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+      "split_id": "ethereum_fraud_stratified_address_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": null
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:30:59.525023+00:00",
+      "configuration_fingerprint": "017ad7aa20b320d250109e8601a949915e7f3847b6f0202477cf9e2fa8129f78",
+      "context_regime": "same_account_row_only",
+      "dataset_fingerprint": "55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78",
+      "dataset_id": "ethereum_fraud",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cpu",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759",
+      "feature_fingerprint": "d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.968705547652916,
+        "balanced_accuracy": 0.9689471544715447,
+        "confusion_matrix": {
+          "fn": 9,
+          "fp": 13,
+          "tn": 362,
+          "tp": 319
+        },
+        "f2": 0.9701946472019465,
+        "false_negative_rate": 0.027439024390243903,
+        "false_positive_rate": 0.034666666666666665,
+        "illicit_f1": 0.9666666666666667,
+        "illicit_pr_auc": 0.996220139646435,
+        "inference_runtime_seconds": 0.06221709994133562,
+        "mcc": 0.9372392323940256,
+        "negative_prediction_count": 371,
+        "positive_prediction_count": 332,
+        "positive_prevalence": 0.4665718349928876,
+        "pr_lift_over_prevalence": 2.135191335888548,
+        "precision": 0.9608433734939759,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.9725609756097561,
+        "roc_auc": 0.9968861788617885,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.9999856432066112,
+          "mean": 0.4685065517337021,
+          "minimum": 0.0,
+          "quantiles": {
+            "q01": 0.0,
+            "q50": 0.3130120748131332,
+            "q99": 0.9999327822500472
+          },
+          "standard_deviation": 0.4559264061701787
+        },
+        "specificity": 0.9653333333333334,
+        "support_by_class": {
+          "negative": 375,
+          "positive": 328
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 703
+      },
+      "model_name": "random_forest",
+      "model_provenance": "REPOSITORY_BASELINE",
+      "parameters": {
+        "estimator_parameters": "implementation_specific",
+        "total": 0
+      },
+      "prediction_unit": "ACCOUNT_ADDRESS",
+      "prepared_checksum": "579918e231fc5f16cda386b5ccb1a2188626ea576f490ae005ee8f9eee35dcf1",
+      "runtime": {
+        "inference_seconds": 0.06221709994133562,
+        "oom_count": 0,
+        "peak_allocated_mib": 0.0,
+        "peak_reserved_mib": 0.0,
+        "throughput_per_second": 11299.144458080775
+      },
+      "seed": 42,
+      "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+      "split_id": "ethereum_fraud_stratified_address_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": null
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:31:04.615341+00:00",
+      "configuration_fingerprint": "90983d5261aaac091776690fa1e859ed17449991c0647d33aa01cc2893a40e42",
+      "context_regime": "same_account_row_only",
+      "dataset_fingerprint": "55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78",
+      "dataset_id": "ethereum_fraud",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cpu",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3",
+      "feature_fingerprint": "d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.984352773826458,
+        "balanced_accuracy": 0.9841869918699186,
+        "confusion_matrix": {
+          "fn": 6,
+          "fp": 5,
+          "tn": 370,
+          "tp": 322
+        },
+        "f2": 0.9823062843197071,
+        "false_negative_rate": 0.018292682926829267,
+        "false_positive_rate": 0.013333333333333334,
+        "illicit_f1": 0.983206106870229,
+        "illicit_pr_auc": 0.9976123240665082,
+        "inference_runtime_seconds": 0.845680300029926,
+        "mcc": 0.9685629900817836,
+        "negative_prediction_count": 376,
+        "positive_prediction_count": 327,
+        "positive_prevalence": 0.4665718349928876,
+        "pr_lift_over_prevalence": 2.138175194569376,
+        "precision": 0.9847094801223242,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.9817073170731707,
+        "roc_auc": 0.9978943089430895,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.9999884576895742,
+          "mean": 0.46840141755335857,
+          "minimum": 3.364746771639029e-05,
+          "quantiles": {
+            "q01": 4.012996706631007e-05,
+            "q50": 0.027364486832538795,
+            "q99": 0.9999708898020794
+          },
+          "standard_deviation": 0.4909612278061954
+        },
+        "specificity": 0.9866666666666667,
+        "support_by_class": {
+          "negative": 375,
+          "positive": 328
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 703
+      },
+      "model_name": "histogram_gradient_boosting",
+      "model_provenance": "REPOSITORY_BASELINE",
+      "parameters": {
+        "estimator_parameters": "implementation_specific",
+        "total": 0
+      },
+      "prediction_unit": "ACCOUNT_ADDRESS",
+      "prepared_checksum": "579918e231fc5f16cda386b5ccb1a2188626ea576f490ae005ee8f9eee35dcf1",
+      "runtime": {
+        "inference_seconds": 0.845680300029926,
+        "oom_count": 0,
+        "peak_allocated_mib": 0.0,
+        "peak_reserved_mib": 0.0,
+        "throughput_per_second": 831.2834057682591
+      },
+      "seed": 42,
+      "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+      "split_id": "ethereum_fraud_stratified_address_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "7297cefdb78b0512d82ad7a4545d5eaa46eb62115c3f666b90ed8fb542426c27",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-mlp-d90c480b32b0-8aafa2ee.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": null
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:31:09.397999+00:00",
+      "configuration_fingerprint": "d90c480b32b0c83c63568bc69702627dd663d549eb49717f6f354e94d9b11614",
+      "context_regime": "same_account_row_only",
+      "dataset_fingerprint": "55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78",
+      "dataset_id": "ethereum_fraud",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cuda",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-ethereum_fraud-mlp-d90c480b32b0-8aafa2ee",
+      "feature_fingerprint": "d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.9217638691322901,
+        "balanced_accuracy": 0.9211260162601627,
+        "confusion_matrix": {
+          "fn": 29,
+          "fp": 26,
+          "tn": 349,
+          "tp": 299
+        },
+        "f2": 0.9132559560171044,
+        "false_negative_rate": 0.08841463414634146,
+        "false_positive_rate": 0.06933333333333333,
+        "illicit_f1": 0.9157733537519143,
+        "illicit_pr_auc": 0.9564885963473779,
+        "inference_runtime_seconds": 0.10429259994998574,
+        "mcc": 0.8427660710378275,
+        "negative_prediction_count": 378,
+        "positive_prediction_count": 325,
+        "positive_prevalence": 0.4665718349928876,
+        "pr_lift_over_prevalence": 2.0500350098542888,
+        "precision": 0.92,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.9115853658536586,
+        "roc_auc": 0.9542439024390243,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.9988940358161926,
+          "mean": 0.4747889313294226,
+          "minimum": 0.0,
+          "quantiles": {
+            "q01": 1.3788390628919044e-11,
+            "q50": 0.40795090794563293,
+            "q99": 0.9886649358272552
+          },
+          "standard_deviation": 0.3564993834147495
+        },
+        "specificity": 0.9306666666666666,
+        "support_by_class": {
+          "negative": 375,
+          "positive": 328
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 703
+      },
+      "model_name": "mlp",
+      "model_provenance": "STANDARD_ARCHITECTURE",
+      "parameters": {
+        "total": 2305
+      },
+      "prediction_unit": "ACCOUNT_ADDRESS",
+      "prepared_checksum": "579918e231fc5f16cda386b5ccb1a2188626ea576f490ae005ee8f9eee35dcf1",
+      "runtime": {
+        "inference_seconds": 0.10429259994998574,
+        "oom_count": 0,
+        "peak_allocated_mib": 9.40771484375,
+        "peak_reserved_mib": 22.0,
+        "throughput_per_second": 6740.650826013817
+      },
+      "seed": 42,
+      "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+      "split_id": "ethereum_fraud_stratified_address_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "cbcc3e1e8e530bf5cdb511b35ca5c3cd3227cdecc0fabf044755819102660a42",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-summary_hgb-e6dba20354c8-829236ee.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": null
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:32:00.501008+00:00",
+      "configuration_fingerprint": "e6dba20354c8bcecb60f14bed242ddcd5e2ad9de3779cd35b271b36591d91b97",
+      "context_regime": "core_only",
+      "dataset_fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+      "dataset_id": "elliptic2",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cpu",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-elliptic2-summary_hgb-e6dba20354c8-829236ee",
+      "feature_fingerprint": "93f7c8e8dcfda3a08626b85e2e38380cafab9e62693f4b827fff55517610b070",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.6855469818858425,
+        "balanced_accuracy": 0.5355000020239993,
+        "confusion_matrix": {
+          "fn": 258,
+          "fp": 5488,
+          "tn": 12370,
+          "tp": 157
+        },
+        "f2": 0.10746064339493498,
+        "false_negative_rate": 0.6216867469879518,
+        "false_positive_rate": 0.3073132489640497,
+        "illicit_f1": 0.051815181518151815,
+        "illicit_pr_auc": 0.025739560520075144,
+        "inference_runtime_seconds": 0.516973500023596,
+        "mcc": 0.022892834646813364,
+        "negative_prediction_count": 12628,
+        "positive_prediction_count": 5645,
+        "positive_prevalence": 0.022711103814370928,
+        "pr_lift_over_prevalence": 1.1333469623694774,
+        "precision": 0.027812223206377325,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.3783132530120482,
+        "roc_auc": 0.5477306245926701,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.6878435145318258,
+          "mean": 0.4889997740243752,
+          "minimum": 0.12394307145233156,
+          "quantiles": {
+            "q01": 0.17224953456183115,
+            "q50": 0.48563618649333473,
+            "q99": 0.6007440594430937
+          },
+          "standard_deviation": 0.06356930171828036
+        },
+        "specificity": 0.6926867510359502,
+        "support_by_class": {
+          "negative": 17858,
+          "positive": 415
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 18273
+      },
+      "model_name": "summary_hgb",
+      "model_provenance": "REPOSITORY_BASELINE",
+      "parameters": {
+        "estimator_parameters": "implementation_specific",
+        "total": 0
+      },
+      "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+      "prepared_checksum": "91f556eb35bcb696bb201aacd45c72bdc95f878ddb0d39ece47182bf17f4d7d0",
+      "runtime": {
+        "inference_seconds": 0.516973500023596,
+        "oom_count": 0,
+        "peak_allocated_mib": 0.0,
+        "peak_reserved_mib": 0.0,
+        "throughput_per_second": 35346.10574655369
+      },
+      "seed": 42,
+      "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+      "split_id": "elliptic2_subgraph_random_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "da0e6800f1b4b9344049f7a7ee0de02cda7572ba0d0a6cd47e3a97bab778d508",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-deepsets-ba1ac217aea6-85c391b1.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": {
+          "artifact": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-deepsets-ba1ac217aea6-85c391b1.representations.npz",
+          "checksum": "664c43105363154da982538c1aadafb2eec5b073f88fef6538b7059c4d7ed71e",
+          "future_explainers": [
+            "PERMUTATION_INVARIANT_POOLING_DIAGNOSTICS"
+          ],
+          "metadata_correction": "POST_TEST_NON_PREDICTIVE_ROUTING_FIX_NO_RERUN"
+        }
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:32:44.588520+00:00",
+      "configuration_fingerprint": "ba1ac217aea60b2048e05d0a28f51d676bf94d5ee88274a9e7fc747a54bb5613",
+      "context_regime": "core_only",
+      "dataset_fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+      "dataset_id": "elliptic2",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cuda",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-elliptic2-deepsets-ba1ac217aea6-85c391b1",
+      "feature_fingerprint": "93f7c8e8dcfda3a08626b85e2e38380cafab9e62693f4b827fff55517610b070",
+      "graph_control": "none",
+      "metrics": {
+        "accuracy": 0.5001368138783998,
+        "balanced_accuracy": 0.5465544111713964,
+        "confusion_matrix": {
+          "fn": 168,
+          "fp": 8966,
+          "tn": 8892,
+          "tp": 247
+        },
+        "f2": 0.11358410742205463,
+        "false_negative_rate": 0.40481927710843374,
+        "false_positive_rate": 0.5020719005487737,
+        "illicit_f1": 0.051308683007893645,
+        "illicit_pr_auc": 0.02665138740427874,
+        "inference_runtime_seconds": 0.23364029999356717,
+        "mcc": 0.027743845474189996,
+        "negative_prediction_count": 9060,
+        "positive_prediction_count": 9213,
+        "positive_prevalence": 0.022711103814370928,
+        "pr_lift_over_prevalence": 1.17349590852623,
+        "precision": 0.026809942472593076,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.5951807228915663,
+        "roc_auc": 0.5591915202528112,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.6075650453567505,
+          "mean": 0.519780825008275,
+          "minimum": 0.172039195895195,
+          "quantiles": {
+            "q01": 0.39046435117721556,
+            "q50": 0.5064597725868225,
+            "q99": 0.5953704118728638
+          },
+          "standard_deviation": 0.044032649810392274
+        },
+        "specificity": 0.49792809945122635,
+        "support_by_class": {
+          "negative": 17858,
+          "positive": 415
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 18273
+      },
+      "model_name": "deepsets",
+      "model_provenance": "STANDARD_ARCHITECTURE",
+      "parameters": {
+        "encoder": 2688,
+        "head": 4705,
+        "input": 0,
+        "pool": 0,
+        "total": 7393
+      },
+      "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+      "prepared_checksum": "91f556eb35bcb696bb201aacd45c72bdc95f878ddb0d39ece47182bf17f4d7d0",
+      "runtime": {
+        "inference_seconds": 0.23364029999356717,
+        "oom_count": 0,
+        "peak_allocated_mib": 14.50341796875,
+        "peak_reserved_mib": 24.0,
+        "throughput_per_second": 78209.96634785656
+      },
+      "seed": 42,
+      "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+      "split_id": "elliptic2_subgraph_random_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "28d9e3cebca76ba2a5fdbec6304560958ea30a9c1bde0f679060ca62b7e052bb",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-graphsage_subgraph-e0a58ec5edda-c26fd33f.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": {
+          "artifact": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-graphsage_subgraph-e0a58ec5edda-c26fd33f.representations.npz",
+          "checksum": "be93825955fe52ea5bb7c1d6885004bbbd5e0bdc0584d3bfd5b0d3ab94657d38",
+          "future_explainers": [
+            "GNNExplainer",
+            "PGExplainer",
+            "GraphLIME"
+          ]
+        }
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:33:34.711012+00:00",
+      "configuration_fingerprint": "e0a58ec5edda7f7aa1605fe0eb9c7fe8d640a7ba60553a7dc4bd4da2056e9ef0",
+      "context_regime": "core_only",
+      "dataset_fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+      "dataset_id": "elliptic2",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cuda",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-elliptic2-graphsage_subgraph-e0a58ec5edda-c26fd33f",
+      "feature_fingerprint": "93f7c8e8dcfda3a08626b85e2e38380cafab9e62693f4b827fff55517610b070",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.47934110436162647,
+        "balanced_accuracy": 0.5406222043510587,
+        "confusion_matrix": {
+          "fn": 164,
+          "fp": 9350,
+          "tn": 8508,
+          "tp": 251
+        },
+        "f2": 0.11144658556078502,
+        "false_negative_rate": 0.39518072289156625,
+        "false_positive_rate": 0.5235748684063165,
+        "illicit_f1": 0.050119808306709264,
+        "illicit_pr_auc": 0.02761663525007016,
+        "inference_runtime_seconds": 0.34458900010213256,
+        "mcc": 0.024239076561636114,
+        "negative_prediction_count": 8672,
+        "positive_prediction_count": 9601,
+        "positive_prevalence": 0.022711103814370928,
+        "pr_lift_over_prevalence": 1.2159970504205593,
+        "precision": 0.026143110092698676,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.6048192771084338,
+        "roc_auc": 0.5539648795652989,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.5633062720298767,
+          "mean": 0.5171009629988478,
+          "minimum": 0.0289960578083992,
+          "quantiles": {
+            "q01": 0.3986488926410675,
+            "q50": 0.5082611441612244,
+            "q99": 0.5600196123123169
+          },
+          "standard_deviation": 0.03596434222521035
+        },
+        "specificity": 0.4764251315936835,
+        "support_by_class": {
+          "negative": 17858,
+          "positive": 415
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 18273
+      },
+      "model_name": "graphsage_subgraph",
+      "model_provenance": "LITERATURE_STANDARD_ARCHITECTURE",
+      "parameters": {
+        "encoder": 9312,
+        "head": 4705,
+        "input": 336,
+        "pool": 0,
+        "total": 14353
+      },
+      "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+      "prepared_checksum": "91f556eb35bcb696bb201aacd45c72bdc95f878ddb0d39ece47182bf17f4d7d0",
+      "runtime": {
+        "inference_seconds": 0.34458900010213256,
+        "oom_count": 0,
+        "peak_allocated_mib": 24.4541015625,
+        "peak_reserved_mib": 46.0,
+        "throughput_per_second": 53028.39032756146
+      },
+      "seed": 42,
+      "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+      "split_id": "elliptic2_subgraph_random_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    },
+    {
+      "artifacts": {
+        "prediction_checksum": "db626e8e94e3cac226662f7a23ac96bb07dc37e62d26adf0a86e319b4f30c2b3",
+        "predictions": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-boundary_gin-3ee13ed6c57f-a79ae5a2.predictions.npz",
+        "raw_identifiers_exported": false,
+        "representation": {
+          "artifact": "artifacts/mda_d/mda-d-test-mda-d-elliptic2-boundary_gin-3ee13ed6c57f-a79ae5a2.representations.npz",
+          "checksum": "8fa863b6844f2a7b7562729d3ab59d0b3d1cdf5e7097b269efe9e5c74c5ef7e6",
+          "future_explainers": [
+            "GNNExplainer",
+            "PGExplainer",
+            "GraphLIME"
+          ]
+        }
+      },
+      "commit": "8d0707a632f95b1115be7201b3c8ba16c38930c5",
+      "completed_at": "2026-08-22T08:34:20.085217+00:00",
+      "configuration_fingerprint": "3ee13ed6c57fe5012edb2f487a52c78477c573db790ab8821894866c937cd420",
+      "context_regime": "core_only",
+      "dataset_fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+      "dataset_id": "elliptic2",
+      "environment": {
+        "cpu_fallback_used": false,
+        "cuda_available": true,
+        "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+        "device": "cuda",
+        "mixed_precision": "fp32",
+        "numpy": "1.26.4",
+        "python": "3.12.13",
+        "torch": "2.8.0+cu128"
+      },
+      "experiment_id": "mda-d-test-mda-d-elliptic2-boundary_gin-3ee13ed6c57f-a79ae5a2",
+      "feature_fingerprint": "93f7c8e8dcfda3a08626b85e2e38380cafab9e62693f4b827fff55517610b070",
+      "graph_control": "real",
+      "metrics": {
+        "accuracy": 0.4903409401849724,
+        "balanced_accuracy": 0.5427194723568931,
+        "confusion_matrix": {
+          "fn": 167,
+          "fp": 9146,
+          "tn": 8712,
+          "tp": 248
+        },
+        "f2": 0.11217658766057535,
+        "false_negative_rate": 0.40240963855421685,
+        "false_positive_rate": 0.5121514167319968,
+        "illicit_f1": 0.050565806912019576,
+        "illicit_pr_auc": 0.0274936648886913,
+        "inference_runtime_seconds": 0.7790837000356987,
+        "mcc": 0.025467659065446402,
+        "negative_prediction_count": 8879,
+        "positive_prediction_count": 9394,
+        "positive_prevalence": 0.022711103814370928,
+        "pr_lift_over_prevalence": 1.2105825024362797,
+        "precision": 0.026399829678518203,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.5975903614457831,
+        "roc_auc": 0.5538266404176455,
+        "score_kind": "illicit_probability_uncalibrated",
+        "score_summary": {
+          "maximum": 0.58219313621521,
+          "mean": 0.5137855407091635,
+          "minimum": 0.0,
+          "quantiles": {
+            "q01": 0.41081275820732116,
+            "q50": 0.500471293926239,
+            "q99": 0.5709234404563903
+          },
+          "standard_deviation": 0.04444770162347563
+        },
+        "specificity": 0.4878485832680031,
+        "support_by_class": {
+          "negative": 17858,
+          "positive": 415
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 18273
+      },
+      "model_name": "boundary_gin",
+      "model_provenance": "LITERATURE_ADAPTED_REVCLASSIFY_STYLE",
+      "parameters": {
+        "encoder": 4704,
+        "head": 13921,
+        "input": 336,
+        "pool": 0,
+        "total": 18961
+      },
+      "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+      "prepared_checksum": "91f556eb35bcb696bb201aacd45c72bdc95f878ddb0d39ece47182bf17f4d7d0",
+      "runtime": {
+        "inference_seconds": 0.7790837000356987,
+        "oom_count": 0,
+        "peak_allocated_mib": 19.67431640625,
+        "peak_reserved_mib": 26.0,
+        "throughput_per_second": 23454.476071265137
+      },
+      "seed": 42,
+      "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+      "split_id": "elliptic2_subgraph_random_v1",
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "status": "CANONICAL_TEST_EXECUTED_ONCE",
+      "threshold": 0.5
+    }
+  ],
+  "schema_version": "1.0.0",
+  "seed_policy": "single_seed_42_no_significance_claim",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_D"
+}

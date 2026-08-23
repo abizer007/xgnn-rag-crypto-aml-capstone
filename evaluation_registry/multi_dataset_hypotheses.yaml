@@ -1,0 +1,19 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_A
+hypotheses:
+  - id: MDA-H1
+    question: Elliptic can be represented by common CETRA data contracts without changing transaction-node semantics.
+    status: SUPPORTED_TECHNICALLY_NOT_SCIENTIFICALLY_TESTED
+    evidence: data/prepared/elliptic/manifest.json
+  - id: MDA-H2
+    question: Elliptic++ can expose at least one leakage-safe prediction view with explicit source labels.
+    status: SUPPORTED_FOR_TRANSACTION_VIEW_ONLY
+    evidence: data/prepared/elliptic_plus_plus/manifest.json
+  - id: MDA-H3
+    question: Ethereum can be technically usable through explicit ambiguity quarantine without label adjudication.
+    status: SUPPORTED_WITH_SOURCE_CONFLICT_QUARANTINED
+    evidence: data/prepared/ethereum_fraud/manifest.json
+  - id: MDA-H4
+    question: Elliptic2 can be prepared through bounded sparse infrastructure when complete source files are present.
+    status: SUPPORTED_BY_BOUNDED_SPARSE_PREPARATION
+    evidence: data/prepared/elliptic2/manifest.json

@@ -228,3 +228,10 @@ derivations and causal/split-safety classes. `evaluation_registry/phase3_artifac
 records the immutable split, graph, structural, temporal and motif manifests with source
 and configuration fingerprints, checksums, producer and dependencies. The worktree is
 explicitly recorded as `WORKTREE_UNCOMMITTED`; no commit is claimed.
+
+## Post-Phase-8 MDA-A inventory note (2026-08-16)
+
+This note does not revise Phase 3 conclusions. A later bounded acquisition audit now records
+60 raw/provenance files totaling 133,805,755,486 bytes. Current preparation and readiness
+evidence is authoritative only in `docs/multi_dataset_activation_a_report.md`; the Phase 3
+statements above remain historical evidence for their execution date.

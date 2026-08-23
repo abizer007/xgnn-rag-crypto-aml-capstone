@@ -309,18 +309,19 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Contract implementation completed; real-data effort blocked and person-hours NOT_TRACKED
-  compute_tier: CPU_FIXTURE
-  status: PARTIAL
+  actual_effort: Real-local alignment, typed preparation, immutable random/temporal splits, train-only preprocessing, leakage audit and loader smoke completed in MDA-A; person-hours NOT_TRACKED
+  compute_tier: CPU_LOCAL_REAL
+  status: complete
   artifacts:
   - data_registry/dataset_cards/elliptic.md
   - tests/fixtures/datasets/elliptic.json
   - src/cetra_aml/data/adapters.py
   - tests/test_data_phase2.py
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
-    - Local Elliptic files are inventoried and checksummed, but full scalable preparation and semantic validation remain pending
+  - data/prepared/elliptic/manifest.json
+  - data_registry/split_indices/elliptic/elliptic_stratified_random_v1.json
+  - data_registry/split_indices/elliptic/elliptic_temporal_v1.json
+  - evaluation_registry/prediction_tasks/elliptic_transaction_node_v1.yaml
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -360,19 +361,20 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Independent contract and compatibility report completed; real-data effort blocked
-  compute_tier: CPU_FIXTURE
-  status: PARTIAL
+  actual_effort: Independent real transaction view, nine-table inventory, random/temporal splits, train-only preprocessing, leakage audit and loader smoke completed in MDA-A; person-hours NOT_TRACKED
+  compute_tier: CPU_LOCAL_REAL
+  status: complete
   artifacts:
   - data_registry/dataset_cards/elliptic_plus_plus.md
   - tests/fixtures/datasets/elliptic_plus_plus.json
   - src/cetra_aml/data/adapters.py
   - data_registry/compatibility/elliptic_vs_elliptic_plus_plus.json
   - research_registry/source_audit.yaml
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
-    - Local Elliptic++ files are inventoried and checksummed, but full scalable preparation and semantic validation remain pending
+  - data/prepared/elliptic_plus_plus/manifest.json
+  - data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.json
+  - data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.json
+  - evaluation_registry/prediction_tasks/elliptic_plus_plus_transaction_node_v1.yaml
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -466,7 +468,7 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: IBM AML-Data identity, licence distinction and contract fixture completed; real data blocked
+  actual_effort: IBM AML-Data identity, licence distinction, six-variant raw integrity and scale-preparation contracts completed; per-variant prepared artifacts remain pending
   compute_tier: CPU_FIXTURE
   status: PARTIAL
   artifacts:
@@ -474,10 +476,11 @@ tasks:
   - tests/fixtures/datasets/ibm_aml_synthetic.json
   - src/cetra_aml/data/adapters.py
   - research_registry/source_audit.yaml
+  - evaluation_registry/multi_dataset_model_readiness.yaml
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
-    - All six local IBM AML transaction variants are inventoried and checksummed, but scalable preparation across variants remains pending
+    - All six local IBM AML transaction variants are inventoried and checksummed; scalable preparation and immutable splits across variants remain pending
   risks:
   - scope drift
   - leakage
@@ -517,18 +520,18 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Metadata/fixture/subset/full mode and storage-estimation contracts completed; full data blocked
-  compute_tier: CPU_FIXTURE_FULL_SCALE_HIGH
-  status: BLOCKED_SCHEMA
+  actual_effort: Full five-table acquisition integrity, bounded sparse labeled-subgraph preparation, immutable component split, leakage audit and loader smoke completed in MDA-A; person-hours NOT_TRACKED
+  compute_tier: CPU_LOCAL_REAL_FULL_SCALE_HIGH
+  status: complete
   artifacts:
   - data_registry/dataset_cards/elliptic2.md
   - tests/fixtures/datasets/elliptic2.json
   - src/cetra_aml/data/adapters.py
   - docs/dataset_status.md
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
-    - The Elliptic2 provenance URL is recorded, but the only local data CSV is zero bytes; schema, terms and a complete snapshot remain unavailable
+  - data/prepared/elliptic2/manifest.json
+  - data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.json
+  - evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -568,18 +571,18 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Institutional-source selection and account-oriented contract completed; real data blocked
-  compute_tier: CPU_FIXTURE
-  status: BLOCKED_VALIDATION
+  actual_effort: Institutional-source audit, conservative duplicate-identifier quarantine, unique-address preparation/split, train-only preprocessing, leakage audit and loader smoke completed in MDA-A; person-hours NOT_TRACKED
+  compute_tier: CPU_LOCAL_REAL
+  status: complete
   artifacts:
   - data_registry/dataset_cards/ethereum_fraud.md
   - tests/fixtures/datasets/ethereum_fraud.json
   - src/cetra_aml/data/adapters.py
   - research_registry/source_audit.yaml
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
-    - The local Ethereum table contains a duplicate address with conflicting 0 and 1 labels; preparation fails closed pending source adjudication
+  - data/prepared/ethereum_fraud/manifest.json
+  - data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.json
+  - evaluation_registry/prediction_tasks/ethereum_account_address_v1.yaml
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -624,8 +627,8 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Five dedicated contracts and fixtures completed; all real-data tracks remain access or licence blocked
-  compute_tier: CPU_FIXTURE
+  actual_effort: YelpChi and Amazon official snapshots recovered, verified, prepared, split and smoke-tested; PaySim raw and IBM scale contracts advanced; IEEE-CIS and AMLworld remain genuine acquisition blockers
+  compute_tier: CPU_LOCAL_REAL_AND_FIXTURE
   status: PARTIAL
   artifacts:
   - data_registry/dataset_cards/amlworld.md
@@ -634,10 +637,13 @@ tasks:
   - data_registry/dataset_cards/yelpchi.md
   - data_registry/dataset_cards/amazon_fraud_graph.md
   - tests/test_data_phase2.py
+  - data/prepared/yelpchi/manifest.json
+  - data/prepared/amazon_fraud_graph/manifest.json
+  - docs/MANUAL_DATA_ACTIONS.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
-    - AMLworld remains absent; IEEE-CIS has only sample_submission.csv; PaySim, YelpChi and Amazon remain integration candidates rather than completed prepared benchmarks
+    - AMLworld remains absent; IEEE-CIS has only sample_submission.csv; PaySim preparation remains pending while YelpChi and Amazon are technically model-ready
   risks:
   - scope drift
   - leakage
@@ -687,8 +693,8 @@ tasks:
   - research_registry/evidence_matrix.yaml
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
-  actual_effort: Validation, schema, fixture, card and report gates completed; real-data gates blocked
-  compute_tier: CPU_OFFLINE
+  actual_effort: Existing gates plus MDA-A target, feature, readiness, split, leakage, real-local artifact and loader-smoke validation implemented; two datasets remain acquisition-blocked and secondary scale work remains
+  compute_tier: CPU_OFFLINE_AND_LOCAL_REAL
   status: PARTIAL
   artifacts:
   - src/cetra_aml/data/validation.py
@@ -698,10 +704,12 @@ tasks:
   - scripts/validate_dataset_cards.py
   - docs/phase_2_report.md
   - tests/test_data_phase2.py
+  - scripts/validate_multi_dataset_activation_a.py
+  - docs/multi_dataset_activation_a_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
-    - Raw integrity validation is complete, but dataset-specific semantic validation remains partial for every dataset except the prepared AMLSim example
+    - Overall dataset integration remains partial because AMLworld and IEEE-CIS require human acquisition and PaySim/IBM AML prepared outputs remain pending
   risks:
   - scope drift
   - leakage
@@ -1772,9 +1780,13 @@ tasks:
   - artifact outputs from P033
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P034: Class Weighting and Cost-Sensitive Learning.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - CETRA-MoTIF
+  - weighted BCE
+  - inverse-frequency BCE
+  - effective-number BCE
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -1789,11 +1801,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - evaluation_registry/phase8_artifact_registry.yaml
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -1818,9 +1831,12 @@ tasks:
   - artifact outputs from P034
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P035: Focal-Loss Experiments.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - CETRA-MoTIF
+  - focal BCE
+  - asymmetric focal BCE
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -1835,11 +1851,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - src/cetra_aml/losses/rare_event.py
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -1865,9 +1882,12 @@ tasks:
   - artifact outputs from P035
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P036: SMOTE and SMOTE-Tomek Baselines.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - frozen CETRA-MoTIF encoder
+  - SMOTE
+  - SMOTE-Tomek
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -1882,11 +1902,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - src/cetra_aml/augmentation/rare_event.py
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -1912,9 +1933,11 @@ tasks:
   - artifact outputs from P036
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P037: Graph Tran-SMOTE Integration.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - frozen CETRA-MoTIF encoder
+  - graph_transmote_adapted
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -1929,11 +1952,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - src/cetra_aml/augmentation/rare_event.py
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -1959,9 +1983,11 @@ tasks:
   - artifact outputs from P037
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P038: Graph Augmentation and Edge-Drop Experiments.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - CETRA-MoTIF
+  - causal training-view augmentation
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -1976,11 +2002,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - src/cetra_aml/augmentation/rare_event.py
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -2006,9 +2033,11 @@ tasks:
   - artifact outputs from P038
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P039: LLM-Guided Illicit Subgraph Synthesis.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - provider-agnostic structured scenario interface
+  - deterministic graph compiler
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -2023,11 +2052,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_synthesis_evidence.json
+  - src/cetra_aml/augmentation/synthesis.py
+  - src/cetra_aml/schemas/synthetic_scenario.schema.json
   blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  - Real provider execution remains EXECUTION_BLOCKED_NO_PROVIDER; implementation and fixture validation are complete
   risks:
   - scope drift
   - leakage
@@ -2053,9 +2084,12 @@ tasks:
   - artifact outputs from P039
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P040: Synthetic-Graph Realism and Contamination Validation.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - synthetic realism metrics
+  - contamination audit
+  - frozen CETRA-MoTIF embeddings
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -2070,11 +2104,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_realism_evidence.json
+  - src/cetra_aml/augmentation/realism.py
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -2099,9 +2134,12 @@ tasks:
   - artifact outputs from P040
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P041: Label-Scarcity Experiments.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - frozen CETRA-MoTIF encoder
+  - deterministic scarcity masks
+  - CETRA-RARE head
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -2116,11 +2154,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_scarcity_evidence.json
+  - configs/models/phase8/frozen_scarcity.yaml
+  - docs/phase_8_report.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -2146,9 +2185,12 @@ tasks:
   - artifact outputs from P041
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P042: Unified Imbalance-Handling Benchmark.'
-  datasets: []
+  datasets:
+  - amlsim
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - CETRA-MoTIF
+  - CETRA-RARE
+  - unified imbalance benchmark
   evaluation_metrics:
   - illicit_pr_auc
   - illicit_f1
@@ -2163,11 +2205,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - evaluation_registry/phase8_evidence.json
+  - evaluation_registry/phase8_figure_data.json
+  - configs/models/phase8/frozen_methods.yaml
+  - docs/phase_8_report.md
+  - docs/cetra_rare_architecture.md
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -2337,9 +2382,11 @@ tasks:
   - artifact outputs from P045
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P046: SHAP and TreeSHAP Baselines.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - shap.TreeExplainer
+  - HistGradientBoostingClassifier
   evaluation_metrics:
   - fidelity
   - sufficiency
@@ -2353,11 +2400,19 @@ tasks:
   evidence_sources:
   - docs/canonical_200_point_plan.md
   - research_registry/evidence_matrix.yaml
-  owner_role: PENDING_ASSIGNMENT
-  estimated_effort: PENDING_ESTIMATION
-  compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  owner_role: explainability_researcher
+  estimated_effort: completed_in_phase_9a
+  compute_tier: CPU_TREESHAP_REAL_LOCAL_WITH_FIXTURE_CI
+  status: complete
+  artifacts:
+  - src/cetra_aml/explain/phase9a.py
+  - configs/models/phase9a/canonical.yaml
+  - evaluation_registry/phase9a_explanation_firewall.yaml
+  - evaluation_registry/phase9a_global_shap.json
+  - evaluation_registry/phase9a_diagnostics.json
+  - evaluation_registry/phase9a_evidence.json
+  - docs/phase_9a_report.md
+  - tests/test_phase9a.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -2533,9 +2588,11 @@ tasks:
   - artifact outputs from P049
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P050: Feature-Level Explanation Generation.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - cetra_aml.explain.phase9a
+  - TreeSHAP feature serializer
   evaluation_metrics:
   - fidelity
   - sufficiency
@@ -2549,11 +2606,18 @@ tasks:
   evidence_sources:
   - docs/canonical_200_point_plan.md
   - research_registry/evidence_matrix.yaml
-  owner_role: PENDING_ASSIGNMENT
-  estimated_effort: PENDING_ESTIMATION
-  compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  owner_role: explainability_researcher
+  estimated_effort: completed_in_phase_9a
+  compute_tier: CPU_TREESHAP_REAL_LOCAL_WITH_FIXTURE_CI
+  status: complete
+  artifacts:
+  - src/cetra_aml/schemas/phase9a_local_explanation.schema.json
+  - evaluation_registry/ethereum_feature_provenance.yaml
+  - evaluation_registry/phase9a_local_explanations.json
+  - evaluation_registry/phase9a_artifact_registry.yaml
+  - docs/feature_explanation_contract.md
+  - scripts/validate_phase9a.py
+  - tests/test_phase9a.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable

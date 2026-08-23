@@ -1,0 +1,417 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+selection_metric: validation_illicit_pr_auc
+test_accessed_before_freeze: false
+frozen_configurations:
+- freeze_id: mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96
+  dataset_id: elliptic
+  model_name: feature_baseline
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c0-s42-9d4f4b753b
+  - mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c1-s42-e731e17aaa
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c1-s42-e731e17aaa
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  configuration_fingerprint: e731e17aaa96465e47dbdced232d244cb65d18df0be00862aae9ac9a33bd362e
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c1-s42-e731e17aaa.pkl
+  checkpoint_checksum: 929d1fa435eb4232a894388b694dbb8749da198648a60389a10d80f66a62b29b
+  freeze_timestamp: '2026-08-22T05:19:23.971156+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8
+  dataset_id: elliptic
+  model_name: gcn
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gcn-elliptic_stratified_random_v1-c0-s42-8546678dc2
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-gcn-elliptic_stratified_random_v1-c0-s42-8546678dc2
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  configuration_fingerprint: 8546678dc2b8e80fa0a6444ad3f80b91b33a0bc1b88dd7fc6385b0fce6c606e1
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-gcn-elliptic_stratified_random_v1-c0-s42-8546678dc2.pt
+  checkpoint_checksum: 74c3d9c9a846278bd30fc615464aeb3b8fb45368433a7edcc063ba8ae3ecc44d
+  freeze_timestamp: '2026-08-22T05:19:28.885043+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e
+  dataset_id: elliptic
+  model_name: graphsage
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-graphsage-elliptic_stratified_random_v1-c0-s42-83ebc4fa7d
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-graphsage-elliptic_stratified_random_v1-c0-s42-83ebc4fa7d
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  configuration_fingerprint: 83ebc4fa7d5ec39e4ca67ed1095557f29b305a6032e4c4649425df736ef5856b
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-graphsage-elliptic_stratified_random_v1-c0-s42-83ebc4fa7d.pt
+  checkpoint_checksum: 1d462fd2a15c5c563fcea9a0781e69a13728bdd287996391998d60b956f2bd99
+  freeze_timestamp: '2026-08-22T05:19:33.725704+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e
+  dataset_id: elliptic
+  model_name: gat
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gat-elliptic_stratified_random_v1-c0-s42-0f18001fa4
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-gat-elliptic_stratified_random_v1-c0-s42-0f18001fa4
+  selected_config:
+    hidden_dim: 32
+    layers: 1
+    dropout: 0.15
+  configuration_fingerprint: 0f18001fa40e6c7a02aab4d87d620c93002bb14952c51127b743d1672756e2c2
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-gat-elliptic_stratified_random_v1-c0-s42-0f18001fa4.pt
+  checkpoint_checksum: e5cdb1a448f0d7189e509945707cdade1465fa45b4310c48c80aa76dc262db3c
+  freeze_timestamp: '2026-08-22T05:19:38.488991+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923
+  dataset_id: elliptic
+  model_name: temporal_gnn
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-temporal_gnn-elliptic_stratified_random_v1-c0-s42-f4b4722639
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-temporal_gnn-elliptic_stratified_random_v1-c0-s42-f4b4722639
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+  configuration_fingerprint: f4b472263923c87eb36b68df645a2403ac451f8ba5c029b919fa225cc3f3fa35
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-temporal_gnn-elliptic_stratified_random_v1-c0-s42-f4b4722639.pt
+  checkpoint_checksum: 9c47a233d61b4b676337336d736af5a1fe6b630949b89dbf9c04cd78296aa767
+  freeze_timestamp: '2026-08-22T05:19:43.284500+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b
+  dataset_id: elliptic
+  model_name: cetra_motif_elliptic
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-8c429ff4a5
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-2f31910342
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c1-s42-9d9afb9615
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c2-s42-8c429ff4a5
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-8c429ff4a5
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+  configuration_fingerprint: 8c429ff4a57b5473a06f1756542c81c9ca26da9da0d735931859f75e28a44b38
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-8c429ff4a5.pt
+  checkpoint_checksum: b91508aa92d3a1ff23c8e376ce5ed761ed6aee6c4d81ed887fdb6f5a70305989
+  freeze_timestamp: '2026-08-22T05:19:48.125454+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5
+  dataset_id: elliptic
+  model_name: cetra_rare_frozen
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-c0-s42-7208c534f6
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-c0-s42-7208c534f6
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.999999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 1.0
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  configuration_fingerprint: 7208c534f6f597b7163b33069e937044b857cf1ef0169f6b516393842a03eaad
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-c0-s42-7208c534f6.pt
+  checkpoint_checksum: 00920466c5bc4eb6a1927f17c442dfd0988da685f956d778d0a20680eebfce0d
+  freeze_timestamp: '2026-08-22T05:19:52.941527+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8
+  dataset_id: elliptic
+  model_name: cetra_rare_adapted
+  split_id: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-c0-s42-dadc82dc86
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-c0-s42-dadc82dc86
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.9999
+    alpha_positive: 0.85
+    alpha_negative: 0.15
+    gamma_positive: 1.0
+    gamma_negative: 2.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  configuration_fingerprint: dadc82dc86e831e303c14034606557a240aef180d2780516ec0a289a9bb14ebf
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-c0-s42-dadc82dc86.pt
+  checkpoint_checksum: dff972423da4f89c43e96fd4e4527fda2010257316bb779b98fc48871c5e54df
+  freeze_timestamp: '2026-08-22T05:19:57.590423+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969
+  dataset_id: elliptic
+  model_name: feature_baseline
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c0-s42-5b7dd9256e
+  - mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  configuration_fingerprint: 4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99.pkl
+  checkpoint_checksum: 81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2
+  freeze_timestamp: '2026-08-22T05:20:02.091550+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d
+  dataset_id: elliptic
+  model_name: gcn
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gcn-elliptic_temporal_v1-c0-s42-eea7507cf6
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-gcn-elliptic_temporal_v1-c0-s42-eea7507cf6
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  configuration_fingerprint: eea7507cf63d84b12f176200f672f62298e0ab43a20fff4380160f2d8f316012
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-gcn-elliptic_temporal_v1-c0-s42-eea7507cf6.pt
+  checkpoint_checksum: a7bc7ce83302eee01f2dc2dabef5ef718eac69e190dd98aa129dbde478e86c7c
+  freeze_timestamp: '2026-08-22T05:20:06.579570+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc
+  dataset_id: elliptic
+  model_name: graphsage
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-graphsage-elliptic_temporal_v1-c0-s42-cd2c909231
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-graphsage-elliptic_temporal_v1-c0-s42-cd2c909231
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  configuration_fingerprint: cd2c909231dc5b70ba0c956438263ff7c13efbd8726d0259e186b8dec8a9fd78
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-graphsage-elliptic_temporal_v1-c0-s42-cd2c909231.pt
+  checkpoint_checksum: 8d6e0690a1d270101c409d2988f70919df9cb0a4fc04d6fda14f5c90fe7a5c8b
+  freeze_timestamp: '2026-08-22T05:20:11.081782+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287
+  dataset_id: elliptic
+  model_name: gat
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gat-elliptic_temporal_v1-c0-s42-6a843d78a2
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-gat-elliptic_temporal_v1-c0-s42-6a843d78a2
+  selected_config:
+    hidden_dim: 32
+    layers: 1
+    dropout: 0.15
+  configuration_fingerprint: 6a843d78a28794367d38eece68a8b4e00c838af8d8eac33eacdd5dd141c936ab
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-gat-elliptic_temporal_v1-c0-s42-6a843d78a2.pt
+  checkpoint_checksum: 7c6df8e6f51e5427af73bee30df9720741f1e241a8e807f9f15e69a99cc3dc25
+  freeze_timestamp: '2026-08-22T05:20:15.333614+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa
+  dataset_id: elliptic
+  model_name: temporal_gnn
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-temporal_gnn-elliptic_temporal_v1-c0-s42-e5a660d2d9
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-temporal_gnn-elliptic_temporal_v1-c0-s42-e5a660d2d9
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+  configuration_fingerprint: e5a660d2d9aa99a445c9d9d1b18ab9899518942f5c367dd61863ce52d578545f
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-temporal_gnn-elliptic_temporal_v1-c0-s42-e5a660d2d9.pt
+  checkpoint_checksum: 927b9b1be81d79613f87d22dc1d9e81d84c567c871f18e84477c5d054c7db468
+  freeze_timestamp: '2026-08-22T05:20:19.611066+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31
+  dataset_id: elliptic
+  model_name: cetra_motif_elliptic
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-61c2f1f5af
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-35ea662b7c
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c1-s42-aea2f7aec6
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c2-s42-61c2f1f5af
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-61c2f1f5af
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+  configuration_fingerprint: 61c2f1f5af31825f3cb461d886012a1ee0050db8e14ca6d45dadbaa85d0588d3
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-61c2f1f5af.pt
+  checkpoint_checksum: 26b3604b64572458d4f53e72e7062e2809727946024eb8b73f04485a1d93ee3c
+  freeze_timestamp: '2026-08-22T05:20:25.188404+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587
+  dataset_id: elliptic
+  model_name: cetra_rare_frozen
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_frozen-elliptic_temporal_v1-c0-s42-1f09532235
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_rare_frozen-elliptic_temporal_v1-c0-s42-1f09532235
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.999999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 1.0
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  configuration_fingerprint: 1f0953223587ab94319af28a06aa6551599799d422882683b3779995ec0732b3
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_rare_frozen-elliptic_temporal_v1-c0-s42-1f09532235.pt
+  checkpoint_checksum: 33aff4a10fe8b0ec69291836d2466550aa18c37a94b2356f55b6c9cedd61931b
+  freeze_timestamp: '2026-08-22T05:20:29.555338+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161
+  dataset_id: elliptic
+  model_name: cetra_rare_adapted
+  split_id: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_adapted-elliptic_temporal_v1-c0-s42-67f5f8b261
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic-cetra_rare_adapted-elliptic_temporal_v1-c0-s42-67f5f8b261
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.9999
+    alpha_positive: 0.85
+    alpha_negative: 0.15
+    gamma_positive: 1.0
+    gamma_negative: 2.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  configuration_fingerprint: 67f5f8b261610f3995d56d09a52ae8ede34f5c03612af2952f73ed7cd33d0405
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic-cetra_rare_adapted-elliptic_temporal_v1-c0-s42-67f5f8b261.pt
+  checkpoint_checksum: e786619395da859afe47999e9fab2a6fe0822dc513187b17b1f420494cf26b37
+  freeze_timestamp: '2026-08-22T05:20:33.678714+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd
+  dataset_id: elliptic_plus_plus
+  model_name: feature_baseline
+  split_id: elliptic_plus_plus_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c0-s42-d5299a06e5
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c1-s42-06743aff2b
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c1-s42-06743aff2b
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  configuration_fingerprint: 06743aff2bbd9c7a77255876e8d432efc8b35cb9f1b98ef3537642d2c60a2263
+  feature_fingerprint: df41d83a7778cababf4786527a8265d9f04888c6ad7794dc47aa0ed6a96fbbfc
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c1-s42-06743aff2b.pkl
+  checkpoint_checksum: d07ba246e7ee65cc74c9a07db6d7eeb44d4fd914e807b07dfa17aa09969dbd6f
+  freeze_timestamp: '2026-08-22T05:21:10.014857+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED
+- freeze_id: mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19
+  dataset_id: elliptic_plus_plus
+  model_name: feature_baseline
+  split_id: elliptic_plus_plus_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c0-s42-fc35707f32
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c1-s42-6890048e7c
+  selection_metric: validation_illicit_pr_auc
+  selected_trial_id: mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c1-s42-6890048e7c
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  configuration_fingerprint: 6890048e7c194d2e5ef5b93b9d21c0c140513d67c4c110bb0e7a34060d5c7436
+  feature_fingerprint: 78533cddf750f41f2b48fa2ed26b894fe01ca0998c816ea7f6bba275095a9266
+  checkpoint_artifact: artifacts/mda_b/mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c1-s42-6890048e7c.pkl
+  checkpoint_checksum: 3ef6e4b9d10512156c47583e3777d26d48ebbb647189c3ad3930e4a667f1a55e
+  freeze_timestamp: '2026-08-22T05:21:27.776789+00:00'
+  test_accessed_before_freeze: false
+  status: TEST_EXECUTED

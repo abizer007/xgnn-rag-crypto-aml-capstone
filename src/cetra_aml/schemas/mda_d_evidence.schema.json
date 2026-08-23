@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/mda_d_evidence.schema.json",
+  "title": "MDA-D evidence registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "sprint_id", "primary_metric", "seed_policy", "results"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_D"},
+    "primary_metric": {"const": "illicit_pr_auc"},
+    "seed_policy": {"const": "single_seed_42_no_significance_claim"},
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "experiment_id", "status", "dataset_id", "prediction_unit",
+          "dataset_fingerprint", "prepared_checksum", "split_id", "split_fingerprint",
+          "feature_fingerprint", "configuration_fingerprint", "model_name", "model_provenance",
+          "context_regime", "graph_control", "seed", "threshold", "metrics", "parameters",
+          "runtime", "environment", "commit", "artifacts", "completed_at"
+        ],
+        "properties": {
+          "experiment_id": {"type": "string"},
+          "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_D"},
+          "status": {"const": "CANONICAL_TEST_EXECUTED_ONCE"},
+          "dataset_id": {"enum": ["ethereum_fraud", "elliptic2"]},
+          "prediction_unit": {"enum": ["ACCOUNT_ADDRESS", "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"]},
+          "dataset_fingerprint": {"type": "string"},
+          "prepared_checksum": {"type": "string"},
+          "split_id": {"type": "string"},
+          "split_fingerprint": {"type": "string"},
+          "feature_fingerprint": {"type": "string"},
+          "configuration_fingerprint": {"type": "string"},
+          "model_name": {"type": "string"},
+          "model_provenance": {"type": "string"},
+          "context_regime": {"type": "string"},
+          "graph_control": {"type": "string"},
+          "seed": {"const": 42},
+          "threshold": {"const": 0.5},
+          "metrics": {
+            "type": "object",
+            "required": ["illicit_pr_auc", "roc_auc", "precision", "recall", "illicit_f1", "mcc", "positive_prevalence", "pr_lift_over_prevalence"],
+            "properties": {
+              "illicit_pr_auc": {"type": "number", "minimum": 0, "maximum": 1},
+              "roc_auc": {"type": "number", "minimum": 0, "maximum": 1},
+              "precision": {"type": "number", "minimum": 0, "maximum": 1},
+              "recall": {"type": "number", "minimum": 0, "maximum": 1},
+              "illicit_f1": {"type": "number", "minimum": 0, "maximum": 1},
+              "mcc": {"type": "number", "minimum": -1, "maximum": 1},
+              "positive_prevalence": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+              "pr_lift_over_prevalence": {"type": "number", "minimum": 0}
+            }
+          },
+          "parameters": {"type": "object"},
+          "runtime": {"type": "object"},
+          "environment": {"type": "object"},
+          "commit": {"type": "string"},
+          "artifacts": {"type": "object"},
+          "completed_at": {"type": "string"}
+        }
+      }
+    }
+  }
+}

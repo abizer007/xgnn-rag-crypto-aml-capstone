@@ -1,0 +1,530 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+status: CANONICAL_TEST_EXECUTED
+primary_dataset: elliptic
+primary_split: elliptic_temporal_v1
+selection_metric: validation_illicit_pr_auc
+test_accessed_before_freeze: false
+methods:
+- model: feature_baseline
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c0-s42-9d4f4b753b
+  - mda-b-dev-elliptic-feature_baseline-elliptic_stratified_random_v1-c1-s42-e731e17aaa
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  config_fingerprint: e731e17aaa96465e47dbdced232d244cb65d18df0be00862aae9ac9a33bd362e
+  freeze_timestamp: '2026-08-22T05:19:23.971156+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: gcn
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gcn-elliptic_stratified_random_v1-c0-s42-8546678dc2
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  config_fingerprint: 8546678dc2b8e80fa0a6444ad3f80b91b33a0bc1b88dd7fc6385b0fce6c606e1
+  freeze_timestamp: '2026-08-22T05:19:28.885043+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: graphsage
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-graphsage-elliptic_stratified_random_v1-c0-s42-83ebc4fa7d
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  config_fingerprint: 83ebc4fa7d5ec39e4ca67ed1095557f29b305a6032e4c4649425df736ef5856b
+  freeze_timestamp: '2026-08-22T05:19:33.725704+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: gat
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gat-elliptic_stratified_random_v1-c0-s42-0f18001fa4
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 1
+    dropout: 0.15
+  config_fingerprint: 0f18001fa40e6c7a02aab4d87d620c93002bb14952c51127b743d1672756e2c2
+  freeze_timestamp: '2026-08-22T05:19:38.488991+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: temporal_gnn
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-temporal_gnn-elliptic_stratified_random_v1-c0-s42-f4b4722639
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+  config_fingerprint: f4b472263923c87eb36b68df645a2403ac451f8ba5c029b919fa225cc3f3fa35
+  freeze_timestamp: '2026-08-22T05:19:43.284500+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_motif_elliptic
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-8c429ff4a5
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c0-s42-2f31910342
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c1-s42-9d9afb9615
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-c2-s42-8c429ff4a5
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+  config_fingerprint: 8c429ff4a57b5473a06f1756542c81c9ca26da9da0d735931859f75e28a44b38
+  freeze_timestamp: '2026-08-22T05:19:48.125454+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_rare_frozen
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-c0-s42-7208c534f6
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.999999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 1.0
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  config_fingerprint: 7208c534f6f597b7163b33069e937044b857cf1ef0169f6b516393842a03eaad
+  freeze_timestamp: '2026-08-22T05:19:52.941527+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_rare_adapted
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-c0-s42-dadc82dc86
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.9999
+    alpha_positive: 0.85
+    alpha_negative: 0.15
+    gamma_positive: 1.0
+    gamma_negative: 2.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  config_fingerprint: dadc82dc86e831e303c14034606557a240aef180d2780516ec0a289a9bb14ebf
+  freeze_timestamp: '2026-08-22T05:19:57.590423+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: feature_baseline
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c0-s42-5b7dd9256e
+  - mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  config_fingerprint: 4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2
+  freeze_timestamp: '2026-08-22T05:20:02.091550+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: gcn
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gcn-elliptic_temporal_v1-c0-s42-eea7507cf6
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  config_fingerprint: eea7507cf63d84b12f176200f672f62298e0ab43a20fff4380160f2d8f316012
+  freeze_timestamp: '2026-08-22T05:20:06.579570+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: graphsage
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-graphsage-elliptic_temporal_v1-c0-s42-cd2c909231
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  config_fingerprint: cd2c909231dc5b70ba0c956438263ff7c13efbd8726d0259e186b8dec8a9fd78
+  freeze_timestamp: '2026-08-22T05:20:11.081782+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: gat
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-gat-elliptic_temporal_v1-c0-s42-6a843d78a2
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    layers: 1
+    dropout: 0.15
+  config_fingerprint: 6a843d78a28794367d38eece68a8b4e00c838af8d8eac33eacdd5dd141c936ab
+  freeze_timestamp: '2026-08-22T05:20:15.333614+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: temporal_gnn
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-temporal_gnn-elliptic_temporal_v1-c0-s42-e5a660d2d9
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+  config_fingerprint: e5a660d2d9aa99a445c9d9d1b18ab9899518942f5c367dd61863ce52d578545f
+  freeze_timestamp: '2026-08-22T05:20:19.611066+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_motif_elliptic
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-61c2f1f5af
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c0-s42-35ea662b7c
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c1-s42-aea2f7aec6
+  - mda-b-dev-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-c2-s42-61c2f1f5af
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+  config_fingerprint: 61c2f1f5af31825f3cb461d886012a1ee0050db8e14ca6d45dadbaa85d0588d3
+  freeze_timestamp: '2026-08-22T05:20:25.188404+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_rare_frozen
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_frozen-elliptic_temporal_v1-c0-s42-1f09532235
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.999999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 1.0
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  config_fingerprint: 1f0953223587ab94319af28a06aa6551599799d422882683b3779995ec0732b3
+  freeze_timestamp: '2026-08-22T05:20:29.555338+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: cetra_rare_adapted
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic-cetra_rare_adapted-elliptic_temporal_v1-c0-s42-67f5f8b261
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels:
+    - temporal
+    - structural
+    - motif
+    beta: 0.9999
+    alpha_positive: 0.85
+    alpha_negative: 0.15
+    gamma_positive: 1.0
+    gamma_negative: 2.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  config_fingerprint: 67f5f8b261610f3995d56d09a52ae8ede34f5c03612af2952f73ed7cd33d0405
+  freeze_timestamp: '2026-08-22T05:20:33.678714+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: feature_baseline
+  dataset: elliptic_plus_plus
+  split: elliptic_plus_plus_stratified_random_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c0-s42-d5299a06e5
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-c1-s42-06743aff2b
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  config_fingerprint: 06743aff2bbd9c7a77255876e8d432efc8b35cb9f1b98ef3537642d2c60a2263
+  freeze_timestamp: '2026-08-22T05:21:10.014857+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+- model: feature_baseline
+  dataset: elliptic_plus_plus
+  split: elliptic_plus_plus_temporal_v1
+  development_trial_ids:
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c0-s42-fc35707f32
+  - mda-b-dev-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-c1-s42-6890048e7c
+  selection_metric: validation_illicit_pr_auc
+  selected_config:
+    estimator: histogram_gradient_boosting
+    learning_rate: 0.08
+    max_iter: 100
+    max_leaf_nodes: 31
+  config_fingerprint: 6890048e7c194d2e5ef5b93b9d21c0c140513d67c4c110bb0e7a34060d5c7436
+  freeze_timestamp: '2026-08-22T05:21:27.776789+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_test_runs: 0
+  reason: validation-selected configuration frozen before locked-test access
+  status: TEST_EXECUTED
+canonical_test_evaluations:
+- experiment_id: mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d
+  model: feature_baseline
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: e731e17aaa96465e47dbdced232d244cb65d18df0be00862aae9ac9a33bd362e
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:05.743101+00:00'
+  completed_at: '2026-08-22T05:22:09.424954+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e
+  model: gcn
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: 8546678dc2b8e80fa0a6444ad3f80b91b33a0bc1b88dd7fc6385b0fce6c606e1
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:10.211640+00:00'
+  completed_at: '2026-08-22T05:22:13.125854+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5
+  model: graphsage
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: 83ebc4fa7d5ec39e4ca67ed1095557f29b305a6032e4c4649425df736ef5856b
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:13.947064+00:00'
+  completed_at: '2026-08-22T05:22:16.789704+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4
+  model: gat
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: 0f18001fa40e6c7a02aab4d87d620c93002bb14952c51127b743d1672756e2c2
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:17.592988+00:00'
+  completed_at: '2026-08-22T05:22:20.501889+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5
+  model: temporal_gnn
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: f4b472263923c87eb36b68df645a2403ac451f8ba5c029b919fa225cc3f3fa35
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:21.301870+00:00'
+  completed_at: '2026-08-22T05:22:24.424096+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4
+  model: cetra_motif_elliptic
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: 8c429ff4a57b5473a06f1756542c81c9ca26da9da0d735931859f75e28a44b38
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:25.252320+00:00'
+  completed_at: '2026-08-22T05:22:28.353518+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce
+  model: cetra_rare_frozen
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: 7208c534f6f597b7163b33069e937044b857cf1ef0169f6b516393842a03eaad
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:29.129405+00:00'
+  completed_at: '2026-08-22T05:22:32.292662+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42
+  model: cetra_rare_adapted
+  dataset: elliptic
+  split: elliptic_stratified_random_v1
+  config_fingerprint: dadc82dc86e831e303c14034606557a240aef180d2780516ec0a289a9bb14ebf
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:33.075368+00:00'
+  completed_at: '2026-08-22T05:22:35.974749+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f
+  model: feature_baseline
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: 4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:36.750234+00:00'
+  completed_at: '2026-08-22T05:22:39.178600+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55
+  model: gcn
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: eea7507cf63d84b12f176200f672f62298e0ab43a20fff4380160f2d8f316012
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:39.996913+00:00'
+  completed_at: '2026-08-22T05:22:42.560349+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4
+  model: graphsage
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: cd2c909231dc5b70ba0c956438263ff7c13efbd8726d0259e186b8dec8a9fd78
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:43.379862+00:00'
+  completed_at: '2026-08-22T05:22:45.846447+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f
+  model: gat
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: 6a843d78a28794367d38eece68a8b4e00c838af8d8eac33eacdd5dd141c936ab
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:46.690836+00:00'
+  completed_at: '2026-08-22T05:22:49.219006+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7
+  model: temporal_gnn
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: e5a660d2d9aa99a445c9d9d1b18ab9899518942f5c367dd61863ce52d578545f
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:49.989567+00:00'
+  completed_at: '2026-08-22T05:22:52.770709+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6
+  model: cetra_motif_elliptic
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: 61c2f1f5af31825f3cb461d886012a1ee0050db8e14ca6d45dadbaa85d0588d3
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:53.536142+00:00'
+  completed_at: '2026-08-22T05:22:56.242635+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee
+  model: cetra_rare_frozen
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: 1f0953223587ab94319af28a06aa6551599799d422882683b3779995ec0732b3
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:22:57.048060+00:00'
+  completed_at: '2026-08-22T05:22:59.972601+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf
+  model: cetra_rare_adapted
+  dataset: elliptic
+  split: elliptic_temporal_v1
+  config_fingerprint: 67f5f8b261610f3995d56d09a52ae8ede34f5c03612af2952f73ed7cd33d0405
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:23:00.758181+00:00'
+  completed_at: '2026-08-22T05:23:03.472841+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4
+  model: feature_baseline
+  dataset: elliptic_plus_plus
+  split: elliptic_plus_plus_stratified_random_v1
+  config_fingerprint: 06743aff2bbd9c7a77255876e8d432efc8b35cb9f1b98ef3537642d2c60a2263
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:23:12.673172+00:00'
+  completed_at: '2026-08-22T05:23:16.498951+00:00'
+- experiment_id: mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84
+  model: feature_baseline
+  dataset: elliptic_plus_plus
+  split: elliptic_plus_plus_temporal_v1
+  config_fingerprint: 6890048e7c194d2e5ef5b93b9d21c0c140513d67c4c110bb0e7a34060d5c7436
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T05:23:20.294135+00:00'
+  completed_at: '2026-08-22T05:23:23.249002+00:00'
+invalidated_test_runs: []

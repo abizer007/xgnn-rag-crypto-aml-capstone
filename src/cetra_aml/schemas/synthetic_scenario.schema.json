@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/synthetic_scenario.schema.json",
+  "title": "Phase 8 constrained laundering scenario",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "scenario_id",
+    "intended_source_typology",
+    "number_of_accounts",
+    "number_of_transactions",
+    "directed_edge_pattern",
+    "split_merge_structure",
+    "role_assignments",
+    "constraints"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "scenario_id": {"type": "string", "minLength": 1},
+    "intended_source_typology": {"enum": ["cycle", "fan_in"]},
+    "number_of_accounts": {"type": "integer", "minimum": 2, "maximum": 32},
+    "number_of_transactions": {"type": "integer", "minimum": 1, "maximum": 64},
+    "directed_edge_pattern": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "required": ["source_role", "destination_role", "relative_step"],
+        "properties": {
+          "source_role": {"type": "string", "minLength": 1},
+          "destination_role": {"type": "string", "minLength": 1},
+          "relative_step": {"type": "integer", "minimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
+    "split_merge_structure": {"type": "string", "minLength": 1},
+    "role_assignments": {
+      "type": "object",
+      "minProperties": 2,
+      "additionalProperties": {"type": "string", "minLength": 1}
+    },
+    "constraints": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1}
+    }
+  },
+  "additionalProperties": false
+}

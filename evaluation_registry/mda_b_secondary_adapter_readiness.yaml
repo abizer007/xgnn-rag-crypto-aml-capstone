@@ -1,0 +1,27 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+scientific_test_accessed: false
+adapters:
+- dataset: elliptic2
+  target_unit: connected_component_subgraph
+  available_channels:
+  - structural
+  status: INTERFACE_READY_FIXTURE_SMOKE
+  next_sprint: MDA-C
+- dataset: ethereum_fraud
+  target_unit: account_address
+  available_channels: []
+  status: INTERFACE_READY_FIXTURE_SMOKE
+  next_sprint: MDA-C
+- dataset: yelpchi
+  target_unit: review_node
+  available_channels:
+  - relation
+  status: INTERFACE_READY_FIXTURE_SMOKE
+  next_sprint: MDA-D
+- dataset: amazon_fraud_graph
+  target_unit: user_node
+  available_channels:
+  - relation
+  status: INTERFACE_READY_FIXTURE_SMOKE
+  next_sprint: MDA-D

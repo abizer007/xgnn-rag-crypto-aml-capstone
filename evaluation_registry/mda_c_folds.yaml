@@ -1,0 +1,36 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+dataset: elliptic
+dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+fold_registry_fingerprint: 20fcbbbb670205ace93f6d3fa2ac845cdc401283b6d4ddb9ff9e745184df02fb
+immutable: true
+selection_metric: mean_future_fold_pr_auc
+boundary_rule: expanding_train_fixed_six_step_future_min_positive_support
+boundary_inputs: [chronological_order, known_label_support, fixed_six_step_window]
+model_scores_used_for_boundaries: false
+maximum_timestep: 41
+legacy_steps_42_49_accessible: false
+oof_bootstrap:
+  train_steps: [1, 11]
+  predict_steps: [12, 17]
+folds:
+  - fold_id: elliptic-mda-c-f1
+    train_steps: [1, 17]
+    future_steps: [18, 23]
+    train_known: {positive: 1379, negative: 15476}
+    future_known: {positive: 703, negative: 4922}
+  - fold_id: elliptic-mda-c-f2
+    train_steps: [1, 23]
+    future_steps: [24, 29]
+    train_known: {positive: 2082, negative: 20398}
+    future_known: {positive: 789, negative: 3112}
+  - fold_id: elliptic-mda-c-f3
+    train_steps: [1, 29]
+    future_steps: [30, 35]
+    train_known: {positive: 2871, negative: 23510}
+    future_known: {positive: 773, negative: 4081}
+  - fold_id: elliptic-mda-c-f4
+    train_steps: [1, 35]
+    future_steps: [36, 41]
+    train_known: {positive: 3644, negative: 27591}
+    future_known: {positive: 493, negative: 5995}

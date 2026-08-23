@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/research_hypothesis_phase8.schema.json",
+  "title": "Phase 8 research hypothesis registry",
+  "type": "object",
+  "required": ["schema_version", "phase", "hypotheses"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 8},
+    "hypotheses": {
+      "type": "array", "minItems": 8, "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["hypothesis_id", "rationale", "independent_variable", "dependent_metric", "required_comparison", "status", "evidence_artifact_ids"],
+        "properties": {
+          "hypothesis_id": {"pattern": "^H8\\.[1-8]$"},
+          "rationale": {"type": "string"},
+          "independent_variable": {"type": "string"},
+          "dependent_metric": {"type": "string"},
+          "required_comparison": {"type": "string"},
+          "status": {"enum": ["HYPOTHESIS", "SUPPORTED_SINGLE_SEED", "NOT_SUPPORTED", "INCONCLUSIVE"]},
+          "evidence_artifact_ids": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

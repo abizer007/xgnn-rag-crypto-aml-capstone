@@ -1,0 +1,141 @@
+{
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU; CPU classical baselines",
+  "mixed_precision": "fp32",
+  "runs": [
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "graph_control": "real",
+      "model": "logistic_regression",
+      "oom_count": 0,
+      "peak_allocated_mib": 0.0,
+      "peak_reserved_mib": 0.0,
+      "training_examples_per_second": 8044.454406583902,
+      "training_seconds": 0.406366900075227,
+      "trial_id": "mda-d-ethereum_fraud-logistic_regression-real-c0-s42-63902374f9"
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "graph_control": "real",
+      "model": "random_forest",
+      "oom_count": 0,
+      "peak_allocated_mib": 0.0,
+      "peak_reserved_mib": 0.0,
+      "training_examples_per_second": 3552.3781811219646,
+      "training_seconds": 0.9202285999199376,
+      "trial_id": "mda-d-ethereum_fraud-random_forest-real-c0-s42-017ad7aa20"
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "graph_control": "real",
+      "model": "histogram_gradient_boosting",
+      "oom_count": 0,
+      "peak_allocated_mib": 0.0,
+      "peak_reserved_mib": 0.0,
+      "training_examples_per_second": 994.8613842138909,
+      "training_seconds": 3.285884900018573,
+      "trial_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-real-c0-s42-90983d5261"
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cuda",
+      "graph_control": "real",
+      "model": "mlp",
+      "oom_count": 0,
+      "peak_allocated_mib": 17.4736328125,
+      "peak_reserved_mib": 22.0,
+      "training_examples_per_second": 120153.97277572316,
+      "training_seconds": 2.176540600019507,
+      "trial_id": "mda-d-ethereum_fraud-mlp-real-c0-s42-d90c480b32"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cpu",
+      "graph_control": "real",
+      "model": "summary_hgb",
+      "oom_count": 0,
+      "peak_allocated_mib": 0.0,
+      "peak_reserved_mib": 0.0,
+      "training_examples_per_second": 42780.67675605803,
+      "training_seconds": 1.9930961000500247,
+      "trial_id": "mda-d-elliptic2-summary_hgb-real-c0-s42-e6dba20354"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "none",
+      "model": "deepsets",
+      "oom_count": 0,
+      "peak_allocated_mib": 22.67626953125,
+      "peak_reserved_mib": 30.0,
+      "training_examples_per_second": 133399.81890339524,
+      "training_seconds": 6.391762800049037,
+      "trial_id": "mda-d-elliptic2-deepsets-none-c0-s42-ba1ac217ae"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "real",
+      "model": "gin_subgraph",
+      "oom_count": 0,
+      "peak_allocated_mib": 26.62744140625,
+      "peak_reserved_mib": 34.0,
+      "training_examples_per_second": 70903.64081654447,
+      "training_seconds": 12.025616599945351,
+      "trial_id": "mda-d-elliptic2-gin_subgraph-real-c0-s42-9212512508"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "none",
+      "model": "gin_subgraph",
+      "oom_count": 0,
+      "peak_allocated_mib": 25.22119140625,
+      "peak_reserved_mib": 32.0,
+      "training_examples_per_second": 135680.14074340742,
+      "training_seconds": 6.284339000005275,
+      "trial_id": "mda-d-elliptic2-gin_subgraph-none-c0-s42-db8ab857b3"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "shuffled",
+      "model": "gin_subgraph",
+      "oom_count": 0,
+      "peak_allocated_mib": 26.62744140625,
+      "peak_reserved_mib": 34.0,
+      "training_examples_per_second": 70630.73588447951,
+      "training_seconds": 12.072081499965861,
+      "trial_id": "mda-d-elliptic2-gin_subgraph-shuffled-c0-s42-421985c364"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "real",
+      "model": "graphsage_subgraph",
+      "oom_count": 0,
+      "peak_allocated_mib": 28.26123046875,
+      "peak_reserved_mib": 52.0,
+      "training_examples_per_second": 69995.8841117579,
+      "training_seconds": 12.181573399924673,
+      "trial_id": "mda-d-elliptic2-graphsage_subgraph-real-c0-s42-e0a58ec5ed"
+    },
+    {
+      "dataset": "elliptic2",
+      "device": "cuda",
+      "graph_control": "real",
+      "model": "boundary_gin",
+      "oom_count": 0,
+      "peak_allocated_mib": 28.91650390625,
+      "peak_reserved_mib": 34.0,
+      "training_examples_per_second": 54459.13499966255,
+      "training_seconds": 15.656877400004305,
+      "trial_id": "mda-d-elliptic2-boundary_gin-real-c0-s42-3ee13ed6c5"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+  "total_oom_count": 0
+}

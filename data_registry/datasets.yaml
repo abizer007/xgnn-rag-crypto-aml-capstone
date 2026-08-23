@@ -36,9 +36,9 @@ datasets:
     acquisition_status: RAW_FILES_PRESENT
     checksum_status: SHA256_VERIFIED
     schema_status: RAW_SCHEMA_INSPECTED
-    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
+    real_data_validation_status: PASS_MDA_A_REAL_LOCAL
     raw_validation_status: PASS
-    preparation_status: PARTIAL_BLOCKED_LICENSE
+    preparation_status: TECHNICALLY_MODEL_READY
     canonical_name: Elliptic Data Set
     aliases: [Elliptic, Elliptic Bitcoin Dataset]
     primary_source: https://www.kaggle.com/datasets/ellipticco/elliptic-data-set
@@ -54,8 +54,11 @@ datasets:
     timestamp_semantics: 49 discrete time steps
     feature_groups: [94 local features including time step, 72 aggregated neighbor features]
     intended_project_role: Primary transaction-node benchmark for chronological evaluation, label scarcity, and explanations.
-    expected_scale: Source paper reports 203769 transaction nodes and 234355 directed edges; not a local observation.
-    known_limitations: [Unknown-label denominator and related-transaction leakage risk, 166-feature versus 167-raw-column ambiguity.]
+    expected_scale: Locally validated 203769 transaction nodes, 234355 directed edges, and 49 time steps.
+    applicable_models: [transaction-node tabular baseline, transaction-node static GNN, temporal transaction-node model]
+    applicable_split_protocols: [elliptic_stratified_random_v1, elliptic_temporal_v1]
+    known_limitations: [Unknown labels dominate, source aggregated-neighbour temporal safety is unverified, dataset terms remain pending.]
+    availability_blocker: No technical blocker; publication or redistribution remains blocked on dataset-terms verification.
     raw_data_path: data/raw/elliptic/
     processed_data_path: data/processed/elliptic/
     dataset_card_path: data_registry/dataset_cards/elliptic.md
@@ -69,9 +72,9 @@ datasets:
     acquisition_status: RAW_FILES_PRESENT
     checksum_status: SHA256_VERIFIED
     schema_status: RAW_SCHEMA_INSPECTED
-    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
+    real_data_validation_status: PASS_MDA_A_TRANSACTION_VIEW
     raw_validation_status: PASS_OBSERVED_SCHEMA
-    preparation_status: PARTIAL
+    preparation_status: TECHNICALLY_MODEL_READY_TRANSACTION_VIEW
     canonical_name: Elliptic++
     aliases: [Elliptic Plus Plus]
     primary_source: https://github.com/git-disl/EllipticPlusPlus
@@ -87,8 +90,11 @@ datasets:
     timestamp_semantics: block/time fields are preserved without alignment assumptions.
     feature_groups: [transaction features, address behavioural features]
     intended_project_role: Independent behavioural and temporal validation; never automatically concatenated with Elliptic.
-    expected_scale: Paper reports over 822000 address nodes and 1.27M temporal interactions; not a local observation.
-    known_limitations: [Exact snapshot, checksums, licence, schema compatibility, and label coverage await local verification.]
+    expected_scale: Transaction view locally validates 203769 nodes and 234355 edges; nine source tables are checksummed and inventoried.
+    applicable_models: [transaction-node tabular baseline, transaction-node static GNN, temporal transaction-node model]
+    applicable_split_protocols: [elliptic_plus_plus_stratified_random_v1, elliptic_plus_plus_temporal_v1]
+    known_limitations: [Address and bipartite views remain blocked on exact view-level duplicate/missingness audits, data terms remain pending.]
+    availability_blocker: No transaction-view technical blocker; address/bipartite views and terms verification remain open.
     raw_data_path: data/raw/elliptic_plus_plus/
     processed_data_path: data/processed/elliptic_plus_plus/
     dataset_card_path: data_registry/dataset_cards/elliptic_plus_plus.md
@@ -156,25 +162,25 @@ datasets:
     timestamp_semantics: source timestamp
     feature_groups: [bank and account identifiers, paid/received amounts and currencies, payment format]
     intended_project_role: Synthetic laundering-pattern and motif evaluation, separate from AMLSim.
-    expected_scale: Multiple size/illicit-ratio variants; exact selected snapshot is not local.
+    expected_scale: Six local transaction variants totaling approximately 41.6 GB are SHA-256 registered.
     known_limitations: [Synthetic virtual world, pattern fields vary by release, Kaggle credentials required.]
     raw_data_path: data/raw/ibm_aml_synthetic/
     processed_data_path: data/processed/ibm_aml_synthetic/
     dataset_card_path: data_registry/dataset_cards/ibm_aml_synthetic.md
     adapter_class: cetra_aml.data.adapters.IBMAmlSyntheticAdapter
-    availability_blocker: Kaggle authentication and local storage are required; no raw file or checksum is present.
+    availability_blocker: No acquisition blocker; scalable per-variant preparation and immutable splits remain pending.
 
   - <<: *defaults
     id: elliptic2
     local_folder: Elliptic2
     source_txt_path: data/Elliptic2/Source.txt
-    local_status: BLOCKED_SCHEMA
-    acquisition_status: PARTIAL_INVALID_ZERO_BYTE
-    checksum_status: SHA256_REGISTERED_ZERO_BYTE
-    schema_status: FAIL_REQUIRED_TABLES_ABSENT
-    real_data_validation_status: BLOCKED_SCHEMA
-    raw_validation_status: FAIL_ZERO_BYTE_PARTIAL_FILE
-    preparation_status: BLOCKED_SCHEMA
+    local_status: CHECKSUM_VERIFIED
+    acquisition_status: FULL_FIVE_TABLE_ACQUISITION_PRESENT
+    checksum_status: SHA256_AND_EXACT_ROW_COUNTS_VERIFIED
+    schema_status: FIVE_REQUIRED_TABLES_VALID
+    real_data_validation_status: PASS_MDA_A_SUBGRAPH_VIEW
+    raw_validation_status: PASS
+    preparation_status: SUBGRAPH_READY
     canonical_name: Elliptic2
     aliases: [Elliptic 2]
     primary_source: https://github.com/MITIBMxGraph/Elliptic2
@@ -190,14 +196,16 @@ datasets:
     timestamp_semantics: Preserve only source-provided temporal fields.
     feature_groups: [background nodes, background edges, subgraph membership, subgraph labels]
     intended_project_role: Disjoint-subgraph research in explicit metadata, fixture, subset, and full modes.
-    expected_scale: Paper reports 122K labeled subgraphs, 49M background nodes, and 196M edges; not a local observation.
+    expected_scale: Locally validated 121810 labeled subgraphs, 49299864 background nodes, and 196215606 background edges.
     compute_risk: HIGH
-    known_limitations: [Extreme storage and memory, full data absent, source preprocessing code includes splits that Phase 2 does not run.]
+    applicable_models: [connected-component subgraph classifier]
+    applicable_split_protocols: [elliptic2_subgraph_random_v1]
+    known_limitations: [Approximately 88.25 GB raw storage, shared background graph is disclosed rather than claimed entity-disjoint, temporal support is unverified, data terms remain pending.]
     raw_data_path: data/raw/elliptic2/
     processed_data_path: data/processed/elliptic2/
     dataset_card_path: data_registry/dataset_cards/elliptic2.md
     adapter_class: cetra_aml.data.adapters.Elliptic2Adapter
-    availability_blocker: The provenance URL is present, but full-scale data, data terms, required-table checksums, and storage approval are unavailable locally.
+    availability_blocker: No acquisition blocker; full background feature engineering and dataset-terms verification remain open.
 
   - <<: *defaults
     id: ethereum_fraud
@@ -206,10 +214,10 @@ datasets:
     local_status: CHECKSUM_VERIFIED
     acquisition_status: RAW_FILES_PRESENT
     checksum_status: SHA256_VERIFIED
-    schema_status: FAIL_DUPLICATE_CONFLICTING_LABEL
-    real_data_validation_status: FAILED_CLOSED
-    raw_validation_status: BLOCKED_VALIDATION_DUPLICATE_CONFLICTING_LABEL
-    preparation_status: BLOCKED_VALIDATION
+    schema_status: VALID_WITH_REGISTERED_SOURCE_CONFLICT
+    real_data_validation_status: PASS_MDA_A_AFTER_QUARANTINE
+    raw_validation_status: PASS_WITH_SOURCE_CONFLICT_QUARANTINED
+    preparation_status: TECHNICALLY_MODEL_READY_WITH_QUARANTINED_SOURCE_CONFLICT
     canonical_name: Detection of illicit accounts over the Ethereum blockchain
     aliases: [Ethereum illicit account dataset, Ethereum fraud dataset]
     primary_source: https://doi.org/10.34894/GKAQYN
@@ -226,13 +234,15 @@ datasets:
     timestamp_semantics: Aggregated time-derived account features; no native transaction timeline assumed.
     feature_groups: [account transaction-history aggregates, Ether and ERC20 aggregates]
     intended_project_role: Account-oriented Ethereum domain stress test; not cross-chain evidence.
-    expected_scale: University metadata reports 2179 illicit and 2502 normal accounts; not a local observation.
-    known_limitations: [Preselected account population, no native transaction edges, licence and raw checksum pending.]
+    expected_scale: Locally validated 4681 rows and 4676 unique addresses; 4671 unique addresses remain supervised after quarantine.
+    applicable_models: [account-level tabular classifier]
+    applicable_split_protocols: [ethereum_fraud_stratified_address_v1]
+    known_limitations: [One contradictory-label address and four same-label feature-conflict duplicate addresses remain unresolved and quarantined, no native transaction edges, licence pending.]
     raw_data_path: data/raw/ethereum_fraud/
     processed_data_path: data/processed/ethereum_fraud/
     dataset_card_path: data_registry/dataset_cards/ethereum_fraud.md
     adapter_class: cetra_aml.data.adapters.EthereumFraudAdapter
-    availability_blocker: Dataset file, terms, and checksum have not been acquired locally.
+    availability_blocker: No technical blocker after registered quarantine; authoritative resolution of source duplicates and terms verification remain open.
 
   - <<: *defaults
     id: amlworld
@@ -302,7 +312,7 @@ datasets:
     processed_data_path: data/processed/ieee_cis/
     dataset_card_path: data_registry/dataset_cards/ieee_cis.md
     adapter_class: cetra_aml.data.adapters.IEEECISAdapter
-    availability_blocker: Kaggle credentials and rule acceptance are required; no local files or checksums.
+    availability_blocker: Kaggle credentials and rule acceptance are required; only the checksummed sample_submission.csv and provenance note are local.
 
   - <<: *defaults
     id: paysim
@@ -331,8 +341,8 @@ datasets:
     timestamp_semantics: step is a simulation time step.
     feature_groups: [transaction type and amount, origin/destination identifiers, before/after balances]
     intended_project_role: Synthetic pipeline validation; never cryptocurrency AML performance evidence.
-    expected_scale: PaySim1 sample release; no local observation.
-    known_limitations: [Synthetic mobile-money domain, sample terms and checksum pending.]
+    expected_scale: Local source CSV is 493534791 bytes; scalable row preparation was not run in MDA-A.
+    known_limitations: [Synthetic mobile-money domain, dataset terms pending, prepared artifact and immutable split pending.]
     raw_data_path: data/raw/paysim/
     processed_data_path: data/processed/paysim/
     dataset_card_path: data_registry/dataset_cards/paysim.md
@@ -346,9 +356,9 @@ datasets:
     acquisition_status: RAW_FILES_PRESENT
     checksum_status: SHA256_VERIFIED
     schema_status: MATLAB_METADATA_INSPECTED
-    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
-    raw_validation_status: PASS_MATLAB_METADATA
-    preparation_status: PARTIAL_BLOCKED_LICENSE
+    real_data_validation_status: PASS_MDA_A_REAL_LOCAL
+    raw_validation_status: PASS_NATIVE_MAT_SCHEMA
+    preparation_status: TECHNICALLY_MODEL_READY
     canonical_name: YelpChi
     aliases: [Yelp Chi]
     primary_source: https://github.com/YingtongDou/CARE-GNN
@@ -364,8 +374,11 @@ datasets:
     timestamp_semantics: No temporal protocol is assumed in Phase 2.
     feature_groups: [review features, separate relation matrices]
     intended_project_role: Cross-domain camouflage, imbalance, and relation-aggregation robustness only.
-    expected_scale: Benchmark source scale; no local observation.
-    known_limitations: [Cross-domain near-ground-truth labels, licence and checksum pending.]
+    expected_scale: Locally validated 45954 review nodes, 32 sparse features, and three native relations.
+    applicable_models: [multi-relation review-node classifier]
+    applicable_split_protocols: [yelpchi_inductive_node_v1]
+    known_limitations: [Cross-domain labels are not AML evidence, no temporal support, dataset-file terms pending.]
+    availability_blocker: No technical blocker; dataset-file terms remain pending verification.
     raw_data_path: data/raw/yelpchi/
     processed_data_path: data/processed/yelpchi/
     dataset_card_path: data_registry/dataset_cards/yelpchi.md
@@ -379,9 +392,9 @@ datasets:
     acquisition_status: RAW_FILES_PRESENT
     checksum_status: SHA256_VERIFIED
     schema_status: MATLAB_METADATA_INSPECTED
-    real_data_validation_status: SCHEMA_PROFILED_NOT_PREPARED
-    raw_validation_status: PASS_MATLAB_METADATA
-    preparation_status: PARTIAL_BLOCKED_LICENSE
+    real_data_validation_status: PASS_MDA_A_REAL_LOCAL
+    raw_validation_status: PASS_NATIVE_MAT_SCHEMA
+    preparation_status: TECHNICALLY_MODEL_READY
     canonical_name: Amazon Fraud
     aliases: [Amazon review fraud graph, CARE-GNN Amazon]
     primary_source: https://github.com/YingtongDou/CARE-GNN
@@ -397,8 +410,11 @@ datasets:
     timestamp_semantics: No temporal protocol is assumed in Phase 2.
     feature_groups: [user/review features, separate relation matrices]
     intended_project_role: Cross-domain camouflage, imbalance, and relation-aggregation robustness only.
-    expected_scale: CARE-GNN benchmark variant; no local observation.
-    known_limitations: [Must not be conflated with generic Amazon review dumps, licence and checksum pending.]
+    expected_scale: Locally validated 11944 user nodes, 25 sparse features, and three native relations.
+    applicable_models: [multi-relation user-node classifier]
+    applicable_split_protocols: [amazon_fraud_graph_inductive_node_v1]
+    known_limitations: [Generic fraud benchmark rather than AML evidence, no temporal support, dataset-file terms pending.]
+    availability_blocker: No technical blocker; dataset-file terms remain pending verification.
     raw_data_path: data/raw/amazon_fraud_graph/
     processed_data_path: data/processed/amazon_fraud_graph/
     dataset_card_path: data_registry/dataset_cards/amazon_fraud_graph.md

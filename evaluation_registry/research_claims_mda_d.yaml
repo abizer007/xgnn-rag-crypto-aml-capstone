@@ -1,0 +1,28 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+allowed_statuses:
+- UNTESTED
+- SUPPORTED_SINGLE_SEED
+- NOT_SUPPORTED
+- INCONCLUSIVE
+claims:
+- id: C-D1
+  claim: Feature-first detection externally generalizes to the Ethereum account task.
+  status: SUPPORTED_SINGLE_SEED
+  evidence: ethereum HGB canonical PR-AUC 0.997612
+- id: C-D2
+  claim: Real topology contributes predictive structure at the Elliptic2 subgraph level.
+  status: NOT_SUPPORTED
+  evidence: real-vs-shuffled validation delta 0.001354; no clear topology value
+- id: C-D3
+  claim: Graph utility differs between transaction-node and subgraph-level AML supervision.
+  status: NOT_SUPPORTED
+  evidence: material granularity-dependent graph utility was not established
+- id: C-D4
+  claim: Boundary-role representations improve suspicious-subgraph ranking.
+  status: NOT_SUPPORTED
+  evidence: boundary model did not improve validation ranking
+- id: C-D5
+  claim: Background graph context improves core-only subgraph prediction.
+  status: INCONCLUSIVE
+  evidence: bounded background context not executed

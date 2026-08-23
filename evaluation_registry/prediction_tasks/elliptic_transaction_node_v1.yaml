@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: elliptic_transaction_node_v1
+dataset_identifier: elliptic
+observation_unit: Bitcoin transaction node
+identifier_column: txId
+target_column: class
+positive_class_meaning: source class 1 (illicit transaction)
+negative_class_meaning: source class 2 (licit transaction)
+excluded_labels: [unknown, ambiguous]
+unknown_label_policy: retain as graph context where the regime permits; exclude from supervised loss, weights, and metrics
+split_identifiers: [elliptic_stratified_random_v1, elliptic_temporal_v1]
+feature_set_identifiers: [elliptic_source_local_v1, elliptic_source_aggregated_transductive_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - Unknown transactions are not benign examples.
+  - Source aggregate features are excluded from strict temporal experiments until causal safety is established.
+  - The graph target is a transaction node, not an account or transaction edge.

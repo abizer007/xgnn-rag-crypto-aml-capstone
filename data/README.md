@@ -26,7 +26,7 @@ The adapters print their exact required filenames:
 The current local folders do not need to be renamed. `CARE-GNN` maps to YelpChi and
 Amazon separately; `Elliptic Illegal address` and `Labelled Ethereum Addresses` are
 auxiliary sources. `manifests` is infrastructure. IEEE-CIS contains only a submission
-template, Elliptic2 contains a zero-byte partial file, and AMLworld remains unavailable.
+template, Elliptic2 now contains its full five-table acquisition, and AMLworld remains unavailable.
 
 Never place `kaggle.json`, API tokens, usernames, passwords, raw data, extracted data,
 or generated simulator rows in Git. The repository ignores these paths and includes a
@@ -38,11 +38,18 @@ portable relative path, byte count, modification time, media type, aliases and S
 The verifier refuses additions, removals, size changes or digest mismatches. Extraction
 rejects absolute paths, parent traversal and archive links.
 
-To regenerate a fixture-only prepared contract:
+MDA-A has additionally validated real local prepared views for Elliptic, the Elliptic++
+transaction view, Elliptic2 labeled subgraphs, Ethereum unique addresses with duplicate
+quarantine, YelpChi, and Amazon. The old zero-byte Elliptic2 note is historical: all five
+required source tables are now present. IEEE-CIS still contains only a submission template,
+and AMLworld remains unavailable.
+
+To prepare or validate a supported real MDA-A view:
 
 ```powershell
-.\.venv\Scripts\python.exe -m cetra_aml.data --fixture --force prepare elliptic
-.\.venv\Scripts\python.exe -m cetra_aml.data validate elliptic
+.\.venv\Scripts\python.exe -m cetra_aml.data --force prepare --dataset elliptic
+.\.venv\Scripts\python.exe -m cetra_aml.data validate --dataset elliptic
+.\.venv\Scripts\python.exe -m cetra_aml.data readiness --all
 ```
 
 Delete only the relevant `data/processed/<dataset-id>/` and

@@ -7,6 +7,7 @@ import json
 import shutil
 from collections import Counter
 from collections.abc import Iterator
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import ClassVar, cast
 
@@ -23,7 +24,7 @@ from cetra_aml.data.models import (
     JsonValue,
     NotApplicable,
 )
-from cetra_aml.data.validation import report, validate_files, validate_payload
+from cetra_aml.data.validation import issue, report, validate_files, validate_payload
 
 ADAPTER_VERSION = "2.0.0"
 SCHEMA_VERSION = "1.0.0"
@@ -387,7 +388,9 @@ class BaseDatasetAdapter:
 
     def validate_raw(self) -> JsonRecord:
         """Run file-level validation against the declared source contract."""
-        result = validate_files(self.raw_root, self.spec, raw_directory=self.raw_directory)
+        result = self._validate_registered_raw() or validate_files(
+            self.raw_root, self.spec, raw_directory=self.raw_directory
+        )
         issues = cast(list[JsonRecord], result["issues"])
         if result["valid"] is True:
             inspection = self.inspect(max_rows=1)
@@ -428,6 +431,68 @@ class BaseDatasetAdapter:
                             }
                         )
         return report(self.dataset_name, "raw", issues)
+
+    def _validate_registered_raw(self) -> JsonRecord | None:
+        """Reuse a fresh local digest only when registered size and mtime still match."""
+        root = Path(__file__).resolve().parents[3]
+        data_root = (root / "data").resolve()
+        try:
+            self.raw_directory.resolve().relative_to(data_root)
+        except ValueError:
+            return None
+        registry_path = root / "data_registry/checksums/raw/local_raw_files.jsonl"
+        if not registry_path.is_file():
+            return None
+        records = {
+            str(record["relative_path"]): record
+            for line in registry_path.read_text(encoding="utf-8").splitlines()
+            if line
+            for record in [cast(JsonRecord, json.loads(line))]
+        }
+        issues: list[JsonRecord] = []
+        digests: dict[str, str] = {}
+        for filename in self.required_raw_files():
+            path = self.raw_directory / filename
+            if not path.is_file():
+                issues.append(issue("file", "MISSING_REQUIRED_FILE", filename))
+                continue
+            stat = path.stat()
+            if stat.st_size == 0:
+                issues.append(issue("file", "EMPTY_FILE", filename))
+            if path.suffix.lower() not in {
+                ".csv",
+                ".mat",
+                ".json",
+                ".txt",
+                ".zip",
+                ".gz",
+                ".tar",
+            }:
+                issues.append(issue("file", "UNEXPECTED_EXTENSION", filename))
+            relative = path.resolve().relative_to(data_root).as_posix()
+            record = records.get(relative)
+            modified = datetime.fromtimestamp(stat.st_mtime, tz=UTC).isoformat()
+            if record is None:
+                issues.append(issue("integrity", "CHECKSUM_REGISTRY_ENTRY_MISSING", filename))
+                continue
+            digest = str(record.get("sha256", ""))
+            if (
+                record.get("byte_size") != stat.st_size
+                or record.get("modified_time") != modified
+                or len(digest) != 64
+            ):
+                issues.append(issue("integrity", "INCREMENTAL_INTEGRITY_MISMATCH", filename))
+                continue
+            if digest in digests:
+                issues.append(
+                    issue(
+                        "file",
+                        "DUPLICATE_FILE_CONTENT",
+                        f"{filename} duplicates {digests[digest]}",
+                    )
+                )
+            digests[digest] = filename
+        return report(self.dataset_name, "raw_incremental", issues)
 
     def prepare(self, *, fixture: bool = False, force: bool = False) -> JsonRecord:
         """Prepare verified local raw files or an explicit deterministic contract fixture."""

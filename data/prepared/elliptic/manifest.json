@@ -1,0 +1,467 @@
+{
+  "adapter_version": "mda-a-1.0.0",
+  "alignment_audit": {
+    "duplicate_label_ids": 0,
+    "duplicate_transaction_ids": 0,
+    "missing_edge_endpoints": 0,
+    "missing_feature_rows": 0,
+    "missing_label_rows": 0,
+    "status": "PASS"
+  },
+  "artifact": "data/prepared/elliptic/transaction_view.npz",
+  "artifact_sha256": "7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1",
+  "dataset_id": "elliptic",
+  "features": {
+    "aggregated_safety": "SOURCE_AGGREGATED_TRANSDUCTIVE_TEMPORAL_SAFETY_UNVERIFIED",
+    "behavioral_safety": "TEMPORAL_SAFETY_UNVERIFIED",
+    "native_time_fields": 1,
+    "non_finite_value_count": 0,
+    "source_aggregated_feature_count": 72,
+    "source_behavioral_feature_count": 0,
+    "source_feature_values_including_time": 166,
+    "source_local_feature_count": 93,
+    "strict_temporal_view": "native time plus SOURCE_LOCAL features only"
+  },
+  "fingerprint": "bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e",
+  "graph": {
+    "directed": true,
+    "duplicate_edge_count": 0,
+    "edge_count": 234355,
+    "largest_weak_component_nodes": 7880,
+    "missing_endpoint_count": 0,
+    "node_count": 203769,
+    "self_loop_count": 0,
+    "weak_component_count": 49
+  },
+  "labels": {
+    "ambiguous": 0,
+    "negative": 42019,
+    "positive": 4545,
+    "unknown": 157205
+  },
+  "performance": {
+    "peak_rss": "NOT_MEASURED_PORTABLY",
+    "prepared_bytes": 49690491,
+    "rows_per_second": 2611.504,
+    "wall_seconds": 78.027451
+  },
+  "preprocessing": {
+    "random": {
+      "artifact": "data/prepared/elliptic/elliptic_stratified_random_v1.preprocessing.npz",
+      "constant_or_unavailable_feature_count": 0,
+      "fit_partition": "train_only",
+      "imputation": "training_mean; unavailable or all-missing features excluded",
+      "scaling": "training_mean_and_population_std",
+      "selected_feature_count": 93,
+      "sha256": "9ea635ad81b3b8185ed216afb186609b823eccdf125e4f2cb0e2a17d3e28ab18"
+    },
+    "temporal": {
+      "artifact": "data/prepared/elliptic/elliptic_temporal_v1.preprocessing.npz",
+      "constant_or_unavailable_feature_count": 0,
+      "fit_partition": "train_only",
+      "imputation": "training_mean; unavailable or all-missing features excluded",
+      "scaling": "training_mean_and_population_std",
+      "selected_feature_count": 93,
+      "sha256": "3ff4b0f94d68504c075377a6fb05249c273091dc525866cdedfa2ef00e3fef35"
+    }
+  },
+  "schema_version": "1.0.0",
+  "smoke": {
+    "backward_pass": true,
+    "evidence_role": "NON_SCIENTIFIC_READINESS_SMOKE",
+    "feature_count": 93,
+    "forward_pass": true,
+    "metric_role": "VALIDATION_COMPATIBILITY_ONLY_NO_PUBLICATION_METRIC",
+    "status": "PASS",
+    "test_accessed": false,
+    "train_rows": 64,
+    "validation_rows": 64
+  },
+  "source_raw": [
+    {
+      "byte_size": 689683771,
+      "filename": "elliptic_txs_features.csv",
+      "sha256": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+    },
+    {
+      "byte_size": 3305144,
+      "filename": "elliptic_txs_classes.csv",
+      "sha256": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493"
+    },
+    {
+      "byte_size": 4470584,
+      "filename": "elliptic_txs_edgelist.csv",
+      "sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e"
+    }
+  ],
+  "split_manifests": [
+    "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.json",
+    "data_registry/split_indices/elliptic/elliptic_temporal_v1.json"
+  ],
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "status": "TECHNICALLY_MODEL_READY",
+  "target_contract": {
+    "allowed_context_unit": "unknown and known transaction nodes subject to split-visible topology",
+    "ambiguous_label_semantics": "excluded from supervised loss and metrics",
+    "dataset_id": "elliptic",
+    "graph_unit": "directed transaction-flow graph",
+    "label_provenance": "Elliptic 2019 release",
+    "label_source": "elliptic_txs_classes.csv:class",
+    "negative_label_semantics": "source class 2 licit transaction annotation",
+    "positive_label_semantics": "source class 1 illicit transaction annotation",
+    "target_identifier": "txId",
+    "target_unit": "transaction_node",
+    "temporal_unit": "native time step 1-49",
+    "unknown_label_semantics": "source unknown; retained as graph context and excluded from supervised loss and metrics"
+  },
+  "temporal": {
+    "class_distribution_by_time_step": {
+      "1": {
+        "ambiguous": 0,
+        "negative": 2130,
+        "positive": 17,
+        "unknown": 5733
+      },
+      "10": {
+        "ambiguous": 0,
+        "negative": 954,
+        "positive": 18,
+        "unknown": 5755
+      },
+      "11": {
+        "ambiguous": 0,
+        "negative": 565,
+        "positive": 131,
+        "unknown": 3600
+      },
+      "12": {
+        "ambiguous": 0,
+        "negative": 490,
+        "positive": 16,
+        "unknown": 1541
+      },
+      "13": {
+        "ambiguous": 0,
+        "negative": 518,
+        "positive": 291,
+        "unknown": 3719
+      },
+      "14": {
+        "ambiguous": 0,
+        "negative": 374,
+        "positive": 43,
+        "unknown": 1605
+      },
+      "15": {
+        "ambiguous": 0,
+        "negative": 471,
+        "positive": 147,
+        "unknown": 3021
+      },
+      "16": {
+        "ambiguous": 0,
+        "negative": 402,
+        "positive": 128,
+        "unknown": 2445
+      },
+      "17": {
+        "ambiguous": 0,
+        "negative": 712,
+        "positive": 99,
+        "unknown": 2574
+      },
+      "18": {
+        "ambiguous": 0,
+        "negative": 337,
+        "positive": 52,
+        "unknown": 1587
+      },
+      "19": {
+        "ambiguous": 0,
+        "negative": 665,
+        "positive": 80,
+        "unknown": 2761
+      },
+      "2": {
+        "ambiguous": 0,
+        "negative": 1099,
+        "positive": 18,
+        "unknown": 3427
+      },
+      "20": {
+        "ambiguous": 0,
+        "negative": 640,
+        "positive": 260,
+        "unknown": 3391
+      },
+      "21": {
+        "ambiguous": 0,
+        "negative": 541,
+        "positive": 100,
+        "unknown": 2896
+      },
+      "22": {
+        "ambiguous": 0,
+        "negative": 1605,
+        "positive": 158,
+        "unknown": 4131
+      },
+      "23": {
+        "ambiguous": 0,
+        "negative": 1134,
+        "positive": 53,
+        "unknown": 2978
+      },
+      "24": {
+        "ambiguous": 0,
+        "negative": 989,
+        "positive": 137,
+        "unknown": 3466
+      },
+      "25": {
+        "ambiguous": 0,
+        "negative": 476,
+        "positive": 118,
+        "unknown": 1720
+      },
+      "26": {
+        "ambiguous": 0,
+        "negative": 421,
+        "positive": 96,
+        "unknown": 2006
+      },
+      "27": {
+        "ambiguous": 0,
+        "negative": 182,
+        "positive": 24,
+        "unknown": 883
+      },
+      "28": {
+        "ambiguous": 0,
+        "negative": 199,
+        "positive": 85,
+        "unknown": 1369
+      },
+      "29": {
+        "ambiguous": 0,
+        "negative": 845,
+        "positive": 329,
+        "unknown": 3101
+      },
+      "3": {
+        "ambiguous": 0,
+        "negative": 1268,
+        "positive": 11,
+        "unknown": 5342
+      },
+      "30": {
+        "ambiguous": 0,
+        "negative": 441,
+        "positive": 83,
+        "unknown": 1959
+      },
+      "31": {
+        "ambiguous": 0,
+        "negative": 604,
+        "positive": 106,
+        "unknown": 2106
+      },
+      "32": {
+        "ambiguous": 0,
+        "negative": 981,
+        "positive": 342,
+        "unknown": 3202
+      },
+      "33": {
+        "ambiguous": 0,
+        "negative": 418,
+        "positive": 23,
+        "unknown": 2710
+      },
+      "34": {
+        "ambiguous": 0,
+        "negative": 478,
+        "positive": 37,
+        "unknown": 1971
+      },
+      "35": {
+        "ambiguous": 0,
+        "negative": 1159,
+        "positive": 182,
+        "unknown": 4166
+      },
+      "36": {
+        "ambiguous": 0,
+        "negative": 1675,
+        "positive": 33,
+        "unknown": 4685
+      },
+      "37": {
+        "ambiguous": 0,
+        "negative": 458,
+        "positive": 40,
+        "unknown": 2808
+      },
+      "38": {
+        "ambiguous": 0,
+        "negative": 645,
+        "positive": 111,
+        "unknown": 2135
+      },
+      "39": {
+        "ambiguous": 0,
+        "negative": 1102,
+        "positive": 81,
+        "unknown": 1577
+      },
+      "4": {
+        "ambiguous": 0,
+        "negative": 1410,
+        "positive": 30,
+        "unknown": 4253
+      },
+      "40": {
+        "ambiguous": 0,
+        "negative": 1099,
+        "positive": 112,
+        "unknown": 3270
+      },
+      "41": {
+        "ambiguous": 0,
+        "negative": 1016,
+        "positive": 116,
+        "unknown": 4210
+      },
+      "42": {
+        "ambiguous": 0,
+        "negative": 1915,
+        "positive": 239,
+        "unknown": 4986
+      },
+      "43": {
+        "ambiguous": 0,
+        "negative": 1346,
+        "positive": 24,
+        "unknown": 3693
+      },
+      "44": {
+        "ambiguous": 0,
+        "negative": 1567,
+        "positive": 24,
+        "unknown": 3384
+      },
+      "45": {
+        "ambiguous": 0,
+        "negative": 1216,
+        "positive": 5,
+        "unknown": 4377
+      },
+      "46": {
+        "ambiguous": 0,
+        "negative": 710,
+        "positive": 2,
+        "unknown": 2807
+      },
+      "47": {
+        "ambiguous": 0,
+        "negative": 824,
+        "positive": 22,
+        "unknown": 4275
+      },
+      "48": {
+        "ambiguous": 0,
+        "negative": 435,
+        "positive": 36,
+        "unknown": 2483
+      },
+      "49": {
+        "ambiguous": 0,
+        "negative": 420,
+        "positive": 56,
+        "unknown": 1978
+      },
+      "5": {
+        "ambiguous": 0,
+        "negative": 1874,
+        "positive": 8,
+        "unknown": 4921
+      },
+      "6": {
+        "ambiguous": 0,
+        "negative": 480,
+        "positive": 5,
+        "unknown": 3843
+      },
+      "7": {
+        "ambiguous": 0,
+        "negative": 1101,
+        "positive": 102,
+        "unknown": 4845
+      },
+      "8": {
+        "ambiguous": 0,
+        "negative": 1098,
+        "positive": 67,
+        "unknown": 3292
+      },
+      "9": {
+        "ambiguous": 0,
+        "negative": 530,
+        "positive": 248,
+        "unknown": 4218
+      }
+    },
+    "native_time_steps": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "view_id": "transaction_node"
+}

@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 375,
+      "positive": 328,
+      "rows": 703,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 1745,
+      "positive": 1524,
+      "rows": 3269,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 373,
+      "positive": 326,
+      "rows": 699,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78",
+  "dataset_id": "ethereum_fraud",
+  "fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.indices.npz",
+  "indices_sha256": "190eeb4743c24f3fd08d184171b3715aeaa8f5c3a3c9bfeeb51b249bdc9baedc",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "duplicate_address_policy": "all non-identical duplicate address rows quarantined; conflicting labels explicitly AMBIGUOUS",
+    "seed": 42,
+    "strategy": "stratified_unique_address"
+  },
+  "schema_version": "1.0.0",
+  "split_id": "ethereum_fraud_stratified_address_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

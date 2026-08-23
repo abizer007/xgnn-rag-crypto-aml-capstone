@@ -1,5 +1,6 @@
 """Registered feed-forward and sparse graph-neural models."""
 
+from cetra_aml.models.cetra_guard import CETRAGuard, GraphUtilityGate, GuardLoss, GuardOutput
 from cetra_aml.models.cetra_motif import (
     PHASE7_MODELS,
     CetraMotifModel,
@@ -19,8 +20,12 @@ __all__ = [
     "PHASE7_MODELS",
     "SUPPORTED_MODELS",
     "TEMPORAL_MODELS",
+    "CETRAGuard",
     "CetraMotifModel",
     "FeedForwardMLP",
+    "GraphUtilityGate",
+    "GuardLoss",
+    "GuardOutput",
     "TemporalTransactionModel",
     "TransactionGNN",
     "build_cetra_motif_model",

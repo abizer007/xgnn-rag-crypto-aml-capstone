@@ -1,0 +1,8 @@
+schema_version: 1.0.0
+profile: smoke
+result_scope: OFFLINE_CPU_CONTRACT_SMOKE
+row_limits: {train: 4000, validation: 2000, test: 1000}
+training:
+  maximum_epochs: 1
+  early_stopping_patience: 1
+  head_epochs: 1

@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "partition_indices_disjoint",
+    "supervised_labels_known_only",
+    "unknown_not_negative",
+    "ambiguous_not_supervised",
+    "locked_test_declared"
+  ],
+  "dataset_id": "ethereum_fraud",
+  "fingerprint": "23c4a86902bd833055d2e931fdfa2662988fea3218a7789cd724e36a7d84cd0c",
+  "partition_overlap_count": 0,
+  "passed": true,
+  "preprocessing_fit_partition": "train_only",
+  "schema_version": "1.0.0",
+  "split_id": "ethereum_fraud_stratified_address_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_used_for_model_selection": false,
+  "unknown_or_ambiguous_supervised_count": 0
+}

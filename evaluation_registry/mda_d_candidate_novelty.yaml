@@ -1,0 +1,41 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+candidate_thesis:
+  statement: Predictive representation should match AML supervision granularity.
+  status: CANDIDATE_THESIS
+  prohibited_claims:
+  - PROVEN
+  - NOVEL
+  - STATE_OF_THE_ART
+  - FIRST
+components:
+- component: Ethereum feature-first ladder
+  prior_art_analogue: Farrugia et al. 2020 account-feature classification
+  difference: Quarantined duplicate identifiers and immutable exactly-once split protocol
+  provenance: REPOSITORY_BASELINE
+  novelty_risk: HIGH_IF_CLAIMED_AS_NEW
+  literature_audit_status: VERIFIED_PRECEDENT
+- component: DeepSets subgraph control
+  prior_art_analogue: permutation-invariant set learning and RevClassify_DS
+  difference: Core-only topology-free falsification role in the local protocol
+  provenance: STANDARD_ARCHITECTURE
+  novelty_risk: HIGH_IF_CLAIMED_AS_NEW
+  literature_audit_status: VERIFIED_PRECEDENT
+- component: GIN and GraphSAGE pooled subgraph baselines
+  prior_art_analogue: standard graph-level message passing
+  difference: Consumer-GPU core-only Elliptic2 protocol
+  provenance: LITERATURE_STANDARD_ARCHITECTURE
+  novelty_risk: HIGH_IF_CLAIMED_AS_NEW
+  literature_audit_status: VERIFIED_PRECEDENT
+- component: Source/sink/interior role pooling
+  prior_art_analogue: RevTrack and RevClassify sender/receiver/boundary emphasis
+  difference: Deterministic core-role pooling without external sender/receiver expansion
+  provenance: LITERATURE_ADAPTED
+  novelty_risk: SUBSTANTIAL_EQUIVALENCE_RISK
+  literature_audit_status: VERIFIED_PRECEDENT
+- component: CETRA-SHAPE
+  prior_art_analogue: GLASS, GNNSeg, RevClassify, GIN plus summary fusion
+  difference: NOT_IMPLEMENTED_BECAUSE_TOPOLOGY_VALUE_GATE_DID_NOT_PASS
+  provenance: IN_HOUSE_CANDIDATE_NOT_IMPLEMENTED
+  novelty_risk: PENDING_BROADER_AUDIT
+  literature_audit_status: GATE_NOT_PASSED

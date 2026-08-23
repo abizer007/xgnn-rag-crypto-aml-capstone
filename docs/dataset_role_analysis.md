@@ -6,12 +6,12 @@ are not assigned from folder names alone.
 
 | Dataset | Natural unit | Selected role | Supported emphasis | Explicit exclusion |
 |---|---|---|---|---|
-| Elliptic | Bitcoin transaction node | Primary node-classification benchmark | chronological snapshots, partial labels | no named raw amount or address identity |
-| Elliptic++ | transaction and wallet address | Multi-view secondary benchmark | transaction, address and bipartite views | never auto-concatenate with Elliptic |
+| Elliptic | Bitcoin transaction node | Primary node-classification benchmark; technically ready | chronological snapshots, partial labels | no named raw amount or address identity |
+| Elliptic++ | transaction and wallet address | Transaction view technically ready; other views pending | transaction, address and bipartite views | never auto-concatenate with Elliptic |
 | AMLSim example | simulated transaction edge / alert subgraph | Phase 3 real-local execution benchmark | splits, graphs, causal windows, motifs | not a newly executed commit-pinned simulator run |
 | IBM AML | bank-account transaction edge | Synthetic laundering-pattern benchmark | timestamps, currencies and source pattern files | variants are not interchangeable |
-| Elliptic2 | labelled cluster subgraph | Intended large-scale subgraph benchmark | disjoint-subgraph research | blocked by zero-byte partial acquisition |
-| Ethereum fraud | account row | Ethereum account robustness benchmark | stratified/inductive account classification | no native graph or event timeline |
+| Elliptic2 | labelled cluster subgraph | Bounded sparse subgraph view technically ready | component split with disclosed shared background | no transaction-label or dense-background claim |
+| Ethereum fraud | account row | Quarantined unique-address view technically ready | stratified account classification | no native graph/event timeline; source contradiction unresolved |
 | AMLworld | unknown locally | Conditional external benchmark | none until access is resolved | never substitute IBM AML |
 | IEEE-CIS | payment transaction row | Tabular financial-fraud transfer benchmark | relative-time/grouped splits when training files exist | no cryptocurrency or native graph claim |
 | PaySim | simulated payment edge | Synthetic pipeline robustness | temporal and derived account-graph views | no real or cryptocurrency claim |

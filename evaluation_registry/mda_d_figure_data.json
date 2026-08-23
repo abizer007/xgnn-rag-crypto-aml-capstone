@@ -1,0 +1,191 @@
+{
+  "figures": {
+    "elliptic2_topology_controls_validation": {
+      "conclusion": "SUBGRAPH_TOPOLOGY_VALUE_NOT_SUPPORTED",
+      "dataset": "elliptic2",
+      "model": "gin_subgraph",
+      "no_edge_pr_auc": 0.026809959884652595,
+      "partition": "validation",
+      "real_pr_auc": 0.027245291245222902,
+      "real_vs_shuffled_delta": 0.0013544269544227203,
+      "reason": "positive deltas are small, single-seed development diagnostics and not a clear material gain",
+      "schema_version": "1.0.0",
+      "shuffled_pr_auc": 0.025890864290800182,
+      "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+      "subgraph_topology_delta": 0.00043533136057030686,
+      "task": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"
+    },
+    "graph_utility_by_target_granularity": [
+      {
+        "best_supported_architecture_family": "feature_first",
+        "blockchain": "Bitcoin",
+        "dataset": "elliptic",
+        "evidence_source": "frozen_mda_c",
+        "feature_baseline_pr_auc": 0.948054,
+        "feature_richness": "93 native transaction attributes",
+        "graph_baseline_pr_auc": 0.946494,
+        "graph_semantics": "transaction_flow",
+        "graph_utility_supported": false,
+        "positive_prevalence": null,
+        "real_vs_shuffled_delta": 2.704768150563197e-05,
+        "target_unit": "transaction_node"
+      },
+      {
+        "best_supported_architecture_family": "feature_first_hgb",
+        "blockchain": "Ethereum",
+        "dataset": "ethereum_fraud",
+        "evidence_source": "mda_d_canonical_single_seed",
+        "feature_baseline_pr_auc": 0.9976123240665082,
+        "feature_richness": "34 train-available numeric account KPIs",
+        "graph_baseline_pr_auc": null,
+        "graph_semantics": "UNAVAILABLE_SOURCE_HAS_NO_EDGE_TABLE",
+        "graph_utility_supported": "INAPPLICABLE",
+        "positive_prevalence": 0.4665718349928876,
+        "real_vs_shuffled_delta": null,
+        "target_unit": "account_address"
+      },
+      {
+        "best_supported_architecture_family": "INCONCLUSIVE_WEAK_GRAPH_RANKING",
+        "blockchain": "Bitcoin",
+        "dataset": "elliptic2",
+        "evidence_source": "mda_d_canonical_and_validation_controls_single_seed",
+        "feature_baseline_pr_auc": 0.025739560520075144,
+        "feature_richness": "27 deterministic structural summaries and 8 structural node fields; background-native attributes not activated",
+        "graph_baseline_pr_auc": 0.02761663525007016,
+        "graph_semantics": "directed_labelled_core",
+        "graph_utility_supported": false,
+        "positive_prevalence": 0.022711103814370928,
+        "real_vs_shuffled_delta": 0.0013544269544227203,
+        "target_unit": "connected_component_subgraph"
+      }
+    ],
+    "model_progression_by_task": {
+      "elliptic2_test": [
+        {
+          "balanced_accuracy": 0.5355000020239993,
+          "context_regime": "core_only",
+          "f1": 0.051815181518151815,
+          "graph_control": "real",
+          "mcc": 0.022892834646813364,
+          "model": "summary_hgb",
+          "pr_auc": 0.025739560520075144,
+          "pr_lift": 1.1333469623694774,
+          "precision": 0.027812223206377325,
+          "predicted_positives": 5645,
+          "prevalence": 0.022711103814370928,
+          "recall": 0.3783132530120482,
+          "roc_auc": 0.5477306245926701
+        },
+        {
+          "balanced_accuracy": 0.5465544111713964,
+          "context_regime": "core_only",
+          "f1": 0.051308683007893645,
+          "graph_control": "none",
+          "mcc": 0.027743845474189996,
+          "model": "deepsets",
+          "pr_auc": 0.02665138740427874,
+          "pr_lift": 1.17349590852623,
+          "precision": 0.026809942472593076,
+          "predicted_positives": 9213,
+          "prevalence": 0.022711103814370928,
+          "recall": 0.5951807228915663,
+          "roc_auc": 0.5591915202528112
+        },
+        {
+          "balanced_accuracy": 0.5406222043510587,
+          "context_regime": "core_only",
+          "f1": 0.050119808306709264,
+          "graph_control": "real",
+          "mcc": 0.024239076561636114,
+          "model": "graphsage_subgraph",
+          "pr_auc": 0.02761663525007016,
+          "pr_lift": 1.2159970504205593,
+          "precision": 0.026143110092698676,
+          "predicted_positives": 9601,
+          "prevalence": 0.022711103814370928,
+          "recall": 0.6048192771084338,
+          "roc_auc": 0.5539648795652989
+        },
+        {
+          "balanced_accuracy": 0.5427194723568931,
+          "context_regime": "core_only",
+          "f1": 0.050565806912019576,
+          "graph_control": "real",
+          "mcc": 0.025467659065446402,
+          "model": "boundary_gin",
+          "pr_auc": 0.0274936648886913,
+          "pr_lift": 1.2105825024362797,
+          "precision": 0.026399829678518203,
+          "predicted_positives": 9394,
+          "prevalence": 0.022711103814370928,
+          "recall": 0.5975903614457831,
+          "roc_auc": 0.5538266404176455
+        }
+      ],
+      "ethereum_test": [
+        {
+          "balanced_accuracy": 0.6868292682926829,
+          "context_regime": "same_account_row_only",
+          "f1": 0.7106598984771574,
+          "graph_control": "real",
+          "mcc": 0.39196330564312676,
+          "model": "logistic_regression",
+          "pr_auc": 0.8628613491093083,
+          "pr_lift": 1.849364415926353,
+          "precision": 0.6086956521739131,
+          "predicted_positives": 460,
+          "prevalence": 0.4665718349928876,
+          "recall": 0.8536585365853658,
+          "roc_auc": 0.8726747967479674
+        },
+        {
+          "balanced_accuracy": 0.9689471544715447,
+          "context_regime": "same_account_row_only",
+          "f1": 0.9666666666666667,
+          "graph_control": "real",
+          "mcc": 0.9372392323940256,
+          "model": "random_forest",
+          "pr_auc": 0.996220139646435,
+          "pr_lift": 2.135191335888548,
+          "precision": 0.9608433734939759,
+          "predicted_positives": 332,
+          "prevalence": 0.4665718349928876,
+          "recall": 0.9725609756097561,
+          "roc_auc": 0.9968861788617885
+        },
+        {
+          "balanced_accuracy": 0.9841869918699186,
+          "context_regime": "same_account_row_only",
+          "f1": 0.983206106870229,
+          "graph_control": "real",
+          "mcc": 0.9685629900817836,
+          "model": "histogram_gradient_boosting",
+          "pr_auc": 0.9976123240665082,
+          "pr_lift": 2.138175194569376,
+          "precision": 0.9847094801223242,
+          "predicted_positives": 327,
+          "prevalence": 0.4665718349928876,
+          "recall": 0.9817073170731707,
+          "roc_auc": 0.9978943089430895
+        },
+        {
+          "balanced_accuracy": 0.9211260162601627,
+          "context_regime": "same_account_row_only",
+          "f1": 0.9157733537519143,
+          "graph_control": "real",
+          "mcc": 0.8427660710378275,
+          "model": "mlp",
+          "pr_auc": 0.9564885963473779,
+          "pr_lift": 2.0500350098542888,
+          "precision": 0.92,
+          "predicted_positives": 325,
+          "prevalence": 0.4665718349928876,
+          "recall": 0.9115853658536586,
+          "roc_auc": 0.9542439024390243
+        }
+      ]
+    }
+  },
+  "schema_version": "1.0.0",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_D"
+}

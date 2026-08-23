@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from collections.abc import Mapping
 from pathlib import Path
@@ -9,6 +10,19 @@ from pathlib import Path
 from cetra_aml.data.integrity import sha256_file, stable_sha256
 from cetra_aml.data.models import JsonRecord
 from cetra_aml.schema_validation import validate_record
+
+
+def _artifact_checksum_matches(path: Path, expected: str) -> bool:
+    """Accept byte-exact or Git-LF hashes for tracked text, and exact hashes for binaries."""
+    if sha256_file(path) == expected:
+        return True
+    if path.suffix.lower() not in {".json", ".yaml", ".yml"}:
+        return False
+    payload = path.read_bytes()
+    if b"\r\n" not in payload:
+        return False
+    normalized = payload.replace(b"\r\n", b"\n")
+    return hashlib.sha256(normalized).hexdigest() == expected
 
 
 class SplitImmutabilityError(ValueError):
@@ -91,7 +105,7 @@ def validate_registered_split(path: Path, *, repository_root: Path) -> JsonRecor
             artifact = repository_root / str(raw["ids_file"])
             if not artifact.is_file():
                 issues.append({"code": "IDS_FILE_MISSING", "partition": partition})
-            elif sha256_file(artifact) != raw["ids_checksum"]:
+            elif not _artifact_checksum_matches(artifact, str(raw["ids_checksum"])):
                 issues.append({"code": "IDS_CHECKSUM_MISMATCH", "partition": partition})
     return {
         "split_id": manifest["split_id"],

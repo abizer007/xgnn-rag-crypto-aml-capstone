@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase8_figure_data.schema.json",
+  "title": "Phase 8 machine-readable figure tables",
+  "type": "object",
+  "required": ["schema_version", "phase", "tables", "claim_limit"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 8},
+    "tables": {
+      "type": "object",
+      "required": ["method_metrics", "rare_event_tradeoffs", "probability_distributions", "label_retention_curves", "synthetic_realism", "compute_performance"],
+      "properties": {
+        "method_metrics": {"type": "array", "minItems": 22, "items": {"type": "object"}},
+        "rare_event_tradeoffs": {"type": "array", "minItems": 20, "items": {"type": "object"}},
+        "probability_distributions": {"type": "array", "minItems": 20, "items": {"type": "object"}},
+        "label_retention_curves": {"type": "array", "minItems": 30, "items": {"type": "object"}},
+        "synthetic_realism": {"type": "object"},
+        "compute_performance": {"type": "array", "minItems": 20, "items": {"type": "object"}}
+      },
+      "additionalProperties": false
+    },
+    "claim_limit": {"type": "string"}
+  },
+  "additionalProperties": false
+}

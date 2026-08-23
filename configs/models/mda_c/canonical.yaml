@@ -1,0 +1,46 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+dataset: elliptic
+maximum_timestep: 41
+legacy_holdout_policy: NOT_ACCESSED
+seed: 42
+threshold: 0.5
+selection_metric: mean_future_fold_pr_auc
+gate_refitting_protocol: REFIT_EACH_FOLD_FROM_EARLIER_OOF_ONLY
+compute:
+  device: cuda
+  allow_cpu_fallback: false
+  mixed_precision: fp32
+feature_expert:
+  provenance: REPOSITORY_BASELINE
+  estimator: histogram_gradient_boosting
+  learning_rate: 0.08
+  max_iter: 100
+  max_leaf_nodes: 31
+  feature_policy: STRICT_SOURCE_LOCAL_93
+temporal_expert:
+  provenance: REPOSITORY_BASELINE
+  family: mda_b_temporal_gnn
+  hidden_dim: 32
+  dropout: 0.2
+  maximum_epochs: 12
+  smoke_epochs: 1
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  available_channels: [temporal]
+  precision: fp32
+gate:
+  provenance: IN_HOUSE_CANDIDATE
+  hidden_dim: 8
+  maximum_epochs: 120
+  smoke_epochs: 5
+  learning_rate: 0.01
+  weight_decay: 0.0001
+  no_harm_margin: 0.0
+  candidates:
+    - {candidate_id: guard-tau1-h1, correction_bound: 1.0, no_harm_weight: 1.0, correction_weight: 0.01}
+    - {candidate_id: guard-tau1-h2, correction_bound: 1.0, no_harm_weight: 2.0, correction_weight: 0.01}
+    - {candidate_id: guard-tau2-h1, correction_bound: 2.0, no_harm_weight: 1.0, correction_weight: 0.01}
+    - {candidate_id: guard-tau2-h2, correction_bound: 2.0, no_harm_weight: 2.0, correction_weight: 0.01}
+graph_controls: [real, none, shuffled]
+variants: [feature, temporal, naive_fusion, static_gate, reliability_gate, cetra_guard]

@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: yelpchi_review_node_v1
+dataset_identifier: yelpchi
+observation_unit: Yelp review node
+identifier_column: native_matrix_row_index
+target_column: label
+positive_class_meaning: source Yelp-filter spam/fraud review label 1
+negative_class_meaning: source legitimate review label 0
+excluded_labels: [unknown, ambiguous]
+unknown_label_policy: exclude absent or unknown labels from supervised loss, weights, and metrics
+split_identifiers: [yelpchi_inductive_node_v1]
+feature_set_identifiers: [yelpchi_native_sparse_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - This is a review-spam robustness task and is not cryptocurrency AML evidence.
+  - Native relations have no verified temporal ordering.
+  - Dataset-file terms remain pending verification.

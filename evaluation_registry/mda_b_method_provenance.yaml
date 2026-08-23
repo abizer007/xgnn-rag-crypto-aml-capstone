@@ -1,0 +1,44 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+exact_paper_reproduction_claimed: false
+methods:
+- method: histogram_gradient_boosting
+  category: REPOSITORY_BASELINE
+  why_included: strong Phase-4-compatible feature baseline
+  local_adaptation: train-only strict Elliptic local features
+  major_difference: local protocol, not a cited-paper reproduction
+- method: gcn
+  category: LITERATURE_STANDARD_ARCHITECTURE
+  why_included: standard graph baseline
+  local_adaptation: directed sparse transaction-node graph
+  major_difference: source-faithful local implementation
+- method: graphsage
+  category: LITERATURE_STANDARD_ARCHITECTURE
+  why_included: standard neighborhood aggregation baseline
+  local_adaptation: incoming directed transaction flow
+  major_difference: source-faithful local implementation
+- method: gat
+  category: LITERATURE_STANDARD_ARCHITECTURE
+  why_included: standard attention graph baseline
+  local_adaptation: sparse destination attention
+  major_difference: source-faithful local implementation
+- method: temporal_gnn
+  category: CETRA_COMPONENT
+  why_included: test causal temporal value
+  local_adaptation: transaction-as-event native-step predecessor context
+  major_difference: not AMLSim account history
+- method: cetra_motif_elliptic
+  category: ADAPTED_CETRA_METHOD
+  why_included: test portable structural/motif value
+  local_adaptation: availability-masked transaction-node channels
+  major_difference: unsupported relations and heads disabled
+- method: cetra_rare_frozen
+  category: ADAPTED_CETRA_METHOD
+  why_included: test unchanged Phase-8 loss portability
+  local_adaptation: training-only Elliptic weights
+  major_difference: transaction-node target
+- method: cetra_rare_adapted
+  category: ADAPTED_CETRA_METHOD
+  why_included: bounded target-domain loss adaptation
+  local_adaptation: validation-predeclared rarity coefficients
+  major_difference: transaction-node target

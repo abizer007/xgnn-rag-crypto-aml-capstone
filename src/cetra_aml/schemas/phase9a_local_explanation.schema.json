@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase9a_local_explanation.schema.json",
+  "title": "CETRA-AML Phase 9A local feature explanation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "explanation_id", "target_hash", "dataset", "target_unit", "source_label", "outcome_cohort", "model_id", "model_fingerprint", "preprocessing_fingerprint", "feature_order_fingerprint", "explainer", "explainer_version", "background_fingerprint", "prediction_probability", "predicted_class", "base_value", "output_space", "features", "additive_reconstruction", "non_causal", "legal_conclusion", "privacy", "explanation_checksum", "investigator_summary"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "explanation_id": {"type": "string", "minLength": 8},
+    "target_hash": {"type": "string", "pattern": "^[0-9a-f]{24}$"},
+    "dataset": {"const": "ethereum_fraud"},
+    "target_unit": {"const": "account_address"},
+    "source_label": {"type": "integer", "enum": [0, 1]},
+    "outcome_cohort": {"type": "string", "enum": ["TP", "TN", "FP", "FN"]},
+    "model_id": {"type": "string", "minLength": 8},
+    "model_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "preprocessing_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "feature_order_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "explainer": {"const": "tree_shap"},
+    "explainer_version": {"type": "string"},
+    "background_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "prediction_probability": {"type": "number", "minimum": 0, "maximum": 1},
+    "predicted_class": {"type": "integer", "enum": [0, 1]},
+    "base_value": {"type": "number"},
+    "output_space": {"const": "probability"},
+    "features": {"type": "array", "minItems": 34, "maxItems": 34, "items": {"$ref": "#/$defs/feature"}},
+    "additive_reconstruction": {"type": "number"},
+    "non_causal": {"const": true},
+    "legal_conclusion": {"const": false},
+    "privacy": {"const": "STABLE_SALTED_HASH_ONLY_NO_RAW_ADDRESS"},
+    "explanation_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "investigator_summary": {"type": "string", "minLength": 20}
+  },
+  "$defs": {
+    "feature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["feature_id", "source_name", "display_name", "semantic_family", "source_raw_value", "source_value_status", "model_input_value", "imputed_for_model", "train_percentile", "train_range_status", "shap_value", "direction", "rank", "source_provenance", "semantics_status"],
+      "properties": {
+        "feature_id": {"type": "string"},
+        "source_name": {"type": "string"},
+        "display_name": {"type": "string"},
+        "semantic_family": {"type": "string"},
+        "source_raw_value": {"type": ["number", "null"]},
+        "source_value_status": {"enum": ["MISSING", "ZERO", "OBSERVED"]},
+        "model_input_value": {"type": "number"},
+        "imputed_for_model": {"type": "boolean"},
+        "train_percentile": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+        "train_range_status": {"enum": ["MISSING", "TRAIN_REFERENCE_UNAVAILABLE", "WITHIN_TRAIN_RANGE", "OUTSIDE_TRAIN_RANGE"]},
+        "shap_value": {"type": "number"},
+        "direction": {"enum": ["RISK_INCREASING_MODEL_EVIDENCE", "RISK_DECREASING_MODEL_EVIDENCE", "NEUTRAL_OR_SMALL_CONTRIBUTION"]},
+        "rank": {"type": "integer", "minimum": 1, "maximum": 34},
+        "source_provenance": {"type": "string"},
+        "semantics_status": {"const": "SEMANTICS_UNVERIFIED"}
+      }
+    }
+  }
+}

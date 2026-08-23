@@ -1,0 +1,91 @@
+{
+  "claim_boundary": "DESCRIPTIVE_ONLY_DIFFERENT_PREVALENCE_AND_TASK_SEMANTICS",
+  "datasets": {
+    "amlsim": [
+      {
+        "evidence_role": "PHASE4_SMOKE_NOT_FULL_CANONICAL",
+        "f1_at_0_5": 0.02710027100271003,
+        "model": "phase4_logistic_temporal_smoke",
+        "pr_auc": 0.018376236674286315,
+        "stage": "feature_baseline"
+      },
+      {
+        "evidence_role": "FROZEN_PHASE5_SINGLE_SEED",
+        "f1_at_0_5": 0.0,
+        "model": "gat",
+        "pr_auc": 0.0073903614501212665,
+        "stage": "static_gnn"
+      },
+      {
+        "evidence_role": "FROZEN_PHASE6_SINGLE_SEED",
+        "f1_at_0_5": 0.0,
+        "model": "temporal_gnn",
+        "pr_auc": 0.03935036504537743,
+        "stage": "temporal_gnn"
+      },
+      {
+        "evidence_role": "FROZEN_PHASE7_SINGLE_SEED",
+        "f1_at_0_5": 0.0,
+        "model": "cetra_motif",
+        "pr_auc": 0.333865428138755,
+        "stage": "cetra"
+      },
+      {
+        "evidence_role": "FROZEN_PHASE8_SINGLE_SEED",
+        "f1_at_0_5": 0.0,
+        "model": "cetra_rare",
+        "pr_auc": 0.48997803942242024,
+        "stage": "cetra_rare"
+      }
+    ],
+    "elliptic": [
+      {
+        "evidence_role": "MDA_B_CANONICAL_SINGLE_SEED",
+        "f1_at_0_5": 0.5454545454545454,
+        "model": "feature_baseline",
+        "pr_auc": 0.5369395943644613,
+        "pr_lift": 11.635007239647553,
+        "prevalence": 0.04614862572107228,
+        "stage": "feature_baseline"
+      },
+      {
+        "evidence_role": "MDA_B_CANONICAL_SINGLE_SEED",
+        "f1_at_0_5": 0.11007841998257334,
+        "model": "gat",
+        "pr_auc": 0.05533136273758459,
+        "pr_lift": 1.1989818087328072,
+        "prevalence": 0.04614862572107228,
+        "stage": "static_gnn"
+      },
+      {
+        "evidence_role": "MDA_B_CANONICAL_SINGLE_SEED",
+        "f1_at_0_5": 0.3843283582089552,
+        "model": "temporal_gnn",
+        "pr_auc": 0.39131871318999306,
+        "pr_lift": 8.47953123360963,
+        "prevalence": 0.04614862572107228,
+        "stage": "temporal_gnn"
+      },
+      {
+        "evidence_role": "MDA_B_CANONICAL_SINGLE_SEED",
+        "f1_at_0_5": 0.17371937639198218,
+        "model": "cetra_motif_elliptic",
+        "pr_auc": 0.35490905175923626,
+        "pr_lift": 7.6905659965769795,
+        "prevalence": 0.04614862572107228,
+        "stage": "cetra"
+      },
+      {
+        "evidence_role": "MDA_B_CANONICAL_SINGLE_SEED",
+        "f1_at_0_5": 0.09728183118741059,
+        "model": "cetra_rare_adapted",
+        "pr_auc": 0.22265435720062524,
+        "pr_lift": 4.824723460810607,
+        "prevalence": 0.04614862572107228,
+        "stage": "cetra_rare"
+      }
+    ]
+  },
+  "schema_version": "1.0.0",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_B"
+}

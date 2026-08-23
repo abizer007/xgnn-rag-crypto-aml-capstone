@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase9a_evidence.schema.json",
+  "type": "object",
+  "required": ["schema_version", "sprint_id", "status", "model", "explainee_verification", "environment", "explainer", "additivity", "top_global_features", "source_paper_alignment", "local_explanations", "shortcut_audit", "stability_diagnostics", "dependence_sensitivity", "compute", "limitations", "tasks", "xai_path_decision"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "PHASE_9A_FEATURE_EXPLAINABILITY"},
+    "status": {"const": "PARTIAL_EVIDENCE_GATED"},
+    "model": {"type": "object"},
+    "explainee_verification": {"type": "object", "properties": {"status": {"const": "EXACT_PREDICTION_PARITY"}}, "required": ["status"]},
+    "environment": {"type": "object"},
+    "explainer": {"type": "object", "properties": {"background_partition": {"const": "train_only"}, "canonical_output_space": {"const": "probability"}}, "required": ["background_partition", "canonical_output_space"]},
+    "additivity": {"type": "object", "properties": {"violation_count": {"const": 0}}, "required": ["violation_count"]},
+    "top_global_features": {"type": "array", "minItems": 10},
+    "source_paper_alignment": {"type": "array", "minItems": 3},
+    "local_explanations": {"type": "object", "properties": {"total": {"const": 703}, "raw_addresses_exported": {"const": false}}, "required": ["total", "raw_addresses_exported"]},
+    "shortcut_audit": {"type": "object"},
+    "stability_diagnostics": {"type": "object"},
+    "dependence_sensitivity": {"type": "object"},
+    "compute": {"type": "object"},
+    "limitations": {"type": "array", "minItems": 8},
+    "tasks": {"type": "object", "properties": {"P046": {"const": "complete"}, "P050": {"const": "complete"}, "phase9_overall": {"const": "partial"}}, "required": ["P046", "P050", "phase9_overall"]},
+    "xai_path_decision": {"enum": ["XAI-PATH-1_CLEAN_AND_STABLE", "XAI-PATH-2_SHORTCUT_DOMINATED", "XAI-PATH-3_PROVENANCE_OR_LEAKAGE_CONCERN", "XAI-PATH-4_EXPLANATION_INSTABILITY"]}
+  }
+}

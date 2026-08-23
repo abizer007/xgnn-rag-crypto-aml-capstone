@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -14,6 +15,15 @@ from cetra_aml.data.integrity import sha256_file, stable_sha256
 from cetra_aml.schema_validation import load_schema
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def _registry_checksum_matches(path: Path, expected: str) -> bool:
+    """Accept byte-exact or Git-LF tracked-text hashes without changing content checks."""
+    payload = path.read_bytes()
+    checksums = {hashlib.sha256(payload).hexdigest()}
+    if path.suffix.lower() in {".json", ".yaml", ".yml"} and b"\r\n" in payload:
+        checksums.add(hashlib.sha256(payload.replace(b"\r\n", b"\n")).hexdigest())
+    return expected in checksums
 
 
 def _yaml(relative: str) -> dict[str, Any]:
@@ -89,7 +99,7 @@ def main() -> int:
     jsonschema.Draft202012Validator(load_schema("phase4_artifact_registry")).validate(artifacts)
     for artifact in artifacts["artifacts"]:
         if "sha256" in artifact and (ROOT / artifact["path"]).is_file():
-            if sha256_file(ROOT / artifact["path"]) != artifact["sha256"]:
+            if not _registry_checksum_matches(ROOT / artifact["path"], artifact["sha256"]):
                 raise ValueError(f"artifact registry checksum mismatch: {artifact['path']}")
     evidence_path = ROOT / "evaluation_registry/phase4_smoke_evidence.json"
     evidence = json.loads(evidence_path.read_text(encoding="utf-8"))

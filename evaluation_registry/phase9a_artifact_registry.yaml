@@ -1,0 +1,45 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+artifacts:
+- artifact: evaluation_registry/phase9a_global_shap.json
+  purpose: canonical global and class-conditional SHAP
+  public_tracked: true
+  local_ignored: false
+  sha256: 20c8f73b9eb2f849e5ebd7ce862d4baaa8cb79f86d4ec7d8aa77f285f72efbf9
+  schema: phase9a evidence contract
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29
+- artifact: evaluation_registry/phase9a_diagnostics.json
+  purpose: train/validation shortcut, stability and sensitivity diagnostics
+  public_tracked: true
+  local_ignored: false
+  sha256: ea0b5dbca4b5d74ac7d23ce78e05f2d8efe66c609e5cb3360b1a799f57c53efe
+  schema: phase9a diagnostics contract
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29
+- artifact: evaluation_registry/phase9a_local_explanations.json
+  purpose: all errors and deterministic correct-example local explanations
+  public_tracked: true
+  local_ignored: false
+  sha256: f351999ea88c6b435090d2d216570fbec83d7b934d3e0ca73e9c91f183ea97b4
+  schema: phase9a_local_explanation.schema.json
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29
+- artifact: evaluation_registry/phase9a_evidence.json
+  purpose: Phase 9A evidence summary
+  public_tracked: true
+  local_ignored: false
+  sha256: 491067fdaea4e599e3985d7f76ef6a192f5d097e4a383fb7915055ecfb34a894
+  schema: phase9a_evidence.schema.json
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29
+- artifact: artifacts/phase9a/canonical_explanations.npz
+  purpose: all 703 canonical attribution vectors
+  public_tracked: false
+  local_ignored: true
+  sha256: f5bfd486b1f062877e2fe4d1439f26c96906bd593f35619179946d1ff75b9f60
+  schema: local npz manifest contract
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29
+- artifact: artifacts/phase9a/canonical_local_explanations.jsonl
+  purpose: all 703 privacy-preserving local explanations
+  public_tracked: false
+  local_ignored: true
+  sha256: cd65595e7bc3b4071173d00ac7ea14b8a872fa9807ca6532366dc58777eb0619
+  schema: phase9a_local_explanation.schema.json per line
+  model_fingerprint: 1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29

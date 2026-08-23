@@ -1,0 +1,52 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+candidate_name: CETRA-GUARD
+provenance: IN_HOUSE_CANDIDATE
+literature_audit_required: true
+novelty_status: PENDING_VERIFICATION
+components:
+  - component: residual connections and sigmoid gates
+    known_precedent: Standard neural architecture mechanisms; FG-EGCN uses residual feature preservation and adaptive gating.
+    local_implementation: Small sigmoid graph-utility gate.
+    difference: No novelty asserted.
+    evidence_required: None for implementation; exclude from novelty claims.
+    novelty_status: STANDARD
+  - component: feature-gated temporal Bitcoin model
+    known_precedent: FG-EGCN combines temporal graph and residual feature representations with a node-wise gate.
+    local_implementation: External HGB feature logit is the immutable anchor rather than a jointly trained hidden feature branch.
+    difference: Cross-fitted external expert evidence and bounded logit correction.
+    evidence_required: Direct protocol and architecture comparison.
+    novelty_status: SUBSTANTIAL_OVERLAP_BOUNDARY_RECORDED
+  - component: bounded feature-anchored graph correction
+    known_precedent: Residual and mixture-of-experts methods are established; exact prior equivalence is unverified.
+    local_implementation: s_guard = s_feature + gate * tau * tanh(s_temporal - s_feature).
+    difference: Exact feature fallback and explicit correction budget.
+    evidence_required: Focused graph/tabular residual literature review.
+    novelty_status: PENDING_VERIFICATION
+  - component: cross-fitted no-harm graph-utility contract
+    known_precedent: Stacking, conservative objectives, OOD gating and graph controls each have precedent.
+    local_implementation: Earlier-only OOF expert logits train a label-free reliability gate with a feature-anchor no-harm penalty.
+    difference: Combined temporal AML protocol and falsification contract.
+    evidence_required: Broader systematic literature audit before publication.
+    novelty_status: CANDIDATE_COMBINATION_ONLY
+sources:
+  - title: Illicit Bitcoin transaction detection via feature-gated temporal graph learning
+    locator: https://doi.org/10.1038/s41598-026-53783-y
+    source_type: peer_reviewed_primary
+    audit_status: VERIFIED_METHOD_OVERLAP
+  - title: EvolveGCN - Evolving Graph Convolutional Networks for Dynamic Graphs
+    locator: https://arxiv.org/abs/1902.10191
+    source_type: primary_paper
+    audit_status: VERIFIED_TEMPORAL_PRECEDENT
+  - title: When Graph Structure Becomes a Liability
+    locator: https://arxiv.org/abs/2604.19514
+    source_type: primary_preprint
+    audit_status: VERIFIED_STRICT_INDUCTIVE_MOTIVATION_NOT_PEER_REVIEWED
+  - title: EvoluNet - Advancing Dynamic Non-IID Transfer Learning on Graphs
+    locator: https://openreview.net/forum?id=anM1M5aoM8
+    source_type: primary_paper
+    audit_status: FUTURE_TRANSFER_ONLY
+  - title: GCAL - Adapting Graph Models to Evolving Domain Shifts
+    locator: https://arxiv.org/abs/2505.16860
+    source_type: primary_preprint
+    audit_status: FUTURE_TRANSFER_ONLY

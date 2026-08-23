@@ -1,0 +1,52 @@
+schema_version: 1.0.0
+environments:
+  - environment_id: historical-cpu-through-mda-b
+    period: PHASE_5_THROUGH_MULTI_DATASET_ACTIVATION_B
+    python: 3.12.13
+    torch: 2.8.0+cpu
+    torch_cuda: null
+    cuda_available: false
+    device_policy: CPU_ORIENTED_AS_RECORDED_PER_EXPERIMENT
+    verification_status: HISTORICAL_FROZEN_EVIDENCE_UNCHANGED
+  - environment_id: rtx4050-cu128-mda-c-20260822
+    timestamp: 2026-08-22T12:28:43+05:30
+    python: 3.12.13
+    torch: 2.8.0+cu128
+    torch_cuda: '12.8'
+    cuda_available: true
+    gpu: NVIDIA GeForce RTX 4050 Laptop GPU
+    compute_capability: '8.9'
+    driver: '592.82'
+    driver_cuda_capability: '13.1'
+    total_vram_mib: 6141
+    initial_vram_usage_mib: 575
+    device_policy: CUDA_REQUIRED_FOR_CANONICAL_MDA_C_NEURAL_RUNS
+    mixed_precision: fp32
+    arithmetic_smoke:
+      operation: 4096x4096_matrix_multiplication
+      result_device: cuda:0
+      finite: true
+      peak_allocated_mib: 248.12
+      peak_reserved_mib: 262.0
+    pip_check: PASS
+    cpu_cuda_parity:
+      graph_forward_backward: PASS
+      mda_b_temporal_core_forward: PASS
+      cetra_guard_forward_backward: PASS
+      tolerance: {rtol: 0.0002, atol: 0.00002}
+    amp_smoke:
+      mode: fp16_autocast
+      finite: true
+      canonical_mode_changed: false
+    bounded_benchmark:
+      fixture: sparse_gcn_8192_nodes_65536_edges_20_inference_iterations
+      seed: 42
+      cpu_seconds: 0.19407630001660436
+      gpu_seconds: 0.03901910001877695
+      speedup: 4.973879457066157
+      peak_allocated_mib: 33.699
+      peak_reserved_mib: 48.0
+      interpretation: ENGINEERING_EVIDENCE_ONLY
+    canonical_cpu_fallbacks: 0
+    cuda_ooms: 0
+    verification_status: CUDA_MIGRATION_COMPLETE

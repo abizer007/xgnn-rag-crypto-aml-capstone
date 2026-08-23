@@ -1,0 +1,146 @@
+schema_version: 1.0.0
+registry_id: cetra-aml-mda-a-target-contracts-v1
+sprint_id: MULTI_DATASET_ACTIVATION_A
+datasets:
+  - dataset_id: amlsim
+    target_unit: transaction_edge
+    target_identifier: TX_ID
+    positive_label_semantics: source transaction is a member of a source-defined AMLSim alert
+    negative_label_semantics: source transaction is not a member of a source-defined AMLSim alert
+    unknown_label_semantics: excluded from supervised loss and metrics; none in the current prepared snapshot
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: data/AMLSim/transactions.csv:IS_FRAUD
+    label_provenance: source alert linkage by TX_ID and ALERT_ID
+    graph_unit: directed account-to-account transaction edge
+    temporal_unit: native simulator step
+    allowed_context_unit: earlier permitted account transaction events
+  - dataset_id: elliptic
+    target_unit: transaction_node
+    target_identifier: txId
+    positive_label_semantics: source class 1 illicit transaction annotation
+    negative_label_semantics: source class 2 licit transaction annotation
+    unknown_label_semantics: source unknown; retained as graph context and excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: elliptic_txs_classes.csv:class
+    label_provenance: Elliptic 2019 release
+    graph_unit: directed transaction-flow graph
+    temporal_unit: native time step 1-49
+    allowed_context_unit: unknown and known transaction nodes subject to split-visible topology
+  - dataset_id: elliptic_plus_plus
+    target_unit: transaction_node
+    target_identifier: txId
+    positive_label_semantics: source transaction class 1
+    negative_label_semantics: source transaction class 2
+    unknown_label_semantics: source transaction class 3; context only, never negative
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: txs_classes.csv:class
+    label_provenance: Elliptic++ Transactions Dataset release
+    graph_unit: directed transaction-flow graph; address and bipartite relations remain separate views
+    temporal_unit: native time step 1-49
+    allowed_context_unit: split-visible transaction nodes; address context only in separately validated views
+    source_tables:
+      - txs_features.csv
+      - txs_classes.csv
+      - txs_edgelist.csv
+      - wallets_features.csv
+      - wallets_classes.csv
+      - AddrAddr_edgelist.csv
+      - AddrTx_edgelist.csv
+      - TxAddr_edgelist.csv
+      - wallets_features_classes_combined.csv
+  - dataset_id: ibm_aml_synthetic
+    target_unit: transaction_edge
+    target_identifier: variant plus source row index
+    positive_label_semantics: source Is Laundering value 1
+    negative_label_semantics: source Is Laundering value 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: variant transaction CSV:Is Laundering
+    label_provenance: IBM AML-Data variant-specific synthetic source
+    graph_unit: directed bank-account transaction edge
+    temporal_unit: source timestamp without inferred timezone
+    allowed_context_unit: same-variant earlier permitted transaction events
+  - dataset_id: elliptic2
+    target_unit: connected_component_subgraph
+    target_identifier: ccId
+    positive_label_semantics: source suspicious/illicit connected-component label
+    negative_label_semantics: source licit connected-component label
+    unknown_label_semantics: excluded from supervised loss and metrics; may remain background context
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: connected_components.csv:ccLabel
+    label_provenance: Elliptic2 release
+    graph_unit: labeled connected-component subgraph within a directed Bitcoin cluster background graph
+    temporal_unit: UNAVAILABLE_IN_LABEL_TABLES
+    allowed_context_unit: member nodes/edges and explicitly governed shared background graph
+  - dataset_id: ethereum_fraud
+    target_unit: account_address
+    target_identifier: Address
+    positive_label_semantics: source community FLAG value 1
+    negative_label_semantics: source selected normal-account FLAG value 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: conflicting duplicate FLAG values are SOURCE_CONFLICT_QUARANTINED and never supervised
+    label_source: Complete.csv:FLAG
+    label_provenance: institutional DOI 10.34894/GKAQYN account-feature release
+    graph_unit: no native graph; account-level tabular record
+    temporal_unit: UNAVAILABLE_AGGREGATE_HISTORY_ONLY
+    allowed_context_unit: same account row only
+  - dataset_id: amlworld
+    target_unit: PENDING_VERIFICATION
+    target_identifier: PENDING_VERIFICATION
+    positive_label_semantics: PENDING_VERIFICATION
+    negative_label_semantics: PENDING_VERIFICATION
+    unknown_label_semantics: preserve unknown; no supervised use while access is blocked
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: UNAVAILABLE
+    label_provenance: UNAVAILABLE
+    graph_unit: PENDING_VERIFICATION
+    temporal_unit: PENDING_VERIFICATION
+    allowed_context_unit: PENDING_VERIFICATION
+  - dataset_id: ieee_cis
+    target_unit: tabular_transaction
+    target_identifier: TransactionID
+    positive_label_semantics: source isFraud value 1
+    negative_label_semantics: source isFraud value 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: train_transaction.csv:isFraud
+    label_provenance: IEEE-CIS competition training table; absent locally
+    graph_unit: no native graph
+    temporal_unit: relative TransactionDT when acquired
+    allowed_context_unit: transaction and keyed identity row only
+  - dataset_id: paysim
+    target_unit: transaction
+    target_identifier: source row with native step
+    positive_label_semantics: source isFraud value 1
+    negative_label_semantics: source isFraud value 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: PaySim CSV:isFraud
+    label_provenance: PaySim1 synthetic source
+    graph_unit: native transaction row; no graph prepared in MDA-A
+    temporal_unit: simulator step
+    allowed_context_unit: earlier permitted PaySim transactions only
+  - dataset_id: yelpchi
+    target_unit: review_node
+    target_identifier: native matrix row index
+    positive_label_semantics: source Yelp-filter spam/fraud benchmark label 1
+    negative_label_semantics: source benchmark label 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: YelpChi.mat:label
+    label_provenance: CARE-GNN packaged YelpChi benchmark
+    graph_unit: review-node multi-relation graph
+    temporal_unit: UNAVAILABLE
+    allowed_context_unit: partition-permitted native review relations
+  - dataset_id: amazon_fraud_graph
+    target_unit: user_node
+    target_identifier: native matrix row index
+    positive_label_semantics: source fraudulent-user benchmark label 1
+    negative_label_semantics: source benchmark label 0
+    unknown_label_semantics: excluded from supervised loss and metrics
+    ambiguous_label_semantics: excluded from supervised loss and metrics
+    label_source: Amazon.mat:label
+    label_provenance: CARE-GNN packaged Amazon benchmark
+    graph_unit: user-node multi-relation graph
+    temporal_unit: UNAVAILABLE
+    allowed_context_unit: partition-permitted native user relations

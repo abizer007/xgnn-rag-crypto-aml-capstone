@@ -1,0 +1,40 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+hypotheses:
+- id: H9A.1
+  statement: TreeSHAP reconstructs the frozen HGB probability under the canonical configuration within the registered numerical tolerance.
+  type: implementation_fidelity_sanity
+  status: SUPPORTED_DIAGNOSTIC
+  evidence: [evaluation_registry/phase9a_evidence.json#additivity]
+  limitation: One saturated case has a 0.000831 residual; additivity is not human-interpretability validation.
+- id: H9A.2
+  statement: Global attribution ranks are stable to deterministic train-only background resampling.
+  type: background_stability_diagnostic
+  status: SUPPORTED_DIAGNOSTIC
+  evidence: [evaluation_registry/phase9a_diagnostics.json#background_resampling_stability]
+  limitation: One model, seed, dataset and fixed validation cohort; formal Phase 10 stability remains open.
+- id: H9A.3
+  statement: Strong predictive evidence is concentrated in a limited feature subset.
+  type: predictive_concentration
+  status: SUPPORTED_SINGLE_SEED
+  evidence: [evaluation_registry/phase9a_evidence.json#shortcut_audit, evaluation_registry/phase9a_diagnostics.json#feature_concentration]
+  limitation: Correlated redundant features and source sampling prevent a causal interpretation.
+- id: H9A.4
+  statement: Part of the local global ranking aligns with source-paper reported important features.
+  type: external_plausibility
+  status: SUPPORTED_DIAGNOSTIC
+  evidence: [evaluation_registry/phase9a_evidence.json#source_paper_alignment]
+  limitation: Different estimator and evaluation protocols; alignment is not correctness proof.
+- id: H9A.5
+  statement: Global ranks are comparatively insensitive while local top-five sets show moderate sensitivity to SHAP dependence assumptions.
+  type: dependence_assumption_sensitivity
+  status: SUPPORTED_DIAGNOSTIC
+  evidence: [evaluation_registry/phase9a_evidence.json#dependence_sensitivity]
+  limitation: Compared probability-space interventional ranks with raw-score path-dependent ranks; magnitudes were not compared.
+- id: H9A.6
+  statement: No direct target-label proxy is present among the 34 HGB inputs.
+  type: safety_audit
+  status: SUPPORTED_DIAGNOSTIC
+  evidence: [evaluation_registry/ethereum_feature_provenance.yaml, evaluation_registry/phase9a_diagnostics.json#target_proxy_audit]
+  limitation: Many source-field semantics remain unverified; absence of a direct proxy is not absence of sampling bias.
+prohibited_status: PROVEN

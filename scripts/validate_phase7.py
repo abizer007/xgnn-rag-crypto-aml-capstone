@@ -89,8 +89,8 @@ def main() -> int:
         (root / "evaluation_registry" / "phase7_evidence.json").read_text(encoding="utf-8")
     )
     validate_record(evidence, "phase7_evidence")
-    if __version__ != "0.7.0":
-        raise ValueError("package version does not identify Phase 7")
+    if __version__ not in {"0.7.0", "0.8.0"}:
+        raise ValueError("package version is incompatible with frozen Phase 7 evidence")
     if evidence["canonical_test_evaluation_count"] != 2 or evidence["test_accessed_before_freeze"]:
         raise ValueError("Phase 7 test firewall evidence is invalid")
     if {run["split_id"] for run in evidence["canonical_runs"]} != {

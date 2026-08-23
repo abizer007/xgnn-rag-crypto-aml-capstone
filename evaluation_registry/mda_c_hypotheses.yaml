@@ -1,0 +1,30 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+allowed_statuses:
+- HYPOTHESIS
+- SUPPORTED_DEVELOPMENT
+- NOT_SUPPORTED
+- INCONCLUSIVE
+hypotheses:
+- id: H-C1
+  statement: A feature-anchored residual temporal model achieves higher mean future-fold PR-AUC than the
+    standalone temporal GNN.
+  status: SUPPORTED_DEVELOPMENT
+- id: H-C2
+  statement: Reliability-aware graph correction performs at least as well as naive graph/feature averaging
+    and ordinary fusion.
+  status: SUPPORTED_DEVELOPMENT
+- id: H-C3
+  statement: The learned graph-utility gate assigns heterogeneous graph reliance rather than collapsing
+    to a constant.
+  status: SUPPORTED_DEVELOPMENT
+- id: H-C4
+  statement: Real temporal graph structure provides greater development value than shuffled/no-edge controls.
+  status: NOT_SUPPORTED
+- id: H-C5
+  statement: Graph correction magnitude changes systematically with causal reliability or drift indicators.
+  status: INCONCLUSIVE
+- id: H-C6
+  statement: Conservative residual fusion reduces catastrophic degradation relative to unconstrained feature-graph
+    fusion.
+  status: NOT_SUPPORTED

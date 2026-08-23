@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -16,6 +17,15 @@ from cetra_aml.data.motifs import load_motif_library, validate_motif_library
 from cetra_aml.data.real_pipeline import validate_amlsim_splits
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def _registry_checksum_matches(path: Path, expected: str) -> bool:
+    """Accept byte-exact or Git-LF tracked-text hashes without changing content checks."""
+    payload = path.read_bytes()
+    checksums = {hashlib.sha256(payload).hexdigest()}
+    if path.suffix.lower() in {".json", ".yaml", ".yml"} and b"\r\n" in payload:
+        checksums.add(hashlib.sha256(payload.replace(b"\r\n", b"\n")).hexdigest())
+    return expected in checksums
 
 
 def _json(relative: str) -> dict[str, Any]:
@@ -96,7 +106,9 @@ def main() -> int:
     for artifact in artifact_registry["artifacts"]:
         artifact_ids.append(str(artifact["artifact_id"]))
         artifact_path = ROOT / str(artifact["path"])
-        if not artifact_path.is_file() or sha256_file(artifact_path) != artifact["checksum"]:
+        if not artifact_path.is_file() or not _registry_checksum_matches(
+            artifact_path, artifact["checksum"]
+        ):
             raise ValueError(f"Phase 3 artifact registry checksum mismatch: {artifact_path}")
     if len(artifact_ids) != len(set(artifact_ids)):
         raise ValueError("duplicate Phase 3 artifact identifier")

@@ -1,0 +1,376 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+large_artifacts_versioned: false
+manifests:
+- experiment_id: mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: e731e17aaa96465e47dbdced232d244cb65d18df0be00862aae9ac9a33bd362e
+  checkpoint_checksum: 929d1fa435eb4232a894388b694dbb8749da198648a60389a10d80f66a62b29b
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d.pr_curve.npz
+      checksum: ac192f9fb153ab3ac71e7a8897743d779b58996c287575c63ab47ca5369bce38
+      points: 5946
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d.predictions.npz
+      checksum: 4f153699b8e233fe0f952a4bb0ca2b94de2d9c0078aa5e21ec659b4580b4ddd3
+    representation_manifest: null
+- experiment_id: mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: 8546678dc2b8e80fa0a6444ad3f80b91b33a0bc1b88dd7fc6385b0fce6c606e1
+  checkpoint_checksum: 74c3d9c9a846278bd30fc615464aeb3b8fb45368433a7edcc063ba8ae3ecc44d
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e.pr_curve.npz
+      checksum: 5c4f27b59b76cec79d5405eb4703f677a0889011c9048efeb90f0f3668681b62
+      points: 6977
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e.predictions.npz
+      checksum: 32617ea4102915763ccf0bd0bd73a3c48a00e9044945fb829612585ebc701ef1
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e.representations.npz
+      checksum: 35cc5ef9239c982a6d73f72989b1cea48b9fcfd757cc1ea01ec1b456dd0adc5e
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: 8546678dc2b8e80fa0a6444ad3f80b91b33a0bc1b88dd7fc6385b0fce6c606e1
+- experiment_id: mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: 83ebc4fa7d5ec39e4ca67ed1095557f29b305a6032e4c4649425df736ef5856b
+  checkpoint_checksum: 1d462fd2a15c5c563fcea9a0781e69a13728bdd287996391998d60b956f2bd99
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5.pr_curve.npz
+      checksum: 3c373aa256eccbe3b4b78bb3d980a75251c393cb6a3dfddb42e766c21a97497d
+      points: 6970
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5.predictions.npz
+      checksum: e59d1d7a560d8b7e9a1051328c30517600e8d5c7cf244676fa01a84d224f4f7d
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5.representations.npz
+      checksum: 4458de99dbd60a1d2633090698ff9cf21c437e6c81a9f85b4bf509d314d811dc
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: 83ebc4fa7d5ec39e4ca67ed1095557f29b305a6032e4c4649425df736ef5856b
+- experiment_id: mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: 0f18001fa40e6c7a02aab4d87d620c93002bb14952c51127b743d1672756e2c2
+  checkpoint_checksum: e5cdb1a448f0d7189e509945707cdade1465fa45b4310c48c80aa76dc262db3c
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4.pr_curve.npz
+      checksum: f8580b455428b52f6458c8663911862c6aee34ea196ed23f0a7d98de48916beb
+      points: 6982
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4.predictions.npz
+      checksum: 5509f5aa44d6a5a05e301335b8248c3f5aa1e9863e7a3fdacade074270c7fc03
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4.representations.npz
+      checksum: 57ecb002374e654c2f03d2123930aad87af474b6b494797a0fbefed5273752bf
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: 0f18001fa40e6c7a02aab4d87d620c93002bb14952c51127b743d1672756e2c2
+- experiment_id: mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: f4b472263923c87eb36b68df645a2403ac451f8ba5c029b919fa225cc3f3fa35
+  checkpoint_checksum: 9c47a233d61b4b676337336d736af5a1fe6b630949b89dbf9c04cd78296aa767
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5.pr_curve.npz
+      checksum: bcb7e1a91533584b9c130a0909e24040ecfebd88394a3b5d8233035f44e6b382
+      points: 6977
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5.predictions.npz
+      checksum: ed0dfc424d974bfe9f3c03a4219940f9b6f1df274eeef159a4dd4ebffe998f4c
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5.representations.npz
+      checksum: 251c9ae963a6729db64bad19b8a8080308cca5c31043b242c04c89476087ebe7
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: f4b472263923c87eb36b68df645a2403ac451f8ba5c029b919fa225cc3f3fa35
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: 8c429ff4a57b5473a06f1756542c81c9ca26da9da0d735931859f75e28a44b38
+  checkpoint_checksum: b91508aa92d3a1ff23c8e376ce5ed761ed6aee6c4d81ed887fdb6f5a70305989
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4.pr_curve.npz
+      checksum: b74935226b055f546282bf1d41fda63b38c8667fae11863ae5978dc88012f267
+      points: 6979
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4.predictions.npz
+      checksum: f3c256676976e5b0ac8ce87c32b1c43fe0c61c964090d26e08f0e9ed3aa8398c
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4.representations.npz
+      checksum: 5bb68929897a04f604dbbc163abe96969877673098808154882641d2dd3282d0
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: 8c429ff4a57b5473a06f1756542c81c9ca26da9da0d735931859f75e28a44b38
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: 7208c534f6f597b7163b33069e937044b857cf1ef0169f6b516393842a03eaad
+  checkpoint_checksum: 00920466c5bc4eb6a1927f17c442dfd0988da685f956d778d0a20680eebfce0d
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce.pr_curve.npz
+      checksum: 6d96268acc13f0fc718ae9d60b24168f0564e07cc012a73811919acdb38e64c2
+      points: 6944
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce.predictions.npz
+      checksum: 2f020f04efcb9d82e513e90df21694c0febbefeeb2fd0be78026d52b737774b9
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce.representations.npz
+      checksum: f6a29344199d2ecf26a03a0347692282772461b0038e00d07b203dbd6e321fca
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: 7208c534f6f597b7163b33069e937044b857cf1ef0169f6b516393842a03eaad
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563
+  feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+  config_fingerprint: dadc82dc86e831e303c14034606557a240aef180d2780516ec0a289a9bb14ebf
+  checkpoint_checksum: dff972423da4f89c43e96fd4e4527fda2010257316bb779b98fc48871c5e54df
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42.pr_curve.npz
+      checksum: d26d37b02384eb04633aa478c1adb881962b1fbc117908a615e7ef003463e625
+      points: 6946
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42.predictions.npz
+      checksum: eb64de15e74fd6c5de25e4aaaff4ae35ae9e8c2f7810f0b6a8d6d238cef999b6
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42.representations.npz
+      checksum: fca3db3ae4de7f35815784797de416a890fdc9ec1f95bcf49f574341bf8a808a
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 74f322d9ace015f50b8f91840b1668474b98c70c27b296dab974d75f6d5c4764
+      model_fingerprint: dadc82dc86e831e303c14034606557a240aef180d2780516ec0a289a9bb14ebf
+- experiment_id: mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: 4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2
+  checkpoint_checksum: 81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f.pr_curve.npz
+      checksum: 942e3bb832c26c899a1af22536fe8389b44a9324fdf4ad52e9d7f64d4a672a1e
+      points: 7140
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f.predictions.npz
+      checksum: 44f212506fd2d3f932a83f76cacc4ac99071e75b6fbb1b963821a79e1661109d
+    representation_manifest: null
+- experiment_id: mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: eea7507cf63d84b12f176200f672f62298e0ab43a20fff4380160f2d8f316012
+  checkpoint_checksum: a7bc7ce83302eee01f2dc2dabef5ef718eac69e190dd98aa129dbde478e86c7c
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55.pr_curve.npz
+      checksum: 49b756bd81cbaaa7bf2886ad31c40ecf05e6d7b42589914112b213a035327672
+      points: 8833
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55.predictions.npz
+      checksum: 0b6f48d0af8df92c26efff57808adf845eca4db3f92872573fed3724503dd927
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55.representations.npz
+      checksum: a98f1c9d3d23dcf39c8e0506f7a9698e8c3a0fba0dd1ca52b77bd2a339bc2e2f
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: eea7507cf63d84b12f176200f672f62298e0ab43a20fff4380160f2d8f316012
+- experiment_id: mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: cd2c909231dc5b70ba0c956438263ff7c13efbd8726d0259e186b8dec8a9fd78
+  checkpoint_checksum: 8d6e0690a1d270101c409d2988f70919df9cb0a4fc04d6fda14f5c90fe7a5c8b
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4.pr_curve.npz
+      checksum: 40b0eb13eb4c65cdb08fe4ad6e0984e54468b5d4eadafdba6960ede2f3fe4475
+      points: 8832
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4.predictions.npz
+      checksum: 3c3c6e89ce8a5247059f314afc6d3d294ac8975e2c5e069acc27a6374c65cf53
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4.representations.npz
+      checksum: b6b22b05a9bb551883f4c3cbe4255b2907706a543ad6a1149a47b9c9de7986b0
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: cd2c909231dc5b70ba0c956438263ff7c13efbd8726d0259e186b8dec8a9fd78
+- experiment_id: mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: 6a843d78a28794367d38eece68a8b4e00c838af8d8eac33eacdd5dd141c936ab
+  checkpoint_checksum: 7c6df8e6f51e5427af73bee30df9720741f1e241a8e807f9f15e69a99cc3dc25
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f.pr_curve.npz
+      checksum: 754920010f04e41e5edd05ff7ee1ea98b3e8bdb0d8f1ff54e606e5696d520a43
+      points: 8832
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f.predictions.npz
+      checksum: 2020f121a0ae7e1513af49ec44e9d808105e323a1f311e2c8cc68041f8999f63
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f.representations.npz
+      checksum: adbdfd9a8b3fcf7de3eda254d985be7f16a22c36fc7a9a89ea38e7f3ef5c3a11
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: 6a843d78a28794367d38eece68a8b4e00c838af8d8eac33eacdd5dd141c936ab
+- experiment_id: mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: e5a660d2d9aa99a445c9d9d1b18ab9899518942f5c367dd61863ce52d578545f
+  checkpoint_checksum: 927b9b1be81d79613f87d22dc1d9e81d84c567c871f18e84477c5d054c7db468
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.pr_curve.npz
+      checksum: d19af4c39d5cd0e5aab3356212eafcd4aa7f98d6a7d013208869c7ba4e6f3f41
+      points: 8830
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.predictions.npz
+      checksum: de9fa1c08e511479a2d412b18c412bf84a2f50773a7b92c879bde2c334ef07d2
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.representations.npz
+      checksum: 9afc3c544747ff174e1da03a8fbb03daa1115e58d38b77a988674eb541980655
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: e5a660d2d9aa99a445c9d9d1b18ab9899518942f5c367dd61863ce52d578545f
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: 61c2f1f5af31825f3cb461d886012a1ee0050db8e14ca6d45dadbaa85d0588d3
+  checkpoint_checksum: 26b3604b64572458d4f53e72e7062e2809727946024eb8b73f04485a1d93ee3c
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.pr_curve.npz
+      checksum: de9cafaf0ac30ad3396814a326a1cf1b333b3c4dc3fe55f7cb56522a7892fdbc
+      points: 8838
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.predictions.npz
+      checksum: 15cb22a21333d84ae4181dff4ae1c92b26bada715e276d05530026caad6f3e81
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.representations.npz
+      checksum: 14ca083651598bd49b3cea018da77087f897f6a9e9ee873a1767342c761c40b0
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: 61c2f1f5af31825f3cb461d886012a1ee0050db8e14ca6d45dadbaa85d0588d3
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: 1f0953223587ab94319af28a06aa6551599799d422882683b3779995ec0732b3
+  checkpoint_checksum: 33aff4a10fe8b0ec69291836d2466550aa18c37a94b2356f55b6c9cedd61931b
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee.pr_curve.npz
+      checksum: fedc9961a69d211aeea556d589fee64d5f6245ec8bad2c760878a5b795acc15e
+      points: 8790
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee.predictions.npz
+      checksum: d8a08269851a92ef15d9d3be1fc89d21baa8a7aa8f8728d6e9001f2766e393d8
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee.representations.npz
+      checksum: f4e18751c08ed6e311389fe5a12ae7ffc323baff69371b615cdb206b4cc4e8b8
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: 1f0953223587ab94319af28a06aa6551599799d422882683b3779995ec0732b3
+- experiment_id: mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf
+  dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  prepared_checksum: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  split_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+  config_fingerprint: 67f5f8b261610f3995d56d09a52ae8ede34f5c03612af2952f73ed7cd33d0405
+  checkpoint_checksum: e786619395da859afe47999e9fab2a6fe0822dc513187b17b1f420494cf26b37
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf.pr_curve.npz
+      checksum: ce5ca2ef00049b5d84bd46a91150c338d66689f84744fcf3e6f318721ae75a1a
+      points: 8792
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf.predictions.npz
+      checksum: c9df33d1efa6a229153badeaea9656cebcd0bbcb9094152022f60d6abd2c7428
+    representation_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf.representations.npz
+      checksum: 5be761b94e6139220d7ff3e60785d9de177aceb8060d1cd20324b66e3da28fb8
+      dataset_fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+      embedding_dimension: 32
+      feature_fingerprint: 55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0
+      model_fingerprint: 67f5f8b261610f3995d56d09a52ae8ede34f5c03612af2952f73ed7cd33d0405
+- experiment_id: mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4
+  dataset_fingerprint: 5c4c0b58fde0eb470dff28ba123ed132f8818b250f8efb2f8f3e91659855d696
+  prepared_checksum: 712698f25285f07447ce45c9379372505f3540ac39756a18d80160d154062f87
+  split_fingerprint: b7d2ba9da35079bdbde7e2de19ac1c879c6f10eda7c6fc8a71e000163ee4b337
+  feature_fingerprint: df41d83a7778cababf4786527a8265d9f04888c6ad7794dc47aa0ed6a96fbbfc
+  config_fingerprint: 06743aff2bbd9c7a77255876e8d432efc8b35cb9f1b98ef3537642d2c60a2263
+  checkpoint_checksum: d07ba246e7ee65cc74c9a07db6d7eeb44d4fd914e807b07dfa17aa09969dbd6f
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4.pr_curve.npz
+      checksum: 9ccdf1450cf8016d724a27fece86a117d3cdc2847fa70249144301caedfa9691
+      points: 6571
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4.predictions.npz
+      checksum: 94df627c6d58a4707a866cbfe57efda0d8b5d10eb10514b296ba2f672ed3c4d1
+    representation_manifest: null
+- experiment_id: mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84
+  dataset_fingerprint: 5c4c0b58fde0eb470dff28ba123ed132f8818b250f8efb2f8f3e91659855d696
+  prepared_checksum: 712698f25285f07447ce45c9379372505f3540ac39756a18d80160d154062f87
+  split_fingerprint: 177aa4b97b0db3dae69ae9647a0e563f3ebf86c19b8325402f33f7d5c430b21b
+  feature_fingerprint: 78533cddf750f41f2b48fa2ed26b894fe01ca0998c816ea7f6bba275095a9266
+  config_fingerprint: 6890048e7c194d2e5ef5b93b9d21c0c140513d67c4c110bb0e7a34060d5c7436
+  checkpoint_checksum: 3ef6e4b9d10512156c47583e3777d26d48ebbb647189c3ad3930e4a667f1a55e
+  artifacts:
+    pr_curve_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84.pr_curve.npz
+      checksum: fce7581c52a9c10ae5a1bdc3a9543858497bdcbefce486c2512fc505df1df0db
+      points: 7177
+    prediction_manifest:
+      artifact: artifacts/mda_b/mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84.predictions.npz
+      checksum: 5cbb332446e0fc4b9f6091ba7d8dcf78c77cd4f8cb9c9ad478bbe8ba3a4a8b27
+    representation_manifest: null

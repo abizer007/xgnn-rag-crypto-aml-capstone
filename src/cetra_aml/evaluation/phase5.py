@@ -29,6 +29,7 @@ from cetra_aml.models.gnn import (
     model_metadata,
 )
 from cetra_aml.schema_validation import validate_record
+from cetra_aml.utils.compute import DeviceRequest, resolve_torch_device
 
 
 @dataclass(frozen=True, slots=True)
@@ -79,13 +80,7 @@ def load_phase5_config(
 
 
 def _device(requested: str) -> torch.device:
-    if requested == "auto":
-        return torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    if requested == "cuda" and not torch.cuda.is_available():
-        raise ValueError("CUDA requested but unavailable")
-    if requested not in {"cpu", "cuda"}:
-        raise ValueError(f"unsupported device: {requested}")
-    return torch.device(requested)
+    return resolve_torch_device(cast(DeviceRequest, requested))[0]
 
 
 def _optimizer(model: nn.Module, config: dict[str, Any]) -> torch.optim.Optimizer:

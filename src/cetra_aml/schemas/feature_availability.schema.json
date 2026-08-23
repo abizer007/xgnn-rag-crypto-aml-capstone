@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/feature_availability.schema.json",
+  "title": "CETRA-AML feature availability record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "dataset_id", "feature_id", "feature_value", "feature_available", "availability_status", "feature_source", "feature_derivation", "causal_safety"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "feature_id": {"type": "string", "minLength": 1},
+    "feature_value": {"type": ["number", "integer", "string", "boolean", "null"]},
+    "feature_available": {"type": "boolean"},
+    "availability_status": {"enum": ["VALUE_PRESENT", "FEATURE_UNAVAILABLE", "FEATURE_UNKNOWN"]},
+    "feature_source": {"type": "string", "minLength": 1},
+    "feature_derivation": {"type": "string", "minLength": 1},
+    "causal_safety": {"type": "string", "minLength": 1}
+  }
+}

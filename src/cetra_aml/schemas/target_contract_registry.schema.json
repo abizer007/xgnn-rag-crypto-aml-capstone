@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/target_contract_registry.schema.json",
+  "title": "CETRA-AML target contract registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "registry_id", "sprint_id", "datasets"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "registry_id": {"type": "string", "minLength": 1},
+    "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_A"},
+    "datasets": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": [
+          "dataset_id", "target_unit", "target_identifier", "positive_label_semantics",
+          "negative_label_semantics", "unknown_label_semantics", "ambiguous_label_semantics",
+          "label_source", "label_provenance", "graph_unit", "temporal_unit",
+          "allowed_context_unit"
+        ],
+        "properties": {
+          "dataset_id": {"type": "string", "minLength": 1},
+          "target_unit": {"type": "string", "minLength": 1},
+          "target_identifier": {"type": "string", "minLength": 1},
+          "positive_label_semantics": {"type": "string", "minLength": 1},
+          "negative_label_semantics": {"type": "string", "minLength": 1},
+          "unknown_label_semantics": {"type": "string", "minLength": 1},
+          "ambiguous_label_semantics": {"type": "string", "minLength": 1},
+          "label_source": {"type": "string", "minLength": 1},
+          "label_provenance": {"type": "string", "minLength": 1},
+          "graph_unit": {"type": "string", "minLength": 1},
+          "temporal_unit": {"type": "string", "minLength": 1},
+          "allowed_context_unit": {"type": "string", "minLength": 1},
+          "source_tables": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

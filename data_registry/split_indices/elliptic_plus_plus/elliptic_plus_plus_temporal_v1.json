@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 8433,
+      "positive": 408,
+      "rows": 8841,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 26432,
+      "positive": 3462,
+      "rows": 29894,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 7154,
+      "positive": 675,
+      "rows": 7829,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "5c4c0b58fde0eb470dff28ba123ed132f8818b250f8efb2f8f3e91659855d696",
+  "dataset_id": "elliptic_plus_plus",
+  "fingerprint": "177aa4b97b0db3dae69ae9647a0e563f3ebf86c19b8325402f33f7d5c430b21b",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.indices.npz",
+  "indices_sha256": "b2f140c0a5fea3cac78891cf29db40b84f4f8930d2fa985810572933a89f0796",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "strategy": "contiguous_native_time_steps",
+    "train_end_inclusive": 34,
+    "unknown_context_policy": "past_or_current_context_only_in_strict_temporal_regime",
+    "validation_end_inclusive": 41
+  },
+  "schema_version": "1.0.0",
+  "split_id": "elliptic_plus_plus_temporal_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

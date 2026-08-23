@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/mda_c_evidence.schema.json",
+  "title": "MDA-C rolling development evidence",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "sprint_id",
+    "status",
+    "dataset",
+    "dataset_fingerprint",
+    "fold_fingerprint",
+    "maximum_timestep_used",
+    "legacy_steps_42_49_usage",
+    "pristine_test_claimed",
+    "selection_metric",
+    "seed",
+    "compute",
+    "canonical_cpu_fallbacks",
+    "cuda_ooms",
+    "controls",
+    "research_path_decision",
+    "configuration_fingerprint",
+    "evidence_fingerprint"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_C"},
+    "dataset": {"const": "elliptic"},
+    "maximum_timestep_used": {"type": "integer", "maximum": 41},
+    "legacy_steps_42_49_usage": {"const": "NOT_ACCESSED"},
+    "pristine_test_claimed": {"const": false},
+    "selection_metric": {"const": "mean_future_fold_pr_auc"},
+    "canonical_cpu_fallbacks": {"const": 0},
+    "research_path_decision": {"enum": ["C-PATH-1", "C-PATH-2", "C-PATH-3", "C-PATH-4", "PENDING_ALL_GRAPH_CONTROLS"]},
+    "controls": {"type": "object", "minProperties": 1}
+  }
+}

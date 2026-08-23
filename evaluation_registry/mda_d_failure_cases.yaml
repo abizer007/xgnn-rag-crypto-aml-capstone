@@ -1,0 +1,626 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+identifier_policy: SHA256_PREFIX_16_ONLY
+ethereum_fraud:
+  highest_scoring_false_positives:
+  - identifier_hash: 761f0bdb5585fe3a
+    label: 0
+    probability: 0.9992269462190555
+    prediction: 1
+  - identifier_hash: db18123778caccb4
+    label: 0
+    probability: 0.9912872383826095
+    prediction: 1
+  - identifier_hash: 9f6372d0e6e41b54
+    label: 0
+    probability: 0.9904938769210714
+    prediction: 1
+  - identifier_hash: f67515c577e6f10c
+    label: 0
+    probability: 0.8768389664546028
+    prediction: 1
+  - identifier_hash: 3a1916b6948d5345
+    label: 0
+    probability: 0.7021657193920119
+    prediction: 1
+  lowest_scoring_positives:
+  - identifier_hash: 83e4f1bca2d92ce2
+    label: 1
+    probability: 0.0018327358188286959
+    prediction: 0
+  - identifier_hash: 0f2e133311cc5895
+    label: 1
+    probability: 0.039177927802485336
+    prediction: 0
+  - identifier_hash: 7f67c333f261659b
+    label: 1
+    probability: 0.08602694819920215
+    prediction: 0
+  - identifier_hash: dfc8f50dbab14cb1
+    label: 1
+    probability: 0.1473155243558727
+    prediction: 0
+  - identifier_hash: 9765a4fa8fc52087
+    label: 1
+    probability: 0.23035422908423672
+    prediction: 0
+  - identifier_hash: e4eb9ce7e97137c4
+    label: 1
+    probability: 0.29456365952899377
+    prediction: 0
+  - identifier_hash: 0c6ee6d716b8414d
+    label: 1
+    probability: 0.5530833346263125
+    prediction: 1
+  - identifier_hash: b7f373a5de58acd1
+    label: 1
+    probability: 0.5582590217941887
+    prediction: 1
+  - identifier_hash: ef9d1df2e00873cb
+    label: 1
+    probability: 0.7259150586725788
+    prediction: 1
+  - identifier_hash: 3def2141edfd3f30
+    label: 1
+    probability: 0.8515081103456537
+    prediction: 1
+  high_confidence_false_negatives:
+  - identifier_hash: 83e4f1bca2d92ce2
+    label: 1
+    probability: 0.0018327358188286959
+    prediction: 0
+  - identifier_hash: 0f2e133311cc5895
+    label: 1
+    probability: 0.039177927802485336
+    prediction: 0
+  - identifier_hash: 7f67c333f261659b
+    label: 1
+    probability: 0.08602694819920215
+    prediction: 0
+  - identifier_hash: dfc8f50dbab14cb1
+    label: 1
+    probability: 0.1473155243558727
+    prediction: 0
+  - identifier_hash: 9765a4fa8fc52087
+    label: 1
+    probability: 0.23035422908423672
+    prediction: 0
+  - identifier_hash: e4eb9ce7e97137c4
+    label: 1
+    probability: 0.29456365952899377
+    prediction: 0
+  model_family_disagreements:
+  - identifier_hash: ac3132c717a7fb8a
+    label: 1
+    probabilities:
+      logistic_regression: 0.3291703164577484
+      random_forest: 0.4435988230844843
+      histogram_gradient_boosting: 0.8976787550291668
+      mlp: 0.5685201287269592
+  - identifier_hash: 0da391c2b799dff6
+    label: 1
+    probabilities:
+      logistic_regression: 0.4967241585254669
+      random_forest: 0.839975629812951
+      histogram_gradient_boosting: 0.9985762377904092
+      mlp: 0.33025601506233215
+  - identifier_hash: edb1acc74cf90718
+    label: 1
+    probabilities:
+      logistic_regression: 0.4902438819408417
+      random_forest: 0.9999856432066112
+      histogram_gradient_boosting: 0.9998660014396331
+      mlp: 0.8377794623374939
+  - identifier_hash: ef9d1df2e00873cb
+    label: 1
+    probabilities:
+      logistic_regression: 0.39813050627708435
+      random_forest: 0.4998721848033671
+      histogram_gradient_boosting: 0.7259150586725788
+      mlp: 0.3410438597202301
+  - identifier_hash: 9765a4fa8fc52087
+    label: 1
+    probabilities:
+      logistic_regression: 0.224460169672966
+      random_forest: 0.3758886958019802
+      histogram_gradient_boosting: 0.23035422908423672
+      mlp: 0.6366444230079651
+  - identifier_hash: 28c49e1e371668f6
+    label: 1
+    probabilities:
+      logistic_regression: 0.24335134029388428
+      random_forest: 0.8153169117866477
+      histogram_gradient_boosting: 0.9988386944401475
+      mlp: 0.227420374751091
+  - identifier_hash: 2335d7b4f62d00c9
+    label: 1
+    probabilities:
+      logistic_regression: 0.49975717067718506
+      random_forest: 0.9083494487834494
+      histogram_gradient_boosting: 0.9996997257131481
+      mlp: 0.8500216007232666
+  - identifier_hash: 9da7037746400158
+    label: 1
+    probabilities:
+      logistic_regression: 0.8672385811805725
+      random_forest: 0.5481339334209138
+      histogram_gradient_boosting: 0.9927207246647965
+      mlp: 0.4768272936344147
+  - identifier_hash: 3370256c7a74e61e
+    label: 1
+    probabilities:
+      logistic_regression: 0.47594502568244934
+      random_forest: 0.9637437548641669
+      histogram_gradient_boosting: 0.9996482839451649
+      mlp: 0.6478084325790405
+  - identifier_hash: d3999bde0a939112
+    label: 1
+    probabilities:
+      logistic_regression: 0.22134235501289368
+      random_forest: 0.8875932343369286
+      histogram_gradient_boosting: 0.980971936005952
+      mlp: 0.2006961554288864
+  - identifier_hash: 36709e993db0c2c7
+    label: 1
+    probabilities:
+      logistic_regression: 0.3938639163970947
+      random_forest: 0.3469395556977659
+      histogram_gradient_boosting: 0.9155117238340227
+      mlp: 0.37580689787864685
+  - identifier_hash: da42f7912908058e
+    label: 1
+    probabilities:
+      logistic_regression: 0.3542115390300751
+      random_forest: 0.5863672906465053
+      histogram_gradient_boosting: 0.9724793767922084
+      mlp: 0.679853081703186
+  - identifier_hash: 46e7ac27bfd710f0
+    label: 1
+    probabilities:
+      logistic_regression: 0.26357364654541016
+      random_forest: 0.9910615476347573
+      histogram_gradient_boosting: 0.999703277567407
+      mlp: 0.24816933274269104
+  - identifier_hash: 8aeca94980fad3d9
+    label: 1
+    probabilities:
+      logistic_regression: 0.4426684081554413
+      random_forest: 0.967151830154833
+      histogram_gradient_boosting: 0.9999418307417616
+      mlp: 0.9102822542190552
+  - identifier_hash: 79811657d905d2d7
+    label: 1
+    probabilities:
+      logistic_regression: 0.34066563844680786
+      random_forest: 0.8711325375236451
+      histogram_gradient_boosting: 0.9989143238907643
+      mlp: 0.22206974029541016
+  - identifier_hash: 42da96a646e8bd86
+    label: 1
+    probabilities:
+      logistic_regression: 0.49681463837623596
+      random_forest: 0.9872856741804763
+      histogram_gradient_boosting: 0.9999464255446998
+      mlp: 0.6369382739067078
+  - identifier_hash: 0fad3a421d21a911
+    label: 1
+    probabilities:
+      logistic_regression: 0.24464040994644165
+      random_forest: 0.7634421323662136
+      histogram_gradient_boosting: 0.9458855191783274
+      mlp: 0.1960373818874359
+  - identifier_hash: dfc8f50dbab14cb1
+    label: 1
+    probabilities:
+      logistic_regression: 0.9982037544250488
+      random_forest: 0.36514936590358
+      histogram_gradient_boosting: 0.1473155243558727
+      mlp: 0.952527642250061
+  - identifier_hash: eb0c990807490abc
+    label: 1
+    probabilities:
+      logistic_regression: 0.5047898292541504
+      random_forest: 0.9246180973614545
+      histogram_gradient_boosting: 0.9994972178802396
+      mlp: 0.17224492132663727
+  - identifier_hash: 020755038bde8888
+    label: 1
+    probabilities:
+      logistic_regression: 0.12390771508216858
+      random_forest: 0.9872527557589931
+      histogram_gradient_boosting: 0.9997243273933294
+      mlp: 0.44142064452171326
+elliptic2:
+  highest_scoring_licit_subgraphs:
+  - identifier_hash: b8f9f2cd8fdcb951
+    label: 0
+    probability: 0.5633062720298767
+    prediction: 1
+  - identifier_hash: 6914dff0949e72be
+    label: 0
+    probability: 0.5633062720298767
+    prediction: 1
+  - identifier_hash: af00c5864aa57268
+    label: 0
+    probability: 0.5631769299507141
+    prediction: 1
+  - identifier_hash: d0c2949eb693ef90
+    label: 0
+    probability: 0.5631731152534485
+    prediction: 1
+  - identifier_hash: 216d68fca683fab0
+    label: 0
+    probability: 0.5629035234451294
+    prediction: 1
+  - identifier_hash: ec5dea65edc544ba
+    label: 0
+    probability: 0.5629035234451294
+    prediction: 1
+  - identifier_hash: 8f21941242b7b1ae
+    label: 0
+    probability: 0.5629035234451294
+    prediction: 1
+  - identifier_hash: 55d469fd00927576
+    label: 0
+    probability: 0.5629035234451294
+    prediction: 1
+  - identifier_hash: ed916867d24b6da5
+    label: 0
+    probability: 0.5623685717582703
+    prediction: 1
+  - identifier_hash: 39ce92ba1301f9b0
+    label: 0
+    probability: 0.5623685717582703
+    prediction: 1
+  lowest_scoring_suspicious_subgraphs:
+  - identifier_hash: 7b69759630f869f2
+    label: 1
+    probability: 0.30232080817222595
+    prediction: 0
+  - identifier_hash: 39700d452c77592c
+    label: 1
+    probability: 0.4071482717990875
+    prediction: 0
+  - identifier_hash: 28955b1fb53203e2
+    label: 1
+    probability: 0.41800057888031006
+    prediction: 0
+  - identifier_hash: 1432cf756aa10838
+    label: 1
+    probability: 0.43102067708969116
+    prediction: 0
+  - identifier_hash: 59b183202cbe40a6
+    label: 1
+    probability: 0.45883023738861084
+    prediction: 0
+  - identifier_hash: bc958d9d49467943
+    label: 1
+    probability: 0.46366235613822937
+    prediction: 0
+  - identifier_hash: 19d853112b38ca27
+    label: 1
+    probability: 0.47922176122665405
+    prediction: 0
+  - identifier_hash: d432d25303d86319
+    label: 1
+    probability: 0.48738130927085876
+    prediction: 0
+  - identifier_hash: 8d01e4102a4d6b49
+    label: 1
+    probability: 0.49595290422439575
+    prediction: 0
+  - identifier_hash: 457478f4018c5277
+    label: 1
+    probability: 0.49595290422439575
+    prediction: 0
+  summary_correct_graph_wrong:
+  - identifier_hash: 138d9e809e386a7b
+    label: 0
+    summary_probability: 0.20586870587862977
+    graph_probability: 0.5143767595291138
+    boundary_probability: 0.45460984110832214
+  - identifier_hash: 0f78540965a86402
+    label: 0
+    summary_probability: 0.18339243974886774
+    graph_probability: 0.5186591744422913
+    boundary_probability: 0.4782831370830536
+  - identifier_hash: 98f1f17f9a73ccfe
+    label: 0
+    summary_probability: 0.19943908259343443
+    graph_probability: 0.5077041983604431
+    boundary_probability: 0.4751286804676056
+  - identifier_hash: 050a010ce24d0896
+    label: 0
+    summary_probability: 0.209081255000614
+    graph_probability: 0.5154396891593933
+    boundary_probability: 0.4869554340839386
+  - identifier_hash: 75c3e223190bf1a1
+    label: 0
+    summary_probability: 0.205279638152329
+    graph_probability: 0.5201800465583801
+    boundary_probability: 0.48422619700431824
+  - identifier_hash: b1585fdb272b3140
+    label: 0
+    summary_probability: 0.24171694409280398
+    graph_probability: 0.5171019434928894
+    boundary_probability: 0.49208739399909973
+  - identifier_hash: a1e8154bd1a4c96e
+    label: 0
+    summary_probability: 0.16038850025468412
+    graph_probability: 0.5089043974876404
+    boundary_probability: 0.48742547631263733
+  - identifier_hash: 3b86df3ff95ad2fd
+    label: 0
+    summary_probability: 0.26456965615892625
+    graph_probability: 0.5211265087127686
+    boundary_probability: 0.4853881299495697
+  - identifier_hash: 90b5bc7f03c840b2
+    label: 0
+    summary_probability: 0.15520145218890183
+    graph_probability: 0.5107371807098389
+    boundary_probability: 0.48107782006263733
+  - identifier_hash: 10ba045e9ee40807
+    label: 0
+    summary_probability: 0.2958191173850999
+    graph_probability: 0.51149982213974
+    boundary_probability: 0.44287869334220886
+  - identifier_hash: e4e5494084228759
+    label: 0
+    summary_probability: 0.3383950028983222
+    graph_probability: 0.5208574533462524
+    boundary_probability: 0.34154820442199707
+  - identifier_hash: ccbcd0d62f439eac
+    label: 0
+    summary_probability: 0.48575370439715565
+    graph_probability: 0.5053960084915161
+    boundary_probability: 0.5168477296829224
+  - identifier_hash: 4099ed5ba70aebc5
+    label: 0
+    summary_probability: 0.2488788804589402
+    graph_probability: 0.5278298258781433
+    boundary_probability: 0.5107637047767639
+  - identifier_hash: 74332c78b10e3ee5
+    label: 0
+    summary_probability: 0.18339243974886774
+    graph_probability: 0.5283205509185791
+    boundary_probability: 0.5088286399841309
+  - identifier_hash: c032851ed192d8ac
+    label: 0
+    summary_probability: 0.16620012253876715
+    graph_probability: 0.5226031541824341
+    boundary_probability: 0.497507780790329
+  - identifier_hash: fce86e339dc3131c
+    label: 0
+    summary_probability: 0.17445337153999133
+    graph_probability: 0.5270538926124573
+    boundary_probability: 0.5068085789680481
+  - identifier_hash: bcaf44f4041e62e1
+    label: 0
+    summary_probability: 0.344104601033241
+    graph_probability: 0.5149006247520447
+    boundary_probability: 0.5073122978210449
+  - identifier_hash: 2b4da94214015b42
+    label: 0
+    summary_probability: 0.21351858701349613
+    graph_probability: 0.5271444916725159
+    boundary_probability: 0.4978683590888977
+  - identifier_hash: 062f50753b9095ee
+    label: 0
+    summary_probability: 0.16038850025468412
+    graph_probability: 0.5201749801635742
+    boundary_probability: 0.5091264247894287
+  - identifier_hash: a73ab88836373622
+    label: 0
+    summary_probability: 0.2580196193263444
+    graph_probability: 0.5344218015670776
+    boundary_probability: 0.5205155611038208
+  graph_correct_summary_wrong:
+  - identifier_hash: cd70bea023f752a0
+    label: 0
+    summary_probability: 0.6496908823474676
+    graph_probability: 0.4436013400554657
+    boundary_probability: 0.4148041307926178
+  - identifier_hash: d4ee9f58e5860574
+    label: 0
+    summary_probability: 0.6878435145318258
+    graph_probability: 0.44639724493026733
+    boundary_probability: 0.4176536202430725
+  - identifier_hash: 56f4da26ed956730
+    label: 0
+    summary_probability: 0.5565167942273681
+    graph_probability: 0.4816897511482239
+    boundary_probability: 0.4584084153175354
+  - identifier_hash: 011af72a910ac4ac
+    label: 0
+    summary_probability: 0.5056346796389609
+    graph_probability: 0.46373119950294495
+    boundary_probability: 0.4566340148448944
+  - identifier_hash: 9644294ac4ffb309
+    label: 0
+    summary_probability: 0.5565167942273681
+    graph_probability: 0.4890238642692566
+    boundary_probability: 0.4751150608062744
+  - identifier_hash: 52f14fc33ef45dd8
+    label: 0
+    summary_probability: 0.6175087087220915
+    graph_probability: 0.49414002895355225
+    boundary_probability: 0.47667452692985535
+  - identifier_hash: 46d4c7c3285e2d04
+    label: 0
+    summary_probability: 0.5021231983813124
+    graph_probability: 0.44831764698028564
+    boundary_probability: 0.5173433423042297
+  - identifier_hash: df4865fca1f15916
+    label: 1
+    summary_probability: 0.25611971361512087
+    graph_probability: 0.5327786207199097
+    boundary_probability: 0.5227909684181213
+  - identifier_hash: 6719009a76851c4b
+    label: 1
+    summary_probability: 0.24731939922369645
+    graph_probability: 0.517482340335846
+    boundary_probability: 0.4761863946914673
+  - identifier_hash: 57c03210be824f7a
+    label: 1
+    summary_probability: 0.2616445635537596
+    graph_probability: 0.5421439409255981
+    boundary_probability: 0.5237748026847839
+  - identifier_hash: 1b365a4dfc8a9d9d
+    label: 1
+    summary_probability: 0.263538988546179
+    graph_probability: 0.5371686220169067
+    boundary_probability: 0.5383664965629578
+  - identifier_hash: 85d6385b945c0d60
+    label: 1
+    summary_probability: 0.4374217397742008
+    graph_probability: 0.5438448190689087
+    boundary_probability: 0.5431930422782898
+  - identifier_hash: 6b32c01a019bd349
+    label: 1
+    summary_probability: 0.21024323731760272
+    graph_probability: 0.5414525270462036
+    boundary_probability: 0.5433301329612732
+  - identifier_hash: af027c99e4a2e18a
+    label: 0
+    summary_probability: 0.5332534443376423
+    graph_probability: 0.43668332695961
+    boundary_probability: 0.405646950006485
+  - identifier_hash: 1ee4e10c0c7e1bd5
+    label: 1
+    summary_probability: 0.24498021956059784
+    graph_probability: 0.5517444014549255
+    boundary_probability: 0.5414292216300964
+  - identifier_hash: 3451d35d093f0572
+    label: 1
+    summary_probability: 0.49253230613855276
+    graph_probability: 0.555533230304718
+    boundary_probability: 0.5597572922706604
+  - identifier_hash: 9d1ef11e7923e54a
+    label: 1
+    summary_probability: 0.49253230613855276
+    graph_probability: 0.5544828772544861
+    boundary_probability: 0.5542672872543335
+  - identifier_hash: 15e922d2d8a00b9a
+    label: 0
+    summary_probability: 0.5010030360037482
+    graph_probability: 0.4772319793701172
+    boundary_probability: 0.5329437851905823
+  - identifier_hash: a5b06020eb2ea3af
+    label: 1
+    summary_probability: 0.173049745487814
+    graph_probability: 0.5025387406349182
+    boundary_probability: 0.5394669771194458
+  - identifier_hash: 621c052f2f82898b
+    label: 0
+    summary_probability: 0.5235149210117088
+    graph_probability: 0.48647749423980713
+    boundary_probability: 0.5540263056755066
+  boundary_sensitive_cases:
+  - identifier_hash: 138d9e809e386a7b
+    label: 0
+    summary_probability: 0.20586870587862977
+    graph_probability: 0.5143767595291138
+    boundary_probability: 0.45460984110832214
+  - identifier_hash: 8e6aee9efac8086e
+    label: 0
+    summary_probability: 0.2154771585501688
+    graph_probability: 0.4425632655620575
+    boundary_probability: 0.5040508508682251
+  - identifier_hash: 0f78540965a86402
+    label: 0
+    summary_probability: 0.18339243974886774
+    graph_probability: 0.5186591744422913
+    boundary_probability: 0.4782831370830536
+  - identifier_hash: 0a1f1256f9bac68e
+    label: 0
+    summary_probability: 0.5565167942273681
+    graph_probability: 0.5157658457756042
+    boundary_probability: 0.4933026134967804
+  - identifier_hash: 98f1f17f9a73ccfe
+    label: 0
+    summary_probability: 0.19943908259343443
+    graph_probability: 0.5077041983604431
+    boundary_probability: 0.4751286804676056
+  - identifier_hash: 050a010ce24d0896
+    label: 0
+    summary_probability: 0.209081255000614
+    graph_probability: 0.5154396891593933
+    boundary_probability: 0.4869554340839386
+  - identifier_hash: 75c3e223190bf1a1
+    label: 0
+    summary_probability: 0.205279638152329
+    graph_probability: 0.5201800465583801
+    boundary_probability: 0.48422619700431824
+  - identifier_hash: 549a2fac47d713cc
+    label: 0
+    summary_probability: 0.4846392432257065
+    graph_probability: 0.49982964992523193
+    boundary_probability: 0.507269561290741
+  - identifier_hash: b1585fdb272b3140
+    label: 0
+    summary_probability: 0.24171694409280398
+    graph_probability: 0.5171019434928894
+    boundary_probability: 0.49208739399909973
+  - identifier_hash: 48ce32e8ec774159
+    label: 0
+    summary_probability: 0.5587133288237045
+    graph_probability: 0.5306745171546936
+    boundary_probability: 0.49331241846084595
+  - identifier_hash: a1e8154bd1a4c96e
+    label: 0
+    summary_probability: 0.16038850025468412
+    graph_probability: 0.5089043974876404
+    boundary_probability: 0.48742547631263733
+  - identifier_hash: 793733573a1dfd14
+    label: 0
+    summary_probability: 0.1730134926777892
+    graph_probability: 0.4161420464515686
+    boundary_probability: 0.5113483667373657
+  - identifier_hash: 3b86df3ff95ad2fd
+    label: 0
+    summary_probability: 0.26456965615892625
+    graph_probability: 0.5211265087127686
+    boundary_probability: 0.4853881299495697
+  - identifier_hash: 90b5bc7f03c840b2
+    label: 0
+    summary_probability: 0.15520145218890183
+    graph_probability: 0.5107371807098389
+    boundary_probability: 0.48107782006263733
+  - identifier_hash: d62a7b3da232bd0a
+    label: 0
+    summary_probability: 0.3490600277498844
+    graph_probability: 0.42318403720855713
+    boundary_probability: 0.5057287216186523
+  - identifier_hash: c22e1a4acbd2d996
+    label: 0
+    summary_probability: 0.555097522650136
+    graph_probability: 0.5101728439331055
+    boundary_probability: 0.4231383204460144
+  - identifier_hash: 10ba045e9ee40807
+    label: 0
+    summary_probability: 0.2958191173850999
+    graph_probability: 0.51149982213974
+    boundary_probability: 0.44287869334220886
+  - identifier_hash: e4e5494084228759
+    label: 0
+    summary_probability: 0.3383950028983222
+    graph_probability: 0.5208574533462524
+    boundary_probability: 0.34154820442199707
+  - identifier_hash: 1a42d5267aba37d7
+    label: 0
+    summary_probability: 0.18363213679543597
+    graph_probability: 0.46806788444519043
+    boundary_probability: 0.5027419924736023
+  - identifier_hash: 6165d33e490f91db
+    label: 0
+    summary_probability: 0.1730134926777892
+    graph_probability: 0.4208560883998871
+    boundary_probability: 0.516592800617218
+  real_topology_correct_shuffled_wrong:
+    status: UNAVAILABLE_VALIDATION_CONTROL_PREDICTIONS_NOT_EXPORTED
+    metrics_available: true
+  shuffled_correct_real_wrong:
+    status: UNAVAILABLE_VALIDATION_CONTROL_PREDICTIONS_NOT_EXPORTED
+    metrics_available: true
+  background_context_sensitive_cases:
+    status: NOT_EXECUTED

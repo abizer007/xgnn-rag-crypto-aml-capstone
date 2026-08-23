@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 6304,
+      "positive": 683,
+      "rows": 6987,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 29413,
+      "positive": 3181,
+      "rows": 32594,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 6302,
+      "positive": 681,
+      "rows": 6983,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e",
+  "dataset_id": "elliptic",
+  "fingerprint": "ba6e9b66812229e33ca993ccd2e4f36b919b890f13ee303aec49c7cca4984563",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.indices.npz",
+  "indices_sha256": "61b550239ac642f08899ee0d7fdd9e9bd261654bcbbd21fee3095ab57d76181d",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "seed": 42,
+    "strategy": "stratified_random_known_labels_only",
+    "unknown_context_policy": "retained_in_graph_excluded_from_supervision"
+  },
+  "schema_version": "1.0.0",
+  "split_id": "elliptic_stratified_random_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

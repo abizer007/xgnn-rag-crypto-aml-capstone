@@ -1,0 +1,258 @@
+{
+  "additivity": {
+    "equation": "probability(x) = expected_probability + sum(phi_j)",
+    "human_interpretability_validation": false,
+    "maximum_absolute_reconstruction_error": 0.0008305642285105358,
+    "mean_absolute_reconstruction_error": 1.1847520732706691e-06,
+    "tolerance": 0.01,
+    "violation_count": 0
+  },
+  "compute": {
+    "canonical_shap_runtime_seconds": 6.127967899898067,
+    "cuda_used": false,
+    "instances_per_second": 114.71992208244004,
+    "peak_ram": "NOT_MEASURED_PORTABLY",
+    "total_run_seconds": 25.965217099990696
+  },
+  "dependence_sensitivity": {
+    "comparison": "DEPENDENCE_ASSUMPTION_SENSITIVITY",
+    "kendall_tau": 0.9073083778966132,
+    "left": "interventional_probability",
+    "local_top5_jaccard_mean": 0.6722718959561065,
+    "local_top5_jaccard_minimum": 0.25,
+    "raw_magnitudes_compared": false,
+    "right": "tree_path_dependent_raw_decision_score",
+    "runtime_seconds": 0.6814321000128984,
+    "sign_agreement": 0.8948205171115388,
+    "spearman": 0.9825821237585942,
+    "top10_jaccard": 0.8181818181818182,
+    "top5_jaccard": 1.0
+  },
+  "environment": {
+    "canonical_device": "cpu",
+    "cuda_available": true,
+    "numpy": "1.26.4",
+    "python": "3.12.13",
+    "scikit_learn": "1.9.0",
+    "shap": "0.49.1"
+  },
+  "explainee_verification": {
+    "canonical_prediction_checksum": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d",
+    "confusion_matrix": {
+      "fn": 6,
+      "fp": 5,
+      "tn": 370,
+      "tp": 322
+    },
+    "illicit_f1": 0.983206106870229,
+    "illicit_pr_auc": 0.9976123240665082,
+    "labels_equal": true,
+    "maximum_probability_difference": 0.0,
+    "predicted_labels_equal": true,
+    "roc_auc": 0.9978943089430895,
+    "status": "EXACT_PREDICTION_PARITY"
+  },
+  "explainer": {
+    "background_fingerprint": "6017cb9f4de6a69430118b24108922d77eeb764d2b657d0934b2da70eafffca6",
+    "background_partition": "train_only",
+    "background_size": 512,
+    "canonical_output_space": "probability",
+    "explainer_fingerprint": "428c8acdc706bb6b56d1977e5956dce1180dc1cbfa6956b81391592ce7f66a29",
+    "feature_perturbation": "interventional",
+    "method": "TreeSHAP"
+  },
+  "limitations": [
+    "single_dataset_single_frozen_model_family_single_seed",
+    "source_constructed_benchmark",
+    "correlated_features_and_reference_dependence",
+    "feature_attribution_is_not_causal",
+    "no_formal_human_study",
+    "no_calibration",
+    "no_graph_explanation",
+    "no_phase10_matched_budget_comparison"
+  ],
+  "local_explanations": {
+    "all_errors_explained": true,
+    "cohort_counts": {
+      "FN": 6,
+      "FP": 5,
+      "TN": 370,
+      "TP": 322
+    },
+    "raw_addresses_exported": false,
+    "total": 703,
+    "tracked_selected": 15
+  },
+  "model": {
+    "configuration_fingerprint": "90983d5261aaac091776690fa1e859ed17449991c0647d33aa01cc2893a40e42",
+    "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+    "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+    "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+    "model_sha256": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+    "preprocessing_fingerprint": "d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410",
+    "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91"
+  },
+  "schema_version": "1.0.0",
+  "shortcut_audit": {
+    "dataset_construction_bias": "FLAGGED_ILLICIT_PLUS_SELECTED_NORMAL_ACCOUNTS_MAY_ENCODE_SOURCE_SAMPLING_DIFFERENCES",
+    "direct_target_proxy": "NOT_FOUND",
+    "status": "LOW_DIMENSIONAL_PREDICTIVE_CONCENTRATION",
+    "top3_absolute_attribution_mass": 0.5531479185610326,
+    "top3_near_full_validation_performance": true
+  },
+  "source_paper_alignment": [
+    {
+      "alignment_status": "ALIGNED",
+      "local_shap_rank": 3,
+      "local_source_column_mapping": "Time_Diff_between_first_and_last_(Mins)",
+      "plausibility_only_not_correctness_proof": true,
+      "source_paper_feature": "Time difference between first and last transaction"
+    },
+    {
+      "alignment_status": "PARTIALLY_ALIGNED",
+      "local_shap_rank": 11,
+      "local_source_column_mapping": "total_ether_balance",
+      "plausibility_only_not_correctness_proof": true,
+      "source_paper_feature": "Total Ether balance"
+    },
+    {
+      "alignment_status": "PARTIALLY_ALIGNED",
+      "local_shap_rank": 13,
+      "local_source_column_mapping": "min_value_received",
+      "plausibility_only_not_correctness_proof": true,
+      "source_paper_feature": "Minimum value received"
+    }
+  ],
+  "sprint_id": "PHASE_9A_FEATURE_EXPLAINABILITY",
+  "stability_diagnostics": {
+    "background_size": 512,
+    "kendall_w": 0.9927776928953399,
+    "mean_local_top5_jaccard": 0.8666612821115288,
+    "mean_pairwise_spearman": 0.992397571468779,
+    "mean_top10_jaccard": 0.9052631578947369,
+    "mean_top5_jaccard": 0.8403508771929825,
+    "partition": "train_background_validation_explanation_cohort",
+    "resamples": 20,
+    "universal_reliability_claim": false
+  },
+  "status": "PARTIAL_EVIDENCE_GATED",
+  "tasks": {
+    "P046": "complete",
+    "P050": "complete",
+    "other_P043_P051": "planned_evidence_gated",
+    "phase9_overall": "partial"
+  },
+  "top_global_features": [
+    {
+      "absolute_attribution_mass_fraction": 0.32456649145357924,
+      "feature_id": "Total_ERC20_tnxs",
+      "mean_absolute_shap": 0.17589691873166535,
+      "mean_signed_shap": 0.028498621097987276,
+      "median_absolute_shap": 0.2066350735756264,
+      "rank": 1,
+      "semantic_family": "TRANSACTION_COUNTS",
+      "source_illicit_mean_signed_shap": 0.2125087693565093,
+      "source_negative_mean_signed_shap": -0.1324489219121333
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.14387566133760482,
+      "feature_id": "ERC20_min_val_rec",
+      "mean_absolute_shap": 0.07797257627066172,
+      "mean_signed_shap": 0.008107177338468347,
+      "median_absolute_shap": 0.07330424852449345,
+      "rank": 2,
+      "semantic_family": "TOKEN_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.08868154719550861,
+      "source_negative_mean_signed_shap": -0.06236853816315619
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0847057657698486,
+      "feature_id": "Time_Diff_between_first_and_last_(Mins)",
+      "mean_absolute_shap": 0.04590579616212021,
+      "mean_signed_shap": -0.00879328175938433,
+      "median_absolute_shap": 0.039818945287663776,
+      "rank": 3,
+      "semantic_family": "TEMPORAL_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.031233735628240503,
+      "source_negative_mean_signed_shap": -0.043803579634426854
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.06209850996795584,
+      "feature_id": "Unique_Received_From_Addresses",
+      "mean_absolute_shap": 0.033653925617128225,
+      "mean_signed_shap": 0.001664737811697036,
+      "median_absolute_shap": 0.026442810889591266,
+      "rank": 4,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.025772821476979603,
+      "source_negative_mean_signed_shap": -0.019421799367536782
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.05668477372093633,
+      "feature_id": "avg_val_received",
+      "mean_absolute_shap": 0.030719982804942213,
+      "mean_signed_shap": 0.0050831660953849864,
+      "median_absolute_shap": 0.034272411800739526,
+      "rank": 5,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.03411902396664348,
+      "source_negative_mean_signed_shap": -0.02031353092267578
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.05619428532528558,
+      "feature_id": "total_transactions_(including_tnx_to_create_contract)",
+      "mean_absolute_shap": 0.030454165477089856,
+      "mean_signed_shap": 0.0032351570471073816,
+      "median_absolute_shap": 0.029304404109519046,
+      "rank": 6,
+      "semantic_family": "TRANSACTION_COUNTS",
+      "source_illicit_mean_signed_shap": 0.0329939969314916,
+      "source_negative_mean_signed_shap": -0.022793908238434
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.04062552906004529,
+      "feature_id": "total_ether_received",
+      "mean_absolute_shap": 0.02201676874129112,
+      "mean_signed_shap": 0.003405665955423555,
+      "median_absolute_shap": 0.020363077436821978,
+      "rank": 7,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.02513396941931223,
+      "source_negative_mean_signed_shap": -0.015599356807657738
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.02470434751264893,
+      "feature_id": "ERC20_max_val_rec",
+      "mean_absolute_shap": 0.01338837717747806,
+      "mean_signed_shap": -0.00046798935914644856,
+      "median_absolute_shap": 0.013331884098959319,
+      "rank": 8,
+      "semantic_family": "TOKEN_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.012466914578086954,
+      "source_negative_mean_signed_shap": -0.011781718669579931
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.02245105170977831,
+      "feature_id": "ERC20_avg_val_sent",
+      "mean_absolute_shap": 0.01216721664750196,
+      "mean_signed_shap": -0.0013435930501966978,
+      "median_absolute_shap": 0.00825950453443534,
+      "rank": 9,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.010928625835231826,
+      "source_negative_mean_signed_shap": -0.01207769383531818
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.021827998928844336,
+      "feature_id": "Avg_min_between_received_tnx",
+      "mean_absolute_shap": 0.011829556823523626,
+      "mean_signed_shap": -0.0005599559548391706,
+      "median_absolute_shap": 0.006715254860400401,
+      "rank": 10,
+      "semantic_family": "TEMPORAL_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.010102321259247904,
+      "source_negative_mean_signed_shap": -0.009885894424760665
+    }
+  ],
+  "xai_path_decision": "XAI-PATH-2_SHORTCUT_DOMINATED"
+}

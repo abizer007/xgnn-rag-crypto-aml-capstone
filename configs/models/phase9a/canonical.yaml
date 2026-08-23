@@ -1,0 +1,39 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+seed: 42
+dataset_id: ethereum_fraud
+split_id: ethereum_fraud_stratified_address_v1
+model_id: mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa
+model_name: histogram_gradient_boosting
+model_artifact: artifacts/mda_d/mda-d-ethereum_fraud-histogram_gradient_boosting-real-c0-s42-90983d5261.pkl
+model_sha256: 7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14
+configuration_fingerprint: 90983d5261aaac091776690fa1e859ed17449991c0647d33aa01cc2893a40e42
+preprocessing_fingerprint: d2373ba3d350bbba65aacf245bb6fbf1a39faa3bac467b81ff2416eb4b70d410
+threshold: 0.5
+explainer:
+  method: tree_shap
+  package: shap
+  version: 0.49.1
+  canonical_output_space: probability
+  canonical_feature_perturbation: interventional
+  sensitivity_output_space: raw_decision_score
+  sensitivity_feature_perturbation: tree_path_dependent
+  background_partition: train
+  background_candidate_sizes: [128, 256, 512]
+  background_seed: 42
+  selection_cohort_size: 256
+  stability_resamples: 20
+  stability_cohort_size: 128
+  selection_rule:
+    minimum_spearman_with_next_size: 0.95
+    minimum_top10_jaccard_with_next_size: 0.8
+    maximum_normalized_mean_absolute_difference: 0.15
+privacy:
+  public_hash_salt_id: CETRA_P9A_PUBLIC_V1
+  raw_addresses_in_tracked_artifacts: false
+test_policy: EXPLAIN_ONLY_AFTER_TEST_EXPLANATION_READY
+verification:
+  additivity_absolute_tolerance: 0.01
+  rationale: SHAP_ASSERT_ADDITIVITY_COMPATIBLE_NUMERICAL_BOUND
+  interpretation: SCORE_RECONSTRUCTION_CHECK_NOT_HUMAN_INTERPRETABILITY_VALIDATION
+graph_explainers: EVIDENCE_GATED_NOT_EXECUTED

@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 5893,
+      "positive": 1003,
+      "rows": 6896,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 27493,
+      "positive": 4673,
+      "rows": 32166,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 5891,
+      "positive": 1001,
+      "rows": 6892,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "a35725aa58bd169cfbb0d4beb261c1ee23a316b19bf49d3e6b08725c1325de23",
+  "dataset_id": "yelpchi",
+  "fingerprint": "fee731689e7c52c17893167f10b414a7df321fe69c822f38bb155188ced9d9d9",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/yelpchi/yelpchi_inductive_node_v1.indices.npz",
+  "indices_sha256": "862e52c9488ea2f8536567b8d7150db8654a319329ff45fe7adc711bf0c22384",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "seed": 42,
+    "strategy": "stratified_node_inductive",
+    "topology_policy": "partition-induced edges only; cross-partition relation edges excluded",
+    "unseen_entity_definition": "matrix row node absent from all other supervised partitions"
+  },
+  "schema_version": "1.0.0",
+  "split_id": "yelpchi_inductive_node_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

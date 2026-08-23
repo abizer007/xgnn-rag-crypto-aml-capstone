@@ -1,0 +1,12 @@
+schema_version: 1.0.0
+profile: realism
+reference: real_training_source_alert_subgraphs
+dimensions: [structural, temporal, financial_event, learned_representation]
+metrics: [wasserstein, jensen_shannon, mmd, cosine_distance, nearest_neighbor_distance, classifier_two_sample]
+contamination:
+  standardized_feature_distance_threshold: 0.001
+  embedding_cosine_similarity_threshold: 0.9999
+  threshold_declared_before_canonical_test: true
+  exact_graph_reject: true
+  exact_sequence_reject: true
+  identifier_overlap_reject: true

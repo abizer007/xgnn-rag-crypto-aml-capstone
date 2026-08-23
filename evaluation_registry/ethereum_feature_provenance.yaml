@@ -1,0 +1,708 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+dataset_id: ethereum_fraud
+model_feature_count: 34
+source_field_count: 50
+direct_target_proxy_in_model: false
+feature_order_fingerprint: a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d
+features:
+- original_source_name: Index
+  normalized_feature_id: index
+  human_readable_label: Index
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: categorical_or_identifier
+  used_by_hgb: false
+  reason_excluded: SOURCE_ROW_IDENTIFIER_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: SOURCE_ORDER_METADATA_PROHIBITED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: Address
+  normalized_feature_id: address
+  human_readable_label: Address
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: categorical_or_identifier
+  used_by_hgb: false
+  reason_excluded: IDENTIFIER_HASH_ONLY
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: IDENTIFIER_PROHIBITED_FROM_MODEL
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: FLAG
+  normalized_feature_id: flag
+  human_readable_label: FLAG
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: target
+  used_by_hgb: false
+  reason_excluded: LABEL_DERIVED_PROHIBITED_TARGET_ONLY
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: DIRECT_TARGET_FIELD_PROHIBITED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: Avg_min_between_sent_tnx
+  normalized_feature_id: avg_min_between_sent_tnx
+  human_readable_label: Avg min between sent tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TEMPORAL_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Avg_min_between_received_tnx
+  normalized_feature_id: avg_min_between_received_tnx
+  human_readable_label: Avg min between received tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TEMPORAL_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Time_Diff_between_first_and_last_(Mins)
+  normalized_feature_id: time_diff_between_first_and_last_mins
+  human_readable_label: Time Diff between first and last (Mins)
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: MINUTES_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TEMPORAL_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Sent_tnx
+  normalized_feature_id: sent_tnx
+  human_readable_label: Sent tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Received_Tnx
+  normalized_feature_id: received_tnx
+  human_readable_label: Received Tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Number_of_Created_Contracts
+  normalized_feature_id: number_of_created_contracts
+  human_readable_label: Number of Created Contracts
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: GAS_OR_CONTRACT_BEHAVIOR
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Unique_Received_From_Addresses
+  normalized_feature_id: unique_received_from_addresses
+  human_readable_label: Unique Received From Addresses
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Unique_Sent_To_Addresses
+  normalized_feature_id: unique_sent_to_addresses
+  human_readable_label: Unique Sent To Addresses
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: min_value_received
+  normalized_feature_id: min_value_received
+  human_readable_label: min value received
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: max_value_received
+  normalized_feature_id: max_value_received
+  human_readable_label: max value received
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: avg_val_received
+  normalized_feature_id: avg_val_received
+  human_readable_label: avg val received
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: min_val_sent
+  normalized_feature_id: min_val_sent
+  human_readable_label: min val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: max_val_sent
+  normalized_feature_id: max_val_sent
+  human_readable_label: max val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: avg_val_sent
+  normalized_feature_id: avg_val_sent
+  human_readable_label: avg val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: min_value_sent_to_contract
+  normalized_feature_id: min_value_sent_to_contract
+  human_readable_label: min value sent to contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: max_val_sent_to_contract
+  normalized_feature_id: max_val_sent_to_contract
+  human_readable_label: max val sent to contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: avg_value_sent_to_contract
+  normalized_feature_id: avg_value_sent_to_contract
+  human_readable_label: avg value sent to contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: total_transactions_(including_tnx_to_create_contract)
+  normalized_feature_id: total_transactions_including_tnx_to_create_contract
+  human_readable_label: total transactions (including tnx to create contract)
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TRANSACTION_COUNTS
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: total_Ether_sent
+  normalized_feature_id: total_ether_sent
+  human_readable_label: total Ether sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: total_ether_received
+  normalized_feature_id: total_ether_received
+  human_readable_label: total ether received
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: total_ether_sent_contracts
+  normalized_feature_id: total_ether_sent_contracts
+  human_readable_label: total ether sent contracts
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: total_ether_balance
+  normalized_feature_id: total_ether_balance
+  human_readable_label: total ether balance
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: BALANCE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: Total_ERC20_tnxs
+  normalized_feature_id: total_erc20_tnxs
+  human_readable_label: Total ERC20 tnxs
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TRANSACTION_COUNTS
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_total_Ether_received
+  normalized_feature_id: erc20_total_ether_received
+  human_readable_label: ERC20 total Ether received
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_total_ether_sent
+  normalized_feature_id: erc20_total_ether_sent
+  human_readable_label: ERC20 total ether sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_total_Ether_sent_contract
+  normalized_feature_id: erc20_total_ether_sent_contract
+  human_readable_label: ERC20 total Ether sent contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_uniq_sent_addr
+  normalized_feature_id: erc20_uniq_sent_addr
+  human_readable_label: ERC20 uniq sent addr
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_uniq_rec_addr
+  normalized_feature_id: erc20_uniq_rec_addr
+  human_readable_label: ERC20 uniq rec addr
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_uniq_sent_addr.1
+  normalized_feature_id: erc20_uniq_sent_addr_1
+  human_readable_label: ERC20 uniq sent addr.1
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_uniq_rec_contract_addr
+  normalized_feature_id: erc20_uniq_rec_contract_addr
+  human_readable_label: ERC20 uniq rec contract addr
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: COUNT_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_avg_time_between_sent_tnx
+  normalized_feature_id: erc20_avg_time_between_sent_tnx
+  human_readable_label: ERC20 avg time between sent tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: MINUTES_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_avg_time_between_rec_tnx
+  normalized_feature_id: erc20_avg_time_between_rec_tnx
+  human_readable_label: ERC20 avg time between rec tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: MINUTES_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_avg_time_between_rec_2_tnx
+  normalized_feature_id: erc20_avg_time_between_rec_2_tnx
+  human_readable_label: ERC20 avg time between rec 2 tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: MINUTES_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_avg_time_between_contract_tnx
+  normalized_feature_id: erc20_avg_time_between_contract_tnx
+  human_readable_label: ERC20 avg time between contract tnx
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: MINUTES_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_min_val_rec
+  normalized_feature_id: erc20_min_val_rec
+  human_readable_label: ERC20 min val rec
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TOKEN_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_max_val_rec
+  normalized_feature_id: erc20_max_val_rec
+  human_readable_label: ERC20 max val rec
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TOKEN_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_avg_val_rec
+  normalized_feature_id: erc20_avg_val_rec
+  human_readable_label: ERC20 avg val rec
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: TOKEN_ACTIVITY
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_min_val_sent
+  normalized_feature_id: erc20_min_val_sent
+  human_readable_label: ERC20 min val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_max_val_sent
+  normalized_feature_id: erc20_max_val_sent
+  human_readable_label: ERC20 max val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_avg_val_sent
+  normalized_feature_id: erc20_avg_val_sent
+  human_readable_label: ERC20 avg val sent
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_min_val_sent_contract
+  normalized_feature_id: erc20_min_val_sent_contract
+  human_readable_label: ERC20 min val sent contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_max_val_sent_contract
+  normalized_feature_id: erc20_max_val_sent_contract
+  human_readable_label: ERC20 max val sent contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_avg_val_sent_contract
+  normalized_feature_id: erc20_avg_val_sent_contract
+  human_readable_label: ERC20 avg val sent contract
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: ETHER_AS_NAMED_BY_SOURCE
+  data_type: numeric
+  used_by_hgb: false
+  reason_excluded: TRAIN_ALL_MISSING_OR_CONSTANT_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_uniq_sent_token_name
+  normalized_feature_id: erc20_uniq_sent_token_name
+  human_readable_label: ERC20 uniq sent token name
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: OUTGOING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_uniq_rec_token_name
+  normalized_feature_id: erc20_uniq_rec_token_name
+  human_readable_label: ERC20 uniq rec token name
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: numeric
+  used_by_hgb: true
+  reason_excluded: null
+  preprocessing: TRAIN_MEAN_IMPUTE_AND_STANDARDIZE
+  missing_value_policy: MISSING_DISTINCT_FROM_ZERO; train-mean model input
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: INCOMING_VALUE
+  potential_label_proxy_risk: NO_DIRECT_PROXY_IDENTIFIED_NAME_AND_PIPELINE_AUDIT
+  investigator_display_safety: SAFE_WITH_SEMANTICS_UNVERIFIED_WARNING
+- original_source_name: ERC20_most_sent_token_type
+  normalized_feature_id: erc20_most_sent_token_type
+  human_readable_label: ERC20 most sent token type
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: categorical_or_identifier
+  used_by_hgb: false
+  reason_excluded: CATEGORICAL_TOKEN_NAME_SEMANTICS_UNVERIFIED_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: SEMANTICS_REQUIRE_REVIEW
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR
+- original_source_name: ERC20_most_rec_token_type
+  normalized_feature_id: erc20_most_rec_token_type
+  human_readable_label: ERC20 most rec token type
+  source_description: SEMANTICS_UNVERIFIED; source column name retained without inferred behavioral meaning
+  unit: UNKNOWN
+  data_type: categorical_or_identifier
+  used_by_hgb: false
+  reason_excluded: CATEGORICAL_TOKEN_NAME_SEMANTICS_UNVERIFIED_EXCLUDED
+  preprocessing: NONE_FOR_MODEL
+  missing_value_policy: NOT_APPLICABLE
+  source_provenance: data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN
+  semantic_family: NOT_ASSIGNED_EXCLUDED_FIELD
+  potential_label_proxy_risk: SEMANTICS_REQUIRE_REVIEW
+  investigator_display_safety: DO_NOT_DISPLAY_AS_MODEL_FACTOR

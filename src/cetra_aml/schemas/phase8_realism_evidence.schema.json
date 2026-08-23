@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase8_realism_evidence.schema.json",
+  "title": "Phase 8 synthetic realism and contamination evidence",
+  "type": "object",
+  "required": ["schema_version", "phase", "task_id", "dataset_id", "scope", "cetra_checkpoint_path", "cetra_checkpoint_sha256", "learned_representation", "realism", "contamination", "admission_status", "real_llm_training_admission", "claim_limit"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "phase": {"const": 8}, "task_id": {"const": "P040"},
+    "dataset_id": {"const": "amlsim"}, "scope": {"type": "string"}, "cetra_checkpoint_path": {"type": "string"},
+    "cetra_checkpoint_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "learned_representation": {"const": "frozen_cetra_motif_subgraph_embedding"},
+    "realism": {"type": "object"}, "contamination": {"type": "object"},
+    "admission_status": {"enum": ["ADMITTED_FIXTURE_DIAGNOSTIC_ONLY", "REJECTED"]},
+    "real_llm_training_admission": {"const": false}, "claim_limit": {"type": "string"}
+  }, "additionalProperties": false
+}

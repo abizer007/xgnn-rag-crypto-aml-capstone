@@ -1,0 +1,85 @@
+schema_version: 1.0.0
+phase: 8
+claims:
+- claim_id: C8.1
+  statement: class weighting changes fixed-threshold behavior on AMLSim
+  status: NOT_SUPPORTED
+  required_experiments:
+  - weighted_bce
+  - inverse_frequency_bce
+  - effective_number_bce
+  evidence_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-weighted_bce-amlsim_temporal_v1-s42-76a10c7ce9
+  - phase8-canonical-canonical-inverse_frequency_bce-amlsim_temporal_v1-s42-44104a0ecc
+  - phase8-canonical-canonical-effective_number_bce-amlsim_temporal_v1-s42-0f53406e37
+  limitations:
+  - single seed
+  - synthetic AMLSim data
+  - unchanged threshold
+  later_validation_required: true
+- claim_id: C8.2
+  statement: focal objectives change rare-class ranking and decision behavior
+  status: INCONCLUSIVE
+  required_experiments:
+  - focal
+  - asymmetric_focal
+  evidence_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-focal-amlsim_temporal_v1-s42-d720a4c340
+  - phase8-canonical-canonical-asymmetric_focal-amlsim_temporal_v1-s42-bc6485ce93
+  limitations:
+  - bounded hyperparameter search
+  - single seed
+  later_validation_required: true
+- claim_id: C8.3
+  statement: graph-aware oversampling differs from ordinary frozen-embedding SMOTE
+  status: INCONCLUSIVE
+  required_experiments:
+  - smote
+  - graph_transmote_adapted
+  evidence_ids:
+  - phase8-canonical-canonical-smote-amlsim_temporal_v1-s42-3080f3c4b1
+  - phase8-canonical-canonical-graph_transmote_adapted-amlsim_temporal_v1-s42-e0ae4dcc89
+  limitations:
+  - adapted implementation
+  - not an exact paper reproduction
+  later_validation_required: true
+- claim_id: C8.4
+  statement: schema-guided synthetic fixtures pass or fail quantitative realism and
+    contamination policies
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - phase8_synthesis
+  - phase8_realism
+  evidence_ids:
+  - evaluation_registry/phase8_synthesis_evidence.json
+  - evaluation_registry/phase8_realism_evidence.json
+  limitations:
+  - fixture diagnostics are not real LLM execution
+  - realism is not proven
+  later_validation_required: true
+- claim_id: C8.5
+  statement: CETRA-RARE preserves transaction ranking while changing minority decisions
+  status: NOT_SUPPORTED
+  required_experiments:
+  - cetra_rare_random
+  - cetra_rare_temporal
+  evidence_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1
+  limitations:
+  - single seed
+  - AMLSim only
+  - literature audit pending
+  later_validation_required: true
+- claim_id: C8.6
+  statement: reduced labelled supervision exposes label-retention performance differences
+  status: SUPPORTED_SINGLE_SEED
+  required_experiments:
+  - phase8_label_scarcity
+  evidence_ids:
+  - evaluation_registry/phase8_scarcity_evidence.json
+  limitations:
+  - not a robustness or significance claim
+  later_validation_required: true

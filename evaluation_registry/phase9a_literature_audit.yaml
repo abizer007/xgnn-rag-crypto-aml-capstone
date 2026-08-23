@@ -1,0 +1,51 @@
+schema_version: 1.0.0
+sprint_id: PHASE_9A_FEATURE_EXPLAINABILITY
+audit_date: '2026-08-22'
+method_novelty_claim: false
+local_primary_pdf_status: UNAVAILABLE_CURRENT_WORKTREE_RESEARCH_SOURCES_PAPERS_DIRECTORY_ABSENT
+sources:
+- id: P9A-LIT-01
+  citation: Lundberg, S. M. and Lee, S.-I. (2017), A Unified Approach to Interpreting Model Predictions, NeurIPS 30.
+  url: https://papers.neurips.cc/paper_files/paper/2017/hash/8a20a8621978632d76c43dfd28b67767-Abstract.html
+  evidence_role: ESTABLISHES_SHAP_AS_AN_ADDITIVE_FEATURE_ATTRIBUTION_FRAMEWORK
+  status: VERIFIED_PRIMARY_PROCEEDINGS
+- id: P9A-LIT-02
+  citation: Lundberg, S. M. et al. (2020), From local explanations to global understanding with explainable AI for trees, Nature Machine Intelligence 2, 56-67.
+  doi: 10.1038/s42256-019-0138-9
+  url: https://www.nature.com/articles/s42256-019-0138-9
+  evidence_role: ESTABLISHES_TREEEXPLAINER_AND_TREE_MODEL_ATTRIBUTION_METHODOLOGY
+  status: VERIFIED_VERSION_OF_RECORD_METADATA
+- id: P9A-LIT-03
+  citation: SHAP project, shap.TreeExplainer API documentation, accessed 2026-08-22.
+  url: https://shap.readthedocs.io/en/stable/generated/shap.TreeExplainer.html
+  evidence_role: CURRENT_SOFTWARE_OUTPUT_AND_DEPENDENCE_POLICY_CONTRACT
+  status: VERIFIED_OFFICIAL_DOCUMENTATION
+- id: P9A-LIT-04
+  citation: Janzing, D., Minorics, L. and Blobaum, P. (2020), Feature relevance quantification in explainable AI - A causal problem, AISTATS, PMLR 108, 2907-2916.
+  url: https://proceedings.mlr.press/v108/janzing20a.html
+  evidence_role: INTERVENTIONAL_OBSERVATIONAL_AND_CAUSAL_INTERPRETATION_CAVEAT
+  status: VERIFIED_PRIMARY_PROCEEDINGS
+- id: P9A-LIT-05
+  citation: Farrugia, S., Ellul, J. and Azzopardi, G. (2020), Detection of illicit accounts over the Ethereum blockchain, Expert Systems with Applications 150, 113318.
+  doi: 10.1016/j.eswa.2020.113318
+  url: https://doi.org/10.1016/j.eswa.2020.113318
+  evidence_role: SOURCE_DATASET_CONSTRUCTION_AND_PRIOR_FEATURE_IMPORTANCE
+  status: VERIFIED_VERSION_OF_RECORD_METADATA_AND_INSTITUTIONAL_COPY
+- id: P9A-LIT-06
+  citation: Agarwal, C. et al. (2022), OpenXAI - Towards a Transparent Evaluation of Model Explanations, NeurIPS 35 Datasets and Benchmarks.
+  doi: 10.52202/068431-1148
+  url: https://proceedings.neurips.cc/paper_files/paper/2022/hash/65398a0eba88c9b4a1c38ae405b125ef-Abstract-Datasets_and_Benchmarks.html
+  evidence_role: TABULAR_EXPLANATION_FAITHFULNESS_STABILITY_AND_REPRODUCIBILITY_EVALUATION
+  status: VERIFIED_PRIMARY_PROCEEDINGS
+- id: P9A-LIT-07
+  citation: Hedstrom, A. et al. (2023), Quantus - An Explainable AI Toolkit for Responsible Evaluation of Neural Network Explanations and Beyond, JMLR 24(34), 1-11.
+  url: https://www.jmlr.org/papers/v24/22-0142.html
+  evidence_role: MULTI_CRITERIA_EXPLANATION_EVALUATION_AND_METRIC_SENSITIVITY
+  status: VERIFIED_PRIMARY_JOURNAL
+conclusions:
+- SHAP_IS_ESTABLISHED_NOT_CETRA_NOVELTY
+- TREESHAP_IS_ESTABLISHED_NOT_CETRA_NOVELTY
+- ADDITIVE_RECONSTRUCTION_IS_AN_IMPLEMENTATION_CHECK_NOT_HUMAN_INTERPRETABILITY_VALIDATION
+- FEATURE_ATTRIBUTION_DOES_NOT_ESTABLISH_CAUSAL_OR_LEGAL_CONCLUSIONS
+- BACKGROUND_AND_FEATURE_DEPENDENCE_ASSUMPTIONS_CHANGE_ATTRIBUTION_SEMANTICS
+- ORIGINAL_ETHEREUM_FEATURE_IMPORTANCE_IS_PRIOR_PLAUSIBILITY_EVIDENCE_NOT_GROUND_TRUTH

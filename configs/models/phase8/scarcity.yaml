@@ -1,0 +1,9 @@
+schema_version: 1.0.0
+profile: scarcity
+split_policy: mask_training_supervision_keep_graph_context
+retention_levels: [1.0, 0.5, 0.25, 0.1, 0.05]
+methods: [unweighted_head, strongest_standard_head, cetra_rare_head]
+head_epochs: 5
+validation_unchanged: true
+test_unchanged: true
+seed: 42

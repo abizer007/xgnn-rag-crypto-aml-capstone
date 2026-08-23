@@ -222,3 +222,107 @@ observations:
     resolution: >-
       Align software package metadata with the existing Apache-2.0 licence. Dataset, corpus,
       literature and other third-party terms remain separate and are not granted by that licence.
+  - id: SRC-020
+    severity: local_data_state
+    sources:
+      - data/Elliptic2/background_edges.csv
+      - data/Elliptic2/background_nodes.csv
+      - data/Elliptic2/connected_components.csv
+      - data/Elliptic2/edges.csv
+      - data/Elliptic2/nodes.csv
+      - data_registry/checksums/raw/local_raw_files.jsonl
+    issue: >-
+      Historical observation SRC-015 accurately described the earlier zero-byte partial
+      acquisition, but the 2026-08-16 folder now contains all five required tables totaling
+      88,245,802,509 data bytes (excluding Source.txt). Silently retaining BLOCKED_SCHEMA
+      would contradict the current filesystem.
+    resolution: >-
+      Preserve SRC-015 as historical evidence. Incrementally SHA-256 verify and exact-row-count
+      all five current tables, remove no source file, and promote only the bounded labeled
+      connected-component view to SUBGRAPH_READY. Keep dataset terms and full background
+      feature engineering as separate open dimensions.
+  - id: SRC-021
+    severity: provenance
+    sources:
+      - https://github.com/YingtongDou/CARE-GNN
+      - data/CARE-GNN/Amazon.mat
+      - data/CARE-GNN/YelpChi.mat
+    issue: >-
+      The CARE-GNN source note existed locally while both registered MAT benchmark files were
+      absent, despite older checksums recording their expected snapshots.
+    resolution: >-
+      Recover Amazon.zip and YelpChi.zip from the recorded official CARE-GNN repository,
+      extract only the expected MAT files, and verify that SHA-256 exactly matches the existing
+      registry values. Repository code is Apache-2.0; dataset-file terms remain pending and no
+      redistribution permission is inferred.
+  - id: SRC-022
+    severity: label_conflict
+    sources:
+      - data/Ethereum/Complete.csv
+      - data/prepared/ethereum_fraud/manifest.json
+    issue: >-
+      SRC-014 remains true: five address identifiers are duplicated and one has contradictory
+      0/1 labels. Four other duplicated identifiers have the same label but differing features.
+    resolution: >-
+      Preserve every raw row, quarantine all ten rows belonging to duplicated identifiers,
+      label the contradictory identifier SOURCE_CONFLICT_QUARANTINED in hashed audit evidence,
+      and exclude every quarantined row from supervised loss and metrics. This is not source
+      adjudication and must remain a disclosed limitation.
+  - id: SRC-023
+    severity: method_overlap
+    sources:
+      - https://doi.org/10.1038/s41598-026-53783-y
+      - evaluation_registry/mda_c_candidate_novelty.yaml
+      - docs/cetra_guard_architecture.md
+    issue: >-
+      FG-EGCN already combines temporal graph encoding, residual feature preservation and a
+      node-wise adaptive gate on Elliptic. Those broad mechanisms therefore cannot support a
+      CETRA-GUARD novelty claim.
+    resolution: >-
+      Record residual connections, sigmoid gating, feature preservation and temporal fusion as
+      standard or precedented. Restrict the unverified in-house candidate boundary to the combined
+      external cross-fitted tree anchor, bounded logit correction, online-safe reliability,
+      feature no-harm objective and explicit real/no-edge/shuffled falsification contract. Keep
+      novelty status PENDING_VERIFICATION pending a broader systematic audit.
+  - id: SRC-024
+    severity: evidence_maturity
+    sources:
+      - https://arxiv.org/abs/2604.19514
+      - evaluation_registry/mda_c_candidate_novelty.yaml
+    issue: >-
+      The strict-inductive study motivating graph-liability controls is a 2026 preprint, not
+      peer-reviewed confirmatory evidence, and its reported metrics are not directly comparable
+      to CETRA-AML's local rolling protocol.
+    resolution: >-
+      Use it only as motivation for leakage-safe graph falsification. Do not import its metric
+      values into the local benchmark table or treat its conclusions as locally established.
+  - id: SRC-025
+    severity: method_provenance
+    sources:
+      - https://arxiv.org/abs/2404.19109
+      - https://doi.org/10.1145/3677052.3698635
+      - https://openreview.net/forum?id=XLxhEjKNbXj
+      - evaluation_registry/mda_d_literature_audit.yaml
+    issue: >-
+      Elliptic2, RevTrack/RevClassify, GLASS and older subgraph representation work establish
+      subgraph classification, membership labeling, and sender/receiver or boundary emphasis as
+      prior art. A source/sink/interior pool or ordinary subgraph GNN cannot be renamed and
+      represented as a new CETRA invention.
+    resolution: >-
+      Tag GIN and GraphSAGE as literature-standard, DeepSets as a standard architecture, and the
+      boundary-role model as a literature-adapted baseline. Keep CETRA-SHAPE unimplemented unless
+      the preregistered topology-value development gate passes, and retain a pending broader
+      novelty audit before any novelty language.
+  - id: SRC-026
+    severity: evidence_availability
+    sources:
+      - research_sources/papers/
+      - evaluation_registry/phase9a_literature_audit.yaml
+    issue: >-
+      The repository contract names original paper PDFs as primary academic evidence, but the
+      research_sources/papers directory is absent from the current worktree during Phase 9A.
+      Silently claiming a local-PDF audit would be unsupported.
+    resolution: >-
+      Register the absence explicitly. Use primary publisher/proceedings pages and official SHAP
+      documentation for the Phase 9A method audit, preserve verified DOI metadata, and retain local
+      PDF inspection as PENDING_VERIFICATION if the lawful local bundle becomes available.

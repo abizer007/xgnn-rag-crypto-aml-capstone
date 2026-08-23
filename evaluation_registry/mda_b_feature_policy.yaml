@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+elliptic:
+  strict_temporal:
+    allowed: [source_local_features_1_93, native_time_step, recomputed_causal_context]
+    rejected: [source_aggregated_features_1_72]
+    rejected_class: TRANSDUCTIVE_ONLY
+  random_transductive:
+    allowed: [source_local_features_1_93, native_time_step, recomputed_context]
+elliptic_plus_plus_behavioral_audit:
+  source: txs_features.csv header and MDA-A prepared transaction view
+  source_semantics_documented: false
+  strict_policy: UNVERIFIED_EXCLUDE
+  features:
+    - {name: in_txs_degree, class: RANDOM_TRANSDUCTIVE_ONLY}
+    - {name: out_txs_degree, class: RANDOM_TRANSDUCTIVE_ONLY}
+    - {name: total_BTC, class: UNVERIFIED_EXCLUDE}
+    - {name: fees, class: UNVERIFIED_EXCLUDE}
+    - {name: size, class: UNVERIFIED_EXCLUDE}
+    - {name: num_input_addresses, class: UNVERIFIED_EXCLUDE}
+    - {name: num_output_addresses, class: UNVERIFIED_EXCLUDE}
+    - {name: in_BTC_min, class: UNVERIFIED_EXCLUDE}
+    - {name: in_BTC_max, class: UNVERIFIED_EXCLUDE}
+    - {name: in_BTC_mean, class: UNVERIFIED_EXCLUDE}
+    - {name: in_BTC_median, class: UNVERIFIED_EXCLUDE}
+    - {name: in_BTC_total, class: UNVERIFIED_EXCLUDE}
+    - {name: out_BTC_min, class: UNVERIFIED_EXCLUDE}
+    - {name: out_BTC_max, class: UNVERIFIED_EXCLUDE}
+    - {name: out_BTC_mean, class: UNVERIFIED_EXCLUDE}
+    - {name: out_BTC_median, class: UNVERIFIED_EXCLUDE}
+    - {name: out_BTC_total, class: UNVERIFIED_EXCLUDE}
+  random_transductive_secondary_view:
+    allowed: [source_local_features_1_93, source_aggregated_features_1_72, source_behavioral_features_1_17]
+    claim_boundary: NON_STRICT_SECONDARY_FEATURE_VIEW

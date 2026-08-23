@@ -1,0 +1,15 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+purpose: MDA_D_TRANSFER_READINESS_ONLY
+concepts:
+  - {concept: native_temporal_order, elliptic: available, amlsim: available, elliptic2: needs_adaptation, ethereum_fraud: unavailable, yelpchi: unavailable, amazon_fraud_graph: unavailable}
+  - {concept: local_activity_count, elliptic: causal_graph_derived, amlsim: causal_history_derived, elliptic2: structural_only, ethereum_fraud: unavailable, yelpchi: relation_graph_derived, amazon_fraud_graph: relation_graph_derived}
+  - {concept: graph_support, elliptic: available, amlsim: available, elliptic2: available_with_subgraph_adapter, ethereum_fraud: unavailable, yelpchi: available_relation_specific, amazon_fraud_graph: available_relation_specific}
+  - {concept: history_occupancy, elliptic: available, amlsim: available, elliptic2: unavailable, ethereum_fraud: unavailable, yelpchi: unavailable, amazon_fraud_graph: unavailable}
+  - {concept: feature_ood_score, elliptic: available, amlsim: possible_native_only, elliptic2: needs_subgraph_reference, ethereum_fraud: available_feature_only, yelpchi: available, amazon_fraud_graph: available}
+  - {concept: expert_disagreement, elliptic: available, amlsim: possible, elliptic2: needs_adaptation, ethereum_fraud: unavailable_without_graph, yelpchi: possible_relation_expert, amazon_fraud_graph: possible_relation_expert}
+portability:
+  elliptic2: NEEDS_FEATURE_SUBGRAPH_AND_STRUCTURAL_SUBGRAPH_ADAPTER
+  ethereum_fraud: FEATURE_ONLY_FAIL_CLOSED_UNTIL_LAWFUL_TOPOLOGY_EXISTS
+  yelpchi: POSSIBLE_FEATURE_PLUS_RELATION_GRAPH_DIAGNOSTIC_NOT_AML
+  amazon_fraud_graph: POSSIBLE_FEATURE_PLUS_RELATION_GRAPH_DIAGNOSTIC_NOT_AML

@@ -1,0 +1,72 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+seed: 42
+primary_dataset: elliptic
+primary_split: elliptic_temporal_v1
+selection_metric: illicit_pr_auc
+threshold: 0.5
+latent_dim: 32
+maximum_epochs: 12
+early_stopping_patience: 3
+learning_rate: 0.003
+weight_decay: 0.0001
+models:
+  feature_baseline:
+    candidates:
+      - estimator: logistic_regression
+        C: 1.0
+        max_iter: 300
+      - estimator: histogram_gradient_boosting
+        learning_rate: 0.08
+        max_iter: 100
+        max_leaf_nodes: 31
+  gcn:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  graphsage:
+    hidden_dim: 32
+    layers: 2
+    dropout: 0.2
+  gat:
+    hidden_dim: 32
+    layers: 1
+    dropout: 0.15
+  temporal_gnn:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels: [temporal]
+  cetra_motif_elliptic:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels: [temporal, structural, motif]
+    candidates:
+      - {available_channels: [temporal, structural]}
+      - {available_channels: [temporal, motif]}
+      - {available_channels: [temporal, structural, motif]}
+  cetra_rare_frozen:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels: [temporal, structural, motif]
+    beta: 0.999999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 1.0
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75
+  cetra_rare_adapted:
+    hidden_dim: 32
+    dropout: 0.2
+    available_channels: [temporal, structural, motif]
+    beta: 0.9999
+    alpha_positive: 0.85
+    alpha_negative: 0.15
+    gamma_positive: 1.0
+    gamma_negative: 2.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    maximum_pairs: 256
+    hard_fraction: 0.75

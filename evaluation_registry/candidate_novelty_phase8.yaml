@@ -1,0 +1,39 @@
+schema_version: 1.0.0
+phase: 8
+global_novelty_claim: false
+literature_audit_still_required: true
+standard_components:
+- class weighting
+- effective-number weighting
+- focal and asymmetric focal loss
+- SMOTE and Tomek links
+- pairwise ranking loss
+- hard-negative mining
+adapted_components:
+- component_name: graph_transmote_adapted
+  exact_reproduction_claimed: false
+  description: fused-embedding interpolation constrained by causal structural-context
+    proximity
+in_house_components:
+- component_name: CETRA-RARE objective
+  mathematical_description: effective rarity-weighted asymmetric focal transaction
+    loss plus bounded positive-versus-structure-aware-negative softplus ranking loss
+  why_introduced: address Phase 7 fixed-threshold collapse without discarding its
+    transaction ranking
+  closest_known_approach: cost-sensitive focal learning with pairwise ranking and
+    hard-negative mining
+  difference: hard negatives combine score and causal CETRA-MoTIF graph, temporal,
+    motif and transaction context under an explicit random-negative retention budget
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/losses/rare_event.py
+  evidence_experiment: phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1
+- component_name: causal CETRA-MoTIF rare-event integration
+  mathematical_description: L_RARE replaces only the Phase 7 transaction BCE while
+    frozen auxiliary coefficients and architecture remain unchanged
+  why_introduced: isolate rare-event optimization from encoder redesign
+  closest_known_approach: multi-task graph learning with imbalanced transaction objectives
+  difference: ranking preservation is applied to the frozen causal multi-scale AML
+    representation
+  literature_audit_still_required: true
+  implementation_file: src/cetra_aml/evaluation/phase8.py
+  evidence_experiment: phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1

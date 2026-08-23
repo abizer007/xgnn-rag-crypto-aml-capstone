@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase8_evidence.schema.json",
+  "title": "Frozen Phase 8 rare-event evidence",
+  "type": "object",
+  "required": [
+    "schema_version", "phase", "scope", "seed", "primary_endpoint",
+    "frozen_phase7_references", "frozen_configurations", "canonical_runs",
+    "development_trials", "synthesis", "realism", "scarcity",
+    "primary_effect", "hypothesis_findings", "task_completion", "claim_limits"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": 8},
+    "scope": {"const": "FULL_REGISTERED_AMLSIM_SINGLE_SEED_CETRA_RARE"},
+    "seed": {"const": 42},
+    "primary_endpoint": {
+      "type": "object",
+      "required": ["setting", "dimensions", "threshold", "selection_data"],
+      "properties": {
+        "setting": {"const": "amlsim_temporal_v1"},
+        "dimensions": {"const": ["illicit_pr_auc", "illicit_f1_at_0_5"]},
+        "threshold": {"const": 0.5},
+        "selection_data": {"const": "validation_only"}
+      },
+      "additionalProperties": false
+    },
+    "frozen_phase7_references": {
+      "type": "object",
+      "required": ["amlsim_stratified_random_v1", "amlsim_temporal_v1"]
+    },
+    "frozen_configurations": {
+      "type": "array", "minItems": 10, "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": ["method_name", "frozen_config_id", "configuration_fingerprint", "canonical_test_evaluation_count"],
+        "properties": {
+          "method_name": {"type": "string"},
+          "frozen_config_id": {"type": "string"},
+          "configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "canonical_test_evaluation_count": {"const": 2}
+        },
+        "additionalProperties": false
+      }
+    },
+    "canonical_runs": {
+      "type": "array", "minItems": 20, "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": [
+          "experiment_id", "source_record", "source_record_sha256", "method_name",
+          "split_id", "frozen_config_id", "configuration_checksum", "test_metrics",
+          "probability_diagnostics", "sampling_audit", "hard_negative_audit",
+          "failure_cases", "compute", "lineage"
+        ],
+        "properties": {
+          "experiment_id": {"type": "string", "pattern": "^phase8-canonical-"},
+          "source_record": {"type": "string"},
+          "source_record_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "method_name": {"type": "string"},
+          "split_id": {"enum": ["amlsim_stratified_random_v1", "amlsim_temporal_v1"]},
+          "frozen_config_id": {"type": "string"},
+          "configuration_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "test_metrics": {"type": "object"},
+          "probability_diagnostics": {"type": "object"},
+          "sampling_audit": {"type": ["object", "null"]},
+          "hard_negative_audit": {"type": "array"},
+          "failure_cases": {"type": ["object", "null"]},
+          "compute": {"type": "object"},
+          "lineage": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "development_trials": {
+      "type": "array", "minItems": 32, "maxItems": 32,
+      "items": {
+        "type": "object",
+        "required": ["experiment_id", "profile", "test_accessed"],
+        "properties": {
+          "experiment_id": {"type": "string"},
+          "profile": {"const": "development"},
+          "test_accessed": {"const": false}
+        }
+      }
+    },
+    "synthesis": {"type": "object"},
+    "realism": {"type": "object"},
+    "scarcity": {"type": "object"},
+    "primary_effect": {
+      "type": "object",
+      "required": ["baseline_pr_auc", "cetra_rare_pr_auc", "pr_auc_absolute_change", "baseline_illicit_f1", "cetra_rare_illicit_f1", "decision_collapse_resolved"],
+      "properties": {
+        "baseline_pr_auc": {"type": "number"},
+        "cetra_rare_pr_auc": {"type": "number"},
+        "pr_auc_absolute_change": {"type": "number"},
+        "baseline_illicit_f1": {"type": "number"},
+        "cetra_rare_illicit_f1": {"type": "number"},
+        "decision_collapse_resolved": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "hypothesis_findings": {
+      "type": "array", "minItems": 8, "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["hypothesis_id", "status", "evidence_ids", "basis"],
+        "properties": {
+          "hypothesis_id": {"pattern": "^H8\\.[1-8]$"},
+          "status": {"enum": ["SUPPORTED_SINGLE_SEED", "NOT_SUPPORTED", "INCONCLUSIVE"]},
+          "evidence_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "basis": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "task_completion": {
+      "type": "array", "minItems": 9, "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": ["task_id", "status", "evidence_ids", "blocker"],
+        "properties": {
+          "task_id": {"pattern": "^P0(3[4-9]|4[0-2])$"},
+          "status": {"enum": ["COMPLETE", "IMPLEMENTATION_COMPLETE_EXECUTION_BLOCKED"]},
+          "evidence_ids": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "blocker": {"type": ["string", "null"]}
+        },
+        "additionalProperties": false
+      }
+    },
+    "claim_limits": {"type": "array", "minItems": 5, "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

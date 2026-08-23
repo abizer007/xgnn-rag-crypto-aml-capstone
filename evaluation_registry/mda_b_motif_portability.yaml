@@ -1,0 +1,17 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_B
+relation_channel: {availability: UNAVAILABLE, reason: Elliptic has one verified directed flow relation}
+unsupported_heads:
+  source_alert_subgraph: DISABLED
+  cycle_fan_in_typology: DISABLED
+roles:
+  - {role: predecessor_concentration, amlsim_analogue: potential_collector, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: "log(1 + permitted causal incoming transaction count)", semantic_difference: transaction-flow merge context rather than account collection, causal_cutoff: source_time <= target_time, availability: AVAILABLE}
+  - {role: successor_dispersion, amlsim_analogue: potential_disperser, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: "log(1 + successor count visible no later than the target)", semantic_difference: transaction-node output context rather than account dispersal, causal_cutoff: successor_time <= target_time, availability: AVAILABLE}
+  - {role: chain_interior, amlsim_analogue: chain_interior, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: permitted predecessor and permitted successor both exist, semantic_difference: transaction-node flow position, causal_cutoff: target native time step, availability: AVAILABLE}
+  - {role: chain_endpoint, amlsim_analogue: chain_endpoint, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: exactly one of permitted predecessor or successor exists, semantic_difference: transaction-node flow position, causal_cutoff: target native time step, availability: AVAILABLE}
+  - {role: local_merge, amlsim_analogue: fan_in, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: at least two permitted predecessors, semantic_difference: structural role not laundering typology, causal_cutoff: target native time step, availability: AVAILABLE}
+  - {role: local_split, amlsim_analogue: fan_out, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: at least two permitted successors, semantic_difference: structural role not laundering typology, causal_cutoff: target native time step, availability: AVAILABLE}
+  - {role: completed_bounded_cycle, amlsim_analogue: completed_cycle_participant, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: reciprocal directed two-edge closure visible at target cutoff, semantic_difference: bounded graph role only, causal_cutoff: both transaction times <= target time, availability: AVAILABLE}
+  - {role: local_hub_position, amlsim_analogue: hub, classification: ADAPTABLE_WITH_NEW_DEFINITION, definition: permitted local degree at least three, semantic_difference: fixed local graph role, causal_cutoff: target native time step, availability: AVAILABLE}
+  - {role: repeated_counterparty, amlsim_analogue: repeated_counterparty, classification: UNAVAILABLE, definition: unavailable without account identity semantics, semantic_difference: no verified counterparty account identity in canonical graph, causal_cutoff: N/A, availability: MASKED}
+  - {role: rapid_pass_through, amlsim_analogue: rapid_pass_through, classification: UNSUPPORTED, definition: unavailable without verified native duration semantics, semantic_difference: native steps are not wall-clock durations, causal_cutoff: N/A, availability: MASKED}

@@ -1,0 +1,19 @@
+schema_version: 1.0.0
+profile: unified_benchmark
+backbone: frozen_cetra_motif_v5
+splits: [amlsim_stratified_random_v1, amlsim_temporal_v1]
+threshold: 0.5
+methods:
+  - frozen_cetra_motif
+  - weighted_bce
+  - inverse_frequency_bce
+  - effective_number_bce
+  - focal
+  - asymmetric_focal
+  - smote
+  - smote_tomek
+  - graph_transmote_adapted
+  - causal_augmentation
+  - cetra_rare
+synthetic_subgraph_row_policy: include_only_if_real_provider_generation_passes_realism_and_contamination
+selection_uses_test: false

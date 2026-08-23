@@ -1,0 +1,1782 @@
+{
+  "background_resampling_stability": {
+    "background_size": 512,
+    "kendall_w": 0.9927776928953399,
+    "mean_local_top5_jaccard": 0.8666612821115288,
+    "mean_pairwise_spearman": 0.992397571468779,
+    "mean_top10_jaccard": 0.9052631578947369,
+    "mean_top5_jaccard": 0.8403508771929825,
+    "partition": "train_background_validation_explanation_cohort",
+    "resamples": 20,
+    "universal_reliability_claim": false
+  },
+  "background_selection": {
+    "candidate_results": [
+      {
+        "background_checksum": "85acec76fb1547c6ce6abc267b5d0424531dfe15248987404bccbeb19489075b",
+        "instances_per_second": 109.43557363004433,
+        "runtime_seconds": 2.3392759000416845,
+        "size": 128
+      },
+      {
+        "background_checksum": "f0cda95b439a9e678fdce3d333cff85baa381d304228bf8077c72aa050163c2c",
+        "instances_per_second": 111.5035999135591,
+        "runtime_seconds": 2.2958899999503046,
+        "size": 256
+      },
+      {
+        "background_checksum": "6017cb9f4de6a69430118b24108922d77eeb764d2b657d0934b2da70eafffca6",
+        "instances_per_second": 112.89883774770799,
+        "runtime_seconds": 2.267516699968837,
+        "size": 512
+      }
+    ],
+    "comparisons": [
+      {
+        "kendall_tau": 0.9144385026737968,
+        "left_size": 128,
+        "normalized_mean_absolute_difference": 0.1933157021333283,
+        "right_size": 256,
+        "spearman": 0.9844155844155844,
+        "top10_jaccard": 0.8181818181818182,
+        "top5_jaccard": 1.0
+      },
+      {
+        "kendall_tau": 0.9144385026737968,
+        "left_size": 256,
+        "normalized_mean_absolute_difference": 0.15063869966726748,
+        "right_size": 512,
+        "spearman": 0.9841100076394194,
+        "top10_jaccard": 0.8181818181818182,
+        "top5_jaccard": 1.0
+      }
+    ],
+    "policy": "SMALLEST_STABLE_TRAIN_ONLY_BACKGROUND",
+    "selected_checksum": "6017cb9f4de6a69430118b24108922d77eeb764d2b657d0934b2da70eafffca6",
+    "selected_size": 512,
+    "selection_rule": {
+      "maximum_normalized_mean_absolute_difference": 0.15,
+      "minimum_spearman_with_next_size": 0.95,
+      "minimum_top10_jaccard_with_next_size": 0.8
+    },
+    "test_explanations_used_for_selection": false
+  },
+  "dependence_sensitivity_test": {
+    "comparison": "DEPENDENCE_ASSUMPTION_SENSITIVITY",
+    "kendall_tau": 0.9073083778966132,
+    "left": "interventional_probability",
+    "local_top5_jaccard_mean": 0.6722718959561065,
+    "local_top5_jaccard_minimum": 0.25,
+    "raw_magnitudes_compared": false,
+    "right": "tree_path_dependent_raw_decision_score",
+    "runtime_seconds": 0.6814321000128984,
+    "sign_agreement": 0.8948205171115388,
+    "spearman": 0.9825821237585942,
+    "top10_jaccard": 0.8181818181818182,
+    "top5_jaccard": 1.0
+  },
+  "dependence_sensitivity_validation": {
+    "comparison": "DEPENDENCE_ASSUMPTION_SENSITIVITY",
+    "kendall_tau": 0.8787878787878788,
+    "left": "interventional_probability",
+    "local_top5_jaccard_mean": 0.741815476190476,
+    "local_top5_jaccard_minimum": 0.42857142857142855,
+    "raw_magnitudes_compared": false,
+    "right": "tree_path_dependent_raw_decision_score",
+    "runtime_seconds": 0.3433592999354005,
+    "sign_agreement": 0.8826976102941176,
+    "spearman": 0.9718869365928188,
+    "top10_jaccard": 0.8181818181818182,
+    "top5_jaccard": 1.0
+  },
+  "feature_concentration": [
+    {
+      "feature_count": 1,
+      "feature_ids": [
+        "Total_ERC20_tnxs"
+      ],
+      "policy": "top_1",
+      "test_accessed": false,
+      "validation_f1": 0.8496932515337423,
+      "validation_pr_auc": 0.9292660331710386,
+      "validation_roc_auc": 0.9483132946265562
+    },
+    {
+      "feature_count": 3,
+      "feature_ids": [
+        "Total_ERC20_tnxs",
+        "ERC20_min_val_rec",
+        "Time_Diff_between_first_and_last_(Mins)"
+      ],
+      "policy": "top_3",
+      "test_accessed": false,
+      "validation_f1": 0.9438543247344461,
+      "validation_pr_auc": 0.9927952923255167,
+      "validation_roc_auc": 0.9933469300481915
+    },
+    {
+      "feature_count": 5,
+      "feature_ids": [
+        "Total_ERC20_tnxs",
+        "ERC20_min_val_rec",
+        "Time_Diff_between_first_and_last_(Mins)",
+        "Unique_Received_From_Addresses",
+        "avg_val_received"
+      ],
+      "policy": "top_5",
+      "test_accessed": false,
+      "validation_f1": 0.9800918836140888,
+      "validation_pr_auc": 0.9989006061091468,
+      "validation_roc_auc": 0.9990213654829849
+    },
+    {
+      "feature_count": 10,
+      "feature_ids": [
+        "Total_ERC20_tnxs",
+        "ERC20_min_val_rec",
+        "Time_Diff_between_first_and_last_(Mins)",
+        "Unique_Received_From_Addresses",
+        "avg_val_received",
+        "total_transactions_(including_tnx_to_create_contract)",
+        "total_ether_received",
+        "Avg_min_between_received_tnx",
+        "total_ether_balance",
+        "ERC20_max_val_rec"
+      ],
+      "policy": "top_10",
+      "test_accessed": false,
+      "validation_f1": 0.9938837920489296,
+      "validation_pr_auc": 0.9997042033864517,
+      "validation_roc_auc": 0.9997450615964079
+    },
+    {
+      "feature_count": 34,
+      "feature_ids": [
+        "Avg_min_between_sent_tnx",
+        "Avg_min_between_received_tnx",
+        "Time_Diff_between_first_and_last_(Mins)",
+        "Sent_tnx",
+        "Received_Tnx",
+        "Number_of_Created_Contracts",
+        "Unique_Received_From_Addresses",
+        "Unique_Sent_To_Addresses",
+        "min_value_received",
+        "max_value_received",
+        "avg_val_received",
+        "min_val_sent",
+        "max_val_sent",
+        "avg_val_sent",
+        "total_transactions_(including_tnx_to_create_contract)",
+        "total_Ether_sent",
+        "total_ether_received",
+        "total_ether_balance",
+        "Total_ERC20_tnxs",
+        "ERC20_total_Ether_received",
+        "ERC20_total_ether_sent",
+        "ERC20_total_Ether_sent_contract",
+        "ERC20_uniq_sent_addr",
+        "ERC20_uniq_rec_addr",
+        "ERC20_uniq_sent_addr.1",
+        "ERC20_uniq_rec_contract_addr",
+        "ERC20_min_val_rec",
+        "ERC20_max_val_rec",
+        "ERC20_avg_val_rec",
+        "ERC20_min_val_sent",
+        "ERC20_max_val_sent",
+        "ERC20_avg_val_sent",
+        "ERC20_uniq_sent_token_name",
+        "ERC20_uniq_rec_token_name"
+      ],
+      "policy": "all",
+      "test_accessed": false,
+      "validation_f1": 0.9877300613496932,
+      "validation_pr_auc": 0.9996399785982717,
+      "validation_roc_auc": 0.9996792710406421
+    },
+    {
+      "feature_count": 33,
+      "feature_ids": [
+        "Avg_min_between_sent_tnx",
+        "Avg_min_between_received_tnx",
+        "Time_Diff_between_first_and_last_(Mins)",
+        "Sent_tnx",
+        "Received_Tnx",
+        "Number_of_Created_Contracts",
+        "Unique_Received_From_Addresses",
+        "Unique_Sent_To_Addresses",
+        "min_value_received",
+        "max_value_received",
+        "avg_val_received",
+        "min_val_sent",
+        "max_val_sent",
+        "avg_val_sent",
+        "total_transactions_(including_tnx_to_create_contract)",
+        "total_Ether_sent",
+        "total_ether_received",
+        "total_ether_balance",
+        "ERC20_total_Ether_received",
+        "ERC20_total_ether_sent",
+        "ERC20_total_Ether_sent_contract",
+        "ERC20_uniq_sent_addr",
+        "ERC20_uniq_rec_addr",
+        "ERC20_uniq_sent_addr.1",
+        "ERC20_uniq_rec_contract_addr",
+        "ERC20_min_val_rec",
+        "ERC20_max_val_rec",
+        "ERC20_avg_val_rec",
+        "ERC20_min_val_sent",
+        "ERC20_max_val_sent",
+        "ERC20_avg_val_sent",
+        "ERC20_uniq_sent_token_name",
+        "ERC20_uniq_rec_token_name"
+      ],
+      "policy": "all_minus_top_1",
+      "test_accessed": false,
+      "validation_f1": 0.9907692307692307,
+      "validation_pr_auc": 0.9996564123076142,
+      "validation_roc_auc": 0.9996957186795835
+    },
+    {
+      "feature_count": 31,
+      "feature_ids": [
+        "Avg_min_between_sent_tnx",
+        "Avg_min_between_received_tnx",
+        "Sent_tnx",
+        "Received_Tnx",
+        "Number_of_Created_Contracts",
+        "Unique_Received_From_Addresses",
+        "Unique_Sent_To_Addresses",
+        "min_value_received",
+        "max_value_received",
+        "avg_val_received",
+        "min_val_sent",
+        "max_val_sent",
+        "avg_val_sent",
+        "total_transactions_(including_tnx_to_create_contract)",
+        "total_Ether_sent",
+        "total_ether_received",
+        "total_ether_balance",
+        "ERC20_total_Ether_received",
+        "ERC20_total_ether_sent",
+        "ERC20_total_Ether_sent_contract",
+        "ERC20_uniq_sent_addr",
+        "ERC20_uniq_rec_addr",
+        "ERC20_uniq_sent_addr.1",
+        "ERC20_uniq_rec_contract_addr",
+        "ERC20_max_val_rec",
+        "ERC20_avg_val_rec",
+        "ERC20_min_val_sent",
+        "ERC20_max_val_sent",
+        "ERC20_avg_val_sent",
+        "ERC20_uniq_sent_token_name",
+        "ERC20_uniq_rec_token_name"
+      ],
+      "policy": "all_minus_top_3",
+      "test_accessed": false,
+      "validation_f1": 0.9862595419847329,
+      "validation_pr_auc": 0.9993094738470045,
+      "validation_roc_auc": 0.9993914373591671
+    },
+    {
+      "feature_count": 29,
+      "feature_ids": [
+        "Avg_min_between_sent_tnx",
+        "Avg_min_between_received_tnx",
+        "Sent_tnx",
+        "Received_Tnx",
+        "Number_of_Created_Contracts",
+        "Unique_Sent_To_Addresses",
+        "min_value_received",
+        "max_value_received",
+        "min_val_sent",
+        "max_val_sent",
+        "avg_val_sent",
+        "total_transactions_(including_tnx_to_create_contract)",
+        "total_Ether_sent",
+        "total_ether_received",
+        "total_ether_balance",
+        "ERC20_total_Ether_received",
+        "ERC20_total_ether_sent",
+        "ERC20_total_Ether_sent_contract",
+        "ERC20_uniq_sent_addr",
+        "ERC20_uniq_rec_addr",
+        "ERC20_uniq_sent_addr.1",
+        "ERC20_uniq_rec_contract_addr",
+        "ERC20_max_val_rec",
+        "ERC20_avg_val_rec",
+        "ERC20_min_val_sent",
+        "ERC20_max_val_sent",
+        "ERC20_avg_val_sent",
+        "ERC20_uniq_sent_token_name",
+        "ERC20_uniq_rec_token_name"
+      ],
+      "policy": "all_minus_top_5",
+      "test_accessed": false,
+      "validation_f1": 0.9784615384615385,
+      "validation_pr_auc": 0.9984670506673086,
+      "validation_roc_auc": 0.9985937268705078
+    }
+  ],
+  "feature_correlation": {
+    "high_correlation_pairs": [
+      {
+        "left": "ERC20_max_val_sent",
+        "pearson": 0.999995320809709,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.9955543991720982
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": 0.9999950146457083,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.9942847911927042
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": 0.9999867501325262,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.9950641826023212
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": 0.9999829860035641,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.9490713825948468
+      },
+      {
+        "left": "ERC20_uniq_rec_contract_addr",
+        "pearson": 0.9997119186921384,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.9999390705351487
+      },
+      {
+        "left": "ERC20_min_val_sent",
+        "pearson": 0.9976921340666537,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.9145999621204844
+      },
+      {
+        "left": "ERC20_min_val_sent",
+        "pearson": 0.9976824947139403,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.9083432390946917
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": 0.9976734495665619,
+        "right": "ERC20_min_val_sent",
+        "spearman": 0.9016597294685023
+      },
+      {
+        "left": "ERC20_total_Ether_sent_contract",
+        "pearson": 0.3838359638249047,
+        "right": "ERC20_uniq_sent_addr.1",
+        "spearman": 0.9923450151541886
+      },
+      {
+        "left": "ERC20_uniq_sent_addr",
+        "pearson": 0.09567227627818922,
+        "right": "ERC20_uniq_sent_token_name",
+        "spearman": 0.9918584676213826
+      },
+      {
+        "left": "ERC20_uniq_rec_addr",
+        "pearson": 0.3840003075971142,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.9892436155942247
+      },
+      {
+        "left": "ERC20_uniq_rec_addr",
+        "pearson": 0.3835839454026291,
+        "right": "ERC20_uniq_rec_contract_addr",
+        "spearman": 0.9891862742472506
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.807468254854387,
+        "right": "ERC20_uniq_rec_addr",
+        "spearman": 0.9838132177799412
+      },
+      {
+        "left": "max_val_sent",
+        "pearson": 0.8758802987597225,
+        "right": "total_Ether_sent",
+        "spearman": 0.9733096615185621
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.21905979940528245,
+        "right": "ERC20_uniq_rec_contract_addr",
+        "spearman": 0.9724574120100902
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.21843904928217275,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.9723681142463746
+      },
+      {
+        "left": "max_val_sent",
+        "pearson": 0.14417571135608154,
+        "right": "avg_val_sent",
+        "spearman": 0.964632875781577
+      },
+      {
+        "left": "ERC20_uniq_sent_addr",
+        "pearson": -0.0007145510571616156,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.96410076379792
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": -0.0004034304492080136,
+        "right": "ERC20_uniq_sent_addr",
+        "spearman": 0.9587001383700867
+      },
+      {
+        "left": "ERC20_max_val_sent",
+        "pearson": 6.079783606756242e-05,
+        "right": "ERC20_uniq_sent_token_name",
+        "spearman": 0.958167777298732
+      },
+      {
+        "left": "ERC20_uniq_sent_addr",
+        "pearson": -0.0008101522083534444,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.9567602225508048
+      },
+      {
+        "left": "Received_Tnx",
+        "pearson": 0.8240030260674055,
+        "right": "total_transactions_(including_tnx_to_create_contract)",
+        "spearman": 0.9524469678223713
+      },
+      {
+        "left": "max_value_received",
+        "pearson": 0.6647209219905811,
+        "right": "avg_val_received",
+        "spearman": 0.9515183120644471
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": 0.0006554133788565687,
+        "right": "ERC20_uniq_sent_token_name",
+        "spearman": 0.9512928865866056
+      },
+      {
+        "left": "ERC20_avg_val_sent",
+        "pearson": -0.0007532654770075736,
+        "right": "ERC20_uniq_sent_token_name",
+        "spearman": 0.9491185445729817
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": 0.8646780496675985,
+        "right": "ERC20_avg_val_rec",
+        "spearman": 0.9396395558059871
+      },
+      {
+        "left": "Sent_tnx",
+        "pearson": 0.6964464626356973,
+        "right": "Unique_Sent_To_Addresses",
+        "spearman": 0.9291874685951207
+      },
+      {
+        "left": "avg_val_sent",
+        "pearson": 0.11772250964946548,
+        "right": "total_Ether_sent",
+        "spearman": 0.9204618000199423
+      },
+      {
+        "left": "max_value_received",
+        "pearson": 0.5665836874736876,
+        "right": "total_ether_received",
+        "spearman": 0.919510436043296
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.0036848946261762413,
+        "right": "ERC20_avg_val_rec",
+        "spearman": 0.9112495765516164
+      },
+      {
+        "left": "ERC20_uniq_rec_addr",
+        "pearson": 0.010992387192284432,
+        "right": "ERC20_avg_val_rec",
+        "spearman": 0.9031257180139741
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.8989187572454109,
+        "right": "ERC20_uniq_sent_addr",
+        "spearman": 0.779088237754232
+      },
+      {
+        "left": "ERC20_max_val_rec",
+        "pearson": 0.8646809078441714,
+        "right": "ERC20_avg_val_rec",
+        "spearman": 0.891704087952434
+      },
+      {
+        "left": "ERC20_total_Ether_sent_contract",
+        "pearson": -0.0005601140793555836,
+        "right": "ERC20_min_val_sent",
+        "spearman": 0.891600361641973
+      },
+      {
+        "left": "ERC20_avg_val_rec",
+        "pearson": 0.047457160162060044,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.891334419910372
+      },
+      {
+        "left": "ERC20_uniq_rec_contract_addr",
+        "pearson": 0.046317212107561644,
+        "right": "ERC20_avg_val_rec",
+        "spearman": 0.8912362483821276
+      },
+      {
+        "left": "ERC20_uniq_sent_addr.1",
+        "pearson": -0.0014589835594830255,
+        "right": "ERC20_min_val_sent",
+        "spearman": 0.8877784110261255
+      },
+      {
+        "left": "Received_Tnx",
+        "pearson": 0.669617905663282,
+        "right": "Unique_Received_From_Addresses",
+        "spearman": 0.8740943672581954
+      },
+      {
+        "left": "ERC20_max_val_rec",
+        "pearson": -0.0003710293492699366,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.8619979799589182
+      },
+      {
+        "left": "ERC20_max_val_rec",
+        "pearson": -0.00036961360204194855,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.8608069254809458
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": -0.0003718136808000783,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.8606035173492702
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.006979891217585625,
+        "right": "ERC20_total_Ether_received",
+        "spearman": 0.8487080433438248
+      },
+      {
+        "left": "avg_val_received",
+        "pearson": 0.1068137384513714,
+        "right": "total_ether_received",
+        "spearman": 0.8427795998572376
+      },
+      {
+        "left": "Total_ERC20_tnxs",
+        "pearson": 0.006120673696748808,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.8393462902553425
+      },
+      {
+        "left": "ERC20_total_Ether_sent_contract",
+        "pearson": -0.0005219157190870959,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.8365112929969876
+      },
+      {
+        "left": "ERC20_uniq_sent_addr",
+        "pearson": 0.010563578365153196,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.8351437444866029
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": 0.015936958972065974,
+        "right": "ERC20_uniq_rec_addr",
+        "spearman": 0.8344892574407601
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": -0.0005302212902465851,
+        "right": "ERC20_total_Ether_sent_contract",
+        "spearman": 0.8321159287284838
+      },
+      {
+        "left": "ERC20_uniq_sent_addr.1",
+        "pearson": -0.0013597358903090202,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.8314586145659624
+      },
+      {
+        "left": "ERC20_total_Ether_sent_contract",
+        "pearson": -0.0005257400610963256,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.830172451698514
+      },
+      {
+        "left": "ERC20_max_val_rec",
+        "pearson": 0.032919995856533386,
+        "right": "ERC20_uniq_sent_token_name",
+        "spearman": 0.8275761055229163
+      },
+      {
+        "left": "ERC20_total_ether_sent",
+        "pearson": -0.0013813744589049333,
+        "right": "ERC20_uniq_sent_addr.1",
+        "spearman": 0.8270413756560456
+      },
+      {
+        "left": "ERC20_uniq_sent_addr.1",
+        "pearson": -0.0013696996040903874,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.8250914867933222
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": -0.0003493363109583568,
+        "right": "ERC20_max_val_sent",
+        "spearman": 0.82312918111407
+      },
+      {
+        "left": "ERC20_uniq_rec_addr",
+        "pearson": 0.014768659821291294,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.8225251966727419
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": -0.0003488856055866251,
+        "right": "ERC20_avg_val_sent",
+        "spearman": 0.8217561448365005
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": -0.00034909225660015216,
+        "right": "ERC20_total_ether_sent",
+        "spearman": 0.8217156578985446
+      },
+      {
+        "left": "Unique_Received_From_Addresses",
+        "pearson": 0.5481189074753806,
+        "right": "total_transactions_(including_tnx_to_create_contract)",
+        "spearman": 0.8216180771304801
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": 0.0592742178718345,
+        "right": "ERC20_uniq_rec_contract_addr",
+        "spearman": 0.8209751549965837
+      },
+      {
+        "left": "ERC20_total_Ether_received",
+        "pearson": 0.06053283281857287,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.8209390580830852
+      },
+      {
+        "left": "Avg_min_between_sent_tnx",
+        "pearson": -0.02225380134483077,
+        "right": "Sent_tnx",
+        "spearman": 0.8149776635200074
+      },
+      {
+        "left": "ERC20_uniq_sent_addr",
+        "pearson": -0.0008803658891175584,
+        "right": "ERC20_min_val_sent",
+        "spearman": 0.8131305241175752
+      },
+      {
+        "left": "Avg_min_between_received_tnx",
+        "pearson": 0.36079776054723756,
+        "right": "Time_Diff_between_first_and_last_(Mins)",
+        "spearman": 0.8127367004741367
+      },
+      {
+        "left": "Time_Diff_between_first_and_last_(Mins)",
+        "pearson": 0.1287136380876598,
+        "right": "Received_Tnx",
+        "spearman": 0.8103351706642354
+      },
+      {
+        "left": "ERC20_max_val_rec",
+        "pearson": 0.057808467808283456,
+        "right": "ERC20_uniq_rec_token_name",
+        "spearman": 0.8075512695392434
+      },
+      {
+        "left": "ERC20_uniq_rec_contract_addr",
+        "pearson": 0.05649879989851277,
+        "right": "ERC20_max_val_rec",
+        "spearman": 0.8074487945702786
+      },
+      {
+        "left": "Sent_tnx",
+        "pearson": 0.3642201123334329,
+        "right": "total_Ether_sent",
+        "spearman": 0.803779837795011
+      },
+      {
+        "left": "Unique_Sent_To_Addresses",
+        "pearson": 0.3733180472618128,
+        "right": "total_Ether_sent",
+        "spearman": 0.8022793865179594
+      }
+    ],
+    "partition": "train_only",
+    "threshold": 0.8
+  },
+  "permutation_sanity": {
+    "ground_truth_claim": false,
+    "kendall_tau": 0.6,
+    "metric": "average_precision_decrease",
+    "partition": "validation_only",
+    "ranking": [
+      {
+        "feature_id": "Total_ERC20_tnxs",
+        "importance": 0.09001452239717858
+      },
+      {
+        "feature_id": "Unique_Received_From_Addresses",
+        "importance": 0.007746706097694256
+      },
+      {
+        "feature_id": "Time_Diff_between_first_and_last_(Mins)",
+        "importance": 0.006583055828446249
+      },
+      {
+        "feature_id": "ERC20_min_val_rec",
+        "importance": 0.0026888559260452747
+      },
+      {
+        "feature_id": "total_transactions_(including_tnx_to_create_contract)",
+        "importance": 0.0015681056955398676
+      },
+      {
+        "feature_id": "avg_val_received",
+        "importance": 0.0003705401515343043
+      },
+      {
+        "feature_id": "total_ether_received",
+        "importance": 0.00017179121198800383
+      },
+      {
+        "feature_id": "min_value_received",
+        "importance": 9.704056397574767e-05
+      },
+      {
+        "feature_id": "ERC20_max_val_rec",
+        "importance": 6.934473484296877e-05
+      },
+      {
+        "feature_id": "ERC20_avg_val_sent",
+        "importance": 6.28839393228331e-05
+      },
+      {
+        "feature_id": "ERC20_total_Ether_received",
+        "importance": 4.748817944510986e-05
+      },
+      {
+        "feature_id": "ERC20_uniq_rec_contract_addr",
+        "importance": 4.407390425161806e-05
+      },
+      {
+        "feature_id": "Avg_min_between_received_tnx",
+        "importance": 3.108782664997811e-05
+      },
+      {
+        "feature_id": "ERC20_uniq_sent_token_name",
+        "importance": 2.3262763006703936e-05
+      },
+      {
+        "feature_id": "ERC20_max_val_sent",
+        "importance": 2.2255682138361265e-05
+      },
+      {
+        "feature_id": "max_value_received",
+        "importance": 1.819865596611736e-05
+      },
+      {
+        "feature_id": "ERC20_uniq_rec_addr",
+        "importance": 1.6323615432900506e-05
+      },
+      {
+        "feature_id": "ERC20_avg_val_rec",
+        "importance": 1.4279838489272833e-05
+      },
+      {
+        "feature_id": "total_Ether_sent",
+        "importance": 6.919743427302727e-06
+      },
+      {
+        "feature_id": "Avg_min_between_sent_tnx",
+        "importance": 6.1631632777836565e-06
+      },
+      {
+        "feature_id": "ERC20_uniq_rec_token_name",
+        "importance": 1.974022492301497e-06
+      },
+      {
+        "feature_id": "ERC20_total_Ether_sent_contract",
+        "importance": 8.08713937816563e-08
+      },
+      {
+        "feature_id": "ERC20_total_ether_sent",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "ERC20_uniq_sent_addr",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "avg_val_sent",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "ERC20_uniq_sent_addr.1",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "max_val_sent",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "min_val_sent",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "Unique_Sent_To_Addresses",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "Number_of_Created_Contracts",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "ERC20_min_val_sent",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "Received_Tnx",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "Sent_tnx",
+        "importance": 0.0
+      },
+      {
+        "feature_id": "total_ether_balance",
+        "importance": 0.0
+      }
+    ],
+    "repeats": 10,
+    "spearman": 0.7054243609842311,
+    "top10_jaccard": 0.6666666666666666,
+    "top5_jaccard": 0.6666666666666666
+  },
+  "target_proxy_audit": {
+    "input_features_checked": 34,
+    "prohibited_fields_confirmed_absent": [
+      "Index",
+      "Address",
+      "FLAG",
+      "split",
+      "case_id"
+    ],
+    "semantic_provenance_review": "SEMANTICS_UNVERIFIED_FOR_MANY_SOURCE_FIELDS",
+    "status": "NO_DIRECT_TARGET_LABEL_PROXY_FOUND"
+  },
+  "univariate_audit": [
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 1.3370000123977661,
+          "q75": 13.369999885559082,
+          "q95": 99.0
+        }
+      },
+      "feature_id": "ERC20_min_val_rec",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.856761318509709,
+      "oriented_roc_auc": 0.8620248688300793,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 1.3755840063095093,
+          "q95": 5830.64511718747
+        },
+        "1": {
+          "q05": 0.3336997926235199,
+          "q25": 1.3370000123977661,
+          "q50": 5.0,
+          "q75": 20.067399978637695,
+          "q95": 1770.5992675781224
+        }
+      },
+      "feature_id": "ERC20_avg_val_rec",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.8306777943810969,
+      "oriented_roc_auc": 0.8562640832908436,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.40118727684021005,
+          "q25": 18.058032989501953,
+          "q50": 101.0,
+          "q75": 101.0,
+          "q95": 2001.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 1.6287365555763245,
+          "q75": 12.241240501403809,
+          "q95": 59.08298301696777
+        }
+      },
+      "feature_id": "total_ether_received",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.8232827297246234,
+      "oriented_roc_auc": 0.8517327587624797,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.12096279710531235,
+          "q25": 0.862155020236969,
+          "q50": 7.190690040588379,
+          "q75": 50.5,
+          "q95": 529.7128540039026
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.5,
+          "q75": 1.0,
+          "q95": 3.214174211025238
+        }
+      },
+      "feature_id": "avg_val_received",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7915325225898406,
+      "oriented_roc_auc": 0.8255522294774585,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.24194719791412356,
+          "q25": 1.607470989227295,
+          "q50": 27.270835876464844,
+          "q75": 101.0,
+          "q95": 1475.7356689453125
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.9789780080318451,
+          "q75": 4.989999771118164,
+          "q95": 16.804720878601074
+        }
+      },
+      "feature_id": "max_value_received",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7893401044993223,
+      "oriented_roc_auc": 0.8144911922893469,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 2.0,
+          "q95": 64.39999999999975
+        },
+        "1": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 9.799999999999983
+        }
+      },
+      "feature_id": "Total_ERC20_tnxs",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7277302798299545,
+      "oriented_roc_auc": 0.7858805243507294,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 2.0,
+          "q95": 18.799999999999955
+        },
+        "1": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 4.599999999999994
+        }
+      },
+      "feature_id": "ERC20_uniq_rec_addr",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7125551114523189,
+      "oriented_roc_auc": 0.7779322028322835,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 2.0,
+          "q95": 19.399999999999977
+        },
+        "1": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 5.0
+        }
+      },
+      "feature_id": "ERC20_uniq_rec_contract_addr",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6799896010473486,
+      "oriented_roc_auc": 0.7639804931002154,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 2.0,
+          "q95": 19.399999999999977
+        },
+        "1": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 5.0
+        }
+      },
+      "feature_id": "ERC20_uniq_rec_token_name",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6798440921595086,
+      "oriented_roc_auc": 0.7639722692807447,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 3.006784200668335,
+          "q95": 250183.32812499983
+        },
+        "1": {
+          "q05": 0.7933332204818727,
+          "q25": 1.3370000123977661,
+          "q50": 12.0,
+          "q75": 99.0,
+          "q95": 26803.624999999935
+        }
+      },
+      "feature_id": "ERC20_total_Ether_received",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7444714190964595,
+      "oriented_roc_auc": 0.7589804108620207,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.09469600021839142,
+          "q50": 32.31999969482422,
+          "q75": 100.99848937988281,
+          "q95": 2000.99853515625
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.9993489980697632,
+          "q75": 9.724788904190063,
+          "q95": 51.979416847229004
+        }
+      },
+      "feature_id": "total_Ether_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5893597788801241,
+      "oriented_roc_auc": 0.7001677659172028,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 2.2797539234161377,
+          "q95": 50843.399999999485
+        },
+        "1": {
+          "q05": 0.7933330059051515,
+          "q25": 1.3370000123977661,
+          "q50": 10.0,
+          "q75": 99.0,
+          "q95": 20096.207812499997
+        }
+      },
+      "feature_id": "ERC20_max_val_rec",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.7016921179431838,
+      "oriented_roc_auc": 0.6958173654171943,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.3499999940395355,
+          "q75": 38.45412826538086,
+          "q95": 101.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.004110499983653426,
+          "q75": 0.13440450467169285,
+          "q95": 0.7589247524738312
+        }
+      },
+      "feature_id": "min_value_received",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5793318364016149,
+      "oriented_roc_auc": 0.6920878632872252,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": -5.635759639739987,
+          "q25": 0.0010262179421260953,
+          "q50": 0.0017640000442042947,
+          "q75": 4.158390998840332,
+          "q95": 167.55647583007774
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0008609999786131084,
+          "q75": 0.0029335549916140735,
+          "q95": 6.222769498825073
+        }
+      },
+      "feature_id": "total_ether_balance",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.648516869122726,
+      "oriented_roc_auc": 0.6896289412654814,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.08836100250482559,
+          "q50": 11.999380111694336,
+          "q75": 80.44110107421875,
+          "q95": 1434.613989257812
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.6862040162086487,
+          "q75": 5.0162612199783325,
+          "q95": 35.163936614990234
+        }
+      },
+      "feature_id": "max_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5789820505545265,
+      "oriented_roc_auc": 0.6814791361700028,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 0.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 0.0
+        }
+      },
+      "feature_id": "ERC20_uniq_sent_addr.1",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6595311444043639,
+      "oriented_roc_auc": 0.6809815950920246,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 0.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 0.0
+        }
+      },
+      "feature_id": "ERC20_total_Ether_sent_contract",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6578942749063079,
+      "oriented_roc_auc": 0.6794478527607362,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 6.800000028306226e-06
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 0.0
+        }
+      },
+      "feature_id": "ERC20_min_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6624542850466091,
+      "oriented_roc_auc": 0.6708827447819865,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1115.0874755859363
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 60.199999999999434
+        }
+      },
+      "feature_id": "ERC20_avg_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6728450718895989,
+      "oriented_roc_auc": 0.6658333196269676,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 28353.515234374303
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 60.39999999999944
+        }
+      },
+      "feature_id": "ERC20_total_ether_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6726489005175034,
+      "oriented_roc_auc": 0.6657181861543775,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 7846.744531249994
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 60.39999999999944
+        }
+      },
+      "feature_id": "ERC20_max_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6737375248787029,
+      "oriented_roc_auc": 0.6655537097649632,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.012418000027537346,
+          "q50": 2.9969561100006104,
+          "q75": 33.6661491394043,
+          "q95": 454.0265258789045
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.4995794892311096,
+          "q75": 2.8927184343338013,
+          "q95": 24.881128311157227
+        }
+      },
+      "feature_id": "avg_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5668165804784141,
+      "oriented_roc_auc": 0.6577081859899011,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 1.0,
+          "q50": 3.0,
+          "q75": 4.0,
+          "q95": 175.99999999999966
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 20.0
+        }
+      },
+      "feature_id": "Sent_tnx",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5734699703044389,
+      "oriented_roc_auc": 0.6507672823566177,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 2.0,
+          "q25": 4.0,
+          "q50": 6.0,
+          "q75": 75.0,
+          "q95": 427.19999999999936
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 1.0,
+          "q50": 6.0,
+          "q75": 15.0,
+          "q95": 66.0
+        }
+      },
+      "feature_id": "total_transactions_(including_tnx_to_create_contract)",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6729330624334785,
+      "oriented_roc_auc": 0.649286994851889,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 5.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1.0
+        }
+      },
+      "feature_id": "ERC20_uniq_sent_addr",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6036295901160076,
+      "oriented_roc_auc": 0.6419842431618942,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 3.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1.0
+        }
+      },
+      "feature_id": "ERC20_uniq_sent_token_name",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5970558563083447,
+      "oriented_roc_auc": 0.6393978519383542,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.16738197424892703
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 1.0,
+          "q50": 2.0,
+          "q75": 3.0,
+          "q95": 42.79999999999984
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 1.0,
+          "q75": 2.0,
+          "q95": 14.0
+        }
+      },
+      "feature_id": "Unique_Sent_To_Addresses",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5608759043717013,
+      "oriented_roc_auc": 0.6330778466751098,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 8.470000267028809,
+          "q25": 66.62000274658203,
+          "q50": 22870.630859375,
+          "q75": 205942.0,
+          "q95": 828079.8999999997
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 8247.124755859375,
+          "q75": 45427.9697265625,
+          "q95": 276754.40625
+        }
+      },
+      "feature_id": "Time_Diff_between_first_and_last_(Mins)",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.633250964080705,
+      "oriented_roc_auc": 0.6051497557525618,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 16.200000762939453,
+          "q75": 109.4800033569336,
+          "q95": 9662.794140624996
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 512.6399841308594,
+          "q95": 12587.84716796875
+        }
+      },
+      "feature_id": "Avg_min_between_sent_tnx",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5698845567591801,
+      "oriented_roc_auc": 0.5956306847152091,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 2.0,
+          "q75": 34.0,
+          "q95": 225.19999999999993
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 1.0,
+          "q50": 4.0,
+          "q75": 11.0,
+          "q95": 47.75
+        }
+      },
+      "feature_id": "Received_Tnx",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.6061275771984542,
+      "oriented_roc_auc": 0.595560782249708,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1.0
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.0,
+          "q75": 0.0,
+          "q95": 1.0
+        }
+      },
+      "feature_id": "Number_of_Created_Contracts",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5105240327255104,
+      "oriented_roc_auc": 0.58011233737397,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 21.780000686645508,
+          "q75": 4270.4599609375,
+          "q95": 26349.02226562499
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 83.52000045776367,
+          "q75": 799.39501953125,
+          "q95": 18702.525146484375
+        }
+      },
+      "feature_id": "Avg_min_between_received_tnx",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.4982787660139682,
+      "oriented_roc_auc": 0.5602641490813993,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.10000000149011612,
+          "q75": 1.9966609477996826,
+          "q95": 20.66311607360836
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 0.0,
+          "q50": 0.023809999227523804,
+          "q75": 1.5469795167446136,
+          "q95": 23.543511390686035
+        }
+      },
+      "feature_id": "min_val_sent",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.4936229420911682,
+      "oriented_roc_auc": 0.5331049852793631,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    },
+    {
+      "causal_claim": false,
+      "class_conditional_quantiles": {
+        "0": {
+          "q05": 1.0,
+          "q25": 1.0,
+          "q50": 2.0,
+          "q75": 4.0,
+          "q95": 16.399999999999977
+        },
+        "1": {
+          "q05": 0.0,
+          "q25": 1.0,
+          "q50": 3.0,
+          "q75": 9.0,
+          "q95": 37.5
+        }
+      },
+      "feature_id": "Unique_Received_From_Addresses",
+      "leakage_claim": false,
+      "oriented_pr_auc": 0.5599645279907614,
+      "oriented_roc_auc": 0.528158357867728,
+      "status": "NO_SHORTCUT_SIGNAL",
+      "validation_missing_fraction": 0.0
+    }
+  ],
+  "validation_global_ranking": [
+    "Total_ERC20_tnxs",
+    "ERC20_min_val_rec",
+    "Time_Diff_between_first_and_last_(Mins)",
+    "Unique_Received_From_Addresses",
+    "avg_val_received",
+    "total_transactions_(including_tnx_to_create_contract)",
+    "total_ether_received",
+    "Avg_min_between_received_tnx",
+    "total_ether_balance",
+    "ERC20_max_val_rec",
+    "ERC20_avg_val_sent",
+    "min_value_received",
+    "ERC20_avg_val_rec",
+    "ERC20_max_val_sent",
+    "Sent_tnx",
+    "min_val_sent",
+    "Received_Tnx",
+    "ERC20_total_Ether_received",
+    "ERC20_uniq_rec_contract_addr",
+    "max_val_sent",
+    "total_Ether_sent",
+    "max_value_received",
+    "ERC20_uniq_sent_addr",
+    "ERC20_min_val_sent",
+    "Number_of_Created_Contracts",
+    "ERC20_uniq_rec_addr",
+    "Unique_Sent_To_Addresses",
+    "Avg_min_between_sent_tnx",
+    "avg_val_sent",
+    "ERC20_uniq_sent_token_name",
+    "ERC20_total_ether_sent",
+    "ERC20_total_Ether_sent_contract",
+    "ERC20_uniq_rec_token_name",
+    "ERC20_uniq_sent_addr.1"
+  ]
+}

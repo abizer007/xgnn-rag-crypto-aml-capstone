@@ -1,0 +1,86 @@
+schema_version: 1.0.0
+phase: 8
+hypotheses:
+- hypothesis_id: H8.1
+  rationale: Cost-sensitive optimization may convert compressed ranking scores into
+    useful fixed decisions.
+  independent_variable: training-only class weighting
+  dependent_metric: temporal validation and canonical PR-AUC plus illicit F1 at threshold
+    0.5
+  required_comparison: weighted methods versus frozen CETRA-MoTIF
+  status: NOT_SUPPORTED
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-weighted_bce-amlsim_temporal_v1-s42-76a10c7ce9
+  - phase8-canonical-canonical-inverse_frequency_bce-amlsim_temporal_v1-s42-44104a0ecc
+  - phase8-canonical-canonical-effective_number_bce-amlsim_temporal_v1-s42-0f53406e37
+- hypothesis_id: H8.2
+  rationale: Focal objectives may suppress dominating easy negatives without severe
+    ranking damage.
+  independent_variable: ordinary or asymmetric focal transaction objective
+  dependent_metric: temporal validation and canonical PR-AUC plus illicit F1
+  required_comparison: focal methods versus frozen CETRA-MoTIF
+  status: NOT_SUPPORTED
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-focal-amlsim_temporal_v1-s42-d720a4c340
+  - phase8-canonical-canonical-asymmetric_focal-amlsim_temporal_v1-s42-bc6485ce93
+- hypothesis_id: H8.3
+  rationale: Frozen-embedding SMOTE may improve minority discrimination while distorting
+    graph structure.
+  independent_variable: training-only embedding SMOTE and SMOTE-Tomek
+  dependent_metric: transaction PR-AUC and illicit F1
+  required_comparison: SMOTE methods versus frozen CETRA-MoTIF
+  status: NOT_SUPPORTED
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-smote-amlsim_temporal_v1-s42-3080f3c4b1
+  - phase8-canonical-canonical-smote_tomek-amlsim_temporal_v1-s42-944934b718
+- hypothesis_id: H8.4
+  rationale: Context-constrained interpolation may improve upon ordinary embedding
+    SMOTE.
+  independent_variable: adapted Graph Tran-SMOTE structural neighbor constraint
+  dependent_metric: transaction PR-AUC and illicit F1
+  required_comparison: graph_transmote_adapted versus SMOTE
+  status: INCONCLUSIVE
+  evidence_artifact_ids:
+  - phase8-canonical-canonical-smote-amlsim_temporal_v1-s42-3080f3c4b1
+  - phase8-canonical-canonical-graph_transmote_adapted-amlsim_temporal_v1-s42-e0ae4dcc89
+- hypothesis_id: H8.5
+  rationale: Causal information-removal augmentation may improve rare-event learning
+    without future leakage.
+  independent_variable: training-only bounded causal augmentation
+  dependent_metric: transaction PR-AUC and illicit F1
+  required_comparison: causal augmentation versus frozen CETRA-MoTIF
+  status: INCONCLUSIVE
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-causal_augmentation-amlsim_temporal_v1-s42-b320e9c875
+- hypothesis_id: H8.6
+  rationale: Realism-validated synthetic positive subgraphs may aid learning when
+    contamination controls pass.
+  independent_variable: admitted provider-generated synthetic subgraphs
+  dependent_metric: realism, contamination, transaction PR-AUC and illicit F1
+  required_comparison: no synthesis versus admitted synthesis if a provider executes
+  status: INCONCLUSIVE
+  evidence_artifact_ids:
+  - evaluation_registry/phase8_synthesis_evidence.json
+  - evaluation_registry/phase8_realism_evidence.json
+- hypothesis_id: H8.7
+  rationale: Ranking may retain useful signal as labelled training positives are reduced.
+  independent_variable: deterministic training-label retention fraction
+  dependent_metric: label-retention PR-AUC ratio and fixed decision metrics
+  required_comparison: 100, 50, 25, 10 and 5 percent label retention
+  status: SUPPORTED_SINGLE_SEED
+  evidence_artifact_ids:
+  - evaluation_registry/phase8_scarcity_evidence.json
+- hypothesis_id: H8.8
+  rationale: Joint rarity, difficulty and ranking terms may improve decisions while
+    preserving ranking.
+  independent_variable: full CETRA-RARE transaction objective
+  dependent_metric: temporal PR-AUC plus illicit F1 at threshold 0.5
+  required_comparison: CETRA-RARE versus frozen CETRA-MoTIF and standard methods
+  status: NOT_SUPPORTED
+  evidence_artifact_ids:
+  - phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33
+  - phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1

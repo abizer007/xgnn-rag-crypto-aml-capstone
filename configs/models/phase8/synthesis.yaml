@@ -1,0 +1,11 @@
+schema_version: 1.0.0
+profile: synthesis
+provider_interface: structured_json_scenario_provider
+allowed_source_typologies: [cycle, fan_in]
+semantic_numeric_separation: true
+numeric_source_partition: train
+synthetic_ratios_allowed: [0.25, 0.5, 1.0, 2.0]
+synthetic_ratio_maximum: 2.0
+synthetic_confidence_weight: 0.5
+credentials_in_artifacts: false
+fixture_generation_seeds: [4201, 4202, 4203, 4204, 4205]

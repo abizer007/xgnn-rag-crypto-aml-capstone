@@ -1,0 +1,44 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_A
+preparation_policy:
+  atomic_manifests: true
+  raw_data_mutated: false
+  test_partition: LOCKED_TEST
+  preprocessing_fit: TRAIN_ONLY
+  unknown_label_mapping: EXCLUDED_NOT_NEGATIVE
+  ambiguous_label_mapping: QUARANTINED_NOT_SUPERVISED
+datasets:
+  elliptic:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    temporal_train_end: 34
+    temporal_validation_end: 41
+    feature_policy_id: elliptic_strict_local_v1
+  elliptic_plus_plus:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    temporal_train_end: 34
+    temporal_validation_end: 41
+    feature_policy_id: elliptic_plus_plus_transaction_strict_local_v1
+  elliptic2:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    feature_policy_id: elliptic2_subgraph_counts_smoke_v1
+  ethereum_fraud:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    feature_policy_id: ethereum_numeric_account_kpi_v1
+  yelpchi:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    feature_policy_id: yelpchi_native_sparse_v1
+  amazon_fraud_graph:
+    seed: 42
+    random_train_fraction: 0.70
+    random_validation_fraction: 0.15
+    feature_policy_id: amazon_native_sparse_v1

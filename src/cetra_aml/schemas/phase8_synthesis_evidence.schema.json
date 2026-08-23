@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase8_synthesis_evidence.schema.json",
+  "title": "Phase 8 synthesis execution evidence",
+  "type": "object",
+  "required": ["schema_version", "phase", "task_id", "implementation_status", "real_llm_execution", "fixture_status", "fixture_scenario_count", "fixture_fingerprints", "allowed_source_typologies", "numeric_source_partition", "numeric_training_row_count", "numeric_positive_finite_amount_count", "credentials_recorded", "canonical_synthetic_benchmark_available", "canonical_synthetic_benchmark_blocker"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"}, "phase": {"const": 8}, "task_id": {"const": "P039"},
+    "implementation_status": {"const": "COMPLETE"}, "real_llm_execution": {"type": "object"},
+    "fixture_status": {"const": "EXECUTED_FOR_OFFLINE_VALIDATION_NOT_REAL_LLM"},
+    "fixture_scenario_count": {"type": "integer", "minimum": 2},
+    "fixture_fingerprints": {"type": "array", "minItems": 2, "items": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "allowed_source_typologies": {"const": ["cycle", "fan_in"]}, "numeric_source_partition": {"const": "train"},
+    "numeric_training_row_count": {"type": "integer", "minimum": 1},
+    "numeric_positive_finite_amount_count": {"type": "integer", "minimum": 1}, "credentials_recorded": {"const": false},
+    "canonical_synthetic_benchmark_available": {"type": "boolean"}, "canonical_synthetic_benchmark_blocker": {"type": ["string", "null"]}
+  }, "additionalProperties": false
+}

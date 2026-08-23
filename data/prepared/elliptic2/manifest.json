@@ -1,0 +1,106 @@
+{
+  "adapter_version": "mda-a-1.0.0",
+  "artifact": "data/prepared/elliptic2/subgraph_view.npz",
+  "artifact_sha256": "91f556eb35bcb696bb201aacd45c72bdc95f878ddb0d39ece47182bf17f4d7d0",
+  "background_graph": {
+    "full_row_counts": {
+      "background_edges.csv": 196215606,
+      "background_nodes.csv": 49299864
+    },
+    "headers_validated": true,
+    "overlap_policy": "background sharing is source-inherent and not claimed entity-disjoint",
+    "representation": "RAW_SPARSE_REFERENCE_NO_DENSE_ADJACENCY"
+  },
+  "dataset_id": "elliptic2",
+  "fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+  "performance": {
+    "peak_rss": "NOT_MEASURED_PORTABLY",
+    "prepared_bytes": 9046250,
+    "streaming_behavior": "labeled CSVs streamed; background files referenced sparsely",
+    "wall_seconds": 9.420564
+  },
+  "schema_version": "1.0.0",
+  "smoke": {
+    "backward_pass": true,
+    "evidence_role": "NON_SCIENTIFIC_READINESS_SMOKE",
+    "feature_count": 2,
+    "forward_pass": true,
+    "metric_role": "VALIDATION_COMPATIBILITY_ONLY_NO_PUBLICATION_METRIC",
+    "status": "PASS",
+    "test_accessed": false,
+    "train_rows": 64,
+    "validation_rows": 64
+  },
+  "source_raw": [
+    {
+      "byte_size": 82877432755,
+      "filename": "background_edges.csv",
+      "row_count": 196215606,
+      "sha256": "3871afda709936eecaf7c39381be5120098db0e12392c4e7c9c1cb3c263f46a7"
+    },
+    {
+      "byte_size": 5347932879,
+      "filename": "background_nodes.csv",
+      "row_count": 49299864,
+      "sha256": "e8f40badc710e2dfd207edfa86ebe5f3e802a4df5ebad0ede8ae69518c3dd313"
+    },
+    {
+      "byte_size": 1610070,
+      "filename": "connected_components.csv",
+      "row_count": 121810,
+      "sha256": "79511c49f76110d0feae7feda7e85279bc442efe31f5e7a9f53b2caf0019062b"
+    },
+    {
+      "byte_size": 11356690,
+      "filename": "edges.csv",
+      "row_count": 367137,
+      "sha256": "cd5706110242ddb5505074f65287c45f1ff7dbfb52a0ef1c2e6a45da569e3ad0"
+    },
+    {
+      "byte_size": 7470115,
+      "filename": "nodes.csv",
+      "row_count": 444521,
+      "sha256": "c39fe3ac90da31b0684ec2c55d52225aa41a8fa1edccff8aff5ae1fd8817de18"
+    }
+  ],
+  "split_manifests": [
+    "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.json"
+  ],
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "status": "SUBGRAPH_READY",
+  "subgraphs": {
+    "count": 121810,
+    "cross_component_edges": 0,
+    "duplicate_edges": 0,
+    "duplicate_node_memberships": 0,
+    "edge_count_maximum": 353,
+    "edge_count_minimum": 1,
+    "labels": {
+      "ambiguous": 0,
+      "negative": 119047,
+      "positive": 2763,
+      "unknown": 0
+    },
+    "member_edges": 367137,
+    "member_nodes": 444521,
+    "missing_component_memberships": 0,
+    "missing_edge_endpoints": 0,
+    "node_count_maximum": 296,
+    "node_count_minimum": 2
+  },
+  "target_contract": {
+    "allowed_context_unit": "member nodes/edges and explicitly governed shared background graph",
+    "ambiguous_label_semantics": "excluded from supervised loss and metrics",
+    "dataset_id": "elliptic2",
+    "graph_unit": "labeled connected-component subgraph within a directed Bitcoin cluster background graph",
+    "label_provenance": "Elliptic2 release",
+    "label_source": "connected_components.csv:ccLabel",
+    "negative_label_semantics": "source licit connected-component label",
+    "positive_label_semantics": "source suspicious/illicit connected-component label",
+    "target_identifier": "ccId",
+    "target_unit": "connected_component_subgraph",
+    "temporal_unit": "UNAVAILABLE_IN_LABEL_TABLES",
+    "unknown_label_semantics": "excluded from supervised loss and metrics; may remain background context"
+  },
+  "view_id": "labeled_connected_component_subgraph"
+}

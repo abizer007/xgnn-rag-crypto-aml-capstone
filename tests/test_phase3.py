@@ -449,8 +449,6 @@ def test_feature_registry_is_versioned_unique_and_schema_valid() -> None:
 @pytest.mark.parametrize(
     ("command", "dataset_id", "expected_status"),
     [
-        ("build-splits", "elliptic2", "BLOCKED_SCHEMA"),
-        ("build-graph", "ethereum_fraud", "BLOCKED_VALIDATION"),
         ("build-splits", "ieee_cis", "BLOCKED_SCHEMA"),
         ("build-graph", "amlworld", "BLOCKED_ACCESS"),
     ],
@@ -462,6 +460,19 @@ def test_blocked_phase3_dataset_operations_fail_closed(
     payload, status = execute(args)
     assert status == 1
     assert payload["status"] == expected_status
+
+
+def test_mda_a_promoted_operations_follow_current_capabilities() -> None:
+    split_payload, split_status = execute(
+        parser().parse_args(["build-splits", "--dataset", "elliptic2"])
+    )
+    assert split_status == 0
+    assert split_payload["status"] == "SUBGRAPH_READY"
+    graph_payload, graph_status = execute(
+        parser().parse_args(["build-graph", "--dataset", "ethereum_fraud"])
+    )
+    assert graph_status == 0
+    assert graph_payload["status"] == "UNSUPPORTED"
 
 
 @pytest.mark.data_integration

@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 17858,
+      "positive": 415,
+      "rows": 18273,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 83332,
+      "positive": 1934,
+      "rows": 85266,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 17857,
+      "positive": 414,
+      "rows": 18271,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c",
+  "dataset_id": "elliptic2",
+  "fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.indices.npz",
+  "indices_sha256": "05eb31782b9b25cd11ee0114c94ea0c646b1ce1ee74cbf887c0cc7b04e52e1a2",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "background_graph_policy": "shared_source_context_not_materialized_in_split",
+    "node_overlap_policy": "prohibited_by_unique_component_membership",
+    "seed": 42,
+    "strategy": "stratified_connected_component"
+  },
+  "schema_version": "1.0.0",
+  "split_id": "elliptic2_subgraph_random_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

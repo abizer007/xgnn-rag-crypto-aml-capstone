@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/canonical_event.schema.json",
+  "title": "CETRA-AML dataset-independent event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "dataset_id", "record_id", "event_id", "source_entity_id",
+    "destination_entity_id", "native_timestamp", "native_order", "amount", "event_type",
+    "source_entity_type", "destination_entity_type", "relation_type", "target_id", "label",
+    "label_known", "label_ambiguous", "target_unit", "label_source", "label_provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "dataset_id": {"type": "string", "minLength": 1},
+    "record_id": {"type": "string", "minLength": 1},
+    "event_id": {"type": ["string", "null"]},
+    "source_entity_id": {"type": ["string", "null"]},
+    "destination_entity_id": {"type": ["string", "null"]},
+    "native_timestamp": {"type": ["string", "number", "integer", "null"]},
+    "native_order": {"type": ["integer", "null"]},
+    "amount": {"type": ["number", "null"]},
+    "event_type": {"type": ["string", "null"]},
+    "source_entity_type": {"type": ["string", "null"]},
+    "destination_entity_type": {"type": ["string", "null"]},
+    "relation_type": {"type": ["string", "null"]},
+    "target_id": {"type": "string", "minLength": 1},
+    "label": {"type": ["integer", "null"], "enum": [-2, -1, 0, 1, null]},
+    "label_known": {"type": "boolean"},
+    "label_ambiguous": {"type": "boolean"},
+    "target_unit": {"type": "string", "minLength": 1},
+    "label_source": {"type": "string", "minLength": 1},
+    "label_provenance": {"type": "string", "minLength": 1}
+  },
+  "allOf": [
+    {"if": {"properties": {"label_known": {"const": false}}}, "then": {"properties": {"label": {"enum": [-2, -1, null]}}}},
+    {"if": {"properties": {"label_ambiguous": {"const": true}}}, "then": {"properties": {"label": {"enum": [-2, null]}, "label_known": {"const": false}}}}
+  ]
+}

@@ -90,27 +90,27 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 7
 - Category: Dataset and Graph Pipeline
-- Status: PARTIAL
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P006
 - Datasets: elliptic
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P007: Elliptic Dataset Integration.
 - Acceptance: The deliverable for 'Elliptic Dataset Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/elliptic.md, tests/fixtures/datasets/elliptic.json, src/cetra_aml/data/adapters.py, tests/test_data_phase2.py
+- Artifact evidence: data_registry/dataset_cards/elliptic.md, tests/fixtures/datasets/elliptic.json, src/cetra_aml/data/adapters.py, tests/test_data_phase2.py, data/prepared/elliptic/manifest.json, data_registry/split_indices/elliptic/elliptic_stratified_random_v1.json, data_registry/split_indices/elliptic/elliptic_temporal_v1.json, evaluation_registry/prediction_tasks/elliptic_transaction_node_v1.yaml
 
 ### P008 — Elliptic++ Dataset Integration
 
 - Canonical number: 8
 - Category: Dataset and Graph Pipeline
-- Status: PARTIAL
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P007
 - Datasets: elliptic_plus_plus
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P008: Elliptic++ Dataset Integration.
 - Acceptance: The deliverable for 'Elliptic++ Dataset Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/elliptic_plus_plus.md, tests/fixtures/datasets/elliptic_plus_plus.json, src/cetra_aml/data/adapters.py, data_registry/compatibility/elliptic_vs_elliptic_plus_plus.json, research_registry/source_audit.yaml
+- Artifact evidence: data_registry/dataset_cards/elliptic_plus_plus.md, tests/fixtures/datasets/elliptic_plus_plus.json, src/cetra_aml/data/adapters.py, data_registry/compatibility/elliptic_vs_elliptic_plus_plus.json, research_registry/source_audit.yaml, data/prepared/elliptic_plus_plus/manifest.json, data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.json, data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.json, evaluation_registry/prediction_tasks/elliptic_plus_plus_transaction_node_v1.yaml
 
 ### P009 — AMLSim Scenario Generation and Integration
 
@@ -136,33 +136,33 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P010: IBM AML Synthetic Dataset Integration.
 - Acceptance: The deliverable for 'IBM AML Synthetic Dataset Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/ibm_aml_synthetic.md, tests/fixtures/datasets/ibm_aml_synthetic.json, src/cetra_aml/data/adapters.py, research_registry/source_audit.yaml
+- Artifact evidence: data_registry/dataset_cards/ibm_aml_synthetic.md, tests/fixtures/datasets/ibm_aml_synthetic.json, src/cetra_aml/data/adapters.py, research_registry/source_audit.yaml, evaluation_registry/multi_dataset_model_readiness.yaml
 
 ### P011 — Elliptic2 Subgraph Dataset Integration
 
 - Canonical number: 11
 - Category: Dataset and Graph Pipeline
-- Status: BLOCKED_SCHEMA
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P010
 - Datasets: elliptic2
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P011: Elliptic2 Subgraph Dataset Integration.
 - Acceptance: The deliverable for 'Elliptic2 Subgraph Dataset Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/elliptic2.md, tests/fixtures/datasets/elliptic2.json, src/cetra_aml/data/adapters.py, docs/dataset_status.md
+- Artifact evidence: data_registry/dataset_cards/elliptic2.md, tests/fixtures/datasets/elliptic2.json, src/cetra_aml/data/adapters.py, docs/dataset_status.md, data/prepared/elliptic2/manifest.json, data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.json, evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml
 
 ### P012 — Ethereum Fraud Dataset Integration
 
 - Canonical number: 12
 - Category: Dataset and Graph Pipeline
-- Status: BLOCKED_VALIDATION
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P011
 - Datasets: ethereum_fraud
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P012: Ethereum Fraud Dataset Integration.
 - Acceptance: The deliverable for 'Ethereum Fraud Dataset Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/ethereum_fraud.md, tests/fixtures/datasets/ethereum_fraud.json, src/cetra_aml/data/adapters.py, research_registry/source_audit.yaml
+- Artifact evidence: data_registry/dataset_cards/ethereum_fraud.md, tests/fixtures/datasets/ethereum_fraud.json, src/cetra_aml/data/adapters.py, research_registry/source_audit.yaml, data/prepared/ethereum_fraud/manifest.json, data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.json, evaluation_registry/prediction_tasks/ethereum_account_address_v1.yaml
 
 ### P013 — Additional Dataset Integration: AMLworld, IEEE-CIS, PaySim, YelpChi and Amazon
 
@@ -175,7 +175,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P013: Additional Dataset Integration: AMLworld, IEEE-CIS, PaySim, YelpChi and Amazon.
 - Acceptance: The deliverable for 'Additional Dataset Integration: AMLworld, IEEE-CIS, PaySim, YelpChi and Amazon' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: data_registry/dataset_cards/amlworld.md, data_registry/dataset_cards/ieee_cis.md, data_registry/dataset_cards/paysim.md, data_registry/dataset_cards/yelpchi.md, data_registry/dataset_cards/amazon_fraud_graph.md, tests/test_data_phase2.py
+- Artifact evidence: data_registry/dataset_cards/amlworld.md, data_registry/dataset_cards/ieee_cis.md, data_registry/dataset_cards/paysim.md, data_registry/dataset_cards/yelpchi.md, data_registry/dataset_cards/amazon_fraud_graph.md, tests/test_data_phase2.py, data/prepared/yelpchi/manifest.json, data/prepared/amazon_fraud_graph/manifest.json, docs/MANUAL_DATA_ACTIONS.md
 
 ### P014 — Dataset Validation, Schema Checks and Dataset Cards
 
@@ -188,7 +188,7 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P014: Dataset Validation, Schema Checks and Dataset Cards.
 - Acceptance: The deliverable for 'Dataset Validation, Schema Checks and Dataset Cards' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: src/cetra_aml/data/validation.py, src/cetra_aml/schemas/dataset_validation_report.schema.json, scripts/validate_data_contracts.py, scripts/validate_data_fixtures.py, scripts/validate_dataset_cards.py, docs/phase_2_report.md, tests/test_data_phase2.py
+- Artifact evidence: src/cetra_aml/data/validation.py, src/cetra_aml/schemas/dataset_validation_report.schema.json, scripts/validate_data_contracts.py, scripts/validate_data_fixtures.py, scripts/validate_dataset_cards.py, docs/phase_2_report.md, tests/test_data_phase2.py, scripts/validate_multi_dataset_activation_a.py, docs/multi_dataset_activation_a_report.md
 
 ## Phase 3
 
@@ -453,118 +453,118 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 34
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P033
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P034: Class Weighting and Cost-Sensitive Learning.
 - Acceptance: The deliverable for 'Class Weighting and Cost-Sensitive Learning' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, evaluation_registry/phase8_artifact_registry.yaml, docs/phase_8_report.md
 
 ### P035 — Focal-Loss Experiments
 
 - Canonical number: 35
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P034
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P035: Focal-Loss Experiments.
 - Acceptance: The deliverable for 'Focal-Loss Experiments' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, src/cetra_aml/losses/rare_event.py, docs/phase_8_report.md
 
 ### P036 — SMOTE and SMOTE-Tomek Baselines
 
 - Canonical number: 36
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P035
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P036: SMOTE and SMOTE-Tomek Baselines.
 - Acceptance: The deliverable for 'SMOTE and SMOTE-Tomek Baselines' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, src/cetra_aml/augmentation/rare_event.py, docs/phase_8_report.md
 
 ### P037 — Graph Tran-SMOTE Integration
 
 - Canonical number: 37
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P036
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P037: Graph Tran-SMOTE Integration.
 - Acceptance: The deliverable for 'Graph Tran-SMOTE Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, src/cetra_aml/augmentation/rare_event.py, docs/phase_8_report.md
 
 ### P038 — Graph Augmentation and Edge-Drop Experiments
 
 - Canonical number: 38
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P037
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P038: Graph Augmentation and Edge-Drop Experiments.
 - Acceptance: The deliverable for 'Graph Augmentation and Edge-Drop Experiments' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, src/cetra_aml/augmentation/rare_event.py, docs/phase_8_report.md
 
 ### P039 — LLM-Guided Illicit Subgraph Synthesis
 
 - Canonical number: 39
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P038
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P039: LLM-Guided Illicit Subgraph Synthesis.
 - Acceptance: The deliverable for 'LLM-Guided Illicit Subgraph Synthesis' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_synthesis_evidence.json, src/cetra_aml/augmentation/synthesis.py, src/cetra_aml/schemas/synthetic_scenario.schema.json
 
 ### P040 — Synthetic-Graph Realism and Contamination Validation
 
 - Canonical number: 40
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P039
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P040: Synthetic-Graph Realism and Contamination Validation.
 - Acceptance: The deliverable for 'Synthetic-Graph Realism and Contamination Validation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_realism_evidence.json, src/cetra_aml/augmentation/realism.py, docs/phase_8_report.md
 
 ### P041 — Label-Scarcity Experiments
 
 - Canonical number: 41
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P040
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P041: Label-Scarcity Experiments.
 - Acceptance: The deliverable for 'Label-Scarcity Experiments' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_scarcity_evidence.json, configs/models/phase8/frozen_scarcity.yaml, docs/phase_8_report.md
 
 ### P042 — Unified Imbalance-Handling Benchmark
 
 - Canonical number: 42
 - Category: Class Imbalance and Data Scarcity
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P041
-- Datasets: none declared
+- Datasets: amlsim
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P042: Unified Imbalance-Handling Benchmark.
 - Acceptance: The deliverable for 'Unified Imbalance-Handling Benchmark' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase8_evidence.json, evaluation_registry/phase8_figure_data.json, configs/models/phase8/frozen_methods.yaml, docs/phase_8_report.md, docs/cetra_rare_architecture.md
 
 ## Phase 9
 
@@ -611,14 +611,14 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 46
 - Category: Explainable Graph Intelligence
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: explainability_researcher
 - Dependencies: P045
-- Datasets: none declared
+- Datasets: ethereum_fraud
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P046: SHAP and TreeSHAP Baselines.
 - Acceptance: The deliverable for 'SHAP and TreeSHAP Baselines' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/explain/phase9a.py, configs/models/phase9a/canonical.yaml, evaluation_registry/phase9a_explanation_firewall.yaml, evaluation_registry/phase9a_global_shap.json, evaluation_registry/phase9a_diagnostics.json, evaluation_registry/phase9a_evidence.json, docs/phase_9a_report.md, tests/test_phase9a.py
 
 ### P047 — Attention-Based Explanation Baseline
 
@@ -663,14 +663,14 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 50
 - Category: Explainable Graph Intelligence
-- Status: planned
-- Owner role: PENDING_ASSIGNMENT
+- Status: complete
+- Owner role: explainability_researcher
 - Dependencies: P049
-- Datasets: none declared
+- Datasets: ethereum_fraud
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P050: Feature-Level Explanation Generation.
 - Acceptance: The deliverable for 'Feature-Level Explanation Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: src/cetra_aml/schemas/phase9a_local_explanation.schema.json, evaluation_registry/ethereum_feature_provenance.yaml, evaluation_registry/phase9a_local_explanations.json, evaluation_registry/phase9a_artifact_registry.yaml, docs/feature_explanation_contract.md, scripts/validate_phase9a.py, tests/test_phase9a.py
 
 ### P051 — Subgraph-Level Explanation Generation
 

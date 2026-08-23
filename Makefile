@@ -5,12 +5,12 @@ else
 PYTHON ?= .venv/bin/python
 endif
 
-.PHONY: install format format-check lint typecheck test validate-plan validate-datasets validate-evidence smoke all data-list data-status validate-data-contracts validate-data-fixtures test-data test-data-integration dataset-cards phase2-report validate-phase2 phase2-check dataset-catalog validate-phase3 test-phase3 phase3-check phase3-amlsim validate-phase4 test-phase4 phase4-smoke validate-phase5 test-phase5 phase5-check phase5-amlsim validate-phase6 test-phase6 phase6-check phase6-amlsim validate-phase7 test-phase7 phase7-check phase7-amlsim
+.PHONY: install format format-check lint typecheck test validate-plan validate-datasets validate-evidence smoke all data-list data-status validate-data-contracts validate-data-fixtures test-data test-data-integration dataset-cards phase2-report validate-phase2 phase2-check dataset-catalog validate-phase3 test-phase3 phase3-check phase3-amlsim validate-phase4 test-phase4 phase4-smoke validate-phase5 test-phase5 phase5-check phase5-amlsim validate-phase6 test-phase6 phase6-check phase6-amlsim validate-phase7 test-phase7 phase7-check phase7-amlsim validate-phase8 test-phase8 phase8-check phase8-amlsim validate-multidata-a multidata-a-check multidata-a-local validate-multidata-b test-multidata-b multidata-b-check multidata-b-local validate-multidata-c test-multidata-c multidata-c-check multidata-c-freeze validate-multidata-d test-multidata-d multidata-d-check validate-phase9a test-phase9a phase9a-check
 
 install:
 	$(BOOTSTRAP_PYTHON) -m venv .venv
 	$(PYTHON) -m pip install --upgrade pip
-	$(PYTHON) -m pip install -e ".[dev,phase4,phase5,phase6,phase7]"
+	$(PYTHON) -m pip install -e ".[dev,phase4,phase5,phase6,phase7,phase8]"
 
 format:
 	$(PYTHON) -m ruff format src tests scripts
@@ -142,4 +142,69 @@ phase7-amlsim:
 	$(PYTHON) scripts/freeze_phase7_evidence.py
 	$(PYTHON) scripts/validate_phase7.py
 
-all: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 smoke
+validate-phase8:
+	$(PYTHON) scripts/validate_phase8.py
+
+test-phase8:
+	$(PYTHON) -m pytest tests/test_phase8.py -q
+
+phase8-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 smoke
+
+phase8-amlsim:
+	$(PYTHON) -m cetra_aml.models train-suite --phase 8 --profile development --mode development
+	$(PYTHON) -m cetra_aml.models freeze-phase8
+	$(PYTHON) -m cetra_aml.models phase8-synthesis-realism
+	$(PYTHON) -m cetra_aml.models train-suite --phase 8 --profile canonical --mode canonical
+	$(PYTHON) -m cetra_aml.models freeze-phase8-scarcity
+	$(PYTHON) -m cetra_aml.models phase8-scarcity
+	$(PYTHON) scripts/freeze_phase8_evidence.py
+	$(PYTHON) scripts/validate_phase8.py
+
+validate-multidata-a:
+	$(PYTHON) scripts/validate_multi_dataset_activation_a.py
+
+multidata-a-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a smoke
+
+multidata-a-local:
+	$(PYTHON) scripts/validate_multi_dataset_activation_a.py --real-local
+
+validate-multidata-b:
+	$(PYTHON) scripts/validate_multi_dataset_activation_b.py
+
+test-multidata-b:
+	$(PYTHON) -m pytest tests/test_mda_b.py -q
+
+multidata-b-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b smoke
+
+multidata-b-local:
+	$(PYTHON) scripts/validate_multi_dataset_activation_b.py --real-local
+
+validate-multidata-c:
+	$(PYTHON) scripts/validate_multi_dataset_activation_c.py
+
+test-multidata-c:
+	$(PYTHON) -m pytest tests/test_mda_c.py -q
+
+multidata-c-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c smoke
+
+multidata-c-freeze:
+	$(PYTHON) scripts/freeze_mda_c_evidence.py
+	$(PYTHON) scripts/validate_multi_dataset_activation_c.py
+
+validate-multidata-d:
+	$(PYTHON) scripts/validate_multi_dataset_activation_d.py
+
+test-multidata-d:
+	$(PYTHON) -m pytest tests/test_mda_d.py -q
+
+multidata-d-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d smoke
+
+validate-phase9a:
+	$(PYTHON) scripts/validate_phase9a.py
+
+test-phase9a:
+	$(PYTHON) -m pytest tests/test_phase9a.py -q
+
+phase9a-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d validate-phase9a smoke
+
+all: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d validate-phase9a smoke

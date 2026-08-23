@@ -1,0 +1,58 @@
+{
+  "background_overlap": "SOURCE_INHERENT_NOT_MATERIALIZED_CORE_ONLY",
+  "duplicate_component_ids": 0,
+  "duplicate_exact_directed_edges": 23945,
+  "duplicate_node_memberships": 0,
+  "fingerprint": "8e9aa59ff79c7fcd5f08c3f09d3611f67eb395de72f622ee22c829b09a81f73a",
+  "label_counts": {
+    "test": {
+      "negative": 17858,
+      "positive": 415,
+      "prevalence": 0.022711103814370928
+    },
+    "train": {
+      "negative": 83332,
+      "positive": 1934,
+      "prevalence": 0.022681959984049916
+    },
+    "validation": {
+      "negative": 17857,
+      "positive": 414,
+      "prevalence": 0.02265885830003831
+    }
+  },
+  "labels_used_for_membership": false,
+  "near_duplicate_policy": "CHEAP_STRUCTURAL_SIGNATURE_ONLY_NOT_IDENTITY_EVIDENCE",
+  "overlaps": {
+    "train_vs_test": {
+      "background_nodes": "NOT_MATERIALIZED_CORE_ONLY",
+      "core_edges": 0,
+      "core_nodes": 0,
+      "subgraph_ids": 0
+    },
+    "train_vs_validation": {
+      "background_nodes": "NOT_MATERIALIZED_CORE_ONLY",
+      "core_edges": 0,
+      "core_nodes": 0,
+      "subgraph_ids": 0
+    },
+    "validation_vs_test": {
+      "background_nodes": "NOT_MATERIALIZED_CORE_ONLY",
+      "core_edges": 0,
+      "core_nodes": 0,
+      "subgraph_ids": 0
+    }
+  },
+  "partition_counts": {
+    "test": 18273,
+    "train": 85266,
+    "validation": 18271
+  },
+  "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+  "schema_version": "1.0.0",
+  "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+  "split_id": "elliptic2_subgraph_random_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_D",
+  "structural_summary_signature_collisions": 116613,
+  "test_usage": "COUNTS_AND_MEMBERSHIP_AUDIT_ONLY_BEFORE_CANONICAL_EXECUTION; METRICS_AFTER_FREEZE"
+}

@@ -1,0 +1,93 @@
+{
+  "adapter_version": "mda-a-1.0.0",
+  "artifacts": [
+    {
+      "artifact": "data/prepared/yelpchi/features.npz",
+      "sha256": "a662791744277aa5258d505d9cb7c8ea9664d05e4ae5667018529ff90684bde3"
+    },
+    {
+      "artifact": "data/prepared/yelpchi/labels.npz",
+      "sha256": "796c436a596edc84e2f9e1bc426f9dd9490b52a07b1fcb782f3696f27433b293"
+    },
+    {
+      "artifact": "data/prepared/yelpchi/net_rur.npz",
+      "relation": "net_rur",
+      "sha256": "c99771bedcf11119970286c6216f57e8e4034e01a13d1f69f9284ab55be268a1"
+    },
+    {
+      "artifact": "data/prepared/yelpchi/net_rtr.npz",
+      "relation": "net_rtr",
+      "sha256": "28892347c13c856e402a8d20a49f4032675d3c7235fb4703cb145a75e34c9b80"
+    },
+    {
+      "artifact": "data/prepared/yelpchi/net_rsr.npz",
+      "relation": "net_rsr",
+      "sha256": "f55ce6fbbac1b1b1cbd857b06cc22fec361451f8ba2910a5701b52927bdb5f2c"
+    }
+  ],
+  "dataset_id": "yelpchi",
+  "feature_count": 32,
+  "feature_nonzero_count": 1469088,
+  "fingerprint": "a35725aa58bd169cfbb0d4beb261c1ee23a316b19bf49d3e6b08725c1325de23",
+  "labels": {
+    "ambiguous": 0,
+    "negative": 39277,
+    "positive": 6677,
+    "unknown": 0
+  },
+  "node_count": 45954,
+  "performance": {
+    "peak_rss": "NOT_MEASURED_PORTABLY",
+    "prepared_bytes": 8266985,
+    "wall_seconds": 10.891782
+  },
+  "preprocessing": {
+    "cross_dataset_pooling": false,
+    "fit_partition": "NO_FITTED_STATISTICS_REQUIRED",
+    "policy": "identity transform on native sparse binary features"
+  },
+  "relations": {
+    "net_rsr": 6805486,
+    "net_rtr": 1147232,
+    "net_rur": 98630
+  },
+  "schema_version": "1.0.0",
+  "smoke": {
+    "backward_pass": true,
+    "evidence_role": "NON_SCIENTIFIC_READINESS_SMOKE",
+    "feature_count": 30,
+    "forward_pass": true,
+    "metric_role": "VALIDATION_COMPATIBILITY_ONLY_NO_PUBLICATION_METRIC",
+    "status": "PASS",
+    "test_accessed": false,
+    "train_rows": 64,
+    "validation_rows": 64
+  },
+  "source_raw": [
+    {
+      "byte_size": 207676376,
+      "filename": "YelpChi.mat",
+      "sha256": "fedb35a8fa539b27866244d3515a47a76b20080cdacb33112da3458fd2487b42"
+    }
+  ],
+  "split_manifests": [
+    "data_registry/split_indices/yelpchi/yelpchi_inductive_node_v1.json"
+  ],
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "status": "TECHNICALLY_MODEL_READY",
+  "target_contract": {
+    "allowed_context_unit": "partition-permitted native review relations",
+    "ambiguous_label_semantics": "excluded from supervised loss and metrics",
+    "dataset_id": "yelpchi",
+    "graph_unit": "review-node multi-relation graph",
+    "label_provenance": "CARE-GNN packaged YelpChi benchmark",
+    "label_source": "YelpChi.mat:label",
+    "negative_label_semantics": "source benchmark label 0",
+    "positive_label_semantics": "source Yelp-filter spam/fraud benchmark label 1",
+    "target_identifier": "native matrix row index",
+    "target_unit": "review_node",
+    "temporal_unit": "UNAVAILABLE",
+    "unknown_label_semantics": "excluded from supervised loss and metrics"
+  },
+  "view_id": "review_node"
+}

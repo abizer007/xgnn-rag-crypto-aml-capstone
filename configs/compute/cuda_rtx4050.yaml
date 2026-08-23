@@ -1,0 +1,12 @@
+schema_version: 1.0.0
+compute:
+  device: cuda
+  preferred_accelerator: cuda
+  allow_cpu_fallback: false
+  canonical_neural_device: cuda
+  mixed_precision: fp32
+  record_peak_memory: true
+  maximum_vram_mib: 5000
+  oom_policy: FAIL_AND_RECORD_NEW_CONFIG_REQUIRED
+  determinism: DETERMINISTIC_SEED_CONTROLLED
+  sparse_bounded_batches_required: true

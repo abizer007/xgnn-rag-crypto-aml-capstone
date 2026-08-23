@@ -1,0 +1,3084 @@
+{
+  "claim_limit": "label_retention_performance_not_robustness_or_statistical_significance",
+  "dataset_id": "amlsim",
+  "methods": [
+    "unweighted_head",
+    "strongest_standard_head",
+    "cetra_rare_head"
+  ],
+  "phase": 8,
+  "results": [
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-1-amlsim_stratified_random_v1-2ecb2d9db8",
+      "graph_context_retained": true,
+      "labelled_negative_count": 925060,
+      "labelled_positive_count": 1203,
+      "mask_fingerprint": "3ebf7cd6745d73c4e2c8798313f62062d0ef2f184a922c4987625f5c7dd1df3d",
+      "method_name": "unweighted_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20565938644736054,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9619579474140889,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.01837949019142734,
+          "mean": 0.0014885083985220389,
+          "minimum": 0.0012754215579065381,
+          "quantiles": {
+            "q01": 0.0012869101311291482,
+            "q50": 0.0013542571485169778,
+            "q99": 0.0025707323971350675
+          },
+          "standard_deviation": 0.00029041337502999924
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.609652899991488,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20071350109332234,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9585244201519623,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.010701403085551188,
+          "mean": 0.0005213228438284531,
+          "minimum": 0.0003612940601813176,
+          "quantiles": {
+            "q01": 0.0003680038720075496,
+            "q50": 0.00042095153810315603,
+            "q99": 0.0013595328432181029
+          },
+          "standard_deviation": 0.000225541009552825
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.5-amlsim_stratified_random_v1-0bc42610f3",
+      "graph_context_retained": true,
+      "labelled_negative_count": 462530,
+      "labelled_positive_count": 602,
+      "mask_fingerprint": "cedb8852455682f89af915631fd8a3de3d3bbd8e041788b1c621417404fbd5e1",
+      "method_name": "unweighted_head",
+      "ranking_retention": 0.9996543322107718,
+      "retention": 0.5,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20558829662191325,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9619690301632308,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.018025301295243587,
+          "mean": 0.0014174214190072227,
+          "minimum": 0.0012104010614767985,
+          "quantiles": {
+            "q01": 0.0012213627530711386,
+            "q50": 0.0012866190569999964,
+            "q99": 0.002469585470028039
+          },
+          "standard_deviation": 0.00028281534481417624
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.0422258999897167,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20196491555177137,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9580086611782322,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.008235167035375373,
+          "mean": 0.0006295869713725524,
+          "minimum": 0.0004954766717187764,
+          "quantiles": {
+            "q01": 0.0005016840963807833,
+            "q50": 0.0005439467057401184,
+            "q99": 0.0013094250762419512
+          },
+          "standard_deviation": 0.00018422361562444835
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.25-amlsim_stratified_random_v1-e580d3a8c3",
+      "graph_context_retained": true,
+      "labelled_negative_count": 231265,
+      "labelled_positive_count": 301,
+      "mask_fingerprint": "542050259272a89eac628a10ea80d868620ef7899d787b42b4777569f3656dc3",
+      "method_name": "unweighted_head",
+      "ranking_retention": 0.9994502871026789,
+      "retention": 0.25,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2055463328301753,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9620161659328679,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.018035554784159007,
+          "mean": 0.0014233860773328702,
+          "minimum": 0.0012160485545634223,
+          "quantiles": {
+            "q01": 0.0012270811160395316,
+            "q50": 0.0012922419549913535,
+            "q99": 0.0024761861702019836
+          },
+          "standard_deviation": 0.0002831159452169487
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.6435101999959443,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2034401628595831,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9561891165179315,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.010796981729634265,
+          "mean": 0.0011790478252304052,
+          "minimum": 0.0009951460707150108,
+          "quantiles": {
+            "q01": 0.0010048425685226518,
+            "q50": 0.001061747867378357,
+            "q99": 0.0021169017863347894
+          },
+          "standard_deviation": 0.0002503805674449699
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.1-amlsim_stratified_random_v1-c4349156a8",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92506,
+      "labelled_positive_count": 120,
+      "mask_fingerprint": "b93c2030f4bd3a92a5e68ab61e67f2da55bea98872d541e660a5a0bd31f0e11e",
+      "method_name": "unweighted_head",
+      "ranking_retention": 0.992765332608811,
+      "retention": 0.1,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20417150919053786,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9614968251916615,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.021612912686002576,
+          "mean": 0.0019428327007611006,
+          "minimum": 0.0016861573871462688,
+          "quantiles": {
+            "q01": 0.001700782208684744,
+            "q50": 0.001782969293575809,
+            "q99": 0.003227895690082212
+          },
+          "standard_deviation": 0.0003453343705945376
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.4762189999892144,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2038745765047378,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.954964583994308,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.014431240672822303,
+          "mean": 0.0019424314182017552,
+          "minimum": 0.001685711163366861,
+          "quantiles": {
+            "q01": 0.0017007959479377061,
+            "q50": 0.0017831865663495527,
+            "q99": 0.003230225754351751
+          },
+          "standard_deviation": 0.0003417597615833959
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.05-amlsim_stratified_random_v1-4a32ab858f",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46253,
+      "labelled_positive_count": 60,
+      "mask_fingerprint": "0839215c1963e8c64e5c91a336bf0b038238f6d1d27bb8ddc17d8ce27fc74349",
+      "method_name": "unweighted_head",
+      "ranking_retention": 0.9833181551552834,
+      "retention": 0.05,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20222860847178606,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9606977083367906,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.025595754230031697,
+          "mean": 0.0025741011365626337,
+          "minimum": 0.002259766606836491,
+          "quantiles": {
+            "q01": 0.0022785410044438145,
+            "q50": 0.002379998987982646,
+            "q99": 0.004137042371797603
+          },
+          "standard_deviation": 0.0004175084527786433
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.4168785999936517,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20355376359913294,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9540605286879863,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.017266452415639386,
+          "mean": 0.00257360752796857,
+          "minimum": 0.002258628356020733,
+          "quantiles": {
+            "q01": 0.0022785826961340635,
+            "q50": 0.0023803635748873946,
+            "q99": 0.0041472955523692194
+          },
+          "standard_deviation": 0.00041336479700890624
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-1-amlsim_stratified_random_v1-ed7ebaec2d",
+      "graph_context_retained": true,
+      "labelled_negative_count": 925060,
+      "labelled_positive_count": 1203,
+      "mask_fingerprint": "3ebf7cd6745d73c4e2c8798313f62062d0ef2f184a922c4987625f5c7dd1df3d",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19444584678496574,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9571175129017614,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.0521293083517437,
+          "mean": 0.008308166725062837,
+          "minimum": 0.0072581757346387365,
+          "quantiles": {
+            "q01": 0.007346126161654029,
+            "q50": 0.007717821749911066,
+            "q99": 0.012648688729523913
+          },
+          "standard_deviation": 0.0012359635447529713
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.742171200006851,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.11945217508355478,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9356454404089922,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.3952030018252464,
+          "mean": 0.3122006009062882,
+          "minimum": 0.26164912000481305,
+          "quantiles": {
+            "q01": 0.2751948857902852,
+            "q50": 0.30875082250896335,
+            "q99": 0.3568251268200167
+          },
+          "standard_deviation": 0.017682980791590266
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.5-amlsim_stratified_random_v1-db00951775",
+      "graph_context_retained": true,
+      "labelled_negative_count": 462530,
+      "labelled_positive_count": 602,
+      "mask_fingerprint": "cedb8852455682f89af915631fd8a3de3d3bbd8e041788b1c621417404fbd5e1",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0026498407158273,
+      "retention": 0.5,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19496109730680006,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9572015781834778,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.04044464119170932,
+          "mean": 0.005446110041962855,
+          "minimum": 0.004820729920298588,
+          "quantiles": {
+            "q01": 0.004846328503471565,
+            "q50": 0.005073714548460585,
+            "q99": 0.008436112687280105
+          },
+          "standard_deviation": 0.0008107802910287802
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.9551026999979513,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.18621653845105832,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9545338197439366,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.11105218479640884,
+          "mean": 0.04117239573698142,
+          "minimum": 0.03608079983066793,
+          "quantiles": {
+            "q01": 0.037289105293668544,
+            "q50": 0.03949400409291244,
+            "q99": 0.05404282704651708
+          },
+          "standard_deviation": 0.003983450829266171
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.25-amlsim_stratified_random_v1-25ced809d4",
+      "graph_context_retained": true,
+      "labelled_negative_count": 231265,
+      "labelled_positive_count": 301,
+      "mask_fingerprint": "542050259272a89eac628a10ea80d868620ef7899d787b42b4777569f3656dc3",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0054381141133395,
+      "retention": 0.25,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19550326548864733,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9583468799977063,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03503721224781385,
+          "mean": 0.004306853530540607,
+          "minimum": 0.0038265261376144093,
+          "quantiles": {
+            "q01": 0.0038546219811351253,
+            "q50": 0.004012668986598962,
+            "q99": 0.006766144908075992
+          },
+          "standard_deviation": 0.0006328895762171159
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.5689987000077963,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19310729424396794,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9519644174792414,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.04815840574466876,
+          "mean": 0.011346973515474435,
+          "minimum": 0.009862863009603717,
+          "quantiles": {
+            "q01": 0.010034353054590193,
+            "q50": 0.010583413077479772,
+            "q99": 0.0169399554009707
+          },
+          "standard_deviation": 0.0016099754181121608
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.1-amlsim_stratified_random_v1-1db959a5d9",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92506,
+      "labelled_positive_count": 120,
+      "mask_fingerprint": "b93c2030f4bd3a92a5e68ab61e67f2da55bea98872d541e660a5a0bd31f0e11e",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0077990335903546,
+      "retention": 0.1,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19596233647554662,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9589479876649197,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03250524195716248,
+          "mean": 0.003834490820802965,
+          "minimum": 0.003408172848470554,
+          "quantiles": {
+            "q01": 0.003434970940456347,
+            "q50": 0.0035736930473657777,
+            "q99": 0.006039374308321353
+          },
+          "standard_deviation": 0.0005592788657703995
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.3681441999942763,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19559121114761893,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9505654298508024,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03149984580823313,
+          "mean": 0.006145807583693902,
+          "minimum": 0.005417480257540248,
+          "quantiles": {
+            "q01": 0.005454939834497014,
+            "q50": 0.005723602491659483,
+            "q99": 0.009493684585138544
+          },
+          "standard_deviation": 0.0009111215351294059
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.05-amlsim_stratified_random_v1-a4c7dfe42b",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46253,
+      "labelled_positive_count": 60,
+      "mask_fingerprint": "0839215c1963e8c64e5c91a336bf0b038238f6d1d27bb8ddc17d8ce27fc74349",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0147834907889652,
+      "retention": 0.05,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19732043516986383,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9591235489292272,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03236795069137404,
+          "mean": 0.003833639248697296,
+          "minimum": 0.0034082311547362814,
+          "quantiles": {
+            "q01": 0.003435033653822161,
+            "q50": 0.00357381360595884,
+            "q99": 0.006005581635071727
+          },
+          "standard_deviation": 0.0005578888309455756
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.3189461000001756,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20003032431752443,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.952099633680594,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.025015191371103897,
+          "mean": 0.004562473804454536,
+          "minimum": 0.004059146625998913,
+          "quantiles": {
+            "q01": 0.004082638766020346,
+            "q50": 0.004255825481344256,
+            "q99": 0.007060319822276011
+          },
+          "standard_deviation": 0.0006625045385935341
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-1-amlsim_stratified_random_v1-7a4ec0adc2",
+      "graph_context_retained": true,
+      "labelled_negative_count": 925060,
+      "labelled_positive_count": 1203,
+      "mask_fingerprint": "3ebf7cd6745d73c4e2c8798313f62062d0ef2f184a922c4987625f5c7dd1df3d",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.1945072689835894,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9591616178803659,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.048500514107450626,
+          "mean": 0.00770455581546863,
+          "minimum": 0.006616057034031017,
+          "quantiles": {
+            "q01": 0.006678687634276954,
+            "q50": 0.007119156661304849,
+            "q99": 0.012303804612328849
+          },
+          "standard_deviation": 0.0013102565912412106
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 3.970735099996091,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.16312852068961797,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9427655249388945,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.29449671539996475,
+          "mean": 0.12824309318248764,
+          "minimum": 0.08100806860182723,
+          "quantiles": {
+            "q01": 0.08467778874446721,
+            "q50": 0.12106632402416012,
+            "q99": 0.20852690197571525
+          },
+          "standard_deviation": 0.028756425312930052
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.5-amlsim_stratified_random_v1-3090cb0c52",
+      "graph_context_retained": true,
+      "labelled_negative_count": 462530,
+      "labelled_positive_count": 602,
+      "mask_fingerprint": "cedb8852455682f89af915631fd8a3de3d3bbd8e041788b1c621417404fbd5e1",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0208667031869545,
+      "retention": 0.5,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19856599443317507,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9590833666594911,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03912699779528987,
+          "mean": 0.005269194231884602,
+          "minimum": 0.004623692382667454,
+          "quantiles": {
+            "q01": 0.004656718456296607,
+            "q50": 0.004896155180884438,
+            "q99": 0.008265887496343365
+          },
+          "standard_deviation": 0.0008273185071804511
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.7269232999969972,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.1788959726179916,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9502243124599182,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.09334179375340229,
+          "mean": 0.028628216549233677,
+          "minimum": 0.02203439100050548,
+          "quantiles": {
+            "q01": 0.02263462260764602,
+            "q50": 0.026763055525994506,
+            "q99": 0.04607412869852349
+          },
+          "standard_deviation": 0.005462702841793384
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.25-amlsim_stratified_random_v1-a6f56aabba",
+      "graph_context_retained": true,
+      "labelled_negative_count": 231265,
+      "labelled_positive_count": 301,
+      "mask_fingerprint": "542050259272a89eac628a10ea80d868620ef7899d787b42b4777569f3656dc3",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.02624045941114,
+      "retention": 0.25,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19961122908052495,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9593750825362909,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03447563675598796,
+          "mean": 0.0042468037968243786,
+          "minimum": 0.0037577693452850933,
+          "quantiles": {
+            "q01": 0.003788369744074546,
+            "q50": 0.003952348163166009,
+            "q99": 0.006620590084228768
+          },
+          "standard_deviation": 0.0006379467103211672
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.0809416999982204,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.19063873367820405,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9536461843189289,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.04437585161134191,
+          "mean": 0.010204551397162573,
+          "minimum": 0.008620318421450432,
+          "quantiles": {
+            "q01": 0.008731171080071223,
+            "q50": 0.009426246468927372,
+            "q99": 0.01634404967109229
+          },
+          "standard_deviation": 0.001788794594981408
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.1-amlsim_stratified_random_v1-a9e9a96919",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92506,
+      "labelled_positive_count": 120,
+      "mask_fingerprint": "b93c2030f4bd3a92a5e68ab61e67f2da55bea98872d541e660a5a0bd31f0e11e",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0194029301779453,
+      "retention": 0.1,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.1982812799427808,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9592843072245579,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03236951886810953,
+          "mean": 0.003809328614800829,
+          "minimum": 0.003377963772868259,
+          "quantiles": {
+            "q01": 0.0034057505513805726,
+            "q50": 0.003547613967301386,
+            "q99": 0.0059630082266576385
+          },
+          "standard_deviation": 0.0005625266222243763
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.6309848000091733,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.1969618314491257,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9524140258253229,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03093356329667761,
+          "mean": 0.005915850963846624,
+          "minimum": 0.00516755458230489,
+          "quantiles": {
+            "q01": 0.005204473331020481,
+            "q50": 0.005492337929459813,
+            "q99": 0.009293319699055757
+          },
+          "standard_deviation": 0.0009367046323235711
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.05-amlsim_stratified_random_v1-2a2d7788b1",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46253,
+      "labelled_positive_count": 60,
+      "mask_fingerprint": "0839215c1963e8c64e5c91a336bf0b038238f6d1d27bb8ddc17d8ce27fc74349",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0224538482431198,
+      "retention": 0.05,
+      "source_standard_method": null,
+      "split_id": "amlsim_stratified_random_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986951286482239,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 259,
+          "fp": 0,
+          "tn": 198228,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.1988747056835306,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198487,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9593747903724295,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03229072311103587,
+          "mean": 0.003817201217442055,
+          "minimum": 0.0033881663160417424,
+          "quantiles": {
+            "q01": 0.0034155775878937857,
+            "q50": 0.0035562345999600492,
+            "q99": 0.005955758581198584
+          },
+          "standard_deviation": 0.0005607020468862117
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198228,
+          "positive": 259
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198487
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.5288674000039464,
+      "validation_metrics": {
+        "accuracy": 0.9987051853046089,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 257,
+          "fp": 0,
+          "tn": 198227,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.20086708605247522,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 198484,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9528677366880743,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.0249204269377443,
+          "mean": 0.004501216055296798,
+          "minimum": 0.003980150372712176,
+          "quantiles": {
+            "q01": 0.004013644505191137,
+            "q50": 0.004190905477755915,
+            "q99": 0.007011319072622772
+          },
+          "standard_deviation": 0.000671912334119951
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 198227,
+          "positive": 257
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 198484
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-1-amlsim_temporal_v1-2ecb2d9db8",
+      "graph_context_retained": true,
+      "labelled_negative_count": 922412,
+      "labelled_positive_count": 1167,
+      "mask_fingerprint": "55de9d643ef8608609cdf8c2b490e6b5cf76c373214ecc73f801bd0c815d2c9c",
+      "method_name": "unweighted_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3319106077124033,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9766766252859712,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.006413950740880372,
+          "mean": 0.002379876064121836,
+          "minimum": 0.0020302043936707933,
+          "quantiles": {
+            "q01": 0.002061937004756641,
+            "q50": 0.002164850779095988,
+            "q99": 0.0037890589065502156
+          },
+          "standard_deviation": 0.00041420922672312163
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.7597718000033638,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.28347677952732264,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9751139572836786,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.002793578152863027,
+          "mean": 0.0006088704571705271,
+          "minimum": 0.0004210022029622695,
+          "quantiles": {
+            "q01": 0.00043420278949528394,
+            "q50": 0.0005040682470103543,
+            "q99": 0.001356427484123759
+          },
+          "standard_deviation": 0.00022041104934482461
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.5-amlsim_temporal_v1-0bc42610f3",
+      "graph_context_retained": true,
+      "labelled_negative_count": 461206,
+      "labelled_positive_count": 584,
+      "mask_fingerprint": "cf75bf52ee53393a72f1a35fcf2dfba03fe91c728eb2caff39234a84e8fab794",
+      "method_name": "unweighted_head",
+      "ranking_retention": 0.999442765653855,
+      "retention": 0.5,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.33172565572193613,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9760227302113167,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.008401759442461677,
+          "mean": 0.003401975164663074,
+          "minimum": 0.002966683806507517,
+          "quantiles": {
+            "q01": 0.0030077730778766115,
+            "q50": 0.0031398436545006588,
+            "q99": 0.005139742370044671
+          },
+          "standard_deviation": 0.0005084059159700388
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.02125089999754,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2866130334015616,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9749977623931197,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.003094833873628342,
+          "mean": 0.0009178821123083679,
+          "minimum": 0.0007265532955614826,
+          "quantiles": {
+            "q01": 0.0007401484303747027,
+            "q50": 0.0007964289860303951,
+            "q99": 0.0017033663100638676
+          },
+          "standard_deviation": 0.00023373240390131986
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.25-amlsim_temporal_v1-e580d3a8c3",
+      "graph_context_retained": true,
+      "labelled_negative_count": 230603,
+      "labelled_positive_count": 292,
+      "mask_fingerprint": "179e7714183b0de4394b9712bd9b7d01c613fd04501fea6ff350a6e3e8d965d2",
+      "method_name": "unweighted_head",
+      "ranking_retention": 1.006519224257954,
+      "retention": 0.25,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.33407440739767424,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9753697573888654,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.009922603920382972,
+          "mean": 0.004222617246730418,
+          "minimum": 0.003716662527570544,
+          "quantiles": {
+            "q01": 0.003765092131324167,
+            "q50": 0.003923023847070134,
+            "q99": 0.00620511151368693
+          },
+          "standard_deviation": 0.0005842324297957086
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.6498446999903535,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2914661691912866,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.974507799598953,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.0049563483975823925,
+          "mean": 0.0018395896639503081,
+          "minimum": 0.0015690058542632908,
+          "quantiles": {
+            "q01": 0.0015907472653451308,
+            "q50": 0.0016663617504714397,
+            "q99": 0.0029850596942800375
+          },
+          "standard_deviation": 0.00033194752782757855
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.1-amlsim_temporal_v1-c4349156a8",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92241,
+      "labelled_positive_count": 117,
+      "mask_fingerprint": "2fd1f06be3360db76d1441a1dc88cc7301c5a8b0d9769a442afc92e23f9c41e5",
+      "method_name": "unweighted_head",
+      "ranking_retention": 1.00847937356595,
+      "retention": 0.1,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3347250017456983,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.975344546118235,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.009888479218448404,
+          "mean": 0.004219329854551967,
+          "minimum": 0.0037168408630858505,
+          "quantiles": {
+            "q01": 0.003765276055092767,
+            "q50": 0.003923199933324804,
+            "q99": 0.00618308990106069
+          },
+          "standard_deviation": 0.0005781817700569424
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.4539723999914713,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2952865369501647,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9739789878333759,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.0072459886438939565,
+          "mean": 0.0030264317934904175,
+          "minimum": 0.002654822725037506,
+          "quantiles": {
+            "q01": 0.0026865342628926607,
+            "q50": 0.0027949573305400366,
+            "q99": 0.004571433473226592
+          },
+          "standard_deviation": 0.00044782912946435483
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-unweighted_head-0.05-amlsim_temporal_v1-4a32ab858f",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46121,
+      "labelled_positive_count": 58,
+      "mask_fingerprint": "c339778d7eea133b9c4d8778f1734625435c9ac519032a72e52d2cb73516060f",
+      "method_name": "unweighted_head",
+      "ranking_retention": 1.0060325656023763,
+      "retention": 0.05,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.333912880227553,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9751593834431732,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.010357109952399319,
+          "mean": 0.004457266851219028,
+          "minimum": 0.003931709890614082,
+          "quantiles": {
+            "q01": 0.003982692748338832,
+            "q50": 0.00414832925202768,
+            "q99": 0.0065080664299499895
+          },
+          "standard_deviation": 0.0006042721634194205
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.4232075000036275,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.29659204034974235,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.97346952834352,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.008954768754742645,
+          "mean": 0.003954775740204921,
+          "minimum": 0.003507909440184553,
+          "quantiles": {
+            "q01": 0.003546820931675609,
+            "q50": 0.0036806188816640214,
+            "q99": 0.00578355714564565
+          },
+          "standard_deviation": 0.0005321211023341725
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-1-amlsim_temporal_v1-ed7ebaec2d",
+      "graph_context_retained": true,
+      "labelled_negative_count": 922412,
+      "labelled_positive_count": 1167,
+      "mask_fingerprint": "55de9d643ef8608609cdf8c2b490e6b5cf76c373214ecc73f801bd0c815d2c9c",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.32693089718315443,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9729760472292476,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.025768332931550092,
+          "mean": 0.01250398220925281,
+          "minimum": 0.010903746723227407,
+          "quantiles": {
+            "q01": 0.011099871788897346,
+            "q50": 0.011600833195550626,
+            "q99": 0.01775200040458696
+          },
+          "standard_deviation": 0.0016867737772239542
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.6405195999977877,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.13413727081151589,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.93699473094578,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.41970670033594204,
+          "mean": 0.35795594700330385,
+          "minimum": 0.2932272255763306,
+          "quantiles": {
+            "q01": 0.30925405584140375,
+            "q50": 0.35386508050582494,
+            "q99": 0.3984264179913881
+          },
+          "standard_deviation": 0.017448684813132213
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.5-amlsim_temporal_v1-db00951775",
+      "graph_context_retained": true,
+      "labelled_negative_count": 461206,
+      "labelled_positive_count": 584,
+      "mask_fingerprint": "cf75bf52ee53393a72f1a35fcf2dfba03fe91c728eb2caff39234a84e8fab794",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0129895541363956,
+      "retention": 0.5,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3311775837709754,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9737116301079807,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.017909987715491547,
+          "mean": 0.008332647481418643,
+          "minimum": 0.007298869351037046,
+          "quantiles": {
+            "q01": 0.007418525033073635,
+            "q50": 0.007762891976526087,
+            "q99": 0.011910235111156235
+          },
+          "standard_deviation": 0.0010976381207168473
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.025915399994119,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2724965579879772,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9670464231849506,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.08527473724149275,
+          "mean": 0.05259934162399016,
+          "minimum": 0.044651946627662864,
+          "quantiles": {
+            "q01": 0.04663565405569312,
+            "q50": 0.05013541728978827,
+            "q99": 0.06791620617549522
+          },
+          "standard_deviation": 0.005422973663549149
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.25-amlsim_temporal_v1-25ced809d4",
+      "graph_context_retained": true,
+      "labelled_negative_count": 230603,
+      "labelled_positive_count": 292,
+      "mask_fingerprint": "179e7714183b0de4394b9712bd9b7d01c613fd04501fea6ff350a6e3e8d965d2",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0207055363374604,
+      "retention": 0.25,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.33370017675461877,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9739817678226973,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.014520955937941367,
+          "mean": 0.006598276147760028,
+          "minimum": 0.005822023696212711,
+          "quantiles": {
+            "q01": 0.005879474647919295,
+            "q50": 0.006160940175899467,
+            "q99": 0.00946450007019629
+          },
+          "standard_deviation": 0.0008629646129682646
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.6812778000021353,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.286124919083945,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9709382434581997,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.03174815489930649,
+          "mean": 0.016517899689540053,
+          "minimum": 0.014396801310927363,
+          "quantiles": {
+            "q01": 0.014617916470900199,
+            "q50": 0.015456752093408646,
+            "q99": 0.023051278258173203
+          },
+          "standard_deviation": 0.0021559359652179467
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.1-amlsim_temporal_v1-1db959a5d9",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92241,
+      "labelled_positive_count": 117,
+      "mask_fingerprint": "2fd1f06be3360db76d1441a1dc88cc7301c5a8b0d9769a442afc92e23f9c41e5",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.023338521549215,
+      "retention": 0.1,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3345609809721677,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.974051758546849,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.013067617300187117,
+          "mean": 0.005880913539731082,
+          "minimum": 0.005211488547977599,
+          "quantiles": {
+            "q01": 0.005262468282806395,
+            "q50": 0.005495893004365452,
+            "q99": 0.008434974461436786
+          },
+          "standard_deviation": 0.0007625208015452042
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.5245479000004707,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2914577124092153,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9719859561690452,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.018845707602241787,
+          "mean": 0.009251469327466835,
+          "minimum": 0.00818959453780743,
+          "quantiles": {
+            "q01": 0.00829551124993701,
+            "q50": 0.00863489486899436,
+            "q99": 0.01306611686590928
+          },
+          "standard_deviation": 0.0011736057216423287
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-strongest_standard_head-0.05-amlsim_temporal_v1-a4c7dfe42b",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46121,
+      "labelled_positive_count": 58,
+      "mask_fingerprint": "c339778d7eea133b9c4d8778f1734625435c9ac519032a72e52d2cb73516060f",
+      "method_name": "strongest_standard_head",
+      "ranking_retention": 1.0230803878200698,
+      "retention": 0.05,
+      "source_standard_method": "inverse_frequency_bce",
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.334476589080505,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.974051475479341,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.013067758744031766,
+          "mean": 0.005881189680561849,
+          "minimum": 0.005211673957309146,
+          "quantiles": {
+            "q01": 0.005262682106059024,
+            "q50": 0.00549620054962157,
+            "q99": 0.008435196207357153
+          },
+          "standard_deviation": 0.0007624592349008483
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.46157129999483,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2940527250673112,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9721657138980498,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.014454358545315167,
+          "mean": 0.006913055782413847,
+          "minimum": 0.0061477806307174395,
+          "quantiles": {
+            "q01": 0.0062053441075746955,
+            "q50": 0.00647325305691946,
+            "q99": 0.009796689121556651
+          },
+          "standard_deviation": 0.0008631230014152175
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-1-amlsim_temporal_v1-7a4ec0adc2",
+      "graph_context_retained": true,
+      "labelled_negative_count": 922412,
+      "labelled_positive_count": 1167,
+      "mask_fingerprint": "55de9d643ef8608609cdf8c2b490e6b5cf76c373214ecc73f801bd0c815d2c9c",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0,
+      "retention": 1.0,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.31848072762804075,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.975121507184363,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.025395907401946038,
+          "mean": 0.011673684765921953,
+          "minimum": 0.009985818555884332,
+          "quantiles": {
+            "q01": 0.010244232817383004,
+            "q50": 0.010762248088851225,
+            "q99": 0.017148486903076927
+          },
+          "standard_deviation": 0.0017235853446934315
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 3.980123699991964,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.24361091054309894,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9719735450780393,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.2735502864665546,
+          "mean": 0.1600336908919589,
+          "minimum": 0.10590719168042081,
+          "quantiles": {
+            "q01": 0.11061924012490733,
+            "q50": 0.151215519043068,
+            "q99": 0.2230688025796698
+          },
+          "standard_deviation": 0.02386232790602567
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.5-amlsim_temporal_v1-3090cb0c52",
+      "graph_context_retained": true,
+      "labelled_negative_count": 461206,
+      "labelled_positive_count": 584,
+      "mask_fingerprint": "cf75bf52ee53393a72f1a35fcf2dfba03fe91c728eb2caff39234a84e8fab794",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0357489505677688,
+      "retention": 0.5,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3298660794168026,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9739825622379616,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.017980104859367515,
+          "mean": 0.00815950894636071,
+          "minimum": 0.007089879664420212,
+          "quantiles": {
+            "q01": 0.007210396175181086,
+            "q50": 0.007576588692385171,
+            "q99": 0.011844085220712997
+          },
+          "standard_deviation": 0.001133154215230713
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.7442914999992354,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.27325355287813485,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9711181907384124,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.07983207156389538,
+          "mean": 0.04174389860475047,
+          "minimum": 0.033041143860325535,
+          "quantiles": {
+            "q01": 0.034529291140665,
+            "q50": 0.03898509147032442,
+            "q99": 0.059679293845353046
+          },
+          "standard_deviation": 0.006215849118872226
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.25-amlsim_temporal_v1-a6f56aabba",
+      "graph_context_retained": true,
+      "labelled_negative_count": 230603,
+      "labelled_positive_count": 292,
+      "mask_fingerprint": "179e7714183b0de4394b9712bd9b7d01c613fd04501fea6ff350a6e3e8d965d2",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0338451503841433,
+      "retention": 0.25,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3292597557490632,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9746018408957527,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.014519686805525985,
+          "mean": 0.006519237611241115,
+          "minimum": 0.005739186072562894,
+          "quantiles": {
+            "q01": 0.005808179394341504,
+            "q50": 0.006080763617852054,
+            "q99": 0.009414458260472445
+          },
+          "standard_deviation": 0.0008661868180023037
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.1322636999975657,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2808070547704227,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9729649340013382,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.030885036339183068,
+          "mean": 0.015126221374319461,
+          "minimum": 0.012927790958554904,
+          "quantiles": {
+            "q01": 0.01325249103104839,
+            "q50": 0.014045561969864635,
+            "q99": 0.021920500102706464
+          },
+          "standard_deviation": 0.0021778182783764866
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.1-amlsim_temporal_v1-a9e9a96919",
+      "graph_context_retained": true,
+      "labelled_negative_count": 92241,
+      "labelled_positive_count": 117,
+      "mask_fingerprint": "2fd1f06be3360db76d1441a1dc88cc7301c5a8b0d9769a442afc92e23f9c41e5",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0371124407267642,
+      "retention": 0.1,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.3303003247547531,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9746179209564483,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.013073460803593782,
+          "mean": 0.005840390813221432,
+          "minimum": 0.005169145751302482,
+          "quantiles": {
+            "q01": 0.005230789829990484,
+            "q50": 0.005453690490065926,
+            "q99": 0.008410359385007527
+          },
+          "standard_deviation": 0.0007616232993443383
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 1.8522048000013456,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.2860260165079392,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9733561767210825,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.018683502497350884,
+          "mean": 0.008894104306137941,
+          "minimum": 0.0077837947752426246,
+          "quantiles": {
+            "q01": 0.00793632116099308,
+            "q50": 0.008280673823298085,
+            "q99": 0.012799583624617271
+          },
+          "standard_deviation": 0.0011791648269253222
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    },
+    {
+      "experiment_id": "phase8-scarcity-cetra_rare_head-0.05-amlsim_temporal_v1-2a2d7788b1",
+      "graph_context_retained": true,
+      "labelled_negative_count": 46121,
+      "labelled_positive_count": 58,
+      "mask_fingerprint": "c339778d7eea133b9c4d8778f1734625435c9ac519032a72e52d2cb73516060f",
+      "method_name": "cetra_rare_head",
+      "ranking_retention": 1.0427060061514868,
+      "retention": 0.05,
+      "source_standard_method": null,
+      "split_id": "amlsim_temporal_v1",
+      "test_accessed": true,
+      "test_metrics": {
+        "accuracy": 0.9986308078233842,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.33208176754125385,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 200118,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9743817330802697,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.012413539352263192,
+          "mean": 0.005539603784419811,
+          "minimum": 0.004910459198249526,
+          "quantiles": {
+            "q01": 0.00496835790345267,
+            "q50": 0.005175895858022695,
+            "q99": 0.007956252596191897
+          },
+          "standard_deviation": 0.0007163787337015746
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199844,
+          "positive": 274
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 200118
+      },
+      "test_unchanged": true,
+      "training_seconds": 2.922184400013066,
+      "validation_metrics": {
+        "accuracy": 0.9986067746833921,
+        "balanced_accuracy": 0.5,
+        "confusion_matrix": {
+          "fn": 278,
+          "fp": 0,
+          "tn": 199259,
+          "tp": 0
+        },
+        "f2": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.0,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.29238542309539567,
+        "inference_runtime_seconds": 0.0,
+        "mcc": 0.0,
+        "negative_prediction_count": 199537,
+        "positive_prediction_count": 0,
+        "precision": 0.0,
+        "primary_metric": "illicit_pr_auc",
+        "recall": 0.0,
+        "roc_auc": 0.9724709364743136,
+        "score_kind": "illicit_probability",
+        "score_summary": {
+          "maximum": 0.014440881130742319,
+          "mean": 0.006822583501161885,
+          "minimum": 0.006058168100611116,
+          "quantiles": {
+            "q01": 0.006117394382521136,
+            "q50": 0.006381088072510122,
+            "q99": 0.009734860593246353
+          },
+          "standard_deviation": 0.000868228953860428
+        },
+        "specificity": 1.0,
+        "support_by_class": {
+          "negative": 199259,
+          "positive": 278
+        },
+        "threshold": 0.5,
+        "threshold_policy": "fixed_default_no_test_optimization",
+        "total_predictions": 199537
+      },
+      "validation_unchanged": true
+    }
+  ],
+  "retention_levels": [
+    1.0,
+    0.5,
+    0.25,
+    0.1,
+    0.05
+  ],
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "selected_strongest_standard_method": "inverse_frequency_bce",
+  "synthetic_augmentation_comparison": "UNAVAILABLE_REAL_LLM_PROVIDER_BLOCKED",
+  "task_id": "P041"
+}

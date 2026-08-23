@@ -1,0 +1,28 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_C
+claims:
+- id: C-C1
+  statement: Real Bitcoin transaction attributes are stronger than standard static GNNs under the local
+    strict temporal protocol.
+  status: SUPPORTED_BY_MDA_B
+  evidence: evaluation_registry/mda_b_evidence.json
+- id: C-C2
+  statement: Graph value is heterogeneous across future transactions.
+  status: INCONCLUSIVE
+  evidence: evaluation_registry/mda_c_evidence.json
+- id: C-C3
+  statement: Reliability-aware graph correction reduces harmful propagation.
+  status: SUPPORTED_DEVELOPMENT
+  evidence: evaluation_registry/mda_c_evidence.json
+- id: C-C4
+  statement: Real graph structure beats shuffled/no-edge graph controls.
+  status: NOT_SUPPORTED
+  evidence: evaluation_registry/mda_c_evidence.json
+- id: C-C5
+  statement: Graph utility changes with temporal shift.
+  status: INCONCLUSIVE
+  evidence: evaluation_registry/mda_c_evidence.json
+- id: C-C6
+  statement: GUARD improves future-fold robustness.
+  status: NOT_SUPPORTED
+  evidence: evaluation_registry/mda_c_evidence.json

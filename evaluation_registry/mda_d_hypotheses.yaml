@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+allowed_statuses:
+- HYPOTHESIS
+- SUPPORTED_SINGLE_SEED
+- SUPPORTED_DEVELOPMENT
+- NOT_SUPPORTED
+- INCONCLUSIVE
+hypotheses:
+- id: H-D1
+  statement: Feature-first classifiers achieve strong external account-risk performance on Ethereum without fabricated
+    graph structure.
+  status: SUPPORTED_SINGLE_SEED
+  evidence: evaluation_registry/mda_d_evidence.json#ethereum_fraud/histogram_gradient_boosting
+- id: H-D2
+  statement: A real-topology Elliptic2 subgraph model exceeds a feature-only subgraph baseline.
+  status: SUPPORTED_SINGLE_SEED
+  evidence: evaluation_registry/mda_d_evidence.json#elliptic2/graphsage_subgraph_vs_summary_hgb
+- id: H-D3
+  statement: Real Elliptic2 topology exceeds shuffled topology under an otherwise identical model.
+  status: SUPPORTED_DEVELOPMENT
+  evidence: evaluation_registry/mda_d_graph_falsification.json; small positive delta only
+- id: H-D4
+  statement: Boundary-aware subgraph representations provide development benefit over ordinary global pooling.
+  status: NOT_SUPPORTED
+  evidence: boundary validation PR-AUC below ordinary GIN and GraphSAGE
+- id: H-D5
+  statement: Bounded background context provides additional signal beyond labelled core topology.
+  status: INCONCLUSIVE
+  evidence: bounded background context not executed
+- id: H-D6
+  statement: Graph utility differs materially by supervision granularity.
+  status: NOT_SUPPORTED
+  evidence: topology deltas were not materially distinct from controls

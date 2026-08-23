@@ -1,0 +1,45 @@
+schema_version: 1.0.0
+profile: development
+result_scope: VALIDATION_ONLY_BOUNDED_PHASE8_SELECTION
+row_limits: {train: 200000, validation: 100000, test: 1000}
+training:
+  maximum_epochs: 1
+  early_stopping_patience: 1
+  head_epochs: 3
+  maximum_meaningful_trials: 32
+search:
+  weighted_bce:
+    positive_multiplier: [4.0, 16.0, 32.0, 64.0]
+  inverse_frequency_bce:
+    variants: [training_inverse_frequency]
+  effective_number_bce:
+    effective_number_beta: [0.999, 0.9999, 0.99999]
+  focal:
+    candidates:
+      - {focal_alpha: 0.75, focal_gamma: 1.0}
+      - {focal_alpha: 0.75, focal_gamma: 2.0}
+      - {focal_alpha: 0.9, focal_gamma: 1.0}
+      - {focal_alpha: 0.9, focal_gamma: 2.0}
+  asymmetric_focal:
+    candidates:
+      - {alpha_positive: 0.8, alpha_negative: 0.2, gamma_positive: 1.0, gamma_negative: 2.0}
+      - {alpha_positive: 0.9, alpha_negative: 0.1, gamma_positive: 1.0, gamma_negative: 4.0}
+  sampling:
+    synthetic_ratio: [0.5, 1.0]
+  causal_augmentation:
+    candidates:
+      - {augmentation: historical_edge_dropout, augmentation_probability: 0.15}
+      - {augmentation: relation_masking, augmentation_probability: 0.15}
+      - {augmentation: motif_role_masking, augmentation_probability: 0.15}
+  cetra_rare_components:
+    - rarity_only
+    - focal_only
+    - ranking_only
+    - rarity_focal
+    - rarity_ranking
+    - focal_ranking
+    - full
+  cetra_rare_followup_candidates:
+    - {variant: full_candidate_strong_rarity, effective_number_beta: 0.999999, lambda_ranking: 1.0, maximum_epochs: 3}
+    - {variant: full_candidate_strong_ranking, effective_number_beta: 0.999999, lambda_ranking: 2.0, maximum_epochs: 3}
+    - {variant: full_candidate_margin, effective_number_beta: 0.999999, lambda_ranking: 1.0, logit_separation_margin: 2.0, lambda_separation_margin: 0.25, maximum_epochs: 3}

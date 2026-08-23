@@ -1,0 +1,229 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+status: CANONICAL_TEST_EXECUTED
+policy: EXACTLY_ONCE_CANONICAL_TEST_AFTER_TEST_READY
+fresh_test_audit:
+  ethereum_fraud:
+    status: PRISTINE_TEST_AVAILABLE
+    evidence:
+    - data/prepared/ethereum_fraud/manifest.json#smoke.test_accessed=false
+    - evaluation_registry/multi_dataset_model_readiness.yaml
+    prior_scientific_test_accesses: 0
+    audited_at: '2026-08-22T00:00:00+00:00'
+  elliptic2:
+    status: PRISTINE_TEST_AVAILABLE
+    evidence:
+    - data/prepared/elliptic2/manifest.json#smoke.test_accessed=false
+    - evaluation_registry/multi_dataset_model_readiness.yaml
+    prior_scientific_test_accesses: 0
+    audited_at: '2026-08-22T00:00:00+00:00'
+test_accessed_before_freeze: false
+methods:
+- dataset: ethereum_fraud
+  task: ACCOUNT_ADDRESS
+  model: logistic_regression
+  development_trial_ids:
+  - mda-d-ethereum_fraud-logistic_regression-real-c0-s42-63902374f9
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    C: 1.0
+    max_iter: 1000
+    class_weight: balanced
+  configuration_fingerprint: 63902374f951a40e306cb1cf9c5c5205aa0f328cf0dd4df66a0761e5902f5a57
+  freeze_timestamp: '2026-08-22T08:30:13.603569+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: ethereum_fraud
+  task: ACCOUNT_ADDRESS
+  model: random_forest
+  development_trial_ids:
+  - mda-d-ethereum_fraud-random_forest-real-c0-s42-017ad7aa20
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    n_estimators: 300
+    max_depth: 12
+    min_samples_leaf: 2
+    class_weight: balanced_subsample
+  configuration_fingerprint: 017ad7aa20b320d250109e8601a949915e7f3847b6f0202477cf9e2fa8129f78
+  freeze_timestamp: '2026-08-22T08:30:17.602408+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: ethereum_fraud
+  task: ACCOUNT_ADDRESS
+  model: histogram_gradient_boosting
+  development_trial_ids:
+  - mda-d-ethereum_fraud-histogram_gradient_boosting-real-c0-s42-90983d5261
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    learning_rate: 0.08
+    max_iter: 250
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+  configuration_fingerprint: 90983d5261aaac091776690fa1e859ed17449991c0647d33aa01cc2893a40e42
+  freeze_timestamp: '2026-08-22T08:30:21.563903+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: ethereum_fraud
+  task: ACCOUNT_ADDRESS
+  model: mlp
+  development_trial_ids:
+  - mda-d-ethereum_fraud-mlp-real-c0-s42-d90c480b32
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    hidden_dim: 64
+    epochs: 80
+    batch_size: 512
+    learning_rate: 0.001
+    dropout: 0.1
+  configuration_fingerprint: d90c480b32b0c83c63568bc69702627dd663d549eb49717f6f354e94d9b11614
+  freeze_timestamp: '2026-08-22T08:30:25.518282+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: elliptic2
+  task: CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION
+  model: summary_hgb
+  development_trial_ids:
+  - mda-d-elliptic2-summary_hgb-real-c0-s42-e6dba20354
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    learning_rate: 0.08
+    max_iter: 200
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+  configuration_fingerprint: e6dba20354c8bcecb60f14bed242ddcd5e2ad9de3779cd35b271b36591d91b97
+  freeze_timestamp: '2026-08-22T08:30:29.487523+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: elliptic2
+  task: CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION
+  model: deepsets
+  development_trial_ids:
+  - mda-d-elliptic2-deepsets-none-c0-s42-ba1ac217ae
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    hidden_dim: 48
+    layers: 2
+    epochs: 10
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+  configuration_fingerprint: ba1ac217aea60b2048e05d0a28f51d676bf94d5ee88274a9e7fc747a54bb5613
+  freeze_timestamp: '2026-08-22T08:30:33.356725+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: elliptic2
+  task: CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION
+  model: graphsage_subgraph
+  development_trial_ids:
+  - mda-d-elliptic2-graphsage_subgraph-real-c0-s42-e0a58ec5ed
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    hidden_dim: 48
+    layers: 2
+    epochs: 10
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+  configuration_fingerprint: e0a58ec5edda7f7aa1605fe0eb9c7fe8d640a7ba60553a7dc4bd4da2056e9ef0
+  freeze_timestamp: '2026-08-22T08:30:37.245053+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+- dataset: elliptic2
+  task: CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION
+  model: boundary_gin
+  development_trial_ids:
+  - mda-d-elliptic2-boundary_gin-real-c0-s42-3ee13ed6c5
+  selection_metric: validation_illicit_pr_auc
+  selected_configuration:
+    hidden_dim: 48
+    layers: 2
+    epochs: 10
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+  configuration_fingerprint: 3ee13ed6c57fe5012edb2f487a52c78477c573db790ab8821894866c937cd420
+  freeze_timestamp: '2026-08-22T08:30:41.195662+00:00'
+  test_accessed_before_freeze: false
+  canonical_test_count: 1
+  invalidated_tests: 0
+  reason: validation-selected fingerprint frozen before locked-test access
+  status: TEST_EXECUTED
+canonical_test_evaluations:
+- experiment_id: mda-d-test-mda-d-ethereum_fraud-logistic_regression-63902374f951-d4a8e2a5
+  dataset: ethereum_fraud
+  model: logistic_regression
+  configuration_fingerprint: 63902374f951a40e306cb1cf9c5c5205aa0f328cf0dd4df66a0761e5902f5a57
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:30:54.674990+00:00'
+  completed_at: '2026-08-22T08:30:55.296068+00:00'
+- experiment_id: mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759
+  dataset: ethereum_fraud
+  model: random_forest
+  configuration_fingerprint: 017ad7aa20b320d250109e8601a949915e7f3847b6f0202477cf9e2fa8129f78
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:30:58.983171+00:00'
+  completed_at: '2026-08-22T08:30:59.590367+00:00'
+- experiment_id: mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3
+  dataset: ethereum_fraud
+  model: histogram_gradient_boosting
+  configuration_fingerprint: 90983d5261aaac091776690fa1e859ed17449991c0647d33aa01cc2893a40e42
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:31:03.310875+00:00'
+  completed_at: '2026-08-22T08:31:04.693187+00:00'
+- experiment_id: mda-d-test-mda-d-ethereum_fraud-mlp-d90c480b32b0-8aafa2ee
+  dataset: ethereum_fraud
+  model: mlp
+  configuration_fingerprint: d90c480b32b0c83c63568bc69702627dd663d549eb49717f6f354e94d9b11614
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:31:08.816226+00:00'
+  completed_at: '2026-08-22T08:31:09.456488+00:00'
+- experiment_id: mda-d-test-mda-d-elliptic2-summary_hgb-e6dba20354c8-829236ee
+  dataset: elliptic2
+  model: summary_hgb
+  configuration_fingerprint: e6dba20354c8bcecb60f14bed242ddcd5e2ad9de3779cd35b271b36591d91b97
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:31:25.158681+00:00'
+  completed_at: '2026-08-22T08:32:00.884803+00:00'
+- experiment_id: mda-d-test-mda-d-elliptic2-deepsets-ba1ac217aea6-85c391b1
+  dataset: elliptic2
+  model: deepsets
+  configuration_fingerprint: ba1ac217aea60b2048e05d0a28f51d676bf94d5ee88274a9e7fc747a54bb5613
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:32:09.139406+00:00'
+  completed_at: '2026-08-22T08:32:44.957386+00:00'
+- experiment_id: mda-d-test-mda-d-elliptic2-graphsage_subgraph-e0a58ec5edda-c26fd33f
+  dataset: elliptic2
+  model: graphsage_subgraph
+  configuration_fingerprint: e0a58ec5edda7f7aa1605fe0eb9c7fe8d640a7ba60553a7dc4bd4da2056e9ef0
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:32:58.884988+00:00'
+  completed_at: '2026-08-22T08:33:34.788575+00:00'
+- experiment_id: mda-d-test-mda-d-elliptic2-boundary_gin-3ee13ed6c57f-a79ae5a2
+  dataset: elliptic2
+  model: boundary_gin
+  configuration_fingerprint: 3ee13ed6c57fe5012edb2f487a52c78477c573db790ab8821894866c937cd420
+  status: EXECUTED_ONCE
+  reserved_at: '2026-08-22T08:33:44.166284+00:00'
+  completed_at: '2026-08-22T08:34:20.172237+00:00'
+invalidated_test_runs: []

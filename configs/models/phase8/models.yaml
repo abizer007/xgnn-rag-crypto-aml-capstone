@@ -1,0 +1,86 @@
+schema_version: 1.0.0
+framework: pytorch_cetra_motif_rare_event
+backbone:
+  model_name: cetra_motif
+  human_name: Frozen CETRA-MoTIF V5 backbone
+  phase7_fingerprint: a4adeffb59ccca626b8c626256e504e2d36ded822868b312d3786239df875ea9
+  initialization: split_matched_frozen_phase7_checkpoint
+  architecture_changed: false
+common:
+  seed: 42
+  device: cpu
+  threshold: 0.5
+  validation_selection_rule: highest_f1_within_90_percent_of_family_best_pr_auc_then_pr_auc
+  test_metrics_available_during_selection: false
+  event_batch_size: 16384
+  head_batch_size: 65536
+  gradient_clip: 1.0
+  learning_rate: 0.0005
+  head_learning_rate: 0.001
+  weight_decay: 0.0001
+  synthetic_ratio_maximum: 2.0
+  synthetic_confidence_weight: 0.5
+  smote_neighbors: 5
+  ranking_temperature: 1.0
+  ranking_maximum_pairs_per_batch: 256
+  hard_negative_fraction: 0.75
+methods:
+  weighted_bce:
+    loss_strategy: weighted_bce
+    sampling_strategy: none
+    positive_multiplier: 16.0
+  inverse_frequency_bce:
+    loss_strategy: inverse_frequency
+    sampling_strategy: none
+  effective_number_bce:
+    loss_strategy: effective_number
+    sampling_strategy: none
+    effective_number_beta: 0.99999
+  focal:
+    loss_strategy: focal
+    sampling_strategy: none
+    focal_alpha: 0.9
+    focal_gamma: 2.0
+  asymmetric_focal:
+    loss_strategy: asymmetric_focal
+    sampling_strategy: none
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+  smote:
+    loss_strategy: unweighted_bce
+    sampling_strategy: smote
+    synthetic_ratio: 1.0
+    encoder_policy: frozen_before_oversampling
+    head_policy: phase7_head_fine_tuned_only
+  smote_tomek:
+    loss_strategy: unweighted_bce
+    sampling_strategy: smote_tomek
+    synthetic_ratio: 1.0
+    encoder_policy: frozen_before_oversampling
+    head_policy: phase7_head_fine_tuned_only
+  graph_transmote_adapted:
+    loss_strategy: unweighted_bce
+    sampling_strategy: graph_transmote
+    synthetic_ratio: 1.0
+    encoder_policy: frozen_before_oversampling
+    head_policy: phase7_head_fine_tuned_only
+    exact_paper_reproduction_claimed: false
+  causal_augmentation:
+    loss_strategy: unweighted_bce
+    sampling_strategy: causal_augmentation
+    augmentation: historical_edge_dropout
+    augmentation_probability: 0.15
+  cetra_rare:
+    loss_strategy: cetra_rare
+    sampling_strategy: none
+    effective_number_beta: 0.99999
+    alpha_positive: 0.9
+    alpha_negative: 0.1
+    gamma_positive: 1.0
+    gamma_negative: 4.0
+    lambda_ranking: 0.5
+    ranking_temperature: 1.0
+    ranking_maximum_pairs_per_batch: 256
+    hard_negative_fraction: 0.75

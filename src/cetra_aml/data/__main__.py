@@ -8,6 +8,15 @@ import sys
 from pathlib import Path
 from typing import Any, cast
 
+from cetra_aml.data.activation_a import (
+    prepare_dataset as prepare_mda_dataset,
+)
+from cetra_aml.data.activation_a import (
+    readiness as multi_dataset_readiness,
+)
+from cetra_aml.data.activation_a import (
+    validate_prepared as validate_mda_prepared,
+)
 from cetra_aml.data.integrity import sha256_file
 from cetra_aml.data.local import (
     discover_local_datasets,
@@ -26,7 +35,6 @@ from cetra_aml.data.real_pipeline import (
     build_amlsim_temporal_features,
     detect_amlsim_motifs,
     prepare_amlsim,
-    prepare_ethereum,
     validate_amlsim_splits,
 )
 from cetra_aml.data.registry import adapter_for, dataset_ids
@@ -86,6 +94,10 @@ def parser() -> argparse.ArgumentParser:
         if command == "inspect":
             child.add_argument("--max-rows", type=int, default=5)
             child.add_argument("--max-files", type=int, default=50)
+    readiness_parser = sub.add_parser("readiness")
+    readiness_parser.add_argument("dataset_positional", nargs="?", choices=dataset_ids())
+    readiness_parser.add_argument("--dataset", choices=dataset_ids())
+    readiness_parser.add_argument("--all", action="store_true", dest="all_datasets")
     return value
 
 
@@ -138,8 +150,15 @@ def _phase3_unavailable(dataset_id: str, operation: str, reason: str) -> tuple[o
 def _real_prepare(dataset_id: str, *, force: bool) -> JsonRecord:
     if dataset_id == "amlsim":
         return prepare_amlsim(force=force)
-    if dataset_id == "ethereum_fraud":
-        return prepare_ethereum(force=force)
+    if dataset_id in {
+        "elliptic",
+        "elliptic_plus_plus",
+        "elliptic2",
+        "ethereum_fraud",
+        "yelpchi",
+        "amazon_fraud_graph",
+    }:
+        return prepare_mda_dataset(dataset_id, force=force)
     role = next(role for role in role_records() if role["canonical_identifier"] == dataset_id)
     status = str(role["integration_status"])
     return {
@@ -162,6 +181,13 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
             {"dataset_id": key, "adapter": type(_adapter(args, key)).__name__}
             for key in dataset_ids()
         ], 0
+    if command == "readiness":
+        selected = args.dataset or args.dataset_positional
+        if args.all_datasets and selected:
+            raise ValueError("readiness accepts either --all or one dataset, not both")
+        if not args.all_datasets and not selected:
+            raise ValueError("readiness requires --all or --dataset <dataset-id>")
+        return multi_dataset_readiness(None if args.all_datasets else str(selected)), 0
     if command == "status":
         return [_adapter(args, key).status() for key in dataset_ids()], 0
     if command == "discover":
@@ -238,6 +264,20 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
     if command == "build-splits":
         if dataset_id == "amlsim":
             return build_amlsim_splits(force=args.force), 0
+        if dataset_id in {
+            "elliptic",
+            "elliptic_plus_plus",
+            "elliptic2",
+            "ethereum_fraud",
+            "yelpchi",
+            "amazon_fraud_graph",
+        }:
+            prepared = prepare_mda_dataset(dataset_id, force=args.force)
+            return {
+                "dataset_id": dataset_id,
+                "status": prepared.get("status"),
+                "split_manifests": prepared.get("split_manifests", []),
+            }, 0
         return _phase3_unavailable(
             dataset_id,
             command,
@@ -246,6 +286,9 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
     if command == "validate-splits":
         if dataset_id == "amlsim":
             result = validate_amlsim_splits()
+            return result, 0 if result["valid"] is True else 1
+        if (_processed_path := Path("data/prepared") / dataset_id / "manifest.json").is_file():
+            result = validate_mda_prepared(dataset_id)
             return result, 0 if result["valid"] is True else 1
         return _phase3_unavailable(
             dataset_id, command, "No generated split artifact exists for this dataset."
@@ -258,6 +301,15 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
                 for path in sorted(root.glob("*.leakage.json"))
             ]
             valid = bool(reports) and all(report.get("passed") is True for report in reports)
+            return {"dataset_id": dataset_id, "valid": valid, "reports": reports}, 0 if valid else 1
+        reports = [
+            json.loads(path.read_text(encoding="utf-8"))
+            for path in sorted(
+                (Path("data_registry/split_indices") / dataset_id).glob("*.leakage.json")
+            )
+        ]
+        if reports:
+            valid = all(report.get("passed") is True for report in reports)
             return {"dataset_id": dataset_id, "valid": valid, "reports": reports}, 0 if valid else 1
         return _phase3_unavailable(
             dataset_id, command, "No finalized split leakage audit exists for this dataset."
@@ -330,11 +382,20 @@ def execute(args: argparse.Namespace) -> tuple[object, int]:
         result = adapter.prepare(fixture=args.fixture, force=args.force)
         return result, 1 if str(result.get("status", "")).startswith("BLOCKED") else 0
     if command == "validate":
-        result = (
-            adapter.validate_prepared()
-            if adapter.prepared_path.is_file()
-            else adapter.validate_raw()
-        )
+        project_raw = (Path(__file__).resolve().parents[3] / "data").resolve()
+        mda_manifest = project_raw / "prepared" / dataset_id / "manifest.json"
+        if (
+            dataset_id != "amlsim"
+            and args.raw_root.resolve() == project_raw
+            and mda_manifest.is_file()
+        ):
+            result = validate_mda_prepared(dataset_id)
+        else:
+            result = (
+                adapter.validate_prepared()
+                if adapter.prepared_path.is_file()
+                else adapter.validate_raw()
+            )
         return result, 0 if result.get("valid") is True else 1
     if command == "stats":
         return adapter.statistics(), 0

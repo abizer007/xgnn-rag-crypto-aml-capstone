@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/mda_b_evidence.schema.json",
+  "title": "MDA-B canonical evidence registry",
+  "type": "object",
+  "required": ["schema_version", "sprint_id", "primary_dataset", "primary_split", "primary_metric", "canonical_seed_policy", "results"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MULTI_DATASET_ACTIVATION_B"},
+    "primary_dataset": {"const": "elliptic"},
+    "primary_split": {"const": "elliptic_temporal_v1"},
+    "primary_metric": {"const": "illicit_pr_auc"},
+    "canonical_seed_policy": {"const": "single_seed_42"},
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["experiment_id", "status", "dataset_id", "dataset_fingerprint", "prepared_checksum", "split_id", "split_fingerprint", "feature_policy", "feature_fingerprint", "topology_policy", "model_name", "freeze_id", "configuration_fingerprint", "checkpoint_checksum", "seed", "single_seed_evidence", "threshold", "threshold_tuned", "calibration_applied", "metrics", "parameters", "runtime", "artifacts", "environment", "commit", "completed_at"],
+        "properties": {
+          "experiment_id": {"type": "string", "minLength": 1},
+          "status": {"const": "CANONICAL_TEST_EXECUTED_ONCE"},
+          "dataset_id": {"enum": ["elliptic", "elliptic_plus_plus"]},
+          "dataset_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "prepared_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "split_id": {"type": "string", "minLength": 1},
+          "split_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "feature_policy": {"type": "string", "minLength": 1},
+          "feature_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "topology_policy": {"enum": ["STRICT_CAUSAL_TRANSACTION_SUBGRAPH", "TRANSDUCTIVE_TOPOLOGY_LABEL_MASKED"]},
+          "model_name": {"type": "string", "minLength": 1},
+          "freeze_id": {"type": "string", "minLength": 1},
+          "configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "checkpoint_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "seed": {"const": 42},
+          "single_seed_evidence": {"const": true},
+          "threshold": {"const": 0.5},
+          "threshold_tuned": {"const": false},
+          "calibration_applied": {"const": false},
+          "metrics": {
+            "type": "object",
+            "required": ["primary_metric", "illicit_pr_auc", "roc_auc", "precision", "recall", "illicit_f1", "positive_prevalence", "pr_lift_over_prevalence", "threshold", "confusion_matrix", "positive_prediction_count"],
+            "properties": {
+              "primary_metric": {"const": "illicit_pr_auc"},
+              "illicit_pr_auc": {"type": "number", "minimum": 0, "maximum": 1},
+              "roc_auc": {"type": "number", "minimum": 0, "maximum": 1},
+              "precision": {"type": "number", "minimum": 0, "maximum": 1},
+              "recall": {"type": "number", "minimum": 0, "maximum": 1},
+              "illicit_f1": {"type": "number", "minimum": 0, "maximum": 1},
+              "positive_prevalence": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+              "pr_lift_over_prevalence": {"type": "number", "minimum": 0},
+              "threshold": {"const": 0.5},
+              "positive_prediction_count": {"type": "integer", "minimum": 0},
+              "confusion_matrix": {"type": "object"}
+            }
+          },
+          "parameters": {"type": "object"},
+          "runtime": {"type": "object"},
+          "artifacts": {"type": "object"},
+          "environment": {"type": "object"},
+          "commit": {"type": "string"},
+          "completed_at": {"type": "string"}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "cohort_summary": [
+    {
+      "cohort": "TP",
+      "count": 322,
+      "mean_absolute_attribution_mass": 0.6176514523284321,
+      "mean_probability": 0.9931848896380636,
+      "top_recurring_risk_decreasing_feature": "Time_Diff_between_first_and_last_(Mins)",
+      "top_recurring_risk_increasing_feature": "Total_ERC20_tnxs"
+    },
+    {
+      "cohort": "TN",
+      "count": 370,
+      "mean_absolute_attribution_mass": 0.4734544557134756,
+      "mean_probability": 0.011138860282150513,
+      "top_recurring_risk_decreasing_feature": "ERC20_min_val_rec",
+      "top_recurring_risk_increasing_feature": "Unique_Received_From_Addresses"
+    },
+    {
+      "cohort": "FP",
+      "count": 5,
+      "mean_absolute_attribution_mass": 0.7030030944350065,
+      "mean_probability": 0.9120025494738702,
+      "top_recurring_risk_decreasing_feature": "Time_Diff_between_first_and_last_(Mins)",
+      "top_recurring_risk_increasing_feature": "Total_ERC20_tnxs"
+    },
+    {
+      "cohort": "FN",
+      "count": 6,
+      "mean_absolute_attribution_mass": 0.5683036245621443,
+      "mean_probability": 0.13321183746493656,
+      "top_recurring_risk_decreasing_feature": "Time_Diff_between_first_and_last_(Mins)",
+      "top_recurring_risk_increasing_feature": "Total_ERC20_tnxs"
+    }
+  ],
+  "dataset": "ethereum_fraud",
+  "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+  "output_space": "probability",
+  "ranking": [
+    {
+      "absolute_attribution_mass_fraction": 0.32456649145357924,
+      "feature_id": "Total_ERC20_tnxs",
+      "mean_absolute_shap": 0.17589691873166535,
+      "mean_signed_shap": 0.028498621097987276,
+      "median_absolute_shap": 0.2066350735756264,
+      "rank": 1,
+      "semantic_family": "TRANSACTION_COUNTS",
+      "source_illicit_mean_signed_shap": 0.2125087693565093,
+      "source_negative_mean_signed_shap": -0.1324489219121333
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.14387566133760482,
+      "feature_id": "ERC20_min_val_rec",
+      "mean_absolute_shap": 0.07797257627066172,
+      "mean_signed_shap": 0.008107177338468347,
+      "median_absolute_shap": 0.07330424852449345,
+      "rank": 2,
+      "semantic_family": "TOKEN_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.08868154719550861,
+      "source_negative_mean_signed_shap": -0.06236853816315619
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0847057657698486,
+      "feature_id": "Time_Diff_between_first_and_last_(Mins)",
+      "mean_absolute_shap": 0.04590579616212021,
+      "mean_signed_shap": -0.00879328175938433,
+      "median_absolute_shap": 0.039818945287663776,
+      "rank": 3,
+      "semantic_family": "TEMPORAL_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.031233735628240503,
+      "source_negative_mean_signed_shap": -0.043803579634426854
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.06209850996795584,
+      "feature_id": "Unique_Received_From_Addresses",
+      "mean_absolute_shap": 0.033653925617128225,
+      "mean_signed_shap": 0.001664737811697036,
+      "median_absolute_shap": 0.026442810889591266,
+      "rank": 4,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.025772821476979603,
+      "source_negative_mean_signed_shap": -0.019421799367536782
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.05668477372093633,
+      "feature_id": "avg_val_received",
+      "mean_absolute_shap": 0.030719982804942213,
+      "mean_signed_shap": 0.0050831660953849864,
+      "median_absolute_shap": 0.034272411800739526,
+      "rank": 5,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.03411902396664348,
+      "source_negative_mean_signed_shap": -0.02031353092267578
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.05619428532528558,
+      "feature_id": "total_transactions_(including_tnx_to_create_contract)",
+      "mean_absolute_shap": 0.030454165477089856,
+      "mean_signed_shap": 0.0032351570471073816,
+      "median_absolute_shap": 0.029304404109519046,
+      "rank": 6,
+      "semantic_family": "TRANSACTION_COUNTS",
+      "source_illicit_mean_signed_shap": 0.0329939969314916,
+      "source_negative_mean_signed_shap": -0.022793908238434
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.04062552906004529,
+      "feature_id": "total_ether_received",
+      "mean_absolute_shap": 0.02201676874129112,
+      "mean_signed_shap": 0.003405665955423555,
+      "median_absolute_shap": 0.020363077436821978,
+      "rank": 7,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.02513396941931223,
+      "source_negative_mean_signed_shap": -0.015599356807657738
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.02470434751264893,
+      "feature_id": "ERC20_max_val_rec",
+      "mean_absolute_shap": 0.01338837717747806,
+      "mean_signed_shap": -0.00046798935914644856,
+      "median_absolute_shap": 0.013331884098959319,
+      "rank": 8,
+      "semantic_family": "TOKEN_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.012466914578086954,
+      "source_negative_mean_signed_shap": -0.011781718669579931
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.02245105170977831,
+      "feature_id": "ERC20_avg_val_sent",
+      "mean_absolute_shap": 0.01216721664750196,
+      "mean_signed_shap": -0.0013435930501966978,
+      "median_absolute_shap": 0.00825950453443534,
+      "rank": 9,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.010928625835231826,
+      "source_negative_mean_signed_shap": -0.01207769383531818
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.021827998928844336,
+      "feature_id": "Avg_min_between_received_tnx",
+      "mean_absolute_shap": 0.011829556823523626,
+      "mean_signed_shap": -0.0005599559548391706,
+      "median_absolute_shap": 0.006715254860400401,
+      "rank": 10,
+      "semantic_family": "TEMPORAL_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.010102321259247904,
+      "source_negative_mean_signed_shap": -0.009885894424760665
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0211432248568425,
+      "feature_id": "total_ether_balance",
+      "mean_absolute_shap": 0.01145844750551294,
+      "mean_signed_shap": -0.000372824366961831,
+      "median_absolute_shap": 0.010619634173209533,
+      "rank": 11,
+      "semantic_family": "BALANCE",
+      "source_illicit_mean_signed_shap": 0.009629749437584975,
+      "source_negative_mean_signed_shap": -0.009121742254672105
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.018169404359440144,
+      "feature_id": "ERC20_max_val_sent",
+      "mean_absolute_shap": 0.009846802815971856,
+      "mean_signed_shap": -0.0011062935632014628,
+      "median_absolute_shap": 0.006585987960742303,
+      "rank": 12,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.008743583349638475,
+      "source_negative_mean_signed_shap": -0.009721652569632129
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.015350628552922413,
+      "feature_id": "min_value_received",
+      "mean_absolute_shap": 0.008319183693180349,
+      "mean_signed_shap": 0.0008786962661139962,
+      "median_absolute_shap": 0.008398466979047673,
+      "rank": 13,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.00897569552711948,
+      "source_negative_mean_signed_shap": -0.006203479087512133
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.014322047883654735,
+      "feature_id": "ERC20_avg_val_rec",
+      "mean_absolute_shap": 0.007761750393208854,
+      "mean_signed_shap": 0.0012539692438456483,
+      "median_absolute_shap": 0.007485205594121152,
+      "rank": 14,
+      "semantic_family": "TOKEN_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.009155244078388847,
+      "source_negative_mean_signed_shap": -0.00565701247810147
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.01161127376028466,
+      "feature_id": "Sent_tnx",
+      "mean_absolute_shap": 0.006292662153252563,
+      "mean_signed_shap": -7.866587375644183e-05,
+      "median_absolute_shap": 0.004807806627677696,
+      "rank": 15,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.004408186427443348,
+      "source_negative_mean_signed_shap": -0.0040031660198725245
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.010949535672570072,
+      "feature_id": "min_val_sent",
+      "mean_absolute_shap": 0.005934037052691224,
+      "mean_signed_shap": 0.0003056641716370689,
+      "median_absolute_shap": 0.002907978379769799,
+      "rank": 16,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.004864516135942656,
+      "source_negative_mean_signed_shap": -0.0036818116798088846
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.010702254383423404,
+      "feature_id": "ERC20_total_Ether_received",
+      "mean_absolute_shap": 0.005800024398993996,
+      "mean_signed_shap": -0.00036358614255700824,
+      "median_absolute_shap": 0.004516314937279992,
+      "rank": 17,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": -0.0024148734548268326,
+      "source_negative_mean_signed_shap": 0.0014306064932416652
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.009668056825384411,
+      "feature_id": "Received_Tnx",
+      "mean_absolute_shap": 0.005239547058883582,
+      "mean_signed_shap": -0.00022065862472333384,
+      "median_absolute_shap": 0.004509690178234177,
+      "rank": 18,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.004121987084923369,
+      "source_negative_mean_signed_shap": -0.004019026072094317
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.007805162788752879,
+      "feature_id": "ERC20_uniq_rec_contract_addr",
+      "mean_absolute_shap": 0.004229962491174299,
+      "mean_signed_shap": 0.00015752768352843478,
+      "median_absolute_shap": 0.003907311848197161,
+      "rank": 19,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.004043250923224275,
+      "source_negative_mean_signed_shap": -0.0032411849101255255
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0065031638741404165,
+      "feature_id": "max_val_sent",
+      "mean_absolute_shap": 0.0035243517663990954,
+      "mean_signed_shap": 0.00023436649618157,
+      "median_absolute_shap": 0.00358716907398856,
+      "rank": 20,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0035687345949927526,
+      "source_negative_mean_signed_shap": -0.002682094134245278
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.005854411996995267,
+      "feature_id": "total_Ether_sent",
+      "mean_absolute_shap": 0.003172764466982709,
+      "mean_signed_shap": 0.0005289082415186849,
+      "median_absolute_shap": 0.002586341979059762,
+      "rank": 21,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.003412934142407731,
+      "source_negative_mean_signed_shap": -0.0019936530797922676
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.004457345410039059,
+      "feature_id": "max_value_received",
+      "mean_absolute_shap": 0.0024156323711584916,
+      "mean_signed_shap": -0.00042417847766745473,
+      "median_absolute_shap": 0.001775975497145108,
+      "rank": 22,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": -0.0013110753692432025,
+      "source_negative_mean_signed_shap": 0.0003515606701641326
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.004093955851601072,
+      "feature_id": "ERC20_min_val_sent",
+      "mean_absolute_shap": 0.0022186955175041326,
+      "mean_signed_shap": -0.000812110979143029,
+      "median_absolute_shap": 0.0008088534304574146,
+      "rank": 23,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0005822465293107575,
+      "source_negative_mean_signed_shap": -0.002031709013203941
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0036334477557452955,
+      "feature_id": "ERC20_uniq_sent_addr",
+      "mean_absolute_shap": 0.001969125838424668,
+      "mean_signed_shap": -0.0003339953969992094,
+      "median_absolute_shap": 0.0011272972841245255,
+      "rank": 24,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": -0.0001580377370654037,
+      "source_negative_mean_signed_shap": -0.00048789969688797823
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0029739671717247704,
+      "feature_id": "Number_of_Created_Contracts",
+      "mean_absolute_shap": 0.0016117241788354178,
+      "mean_signed_shap": 3.49607784117056e-05,
+      "median_absolute_shap": 0.0008582904074677035,
+      "rank": 25,
+      "semantic_family": "GAS_OR_CONTRACT_BEHAVIOR",
+      "source_illicit_mean_signed_shap": 0.0015337951515077641,
+      "source_negative_mean_signed_shap": -0.0012760196865896469
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0028745936035946664,
+      "feature_id": "ERC20_uniq_rec_addr",
+      "mean_absolute_shap": 0.001557869252656273,
+      "mean_signed_shap": 0.00018154318676264733,
+      "median_absolute_shap": 0.0009449382572329643,
+      "rank": 26,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0006547554213316534,
+      "source_negative_mean_signed_shap": -0.00023235978107371007
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0021716045707055884,
+      "feature_id": "ERC20_uniq_sent_token_name",
+      "mean_absolute_shap": 0.001176888442734841,
+      "mean_signed_shap": 6.331991476104592e-05,
+      "median_absolute_shap": 0.000836199050925792,
+      "rank": 27,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0009974493156735954,
+      "source_negative_mean_signed_shap": -0.0007537319345704641
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0021301924884394646,
+      "feature_id": "avg_val_sent",
+      "mean_absolute_shap": 0.001154445406066913,
+      "mean_signed_shap": -7.96362932391268e-06,
+      "median_absolute_shap": 0.001045891896177811,
+      "rank": 28,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0007069191807997294,
+      "source_negative_mean_signed_shap": -0.0006332477939120582
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.002104521923949436,
+      "feature_id": "Avg_min_between_sent_tnx",
+      "mean_absolute_shap": 0.0011405333932288768,
+      "mean_signed_shap": 0.00017437017609228873,
+      "median_absolute_shap": 0.00041249063131392085,
+      "rank": 29,
+      "semantic_family": "TEMPORAL_ACTIVITY",
+      "source_illicit_mean_signed_shap": 0.0008440484802733743,
+      "source_negative_mean_signed_shap": -0.0004113751139647676
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.001758104415201775,
+      "feature_id": "ERC20_total_ether_sent",
+      "mean_absolute_shap": 0.0009527944430047799,
+      "mean_signed_shap": -0.00012067815578577588,
+      "median_absolute_shap": 0.0005911528664485255,
+      "rank": 30,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0007920037317594177,
+      "source_negative_mean_signed_shap": -0.000918970580091972
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0017400564209122873,
+      "feature_id": "Unique_Sent_To_Addresses",
+      "mean_absolute_shap": 0.0009430134376687387,
+      "mean_signed_shap": -5.637584853162872e-05,
+      "median_absolute_shap": 0.0005190798611495726,
+      "rank": 31,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0004496428396696914,
+      "source_negative_mean_signed_shap": -0.0004989735278117167
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.001323458912018022,
+      "feature_id": "ERC20_total_Ether_sent_contract",
+      "mean_absolute_shap": 0.0007172408453175985,
+      "mean_signed_shap": -8.42456140401978e-05,
+      "median_absolute_shap": 0.00020733759803258153,
+      "rank": 32,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0006115828261927482,
+      "source_negative_mean_signed_shap": -0.0006928635564306145
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0009251717351304704,
+      "feature_id": "ERC20_uniq_rec_token_name",
+      "mean_absolute_shap": 0.0005013914306996573,
+      "mean_signed_shap": -8.300502335894996e-05,
+      "median_absolute_shap": 0.0004474935530446043,
+      "rank": 33,
+      "semantic_family": "INCOMING_VALUE",
+      "source_illicit_mean_signed_shap": -0.0005221719833677403,
+      "source_negative_mean_signed_shap": 0.00030111967766207194
+    },
+    {
+      "absolute_attribution_mass_fraction": 0.0,
+      "feature_id": "ERC20_uniq_sent_addr.1",
+      "mean_absolute_shap": 0.0,
+      "mean_signed_shap": 0.0,
+      "median_absolute_shap": 0.0,
+      "rank": 34,
+      "semantic_family": "OUTGOING_VALUE",
+      "source_illicit_mean_signed_shap": 0.0,
+      "source_negative_mean_signed_shap": 0.0
+    }
+  ],
+  "reference_population": "deterministic_train_only_background",
+  "schema_version": "1.0.0",
+  "sprint_id": "PHASE_9A_FEATURE_EXPLAINABILITY"
+}

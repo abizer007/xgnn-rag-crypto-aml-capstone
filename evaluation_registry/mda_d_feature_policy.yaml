@@ -1,0 +1,23 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+policies:
+  ethereum_fraud:
+    prediction_unit: ACCOUNT_ADDRESS
+    graph_availability: UNAVAILABLE_SOURCE_HAS_NO_EDGE_TABLE
+    features:
+      - {group: numeric account-history KPIs from Complete.csv, classification: SOURCE_NATIVE_SAFE, use: predictive}
+      - {group: Address, classification: SOURCE_NATIVE_SAFE, use: hashed_identifier_only}
+      - {group: FLAG, classification: LABEL_DERIVED_PROHIBITED, use: target_only}
+      - {group: categorical token-name fields, classification: UNKNOWN_EXCLUDE, use: excluded}
+      - {group: imputation means and scales, classification: TRAIN_DERIVED_SAFE, use: train_fit_only}
+  elliptic2:
+    prediction_unit: CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION
+    features:
+      - {group: core node and edge counts, classification: STRUCTURAL_SAFE, use: predictive}
+      - {group: source/sink/interior/degenerate roles, classification: STRUCTURAL_SAFE, use: predictive}
+      - {group: degree, density, reciprocity, cycle and DAG-depth summaries, classification: STRUCTURAL_SAFE, use: predictive}
+      - {group: background_nodes.csv feat#1-feat#43, classification: CONTEXT_REGIME_ONLY, use: not_executed_core_only}
+      - {group: background_edges.csv feat#1-feat#95, classification: CONTEXT_REGIME_ONLY, use: not_executed_core_only}
+      - {group: clId ccId txId, classification: SOURCE_NATIVE_SAFE, use: membership_or_hashed_identifier_only}
+      - {group: ccLabel, classification: LABEL_DERIVED_PROHIBITED, use: target_only}
+      - {group: investigative or future metadata, classification: UNKNOWN_EXCLUDE, use: excluded}

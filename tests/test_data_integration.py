@@ -45,8 +45,8 @@ def test_complete_raw_checksum_registry_matches_local_snapshot() -> None:
     registry = project_root() / "data_registry/checksums/raw/local_raw_files.jsonl"
     assert registry.is_file()
     rows = [json.loads(line) for line in registry.read_text(encoding="utf-8").splitlines()]
-    assert len(rows) == 54
+    assert len(rows) == 60
     assert all(len(row["sha256"]) == 64 for row in rows)
-    assert sum(row["byte_size"] for row in rows) == 45_515_850_028
+    assert sum(row["byte_size"] for row in rows) == 133_805_755_486
     zero = [row["relative_path"] for row in rows if row["zero_byte"]]
-    assert zero == ["Elliptic2/background_edges-selected-columns.csv"]
+    assert zero == []

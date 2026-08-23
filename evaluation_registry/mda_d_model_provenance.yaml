@@ -1,0 +1,18 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+models:
+  logistic_regression: REPOSITORY_BASELINE
+  random_forest: REPOSITORY_BASELINE
+  histogram_gradient_boosting: REPOSITORY_BASELINE
+  ethereum_mlp: STANDARD_ARCHITECTURE
+  summary_hgb: REPOSITORY_BASELINE
+  deepsets: STANDARD_ARCHITECTURE
+  gin_subgraph: LITERATURE_STANDARD_ARCHITECTURE
+  graphsage_subgraph: LITERATURE_STANDARD_ARCHITECTURE
+  boundary_gin: LITERATURE_ADAPTED
+  cetra_shape: IN_HOUSE_CANDIDATE_NOT_IMPLEMENTED_PENDING_GATE
+reproduction_policy:
+  exact_reproductions: []
+  adapted_reproductions: [boundary_gin]
+  conceptual_baselines: [deepsets, gin_subgraph, graphsage_subgraph]
+  note: Published metrics are not compared as protocol-equivalent.

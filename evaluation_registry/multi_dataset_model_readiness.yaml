@@ -1,0 +1,355 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_A
+datasets:
+  - dataset_id: amlsim
+    target_unit: transaction_edge
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED
+    schema_status: SCHEMA_VALID
+    technical_preparation_status: PREPARED
+    prediction_contract_status: VALID
+    split_status: IMMUTABLE_SPLITS_VALID
+    feature_contract_status: VALID
+    leakage_audit_status: PASS
+    loader_smoke_status: PASS_EXISTING_PHASE4
+    terms_status: GENERATED_DATA_TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: MODEL_READY
+    technical_status: TECHNICALLY_MODEL_READY
+    prepared_manifest: data/prepared/amlsim/manifest.json
+    split_manifest_ids: [amlsim_stratified_random_v1, amlsim_temporal_v1]
+    feature_policy_id: amlsim_phase7_feature_policy_v1
+    graph_view: directed_account_transaction_multigraph
+    temporal_support: STRICT_CAUSAL_SUPPORTED
+    inductive_support: BLOCKED_ENTITY_CONNECTIVITY
+    motif_support: SUPPORTED
+    cetra_temporal_channel: SUPPORTED
+    cetra_motif_channel: SUPPORTED
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_4_CETRA_PORTABILITY_READY
+    unknown_label_policy: excluded from supervision; current prepared count is zero
+    ambiguous_label_policy: excluded from supervision
+    blockers: []
+    warnings: [synthetic downloaded example; generator commit and generated-data terms remain pending]
+    fingerprint: a6af23798b5336ecb41791bd2ead63558aa21c6415499620ba47f220efac8341
+  - dataset_id: elliptic
+    target_unit: transaction_node
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED
+    schema_status: SCHEMA_VALID
+    technical_preparation_status: PREPARED
+    prediction_contract_status: VALID
+    split_status: RANDOM_AND_TEMPORAL_IMMUTABLE
+    feature_contract_status: STRICT_LOCAL_AND_TRANSDUCTIVE_VIEWS_SEPARATED
+    leakage_audit_status: PASS
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: TECHNICALLY_MODEL_READY
+    prepared_manifest: data/prepared/elliptic/manifest.json
+    split_manifest_ids: [elliptic_stratified_random_v1, elliptic_temporal_v1]
+    feature_policy_id: elliptic_strict_local_v1
+    graph_view: directed_transaction_flow_graph
+    temporal_support: NATIVE_49_STEP_CONTIGUOUS_SPLIT
+    inductive_support: NOT_CLAIMED_TRANSACTION_NODES_ARE_EVENT_UNIQUE
+    motif_support: DERIVABLE_CAUSAL
+    cetra_temporal_channel: PORTABILITY_INPUT_READY
+    cetra_motif_channel: PORTABILITY_INPUT_READY_RECOMPUTE_REQUIRED
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_4_CETRA_PORTABILITY_READY
+    unknown_label_policy: retained as graph context and excluded from supervised loss and metrics
+    ambiguous_label_policy: excluded from supervised loss and metrics
+    blockers: []
+    warnings: [terms pending; source aggregated neighbour features excluded from strict temporal view]
+    fingerprint: bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e
+  - dataset_id: elliptic_plus_plus
+    target_unit: transaction_node
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED
+    schema_status: TRANSACTION_VIEW_SCHEMA_VALID
+    technical_preparation_status: TRANSACTION_VIEW_PREPARED
+    prediction_contract_status: TRANSACTION_VIEW_VALID
+    split_status: RANDOM_AND_TEMPORAL_IMMUTABLE
+    feature_contract_status: VIEW_SEPARATED
+    leakage_audit_status: PASS_TRANSACTION_VIEW
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: TECHNICALLY_MODEL_READY_TRANSACTION_VIEW
+    prepared_manifest: data/prepared/elliptic_plus_plus/manifest.json
+    split_manifest_ids: [elliptic_plus_plus_stratified_random_v1, elliptic_plus_plus_temporal_v1]
+    feature_policy_id: elliptic_plus_plus_transaction_strict_local_v1
+    graph_view: independent_transaction_view; address and bipartite views separate
+    temporal_support: NATIVE_49_STEP_CONTIGUOUS_SPLIT
+    inductive_support: ADDRESS_VIEW_PENDING_EXACT_ENTITY_AUDIT
+    motif_support: DERIVABLE_CAUSAL_TRANSACTION_VIEW
+    cetra_temporal_channel: PORTABILITY_INPUT_READY_TRANSACTION_VIEW
+    cetra_motif_channel: PORTABILITY_INPUT_READY_RECOMPUTE_REQUIRED
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_4_CETRA_PORTABILITY_READY
+    unknown_label_policy: source class 3 retained as context and excluded from supervision
+    ambiguous_label_policy: excluded from supervised loss and metrics
+    blockers: [address and bipartite views are not yet technically model-ready]
+    warnings: [terms pending; cross-view identity and behavioral aggregate audits remain view-level blockers]
+    fingerprint: 5c4c0b58fde0eb470dff28ba123ed132f8818b250f8efb2f8f3e91659855d696
+  - dataset_id: ibm_aml_synthetic
+    target_unit: transaction_edge
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED_EXISTING_REGISTRY
+    schema_status: SIX_VARIANTS_SCHEMA_PROFILED
+    technical_preparation_status: SCALE_PREPARATION_PENDING
+    prediction_contract_status: VALID
+    split_status: NOT_BUILT
+    feature_contract_status: VARIANT_POLICY_DEFINED
+    leakage_audit_status: NOT_RUN_NO_SPLIT
+    loader_smoke_status: NOT_RUN
+    terms_status: CDLA_SHARING_1_0_RECORDED
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: NOT_READY
+    technical_status: SCALE_PREPARATION_READY
+    prepared_manifest: null
+    split_manifest_ids: []
+    feature_policy_id: ibm_aml_variant_streaming_v1
+    graph_view: variant_specific_bank_account_transaction_multigraph
+    temporal_support: SOURCE_TIMESTAMP_SUPPORTED
+    inductive_support: CONCEPTUALLY_SUPPORTED_NOT_BUILT
+    motif_support: SOURCE_PATTERN_FILES_AVAILABLE
+    cetra_temporal_channel: PREPARATION_REQUIRED
+    cetra_motif_channel: PREPARATION_REQUIRED
+    locked_test: false
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_0_RAW
+    unknown_label_policy: unknown or absent labels excluded from supervision
+    ambiguous_label_policy: excluded from supervision
+    blockers: [bounded variant preparation and immutable splits remain pending]
+    warnings: [41.6 GB family; duplicate Account headers resolved by source position]
+    fingerprint: RAW_REGISTRY_EXISTING
+  - dataset_id: elliptic2
+    target_unit: connected_component_subgraph
+    raw_present: true
+    raw_integrity_status: SHA256_AND_ROW_COUNT_STREAMING_VERIFICATION
+    schema_status: FIVE_REQUIRED_TABLES_VALID
+    technical_preparation_status: LABELED_SUBGRAPH_MEMBERSHIP_PREPARED
+    prediction_contract_status: VALID
+    split_status: IMMUTABLE_SUBGRAPH_SPLIT
+    feature_contract_status: BOUNDED_SUBGRAPH_SMOKE_FEATURES_VALID
+    leakage_audit_status: PASS_WITH_SHARED_BACKGROUND_DISCLOSURE
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: DATA_TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: SUBGRAPH_READY
+    prepared_manifest: data/prepared/elliptic2/manifest.json
+    split_manifest_ids: [elliptic2_subgraph_random_v1]
+    feature_policy_id: elliptic2_subgraph_counts_smoke_v1
+    graph_view: labeled_connected_components_with_sparse_background_reference
+    temporal_support: UNVERIFIED
+    inductive_support: COMPONENT_NODE_DISJOINT; SHARED_BACKGROUND_DISCLOSED
+    motif_support: DERIVABLE_SUBGRAPH_STRUCTURE
+    cetra_temporal_channel: NOT_READY
+    cetra_motif_channel: PORTABILITY_ADAPTER_REQUIRED
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_3_LOADER_READY
+    unknown_label_policy: background nodes and unknown components never mapped to licit
+    ambiguous_label_policy: excluded from supervision
+    blockers: [full background feature engineering remains a bounded scale task; data terms pending]
+    warnings: [approximately 88.24 GB local acquisition; no dense adjacency is materialized]
+    fingerprint: 2c01adb0a96699f544e2d873243b2b348c5feb69272df3656bfd2caf15297d2c
+  - dataset_id: ethereum_fraud
+    target_unit: account_address
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED
+    schema_status: SCHEMA_VALID_WITH_SOURCE_CONFLICT
+    technical_preparation_status: PREPARED_WITH_QUARANTINE
+    prediction_contract_status: VALID_ACCOUNT_LEVEL
+    split_status: IMMUTABLE_UNIQUE_ADDRESS_SPLIT
+    feature_contract_status: NUMERIC_ACCOUNT_KPI_VIEW_VALID
+    leakage_audit_status: PASS_AFTER_QUARANTINE
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: TECHNICALLY_MODEL_READY_WITH_QUARANTINED_SOURCE_CONFLICT
+    prepared_manifest: data/prepared/ethereum_fraud/manifest.json
+    split_manifest_ids: [ethereum_fraud_stratified_address_v1]
+    feature_policy_id: ethereum_numeric_account_kpi_v1
+    graph_view: account_tabular_no_native_graph
+    temporal_support: UNSUPPORTED_AGGREGATE_HISTORY_ONLY
+    inductive_support: UNIQUE_ADDRESS_SPLIT
+    motif_support: UNSUPPORTED_NO_GRAPH
+    cetra_temporal_channel: UNSUPPORTED_NO_EVENT_TIMELINE
+    cetra_motif_channel: UNSUPPORTED_NO_GRAPH
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_4_CETRA_PORTABILITY_READY
+    unknown_label_policy: unknown excluded from supervision
+    ambiguous_label_policy: conflicting identifier and all non-identical duplicate-address rows quarantined; never relabeled
+    blockers: []
+    warnings: [one contradictory source label remains unresolved and quarantined; no native transaction graph; terms pending]
+    fingerprint: 55fffecc3ba9273882dba5df3c4c410909ffcbce78961ca50a2cbb0d97c7ac78
+  - dataset_id: amlworld
+    target_unit: PENDING_VERIFICATION
+    raw_present: false
+    raw_integrity_status: RAW_MISSING
+    schema_status: BLOCKED_ACCESS
+    technical_preparation_status: BLOCKED_ACCESS
+    prediction_contract_status: PENDING_VERIFICATION
+    split_status: NOT_BUILT
+    feature_contract_status: PENDING_VERIFICATION
+    leakage_audit_status: NOT_RUN
+    loader_smoke_status: NOT_RUN
+    terms_status: TERMS_UNAVAILABLE
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: BLOCKED_ACCESS
+    technical_status: BLOCKED_ACCESS
+    prepared_manifest: null
+    split_manifest_ids: []
+    feature_policy_id: UNAVAILABLE
+    graph_view: UNAVAILABLE
+    temporal_support: UNAVAILABLE
+    inductive_support: UNAVAILABLE
+    motif_support: UNAVAILABLE
+    cetra_temporal_channel: UNAVAILABLE
+    cetra_motif_channel: UNAVAILABLE
+    locked_test: false
+    requires_human_acquisition: true
+    compatibility_level: LEVEL_0_RAW
+    unknown_label_policy: preserve unknown; no supervised use
+    ambiguous_label_policy: exclude from supervision
+    blockers: [no authoritative lawful downloadable release or verified schema]
+    warnings: []
+    fingerprint: UNAVAILABLE
+  - dataset_id: ieee_cis
+    target_unit: tabular_transaction
+    raw_present: false
+    raw_integrity_status: REQUIRED_TRAINING_TABLES_MISSING
+    schema_status: BLOCKED_SCHEMA
+    technical_preparation_status: BLOCKED_ACQUISITION
+    prediction_contract_status: VALID_IF_ACQUIRED
+    split_status: NOT_BUILT
+    feature_contract_status: SOURCE_FIELDS_DEFINED
+    leakage_audit_status: NOT_RUN
+    loader_smoke_status: NOT_RUN
+    terms_status: KAGGLE_COMPETITION_RULE_ACCEPTANCE_REQUIRED
+    redistribution_status: PROHIBITED_NOT_CLAIMED
+    model_execution_status: BLOCKED_ACQUISITION
+    technical_status: BLOCKED_ACQUISITION
+    prepared_manifest: null
+    split_manifest_ids: []
+    feature_policy_id: ieee_cis_tabular_v1_pending_acquisition
+    graph_view: no_native_graph
+    temporal_support: RELATIVE_TRANSACTION_DT_IF_ACQUIRED
+    inductive_support: GROUP_SPLIT_IF_ACQUIRED
+    motif_support: UNSUPPORTED
+    cetra_temporal_channel: NOT_READY
+    cetra_motif_channel: UNSUPPORTED
+    locked_test: false
+    requires_human_acquisition: true
+    compatibility_level: LEVEL_0_RAW
+    unknown_label_policy: exclude unknown; never map to non-fraud
+    ambiguous_label_policy: exclude from supervision
+    blockers: [train_transaction.csv and train_identity.csv absent; authenticated competition access required]
+    warnings: [sample_submission.csv is not training data]
+    fingerprint: REQUIRED_RAW_UNAVAILABLE
+  - dataset_id: paysim
+    target_unit: transaction
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED
+    schema_status: SCHEMA_VALID
+    technical_preparation_status: STREAMING_PREPARATION_PENDING
+    prediction_contract_status: VALID
+    split_status: NOT_BUILT
+    feature_contract_status: SOURCE_TABULAR_CONTRACT_VALID
+    leakage_audit_status: NOT_RUN_NO_SPLIT
+    loader_smoke_status: NOT_RUN
+    terms_status: DATA_TERMS_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: NOT_READY
+    technical_status: RAW_VALID_PREPARATION_PENDING
+    prepared_manifest: null
+    split_manifest_ids: []
+    feature_policy_id: paysim_transaction_v1
+    graph_view: no_graph_prepared_in_mda_a
+    temporal_support: NATIVE_SIMULATOR_STEP
+    inductive_support: ACCOUNT_GROUP_SPLIT_CONCEPTUAL
+    motif_support: UNVERIFIED_HEURISTICS_ONLY
+    cetra_temporal_channel: PREPARATION_REQUIRED
+    cetra_motif_channel: NOT_READY
+    locked_test: false
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_0_RAW
+    unknown_label_policy: exclude unknown; never map to non-fraud
+    ambiguous_label_policy: exclude from supervision
+    blockers: [streaming prepared artifact and immutable splits remain pending]
+    warnings: [synthetic mobile-money data; not cryptocurrency AML evidence; data terms pending]
+    fingerprint: RAW_REGISTRY_EXISTING
+  - dataset_id: yelpchi
+    target_unit: review_node
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED_RECOVERED_SNAPSHOT
+    schema_status: NATIVE_MAT_SCHEMA_VALID
+    technical_preparation_status: PREPARED_NATIVE_RELATIONS
+    prediction_contract_status: VALID_GENERIC_FRAUD_SPAM
+    split_status: IMMUTABLE_NODE_INDUCTIVE
+    feature_contract_status: NATIVE_SPARSE_FEATURES_VALID
+    leakage_audit_status: PASS
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: REPOSITORY_LICENSE_FOUND_DATA_SCOPE_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: TECHNICALLY_MODEL_READY
+    prepared_manifest: data/prepared/yelpchi/manifest.json
+    split_manifest_ids: [yelpchi_inductive_node_v1]
+    feature_policy_id: yelpchi_native_sparse_v1
+    graph_view: review_node_three_relation_graph
+    temporal_support: UNSUPPORTED
+    inductive_support: PARTITION_INDUCED_NODE_SPLIT
+    motif_support: UNSUPPORTED_FOR_AML_INTERPRETATION
+    cetra_temporal_channel: UNSUPPORTED
+    cetra_motif_channel: UNSUPPORTED_FOR_AML_INTERPRETATION
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_3_LOADER_READY
+    unknown_label_policy: absent labels excluded from supervision
+    ambiguous_label_policy: excluded from supervision
+    blockers: []
+    warnings: [non-AML domain; dataset licence scope pending]
+    fingerprint: a35725aa58bd169cfbb0d4beb261c1ee23a316b19bf49d3e6b08725c1325de23
+  - dataset_id: amazon_fraud_graph
+    target_unit: user_node
+    raw_present: true
+    raw_integrity_status: SHA256_VERIFIED_RECOVERED_SNAPSHOT
+    schema_status: NATIVE_MAT_SCHEMA_VALID
+    technical_preparation_status: PREPARED_NATIVE_RELATIONS
+    prediction_contract_status: VALID_GENERIC_FRAUD
+    split_status: IMMUTABLE_NODE_INDUCTIVE
+    feature_contract_status: NATIVE_SPARSE_FEATURES_VALID
+    leakage_audit_status: PASS
+    loader_smoke_status: PASS_NON_SCIENTIFIC
+    terms_status: REPOSITORY_LICENSE_FOUND_DATA_SCOPE_PENDING
+    redistribution_status: NOT_CLAIMED
+    model_execution_status: READINESS_SMOKE_ONLY
+    technical_status: TECHNICALLY_MODEL_READY
+    prepared_manifest: data/prepared/amazon_fraud_graph/manifest.json
+    split_manifest_ids: [amazon_fraud_graph_inductive_node_v1]
+    feature_policy_id: amazon_native_sparse_v1
+    graph_view: user_node_three_relation_graph
+    temporal_support: UNSUPPORTED
+    inductive_support: PARTITION_INDUCED_NODE_SPLIT
+    motif_support: UNSUPPORTED_FOR_AML_INTERPRETATION
+    cetra_temporal_channel: UNSUPPORTED
+    cetra_motif_channel: UNSUPPORTED_FOR_AML_INTERPRETATION
+    locked_test: true
+    requires_human_acquisition: false
+    compatibility_level: LEVEL_3_LOADER_READY
+    unknown_label_policy: absent labels excluded from supervision
+    ambiguous_label_policy: excluded from supervision
+    blockers: []
+    warnings: [non-AML domain; dataset licence scope pending]
+    fingerprint: 5113f617e696a141d0abaf05de63d5114e44e693416697b5f6e5ddc9d5a6afb5

@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "test": {
+      "ambiguous": 0,
+      "negative": 1669,
+      "positive": 124,
+      "rows": 1793,
+      "unknown": 0
+    },
+    "train": {
+      "ambiguous": 0,
+      "negative": 7786,
+      "positive": 574,
+      "rows": 8360,
+      "unknown": 0
+    },
+    "validation": {
+      "ambiguous": 0,
+      "negative": 1668,
+      "positive": 123,
+      "rows": 1791,
+      "unknown": 0
+    }
+  },
+  "dataset_fingerprint": "5113f617e696a141d0abaf05de63d5114e44e693416697b5f6e5ddc9d5a6afb5",
+  "dataset_id": "amazon_fraud_graph",
+  "fingerprint": "27c167cb06b8e0ee6f883116810056f0f3ae81cfd12182241197a7b906df7e15",
+  "immutable": true,
+  "indices_artifact": "data_registry/split_indices/amazon_fraud_graph/amazon_fraud_graph_inductive_node_v1.indices.npz",
+  "indices_sha256": "173f2d98da07f64afe705440d348d29c0742ec50fc0621505c68b1ed0d75a6f9",
+  "partitions": [
+    "train",
+    "validation",
+    "locked_test"
+  ],
+  "policy": {
+    "seed": 42,
+    "strategy": "stratified_node_inductive",
+    "topology_policy": "partition-induced edges only; cross-partition relation edges excluded",
+    "unseen_entity_definition": "matrix row node absent from all other supervised partitions"
+  },
+  "schema_version": "1.0.0",
+  "split_id": "amazon_fraud_graph_inductive_node_v1",
+  "sprint_id": "MULTI_DATASET_ACTIVATION_A",
+  "test_partition_name_in_array": "test",
+  "test_policy": "LOCKED_TEST_NOT_FOR_MODEL_SELECTION"
+}

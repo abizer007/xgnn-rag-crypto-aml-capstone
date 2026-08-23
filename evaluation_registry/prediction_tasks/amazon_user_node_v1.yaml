@@ -1,0 +1,21 @@
+schema_version: 1.0.0
+task_identifier: amazon_user_node_v1
+dataset_identifier: amazon_fraud_graph
+observation_unit: Amazon user node
+identifier_column: native_matrix_row_index
+target_column: label
+positive_class_meaning: source fraudulent user label 1
+negative_class_meaning: source benign user label 0
+excluded_labels: [unknown, ambiguous]
+unknown_label_policy: exclude absent or unknown labels from supervised loss, weights, and metrics
+split_identifiers: [amazon_fraud_graph_inductive_node_v1]
+feature_set_identifiers: [amazon_native_sparse_v1]
+primary_metric: illicit_pr_auc
+secondary_metrics: [precision, recall, illicit_f1, f2, roc_auc, balanced_accuracy, mcc]
+threshold_policy:
+  selection: PROHIBITED_MDA_A
+  locked_test: true
+limitations:
+  - This is a generic fraud robustness task and is not cryptocurrency AML evidence.
+  - Native relations have no verified temporal ordering.
+  - Dataset-file terms remain pending verification.

@@ -1,0 +1,818 @@
+schema_version: 1.0.0
+phase: 8
+status: CANONICAL_EVIDENCE_FROZEN
+categories:
+- high_scoring_negatives_after_imbalance_treatment
+- positives_still_below_threshold
+- weighting_induced_false_positive_explosion
+- synthetic_nearest_neighbor_contamination_rejection
+- graph_transmote_structural_inconsistency
+- focal_loss_collapse
+- cetra_rare_ranking_loss_failure
+observations:
+  weighting_induced_false_positive_explosion: NOT_OBSERVED
+  synthetic_nearest_neighbor_contamination_rejection: 0
+  graph_transmote_structural_inconsistency: NOT_OBSERVED
+  focal_loss_collapse: FIXED_THRESHOLD_COLLAPSE_ONLY_RANKING_RETAINED
+  cetra_rare_ranking_loss_failure: NOT_OBSERVED_ON_TEMPORAL_PR_AUC
+records:
+- experiment_id: phase8-canonical-canonical-asymmetric_focal-amlsim_stratified_random_v1-s42-c5c0c9769d
+  method_name: asymmetric_focal
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 1178991
+    - 889250
+    - 543124
+    - 721846
+    - 1313487
+    - 1052377
+    - 1018429
+    - 1221908
+    highest_scoring_negative_ids:
+    - 1459
+    - 1322975
+    - 1272953
+    - 1187432
+    - 1225583
+    - 1272954
+    - 1270220
+    - 1225585
+    - 1008690
+    - 1238265
+    lowest_scoring_positive_ids:
+    - 7999
+    - 63016
+    - 50741
+    - 122151
+    - 62896
+    - 66227
+    - 30882
+    - 60228
+    - 99344
+    - 12975
+- experiment_id: phase8-canonical-canonical-asymmetric_focal-amlsim_temporal_v1-s42-bc6485ce93
+  method_name: asymmetric_focal
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1290130
+    - 1292023
+    - 1281857
+    - 1178991
+    - 1267348
+    - 1153484
+    - 1220962
+    - 1123515
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1270220
+    - 1225584
+    - 1204295
+    - 1280795
+    - 1211635
+    - 1272953
+    - 1211541
+    - 1238263
+    lowest_scoring_positive_ids:
+    - 1167728
+    - 1282122
+    - 1158261
+    - 1143634
+    - 1240039
+    - 1238434
+    - 1188861
+    - 1228893
+    - 1192644
+    - 1269593
+- experiment_id: phase8-canonical-canonical-causal_augmentation-amlsim_stratified_random_v1-s42-3803e5b4bf
+  method_name: causal_augmentation
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 889250
+    - 721846
+    - 543124
+    - 1226413
+    - 1215004
+    - 1052377
+    - 1178991
+    - 1221908
+    - 1018429
+    highest_scoring_negative_ids:
+    - 1459
+    - 142
+    - 1322975
+    - 1272953
+    - 1187432
+    - 1270220
+    - 1225583
+    - 1098235
+    - 1272954
+    - 742212
+    lowest_scoring_positive_ids:
+    - 122151
+    - 777886
+    - 911643
+    - 63016
+    - 50741
+    - 585318
+    - 99344
+    - 513406
+    - 602436
+    - 62896
+- experiment_id: phase8-canonical-canonical-causal_augmentation-amlsim_temporal_v1-s42-b320e9c875
+  method_name: causal_augmentation
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1292023
+    - 1152483
+    - 1290130
+    - 1220962
+    - 1267348
+    - 1215004
+    - 1281857
+    - 1123515
+    - 1277772
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1280795
+    - 1270220
+    - 1198551
+    - 1265813
+    - 1322975
+    - 1303371
+    - 1238263
+    - 1204295
+    lowest_scoring_positive_ids:
+    - 1282122
+    - 1269593
+    - 1147517
+    - 1131233
+    - 1157542
+    - 1178524
+    - 1167728
+    - 1183317
+    - 1238434
+    - 1240039
+- experiment_id: phase8-canonical-canonical-cetra_rare-amlsim_stratified_random_v1-s42-99cf94c673
+  method_name: cetra_rare
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 1052377
+    - 889250
+    - 543124
+    - 1178991
+    - 721846
+    - 1018429
+    - 1313487
+    - 1221908
+    highest_scoring_negative_ids:
+    - 1459
+    - 1322975
+    - 1272953
+    - 1270220
+    - 1272954
+    - 1225583
+    - 1187432
+    - 1260476
+    - 1225585
+    - 822802
+    lowest_scoring_positive_ids:
+    - 7999
+    - 63016
+    - 50741
+    - 122151
+    - 30882
+    - 12975
+    - 62896
+    - 66227
+    - 60228
+    - 99344
+- experiment_id: phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1
+  method_name: cetra_rare
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1290130
+    - 1292023
+    - 1281857
+    - 1267348
+    - 1178991
+    - 1215004
+    - 1153484
+    - 1220962
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1225584
+    - 1204295
+    - 1211635
+    - 1270220
+    - 1211541
+    - 1272953
+    - 1280795
+    - 1238263
+    lowest_scoring_positive_ids:
+    - 1158261
+    - 1143634
+    - 1282122
+    - 1238434
+    - 1167728
+    - 1240039
+    - 1188861
+    - 1312349
+    - 1228893
+    - 1269593
+- experiment_id: phase8-canonical-canonical-effective_number_bce-amlsim_stratified_random_v1-s42-4022f27be0
+  method_name: effective_number_bce
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 1178991
+    - 889250
+    - 543124
+    - 1052377
+    - 721846
+    - 1313487
+    - 1018429
+    - 1226413
+    highest_scoring_negative_ids:
+    - 1459
+    - 1322975
+    - 1272953
+    - 1187432
+    - 1270220
+    - 1225583
+    - 1272954
+    - 1225585
+    - 1008690
+    - 1238265
+    lowest_scoring_positive_ids:
+    - 7999
+    - 63016
+    - 50741
+    - 122151
+    - 62896
+    - 30882
+    - 66227
+    - 60228
+    - 12975
+    - 99344
+- experiment_id: phase8-canonical-canonical-effective_number_bce-amlsim_temporal_v1-s42-0f53406e37
+  method_name: effective_number_bce
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1290130
+    - 1281857
+    - 1292023
+    - 1178991
+    - 1153484
+    - 1267348
+    - 1220962
+    - 1277772
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1270220
+    - 1204295
+    - 1211541
+    - 1280795
+    - 1225584
+    - 1238263
+    - 1306620
+    - 1303371
+    lowest_scoring_positive_ids:
+    - 1167728
+    - 1158261
+    - 1240039
+    - 1282122
+    - 1143634
+    - 1188861
+    - 1238434
+    - 1312349
+    - 1228893
+    - 1183317
+- experiment_id: phase8-canonical-canonical-focal-amlsim_stratified_random_v1-s42-eae4550950
+  method_name: focal
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 1178991
+    - 889250
+    - 721846
+    - 543124
+    - 1052377
+    - 1313487
+    - 1221908
+    - 1018429
+    highest_scoring_negative_ids:
+    - 1459
+    - 1322975
+    - 142
+    - 1272953
+    - 1187432
+    - 1225583
+    - 1270220
+    - 1272954
+    - 1008690
+    - 1225585
+    lowest_scoring_positive_ids:
+    - 7999
+    - 122151
+    - 63016
+    - 50741
+    - 62896
+    - 66227
+    - 777886
+    - 60228
+    - 99344
+    - 30882
+- experiment_id: phase8-canonical-canonical-focal-amlsim_temporal_v1-s42-d720a4c340
+  method_name: focal
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1290130
+    - 1292023
+    - 1281857
+    - 1267348
+    - 1178991
+    - 1153484
+    - 1215004
+    - 1220962
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1270220
+    - 1280795
+    - 1272953
+    - 1204295
+    - 1225584
+    - 1211635
+    - 1303371
+    - 1238263
+    lowest_scoring_positive_ids:
+    - 1282122
+    - 1167728
+    - 1158261
+    - 1240039
+    - 1143634
+    - 1238434
+    - 1269593
+    - 1147517
+    - 1228893
+    - 1157542
+- experiment_id: phase8-canonical-canonical-graph_transmote_adapted-amlsim_stratified_random_v1-s42-c76d5a4c5a
+  method_name: graph_transmote_adapted
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 883615
+    - 543124
+    - 1178991
+    - 889250
+    - 1313487
+    - 1148070
+    - 949433
+    - 1215004
+    - 635785
+    highest_scoring_negative_ids:
+    - 1459
+    - 142
+    - 1322975
+    - 1267684
+    - 1008690
+    - 1245958
+    - 1072824
+    - 840015
+    - 829901
+    - 992592
+    lowest_scoring_positive_ids:
+    - 122151
+    - 63016
+    - 777886
+    - 50741
+    - 62896
+    - 99344
+    - 78286
+    - 602436
+    - 66227
+    - 60228
+- experiment_id: phase8-canonical-canonical-graph_transmote_adapted-amlsim_temporal_v1-s42-e0ae4dcc89
+  method_name: graph_transmote_adapted
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1292023
+    - 1148070
+    - 1220962
+    - 1267348
+    - 1204944
+    - 1152483
+    - 1277772
+    - 1299966
+    - 1290130
+    - 1215004
+    highest_scoring_negative_ids:
+    - 1307849
+    - 1322975
+    - 1229112
+    - 1141453
+    - 1265813
+    - 1245226
+    - 1182740
+    - 1273903
+    - 1246706
+    - 1225783
+    lowest_scoring_positive_ids:
+    - 1269593
+    - 1147517
+    - 1238434
+    - 1143634
+    - 1157542
+    - 1131233
+    - 1188861
+    - 1178524
+    - 1160868
+    - 1158261
+- experiment_id: phase8-canonical-canonical-inverse_frequency_bce-amlsim_stratified_random_v1-s42-5e86c030ba
+  method_name: inverse_frequency_bce
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 889250
+    - 1052377
+    - 543124
+    - 1178991
+    - 721846
+    - 1313487
+    - 1018429
+    - 1221908
+    highest_scoring_negative_ids:
+    - 1459
+    - 1322975
+    - 1272953
+    - 1270220
+    - 1187432
+    - 1225583
+    - 1272954
+    - 1008690
+    - 1225585
+    - 1238265
+    lowest_scoring_positive_ids:
+    - 7999
+    - 63016
+    - 50741
+    - 30882
+    - 122151
+    - 12975
+    - 62896
+    - 66227
+    - 60228
+    - 99344
+- experiment_id: phase8-canonical-canonical-inverse_frequency_bce-amlsim_temporal_v1-s42-44104a0ecc
+  method_name: inverse_frequency_bce
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1290130
+    - 1281857
+    - 1292023
+    - 1178991
+    - 1267348
+    - 1153484
+    - 1167462
+    - 1220962
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1211541
+    - 1270220
+    - 1204295
+    - 1225584
+    - 1280795
+    - 1306620
+    - 1238263
+    - 1303371
+    lowest_scoring_positive_ids:
+    - 1167728
+    - 1312349
+    - 1240039
+    - 1158261
+    - 1143634
+    - 1188861
+    - 1282122
+    - 1238434
+    - 1228893
+    - 1307444
+- experiment_id: phase8-canonical-canonical-smote-amlsim_stratified_random_v1-s42-68491fcc1a
+  method_name: smote
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 883615
+    - 543124
+    - 1178991
+    - 889250
+    - 1313487
+    - 1148070
+    - 949433
+    - 1215004
+    - 635785
+    highest_scoring_negative_ids:
+    - 1459
+    - 142
+    - 1322975
+    - 1267684
+    - 1008690
+    - 1245958
+    - 1072824
+    - 840015
+    - 829901
+    - 992592
+    lowest_scoring_positive_ids:
+    - 122151
+    - 63016
+    - 777886
+    - 50741
+    - 62896
+    - 99344
+    - 78286
+    - 602436
+    - 66227
+    - 60228
+- experiment_id: phase8-canonical-canonical-smote-amlsim_temporal_v1-s42-3080f3c4b1
+  method_name: smote
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1292023
+    - 1148070
+    - 1220962
+    - 1267348
+    - 1204944
+    - 1152483
+    - 1277772
+    - 1299966
+    - 1290130
+    - 1215004
+    highest_scoring_negative_ids:
+    - 1307849
+    - 1322975
+    - 1229112
+    - 1141453
+    - 1265813
+    - 1245226
+    - 1182740
+    - 1273903
+    - 1246706
+    - 1225783
+    lowest_scoring_positive_ids:
+    - 1269593
+    - 1147517
+    - 1238434
+    - 1143634
+    - 1157542
+    - 1131233
+    - 1188861
+    - 1178524
+    - 1160868
+    - 1158261
+- experiment_id: phase8-canonical-canonical-smote_tomek-amlsim_stratified_random_v1-s42-3dbecb5fdb
+  method_name: smote_tomek
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 883615
+    - 543124
+    - 1178991
+    - 889250
+    - 1313487
+    - 949433
+    - 1148070
+    - 1215004
+    - 635785
+    highest_scoring_negative_ids:
+    - 1459
+    - 142
+    - 1322975
+    - 1267684
+    - 1008690
+    - 1245958
+    - 1072824
+    - 840015
+    - 992592
+    - 829901
+    lowest_scoring_positive_ids:
+    - 122151
+    - 63016
+    - 50741
+    - 777886
+    - 62896
+    - 99344
+    - 78286
+    - 602436
+    - 66227
+    - 60228
+- experiment_id: phase8-canonical-canonical-smote_tomek-amlsim_temporal_v1-s42-944934b718
+  method_name: smote_tomek
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1292023
+    - 1148070
+    - 1220962
+    - 1267348
+    - 1204944
+    - 1152483
+    - 1277772
+    - 1299966
+    - 1290130
+    - 1215004
+    highest_scoring_negative_ids:
+    - 1307849
+    - 1322975
+    - 1229112
+    - 1141453
+    - 1265813
+    - 1245226
+    - 1182740
+    - 1273903
+    - 1246706
+    - 1225783
+    lowest_scoring_positive_ids:
+    - 1269593
+    - 1147517
+    - 1238434
+    - 1157542
+    - 1143634
+    - 1131233
+    - 1178524
+    - 1188861
+    - 1158261
+    - 1160868
+- experiment_id: phase8-canonical-canonical-weighted_bce-amlsim_stratified_random_v1-s42-2d0b8e46b1
+  method_name: weighted_bce
+  split_id: amlsim_stratified_random_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1290130
+    - 1215004
+    - 1178991
+    - 889250
+    - 721846
+    - 1313487
+    - 543124
+    - 1052377
+    - 1221908
+    - 1226413
+    highest_scoring_negative_ids:
+    - 1459
+    - 142
+    - 1322975
+    - 1272953
+    - 1187432
+    - 1225583
+    - 1270220
+    - 1272954
+    - 1008690
+    - 1225585
+    lowest_scoring_positive_ids:
+    - 7999
+    - 122151
+    - 63016
+    - 50741
+    - 62896
+    - 66227
+    - 777886
+    - 99344
+    - 60228
+    - 30882
+- experiment_id: phase8-canonical-canonical-weighted_bce-amlsim_temporal_v1-s42-76a10c7ce9
+  method_name: weighted_bce
+  split_id: amlsim_temporal_v1
+  categories:
+  - high_scoring_negatives_after_imbalance_treatment
+  - positives_still_below_threshold
+  identifier_metadata:
+    highest_ranked_positive_ids:
+    - 1195612
+    - 1152483
+    - 1292023
+    - 1290130
+    - 1281857
+    - 1267348
+    - 1178991
+    - 1215004
+    - 1153484
+    - 1123515
+    highest_scoring_negative_ids:
+    - 1225583
+    - 1305509
+    - 1270220
+    - 1280795
+    - 1272953
+    - 1204295
+    - 1225584
+    - 1211635
+    - 1303371
+    - 1238263
+    lowest_scoring_positive_ids:
+    - 1282122
+    - 1167728
+    - 1158261
+    - 1240039
+    - 1147517
+    - 1143634
+    - 1269593
+    - 1238434
+    - 1157542
+    - 1228893

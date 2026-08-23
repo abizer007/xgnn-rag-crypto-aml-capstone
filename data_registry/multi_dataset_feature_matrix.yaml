@@ -1,0 +1,41 @@
+schema_version: 1.0.0
+registry_id: cetra-aml-mda-a-feature-availability-v1
+sprint_id: MULTI_DATASET_ACTIVATION_A
+cell_values: [NATIVE, DERIVABLE_CAUSAL, DERIVABLE_TRANSDUCTIVE, UNAVAILABLE, UNVERIFIED]
+datasets: [amlsim, elliptic, elliptic_plus_plus, ibm_aml_synthetic, elliptic2, ethereum_fraud, amlworld, ieee_cis, paysim, yelpchi, amazon_fraud_graph]
+features:
+  - feature: amount
+    availability: {amlsim: NATIVE, elliptic: UNVERIFIED, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: NATIVE, elliptic2: NATIVE, ethereum_fraud: DERIVABLE_TRANSDUCTIVE, amlworld: UNVERIFIED, ieee_cis: NATIVE, paysim: NATIVE, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: direction
+    availability: {amlsim: NATIVE, elliptic: NATIVE, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: NATIVE, elliptic2: NATIVE, ethereum_fraud: UNAVAILABLE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: NATIVE, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: native_time
+    availability: {amlsim: NATIVE, elliptic: NATIVE, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: NATIVE, elliptic2: UNVERIFIED, ethereum_fraud: UNAVAILABLE, amlworld: UNVERIFIED, ieee_cis: NATIVE, paysim: NATIVE, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: time_delta
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: DERIVABLE_CAUSAL, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: UNVERIFIED, ethereum_fraud: DERIVABLE_TRANSDUCTIVE, amlworld: UNVERIFIED, ieee_cis: DERIVABLE_CAUSAL, paysim: DERIVABLE_CAUSAL, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: in_degree
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: DERIVABLE_CAUSAL, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: NATIVE, amazon_fraud_graph: NATIVE}
+  - feature: out_degree
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: DERIVABLE_CAUSAL, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: NATIVE, amazon_fraud_graph: NATIVE}
+  - feature: weighted_degree
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: UNVERIFIED, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: counterparty_count
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: DERIVABLE_TRANSDUCTIVE, amazon_fraud_graph: DERIVABLE_TRANSDUCTIVE}
+  - feature: repeated_counterparties
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: DERIVABLE_TRANSDUCTIVE, amazon_fraud_graph: DERIVABLE_TRANSDUCTIVE}
+  - feature: activity_velocity
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: UNVERIFIED, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: DERIVABLE_CAUSAL, paysim: DERIVABLE_CAUSAL, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: fan_in_fan_out
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: DERIVABLE_CAUSAL, yelpchi: DERIVABLE_TRANSDUCTIVE, amazon_fraud_graph: DERIVABLE_TRANSDUCTIVE}
+  - feature: motif_roles
+    availability: {amlsim: DERIVABLE_CAUSAL, elliptic: DERIVABLE_CAUSAL, elliptic_plus_plus: DERIVABLE_CAUSAL, ibm_aml_synthetic: DERIVABLE_CAUSAL, elliptic2: DERIVABLE_CAUSAL, ethereum_fraud: UNAVAILABLE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: UNVERIFIED, yelpchi: UNAVAILABLE, amazon_fraud_graph: UNAVAILABLE}
+  - feature: relation_type
+    availability: {amlsim: NATIVE, elliptic: NATIVE, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: NATIVE, elliptic2: NATIVE, ethereum_fraud: UNAVAILABLE, amlworld: UNVERIFIED, ieee_cis: UNAVAILABLE, paysim: NATIVE, yelpchi: NATIVE, amazon_fraud_graph: NATIVE}
+  - feature: source_local_features
+    availability: {amlsim: NATIVE, elliptic: NATIVE, elliptic_plus_plus: NATIVE, ibm_aml_synthetic: NATIVE, elliptic2: NATIVE, ethereum_fraud: NATIVE, amlworld: UNVERIFIED, ieee_cis: NATIVE, paysim: NATIVE, yelpchi: NATIVE, amazon_fraud_graph: NATIVE}
+dataset_specific_groups:
+  elliptic: [source_local_93, source_aggregated_neighbor_72]
+  elliptic_plus_plus: [transaction_local_93, transaction_aggregated_72, transaction_behavioral_17, wallet_behavioral_56]
+  ethereum_fraud: [account_history_kpis, erc20_kpis]
+  paysim: [transaction_type, before_after_balances, rule_engine_flag]
+  yelpchi: [native_sparse_review_features, rur_relation, rtr_relation, rsr_relation]
+  amazon_fraud_graph: [native_sparse_user_features, upu_relation, usu_relation, uvu_relation]

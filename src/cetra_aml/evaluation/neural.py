@@ -14,6 +14,7 @@ from torch import nn
 from torch.utils.data import DataLoader, Dataset, TensorDataset
 
 from cetra_aml.models.mlp import FeedForwardMLP
+from cetra_aml.utils.compute import DeviceRequest, resolve_torch_device
 
 
 @dataclass(slots=True)
@@ -30,13 +31,7 @@ class MLPTrainingResult:
 
 
 def _device(requested: str) -> torch.device:
-    if requested == "auto":
-        return torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    if requested == "cuda" and not torch.cuda.is_available():
-        raise ValueError("CUDA requested but unavailable")
-    if requested not in {"cpu", "cuda"}:
-        raise ValueError(f"unsupported device: {requested}")
-    return torch.device(requested)
+    return resolve_torch_device(cast(DeviceRequest, requested))[0]
 
 
 def _loader(

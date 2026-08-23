@@ -1,0 +1,50 @@
+schema_version: 1.0.0
+sprint_id: MULTI_DATASET_ACTIVATION_D
+seed: 42
+selection_metric: validation_illicit_pr_auc
+threshold: 0.5
+test_policy: EXACTLY_ONCE_AFTER_TEST_READY
+ethereum:
+  split_id: ethereum_fraud_stratified_address_v1
+  maximum_meaningful_configurations: 20
+  models:
+    logistic_regression:
+      - {C: 1.0, max_iter: 1000, class_weight: balanced}
+    random_forest:
+      - {n_estimators: 300, max_depth: 12, min_samples_leaf: 2, class_weight: balanced_subsample}
+    histogram_gradient_boosting:
+      - {learning_rate: 0.08, max_iter: 250, max_leaf_nodes: 31, l2_regularization: 1.0}
+    mlp:
+      - {hidden_dim: 64, epochs: 80, batch_size: 512, learning_rate: 0.001, dropout: 0.1}
+elliptic2:
+  split_id: elliptic2_subgraph_random_v1
+  context_regime: core_only
+  maximum_summary_configurations: 8
+  maximum_deepsets_configurations: 6
+  maximum_gin_graphsage_configurations: 12
+  maximum_boundary_configurations: 8
+  background_context:
+    status: NOT_EXECUTED
+    maximum_hops: 1
+    maximum_added_nodes: 128
+    maximum_added_edges: 256
+    direction_policy: both
+    truncation_policy: deterministic_smallest_source_identifier
+  models:
+    summary_hgb:
+      - {learning_rate: 0.08, max_iter: 200, max_leaf_nodes: 31, l2_regularization: 1.0}
+    deepsets:
+      - {hidden_dim: 48, layers: 2, epochs: 10, batch_size: 1024, learning_rate: 0.001, dropout: 0.1}
+    gin_subgraph:
+      - {hidden_dim: 48, layers: 2, epochs: 10, batch_size: 1024, learning_rate: 0.001, dropout: 0.1}
+    graphsage_subgraph:
+      - {hidden_dim: 48, layers: 2, epochs: 10, batch_size: 1024, learning_rate: 0.001, dropout: 0.1}
+    boundary_gin:
+      - {hidden_dim: 48, layers: 2, epochs: 10, batch_size: 1024, learning_rate: 0.001, dropout: 0.1}
+compute:
+  neural_device: cuda
+  canonical_cpu_fallback: false
+  mixed_precision: fp32
+  classical_device: cpu
+  maximum_vram_gib: 6
+  oom_reduction_order: [batch_size, hidden_dim]
