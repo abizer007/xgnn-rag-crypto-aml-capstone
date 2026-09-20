@@ -1,0 +1,80 @@
+schema_version: 1.0.0
+sprint_id: MDA_E
+large_artifact_policy: REPRODUCIBLE_IGNORED
+artifacts:
+  native_index:
+    path: data/prepared/elliptic2/mda_e/native_one_hop.sqlite
+    tracked: false
+    status: COMPLETE
+    fingerprint: e21081c98ae2e33f03e5d4754f411ce846bd3b87c51d96c770107fb43fce3419
+  index_manifest:
+    path: evaluation_registry/mda_e_index_manifest.json
+    tracked: true
+    status: COMPLETE
+  component_incidence:
+    path: data/prepared/elliptic2/mda_e/component_incidence.sqlite
+    tracked: false
+    status: COMPLETE
+    fingerprint: 1e14d39790e24b69747ef470acca337585e878855cc0aa7046e9eb71f8ffa15c
+  component_incidence_manifest:
+    path: evaluation_registry/mda_e_component_incidence_manifest.json
+    tracked: true
+    status: COMPLETE
+  context_cache:
+    path: data/prepared/elliptic2/mda_e/context/
+    tracked: false
+    status: COMPLETE
+    fingerprint: 7fa950fa7f9293288ea15318f0d9fd29210c1fb8861af856e3a62009185ae616
+  context_manifest:
+    path: evaluation_registry/mda_e_context_manifest.json
+    tracked: true
+    status: COMPLETE
+  packed_context_cache:
+    path: data/prepared/elliptic2/mda_e/packed_context_v1/
+    tracked: false
+    status: COMPLETE_PARITY_VALIDATED
+    fingerprint: b56cde01b316dd2b395654430fd1e402946ea5d5ae1ed30c3da0f8ed0af78920
+  packed_context_manifest:
+    path: evaluation_registry/mda_e_packed_cache_manifest.json
+    tracked: true
+    status: COMPLETE
+  performance_profile:
+    path: evaluation_registry/mda_e_performance_profile.json
+    tracked: true
+    status: COMPLETE
+  compute_completion:
+    path: evaluation_registry/mda_e_compute_completion.json
+    tracked: true
+    status: COMPLETE
+  firewall:
+    path: evaluation_registry/mda_e_firewall.yaml
+    tracked: true
+    status: COMPLETE_PRISTINE_GATE_FAILED_NO_TEST
+  development_trials:
+    path: evaluation_registry/mda_e_development_progress.yaml
+    tracked: true
+    status: COMPLETE_VALIDATION_ONLY
+  development_progress:
+    path: evaluation_registry/mda_e_development_progress.yaml
+    tracked: true
+    status: COMPLETE_VALIDATION_ONLY
+  frozen_configs:
+    path: evaluation_registry/mda_e_frozen_configs.yaml
+    tracked: false
+    status: NOT_PRODUCED_GATE_FAILED
+  evidence:
+    path: evaluation_registry/mda_e_evidence.json
+    tracked: true
+    status: COMPLETE_TEST_NOT_ACCESSED
+  preprocessing:
+    path: evaluation_registry/mda_e_preprocessing.json
+    tracked: true
+    status: COMPLETE_TRAIN_ONLY
+  graph_utility:
+    path: evaluation_registry/mda_e_graph_utility.json
+    tracked: true
+    status: COMPLETE_GRAPH_VALUE_NOT_SUPPORTED
+  report:
+    path: docs/mda_e_report.md
+    tracked: true
+    status: COMPLETE_E_PATH_2_HANDOFF

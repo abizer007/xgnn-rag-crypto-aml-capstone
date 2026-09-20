@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase11_evidence/1.0.0",
+  "title": "Phase 11 versioned evidence envelope; semantic checks in validator",
+  "type": "object",
+  "required": ["schema_version"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "models": {"oneOf": [{"type": "object", "minProperties": 3}, {"type": "array", "minItems": 3}]},
+    "model_fit_calls": {"const": 0},
+    "preprocessor_fit_calls": {"const": 0},
+    "test_inference_calls": {"const": 0},
+    "base_models_retrained": {"const": 0},
+    "new_test_inference": {"const": 0},
+    "cuda_runs": {"const": 0},
+    "large_data_rebuilds": {"const": 0},
+    "test_score_transformed_before_freeze": {"const": false},
+    "test_calibration_assessment_count": {"type": "integer", "minimum": 0, "maximum": 1},
+    "maximum_metric_delta": {"type": "number", "minimum": 0, "maximum": 1e-12},
+    "checksum_parity": {"const": true},
+    "validation_statistics_used": {"const": false},
+    "test_statistics_used": {"const": false},
+    "dtype": {"const": "float64"},
+    "artifacts": {"oneOf": [{"type": "object"}, {"type": "array", "items": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}}]}
+  }
+}

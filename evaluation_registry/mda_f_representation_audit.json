@@ -1,0 +1,75 @@
+{
+  "control_semantics": "SOURCE_SELF_MESSAGE_NO_CROSS_NODE_PROPAGATION",
+  "edge_attribute_isolation_semantically_valid": true,
+  "fingerprint": "76bdb5c03a5ac111bc0b05570f23156fe76ffd60494a9a70fbc942a94bdd77df",
+  "functional_checks": {
+    "component_id_not_in_forward_signature": true,
+    "declared_target_connectivity_unreachable": true,
+    "edge_attribute_reachable": true,
+    "labels_not_in_forward_signature": true,
+    "node_attribute_reachable": true,
+    "source_edge_association_retained": true
+  },
+  "implementation_model_class": "EdgeAwareSubgraphClassifier",
+  "input_reachability": [
+    {
+      "classification": "USED",
+      "input": "native_node_attributes_X_n"
+    },
+    {
+      "classification": "USED",
+      "input": "native_edge_attributes_X_e"
+    },
+    {
+      "classification": "DERIVED_BEFORE_TOPOLOGY_REMOVAL",
+      "input": "bounded_context_membership_C"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "core_mask"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "context_node_indicator"
+    },
+    {
+      "classification": "NOT_USED_DIRECTLY",
+      "input": "graph_degree"
+    },
+    {
+      "classification": "DERIVED_BEFORE_TOPOLOGY_REMOVAL",
+      "input": "selected_edge_multiplicity_and_source_incidence"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "declared_target_adjacency_A"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "cross_node_message_passing"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "labels"
+    },
+    {
+      "classification": "NOT_USED",
+      "input": "component_id"
+    }
+  ],
+  "limitation": "Source-edge association, edge multiplicity, and bounded membership were derived from the source graph before target connectivity was removed.",
+  "observed_logits": {
+    "baseline": 0.19387534260749817,
+    "declared_targets_perturbed": 0.19387534260749817,
+    "edge_perturbed": 0.19399394094944,
+    "node_perturbed": 0.19473302364349365,
+    "sources_reassigned": 0.1913512498140335
+  },
+  "runtime_seconds": 0.9714109000051394,
+  "schema_version": "1.0.0",
+  "scientific_display_name": "Topology-Free Node+Edge Context Encoder",
+  "sprint_id": "MDA_F",
+  "status": "PASS",
+  "terminology": "TOPOLOGY_FREE_NOT_GRAPH_FREE",
+  "test_accessed": false
+}

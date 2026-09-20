@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "routes",
+  "payload": {
+    "source_ids": {
+      "REGULATION_TYPOLOGY": [
+        "FATF_REC_2026",
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026",
+        "FATF_DEFI_2026",
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026",
+        "OFAC_VC_FAQS",
+        "OFAC_VC_GUIDANCE_2021"
+      ],
+      "HISTORICAL_CASE": [
+        "DOJ_AUDIA6_2026",
+        "DOJ_FORCE_2015",
+        "DOJ_HUIONE_2026",
+        "DOJ_SCAM_FORFEITURE_2026"
+      ],
+      "THREAT_INTELLIGENCE": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026",
+        "FATF_DEFI_2026",
+        "FATF_UPDATE_2026"
+      ]
+    },
+    "jurisdiction_policy": "ANY",
+    "version_policy": "ALL_VALID",
+    "primary": "REGULATION_TYPOLOGY",
+    "secondary_baselines": {
+      "ethereum": "P094",
+      "elliptic2": "P094",
+      "amlsim": "P095"
+    },
+    "pool_depth": 5,
+    "ranking_depth": 20
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "comparisons": [
+    {
+      "ci": {
+        "confidence": 0.95,
+        "group_count": 703,
+        "intervals": {
+          "illicit_f1": {
+            "high": 0.02902051418334572,
+            "low": 0.006041559003324615,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "illicit_pr_auc": {
+            "high": 0.0034696709098978144,
+            "low": 4.777125095130651e-05,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "mcc": {
+            "high": 0.05430590514603008,
+            "low": 0.011399339310148034,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          }
+        },
+        "method": "PAIRED_GROUP_PERCENTILE",
+        "resamples": 2000,
+        "seed": 210167
+      },
+      "comparison": {
+        "a": "histogram_gradient_boosting",
+        "b": "random_forest",
+        "dataset": "ethereum_fraud"
+      },
+      "elapsed_seconds": 50.799854700000196,
+      "id_checksum": "7295876a875cd5ce9db2c19af51b79db8850b78f06d9100bc941344b050f3209",
+      "individual_intervals": [
+        {
+          "confidence": 0.95,
+          "group_count": 703,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.9924357034795764,
+              "low": 0.9724763207589253,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.9993266737391092,
+              "low": 0.9953091196910445,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.9857497487619888,
+              "low": 0.9486929191516231,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3",
+          "resamples": 2000,
+          "seed": 210167
+        },
+        {
+          "confidence": 0.95,
+          "group_count": 703,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.9794721407624634,
+              "low": 0.951611126900668,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.9987905383101492,
+              "low": 0.9923142659326576,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.960232254215565,
+              "low": 0.9108728788924079,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759",
+          "resamples": 2000,
+          "seed": 210167
+        }
+      ],
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Independent-account assumption conditional on source benchmark; hidden relations unavailable"
+      ],
+      "paired_unit": "account_address",
+      "prediction_bindings": [
+        {
+          "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+          "sha256": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d"
+        },
+        {
+          "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+          "sha256": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e"
+        }
+      ],
+      "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.59765625
+      },
+      "run_id": "phase21-statistics-8c3c91c27a70711a",
+      "sample_count": 703,
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "status": "VALID",
+      "test": {
+        "adjusted_p": 1.0,
+        "alternative": "two-sided",
+        "assumption": "model-score exchangeability within independently sampled groups",
+        "ci": {
+          "high": 0.0034696709098978144,
+          "low": 4.777125095130651e-05,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "correction": "Holm_five_primary_comparisons",
+        "effect_size_ap": 0.0013921844200732725,
+        "interpretation": "non-significance does not establish equivalence",
+        "paired_unit_count": 703,
+        "raw_p": 0.4007996001999001,
+        "relative_ap_difference": 0.0013974666488547078,
+        "resamples": 2000,
+        "sample_count": 703,
+        "seed": 210168,
+        "test": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "ci": {
+        "confidence": 0.95,
+        "group_count": 8,
+        "intervals": {
+          "illicit_f1": {
+            "high": 0.640674991911809,
+            "low": -0.09148218070067742,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "illicit_pr_auc": {
+            "high": 0.7124817445972076,
+            "low": 0.002527607602568153,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "mcc": {
+            "high": 0.7528104801789349,
+            "low": -0.07546720750573024,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          }
+        },
+        "method": "PAIRED_GROUP_PERCENTILE",
+        "resamples": 2000,
+        "seed": 210167
+      },
+      "comparison": {
+        "a": "feature_baseline",
+        "b": "gcn",
+        "dataset": "elliptic"
+      },
+      "elapsed_seconds": 67.93751050000037,
+      "id_checksum": "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+      "individual_intervals": [
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.7482041107041106,
+              "low": 0.012268068232829572,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.7820334707054178,
+              "low": 0.02855814008338498,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.733371195719821,
+              "low": -0.002920172849657748,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f",
+          "resamples": 2000,
+          "seed": 210167
+        },
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.13888930646538644,
+              "low": 0.029587463978262743,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.0831072475004016,
+              "low": 0.014608822683875507,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.08001629577201548,
+              "low": -0.02164785580044899,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55",
+          "resamples": 2000,
+          "seed": 210167
+        }
+      ],
+      "label_checksum": "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "paired_unit": "native_time_step",
+      "prediction_bindings": [
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f.predictions.npz",
+          "sha256": "44f212506fd2d3f932a83f76cacc4ac99071e75b6fbb1b963821a79e1661109d"
+        },
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55.predictions.npz",
+          "sha256": "0b6f48d0af8df92c26efff57808adf845eca4db3f92872573fed3724503dd927"
+        }
+      ],
+      "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.59765625
+      },
+      "run_id": "phase21-statistics-32b5bed8deab6930",
+      "sample_count": 8841,
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "status": "VALID",
+      "test": {
+        "adjusted_p": 0.37181409295352325,
+        "alternative": "two-sided",
+        "assumption": "model-score exchangeability within independently sampled groups",
+        "ci": {
+          "high": 0.7124817445972076,
+          "low": 0.002527607602568153,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "correction": "Holm_five_primary_comparisons",
+        "effect_size_ap": 0.48988138158881095,
+        "interpretation": "non-significance does not establish equivalence",
+        "paired_unit_count": 8,
+        "raw_p": 0.09295352323838081,
+        "relative_ap_difference": 10.410114466614298,
+        "resamples": 2000,
+        "sample_count": 8841,
+        "seed": 210168,
+        "test": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "ci": {
+        "confidence": 0.95,
+        "group_count": 8,
+        "intervals": {
+          "illicit_f1": {
+            "high": 0.43291753395874677,
+            "low": -0.11339357365816938,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "illicit_pr_auc": {
+            "high": 0.5744456460618828,
+            "low": -0.014434521716398424,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "mcc": {
+            "high": 0.5882567440818701,
+            "low": -0.08759443935838432,
+            "undefined_resamples": 6,
+            "valid_resamples": 1994
+          }
+        },
+        "method": "PAIRED_GROUP_PERCENTILE",
+        "resamples": 2000,
+        "seed": 210167
+      },
+      "comparison": {
+        "a": "temporal_gnn",
+        "b": "gcn",
+        "dataset": "elliptic"
+      },
+      "elapsed_seconds": 68.6784091999998,
+      "id_checksum": "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+      "individual_intervals": [
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.5355285961871751,
+              "low": 0.0,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.6508375395932566,
+              "low": 0.013176200735946234,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.570277720448685,
+              "low": -0.0114354979440248,
+              "undefined_resamples": 6,
+              "valid_resamples": 1994
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7",
+          "resamples": 2000,
+          "seed": 210167
+        },
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.13888930646538644,
+              "low": 0.029587463978262743,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.0831072475004016,
+              "low": 0.014608822683875507,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.08001629577201548,
+              "low": -0.02164785580044899,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55",
+          "resamples": 2000,
+          "seed": 210167
+        }
+      ],
+      "label_checksum": "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "paired_unit": "native_time_step",
+      "prediction_bindings": [
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.predictions.npz",
+          "sha256": "de9fa1c08e511479a2d412b18c412bf84a2f50773a7b92c879bde2c334ef07d2"
+        },
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55.predictions.npz",
+          "sha256": "0b6f48d0af8df92c26efff57808adf845eca4db3f92872573fed3724503dd927"
+        }
+      ],
+      "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.59765625
+      },
+      "run_id": "phase21-statistics-bf525f2167bd5840",
+      "sample_count": 8841,
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "status": "VALID",
+      "test": {
+        "adjusted_p": 0.029985007496251874,
+        "alternative": "two-sided",
+        "assumption": "model-score exchangeability within independently sampled groups",
+        "ci": {
+          "high": 0.5744456460618828,
+          "low": -0.014434521716398424,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "correction": "Holm_five_primary_comparisons",
+        "effect_size_ap": 0.34426050041434275,
+        "interpretation": "non-significance does not establish equivalence",
+        "paired_unit_count": 8,
+        "raw_p": 0.005997001499250375,
+        "relative_ap_difference": 7.315630579843783,
+        "resamples": 2000,
+        "sample_count": 8841,
+        "seed": 210168,
+        "test": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "ci": {
+        "confidence": 0.95,
+        "group_count": 8,
+        "intervals": {
+          "illicit_f1": {
+            "high": 0.0,
+            "low": -0.2843281727996532,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "illicit_pr_auc": {
+            "high": 0.002312650796720404,
+            "low": -0.0545882418109491,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "mcc": {
+            "high": 0.008300615717742934,
+            "low": -0.20902827338216956,
+            "undefined_resamples": 56,
+            "valid_resamples": 1944
+          }
+        },
+        "method": "PAIRED_GROUP_PERCENTILE",
+        "resamples": 2000,
+        "seed": 210167
+      },
+      "comparison": {
+        "a": "cetra_motif_elliptic",
+        "b": "temporal_gnn",
+        "dataset": "elliptic"
+      },
+      "elapsed_seconds": 66.19535140000016,
+      "id_checksum": "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+      "individual_intervals": [
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.2512111022898862,
+              "low": 0.0,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.6231808692339948,
+              "low": 0.01220378781903834,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.3646502186619049,
+              "low": -0.003820479867656761,
+              "undefined_resamples": 56,
+              "valid_resamples": 1944
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6",
+          "resamples": 2000,
+          "seed": 210167
+        },
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.5355285961871751,
+              "low": 0.0,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.6508375395932566,
+              "low": 0.013176200735946234,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.570277720448685,
+              "low": -0.0114354979440248,
+              "undefined_resamples": 6,
+              "valid_resamples": 1994
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7",
+          "resamples": 2000,
+          "seed": 210167
+        }
+      ],
+      "label_checksum": "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "paired_unit": "native_time_step",
+      "prediction_bindings": [
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.predictions.npz",
+          "sha256": "15cb22a21333d84ae4181dff4ae1c92b26bada715e276d05530026caad6f3e81"
+        },
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.predictions.npz",
+          "sha256": "de9fa1c08e511479a2d412b18c412bf84a2f50773a7b92c879bde2c334ef07d2"
+        }
+      ],
+      "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.59765625
+      },
+      "run_id": "phase21-statistics-5c09e39e4a5e3c63",
+      "sample_count": 8841,
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "status": "VALID",
+      "test": {
+        "adjusted_p": 1.0,
+        "alternative": "two-sided",
+        "assumption": "model-score exchangeability within independently sampled groups",
+        "ci": {
+          "high": 0.002312650796720404,
+          "low": -0.0545882418109491,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "correction": "Holm_five_primary_comparisons",
+        "effect_size_ap": -0.0364096614307568,
+        "interpretation": "non-significance does not establish equivalence",
+        "paired_unit_count": 8,
+        "raw_p": 0.9675162418790605,
+        "relative_ap_difference": -0.09304349678028094,
+        "resamples": 2000,
+        "sample_count": 8841,
+        "seed": 210168,
+        "test": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "ci": {
+        "confidence": 0.95,
+        "group_count": 8,
+        "intervals": {
+          "illicit_f1": {
+            "high": 0.090340848561241,
+            "low": -0.1349924853800256,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "illicit_pr_auc": {
+            "high": 0.05406250736526049,
+            "low": -0.23360645265988464,
+            "undefined_resamples": 0,
+            "valid_resamples": 2000
+          },
+          "mcc": {
+            "high": 0.07558349293710559,
+            "low": -0.2842653878539467,
+            "undefined_resamples": 56,
+            "valid_resamples": 1944
+          }
+        },
+        "method": "PAIRED_GROUP_PERCENTILE",
+        "resamples": 2000,
+        "seed": 210167
+      },
+      "comparison": {
+        "a": "cetra_rare_adapted",
+        "b": "cetra_motif_elliptic",
+        "dataset": "elliptic"
+      },
+      "elapsed_seconds": 67.45485410000038,
+      "id_checksum": "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+      "individual_intervals": [
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.16377467522992076,
+              "low": 0.031220087592336663,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.41666343251817783,
+              "low": 0.03053975195334837,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.09539544932611162,
+              "low": 0.04120958945267283,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf",
+          "resamples": 2000,
+          "seed": 210167
+        },
+        {
+          "confidence": 0.95,
+          "group_count": 8,
+          "intervals": {
+            "illicit_f1": {
+              "high": 0.2512111022898862,
+              "low": 0.0,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "illicit_pr_auc": {
+              "high": 0.6231808692339948,
+              "low": 0.01220378781903834,
+              "undefined_resamples": 0,
+              "valid_resamples": 2000
+            },
+            "mcc": {
+              "high": 0.3646502186619049,
+              "low": -0.003820479867656761,
+              "undefined_resamples": 56,
+              "valid_resamples": 1944
+            }
+          },
+          "method": "GROUP_PERCENTILE",
+          "model_id": "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6",
+          "resamples": 2000,
+          "seed": 210167
+        }
+      ],
+      "label_checksum": "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "paired_unit": "native_time_step",
+      "prediction_bindings": [
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf.predictions.npz",
+          "sha256": "c9df33d1efa6a229153badeaea9656cebcd0bbcb9094152022f60d6abd2c7428"
+        },
+        {
+          "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.predictions.npz",
+          "sha256": "15cb22a21333d84ae4181dff4ae1c92b26bada715e276d05530026caad6f3e81"
+        }
+      ],
+      "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.59765625
+      },
+      "run_id": "phase21-statistics-ca7678c205eacd31",
+      "sample_count": 8841,
+      "schema_version": "1.0.0",
+      "seed": 42,
+      "status": "VALID",
+      "test": {
+        "adjusted_p": 1.0,
+        "alternative": "two-sided",
+        "assumption": "model-score exchangeability within independently sampled groups",
+        "ci": {
+          "high": 0.05406250736526049,
+          "low": -0.23360645265988464,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "correction": "Holm_five_primary_comparisons",
+        "effect_size_ap": -0.13225469455861102,
+        "interpretation": "non-significance does not establish equivalence",
+        "paired_unit_count": 8,
+        "raw_p": 0.9155422288855573,
+        "relative_ap_difference": -0.37264390384816154,
+        "resamples": 2000,
+        "sample_count": 8841,
+        "seed": 210168,
+        "test": "PAIRED_GROUP_PERMUTATION"
+      }
+    }
+  ],
+  "inference_scope": "seed42_paired_predictions; five-seed distributions separate",
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "schema_version": "1.0.0",
+  "status": "PARTIAL_DATASET_COVERAGE"
+}

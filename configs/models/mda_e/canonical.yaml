@@ -1,0 +1,56 @@
+schema_version: 1.0.0
+sprint_id: MDA_E
+dataset_id: elliptic2
+task_id: elliptic2_subgraph_v1
+split_id: elliptic2_subgraph_random_v1
+primary_metric: illicit_pr_auc
+threshold: 0.5
+seeds: [42, 123, 3407]
+canonical_test_seed: 42
+test_policy: EXACTLY_ONCE_PER_FROZEN_CONFIGURATION
+context:
+  maximum_hops: 1
+  maximum_added_nodes: 16
+  maximum_edges: 64
+  direction_policy: incoming_and_outgoing
+  ordering_policy: node_id_then_source_target_tx_source_row
+  sampling_policy: NONE_DETERMINISTIC_TRUNCATION
+  missing_endpoint_policy: FAIL_CLOSED
+models:
+  feature_only_hgb:
+    learning_rate: 0.08
+    max_iter: 200
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+  node_graphsage:
+    hidden_dim: 48
+    layers: 2
+    epochs: 3
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+  node_edge_graphsage:
+    hidden_dim: 48
+    layers: 2
+    epochs: 3
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+controls: [prevalence, feature_only, real, no_edge, shuffled]
+no_edge_policy: source_self_message_preserves_edge_attributes_without_cross_node_propagation
+shuffle_policy: fixed_target_permutation_per_component_seed_preserves_source_and_edge_feature_row
+decision_rule:
+  frozen_before_test: true
+  audit_requirement: ALL_PASS
+  minimum_absolute_native_delta_over_prior_topology_limited: 0.005
+  minimum_real_pr_auc: 0.0340585
+  minimum_absolute_delta_over_feature_only: 0.005
+  minimum_absolute_delta_over_no_edge: 0.005
+  minimum_absolute_delta_over_shuffled: 0.005
+  minimum_relative_delta_over_each_control: 0.10
+  development_seed_requirement: all_three_deltas_positive_and_median_absolute_delta_at_least_0.005
+  compute_requirement: bounded_index_and_inference_complete_without_full_graph_materialization
+  rationale: >-
+    A five-point absolute PR-AUC lift is materially larger than MDA-D's sub-one-point topology
+    deltas; the relative floor guards against declaring tiny epsilon gains material. The real
+    model must also exceed 1.5 times the historical 0.022711 prevalence reference.

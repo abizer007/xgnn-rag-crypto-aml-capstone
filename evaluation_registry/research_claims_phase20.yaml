@@ -1,0 +1,37 @@
+schema_version: 1.0.0
+scope: ENGINEERING_ONLY
+claims:
+- id: C20-1
+  claim: Frozen package content is projected without recomputing scientific evidence
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: C20-2
+  claim: Display types separate saved risk, governance, explanation and source provenance
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: C20-3
+  claim: Unavailable content stays explicit and never becomes a replacement score
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: C20-4
+  claim: Evidence retains source metadata and candidate historical status
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: C20-5
+  claim: Append-only workflow feedback and redacted export preserve scientific packages
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: C20-6
+  claim: Automated view-model contracts are reproducible; actual UI testing is separately
+    gated
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+excluded_claims:
+- investigator effectiveness
+- human usability
+- production readiness
+- regulatory compliance
+- real-world crime detection
+runtime_scope: Automated engineering workflows only; human usability NOT_ASSESSED;
+  no scientific readiness.
+historical_evidence: evaluation_registry/phase20_history/research_claims_phase20.yaml

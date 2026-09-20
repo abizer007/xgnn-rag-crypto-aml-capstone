@@ -1,0 +1,467 @@
+{
+  "cold_start": null,
+  "full_pipeline_latency": null,
+  "historical_dashboard": {
+    "path": "evaluation_registry/phase20_performance.json",
+    "sha256": "c424b4f75aa5651c299a92980477a0aca6208b9891abe1c8b2603450224a5869"
+  },
+  "historical_pre_report_pipeline": {
+    "path": "evaluation_registry/phase19_profiling.json",
+    "sha256": "511fb02e9b24a538276efe21b8b9ddb2f1665233b81acfc10270a4f036c3eaad"
+  },
+  "memory_scope": "PROCESS_LIFETIME_PEAK_NOT_STAGE_INCREMENT",
+  "new_training_runs": [
+    {
+      "dataset": "elliptic",
+      "device": "cpu",
+      "inference_seconds": 0.03114689999983966,
+      "model": "feature_baseline",
+      "peak_cuda_allocated_mib": 0.0,
+      "peak_cuda_reserved_mib": 0.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1221.49609375
+      },
+      "run_id": "phase21-train-46531842b95d43c992",
+      "sample_count": 8841,
+      "seed": 13,
+      "training_seconds": 3.0205888000000414
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cpu",
+      "inference_seconds": 0.038043500000185304,
+      "model": "feature_baseline",
+      "peak_cuda_allocated_mib": 0.0,
+      "peak_cuda_reserved_mib": 0.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1221.49609375
+      },
+      "run_id": "phase21-train-3fcfb78427a7d07d7f",
+      "sample_count": 8841,
+      "seed": 29,
+      "training_seconds": 2.0221670000000813
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cpu",
+      "inference_seconds": 0.0340888000000632,
+      "model": "feature_baseline",
+      "peak_cuda_allocated_mib": 0.0,
+      "peak_cuda_reserved_mib": 0.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1221.49609375
+      },
+      "run_id": "phase21-train-9e02badc05983d31a6",
+      "sample_count": 8841,
+      "seed": 71,
+      "training_seconds": 1.6343817000001764
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cpu",
+      "inference_seconds": 0.040935500000159664,
+      "model": "feature_baseline",
+      "peak_cuda_allocated_mib": 0.0,
+      "peak_cuda_reserved_mib": 0.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1221.49609375
+      },
+      "run_id": "phase21-train-a8c65557d9e7f97fa2",
+      "sample_count": 8841,
+      "seed": 101,
+      "training_seconds": 1.6176715999999942
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.08442629999990459,
+      "model": "gcn",
+      "peak_cuda_allocated_mib": 494.84375,
+      "peak_cuda_reserved_mib": 552.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1668.33984375
+      },
+      "run_id": "phase21-train-62efea8f818d2fb88b",
+      "sample_count": 8841,
+      "seed": 13,
+      "training_seconds": 34.73995119999972
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.015916400000151043,
+      "model": "gcn",
+      "peak_cuda_allocated_mib": 494.77099609375,
+      "peak_cuda_reserved_mib": 554.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1669.24609375
+      },
+      "run_id": "phase21-train-4a4c4eb56191ac1c81",
+      "sample_count": 8841,
+      "seed": 29,
+      "training_seconds": 0.5580411000000822
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.015729100000044127,
+      "model": "gcn",
+      "peak_cuda_allocated_mib": 494.77099609375,
+      "peak_cuda_reserved_mib": 554.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1669.41796875
+      },
+      "run_id": "phase21-train-90c9cf8b56eb41cb20",
+      "sample_count": 8841,
+      "seed": 71,
+      "training_seconds": 0.19534119999980248
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.01459679999970831,
+      "model": "gcn",
+      "peak_cuda_allocated_mib": 494.77099609375,
+      "peak_cuda_reserved_mib": 554.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1669.46875
+      },
+      "run_id": "phase21-train-ada733d106e58b9c77",
+      "sample_count": 8841,
+      "seed": 101,
+      "training_seconds": 0.20035009999992326
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.01733349999994971,
+      "model": "temporal_gnn",
+      "peak_cuda_allocated_mib": 739.7373046875,
+      "peak_cuda_reserved_mib": 954.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1703.61328125
+      },
+      "run_id": "phase21-train-2e4b52bdd1e81f4d7c",
+      "sample_count": 8841,
+      "seed": 13,
+      "training_seconds": 2.1830439999998816
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.017046099999788566,
+      "model": "temporal_gnn",
+      "peak_cuda_allocated_mib": 742.8857421875,
+      "peak_cuda_reserved_mib": 954.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1703.93359375
+      },
+      "run_id": "phase21-train-68b9aa62f9c2150e56",
+      "sample_count": 8841,
+      "seed": 29,
+      "training_seconds": 0.6580466999998862
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.017081299999972543,
+      "model": "temporal_gnn",
+      "peak_cuda_allocated_mib": 742.8857421875,
+      "peak_cuda_reserved_mib": 954.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1703.95703125
+      },
+      "run_id": "phase21-train-dc8b02dc4714b01e78",
+      "sample_count": 8841,
+      "seed": 71,
+      "training_seconds": 0.6580462000001717
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.016941700000188575,
+      "model": "temporal_gnn",
+      "peak_cuda_allocated_mib": 742.8857421875,
+      "peak_cuda_reserved_mib": 954.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1703.96484375
+      },
+      "run_id": "phase21-train-e06f990ef2f0d7f90e",
+      "sample_count": 8841,
+      "seed": 101,
+      "training_seconds": 0.6681760000001304
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.02187050000020463,
+      "model": "cetra_motif_elliptic",
+      "peak_cuda_allocated_mib": 906.162109375,
+      "peak_cuda_reserved_mib": 1058.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1704.0234375
+      },
+      "run_id": "phase21-train-e7295b9bdbe344fe34",
+      "sample_count": 8841,
+      "seed": 13,
+      "training_seconds": 0.3555277999998907
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.02179759999989983,
+      "model": "cetra_motif_elliptic",
+      "peak_cuda_allocated_mib": 906.1875,
+      "peak_cuda_reserved_mib": 1158.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1704.046875
+      },
+      "run_id": "phase21-train-b4e90f6fecc9ffdd2a",
+      "sample_count": 8841,
+      "seed": 29,
+      "training_seconds": 0.2983699000001252
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.02184529999976803,
+      "model": "cetra_motif_elliptic",
+      "peak_cuda_allocated_mib": 906.1875,
+      "peak_cuda_reserved_mib": 1158.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1704.0859375
+      },
+      "run_id": "phase21-train-f29c91cae412fc931f",
+      "sample_count": 8841,
+      "seed": 71,
+      "training_seconds": 0.85282959999995
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.02156669999976657,
+      "model": "cetra_motif_elliptic",
+      "peak_cuda_allocated_mib": 906.1875,
+      "peak_cuda_reserved_mib": 1158.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1704.11328125
+      },
+      "run_id": "phase21-train-e0c47e00adda67f3c4",
+      "sample_count": 8841,
+      "seed": 101,
+      "training_seconds": 0.8467765000000327
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.021950199999992037,
+      "model": "cetra_rare_adapted",
+      "peak_cuda_allocated_mib": 906.1884765625,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1848.71875
+      },
+      "run_id": "phase21-train-cd82c4c3e4bc61b42e",
+      "sample_count": 8841,
+      "seed": 13,
+      "training_seconds": 4.394948000000113
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.021737000000030093,
+      "model": "cetra_rare_adapted",
+      "peak_cuda_allocated_mib": 906.1884765625,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1849.3984375
+      },
+      "run_id": "phase21-train-80e1484b157bfa97b4",
+      "sample_count": 8841,
+      "seed": 29,
+      "training_seconds": 0.5453361999998378
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.021849599999768543,
+      "model": "cetra_rare_adapted",
+      "peak_cuda_allocated_mib": 906.1884765625,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1849.51171875
+      },
+      "run_id": "phase21-train-765d3ebd9caf1b334c",
+      "sample_count": 8841,
+      "seed": 71,
+      "training_seconds": 0.5328898000002482
+    },
+    {
+      "dataset": "elliptic",
+      "device": "cuda",
+      "inference_seconds": 0.021936299999651965,
+      "model": "cetra_rare_adapted",
+      "peak_cuda_allocated_mib": 906.1884765625,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1849.75
+      },
+      "run_id": "phase21-train-11254b630acef24ee0",
+      "sample_count": 8841,
+      "seed": 101,
+      "training_seconds": 0.6043528000000151
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.06931560000020909,
+      "model": "random_forest",
+      "peak_cuda_allocated_mib": 180.98974609375,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1863.32421875
+      },
+      "run_id": "phase21-train-b69b049bdc229c1f4c",
+      "sample_count": 703,
+      "seed": 13,
+      "training_seconds": 1.175400300000092
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.08022100000016508,
+      "model": "random_forest",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1863.546875
+      },
+      "run_id": "phase21-train-87d2806de30d000bf1",
+      "sample_count": 703,
+      "seed": 29,
+      "training_seconds": 1.023006300000361
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.0701429000000644,
+      "model": "random_forest",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1863.55859375
+      },
+      "run_id": "phase21-train-86d2b9d33c926f4245",
+      "sample_count": 703,
+      "seed": 71,
+      "training_seconds": 1.0333623999999872
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.0693063999997321,
+      "model": "random_forest",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1864.578125
+      },
+      "run_id": "phase21-train-27d92149602e68d1c7",
+      "sample_count": 703,
+      "seed": 101,
+      "training_seconds": 1.0100744000001214
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.012121700000079727,
+      "model": "histogram_gradient_boosting",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1864.578125
+      },
+      "run_id": "phase21-train-1a443dc17ec0801414",
+      "sample_count": 703,
+      "seed": 13,
+      "training_seconds": 4.255326599999989
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.012874100000317412,
+      "model": "histogram_gradient_boosting",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1864.578125
+      },
+      "run_id": "phase21-train-c9397a9e88c2f29e19",
+      "sample_count": 703,
+      "seed": 29,
+      "training_seconds": 4.103009800000109
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.017835500000273896,
+      "model": "histogram_gradient_boosting",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1864.578125
+      },
+      "run_id": "phase21-train-c8bcd5bf38e6342a77",
+      "sample_count": 703,
+      "seed": 71,
+      "training_seconds": 4.331795900000088
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "device": "cpu",
+      "inference_seconds": 0.015079900000273483,
+      "model": "histogram_gradient_boosting",
+      "peak_cuda_allocated_mib": 180.88623046875,
+      "peak_cuda_reserved_mib": 1160.0,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1864.578125
+      },
+      "run_id": "phase21-train-96ef876ea541f2dbc5",
+      "sample_count": 703,
+      "seed": 101,
+      "training_seconds": 4.429185199999665
+    }
+  ],
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "reason": "no real generated reports; measured model batches do not establish full-pipeline latency",
+  "schema_version": "1.0.0",
+  "status": "PARTIAL"
+}

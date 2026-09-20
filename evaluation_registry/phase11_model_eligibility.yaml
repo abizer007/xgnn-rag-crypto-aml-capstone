@@ -1,0 +1,23 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+phase: 11
+models:
+  ethereum_hgb:
+    status: ELIGIBLE
+    role: SUPPORTED_REAL_DATA_FEATURE_MODEL
+    limitations:
+    - SOURCE_CONSTRUCTED_BENCHMARK
+    - PARTIAL_FEATURE_SEMANTICS
+  elliptic2_feature_hgb:
+    status: ELIGIBLE
+    probability_output: true
+    calibration_development_artifact: artifacts/mda_f/predictions/f0-validation.npz
+  elliptic2_topology_free_native_context:
+    status: ELIGIBLE
+    probability_output: true
+    calibration_development_artifact: artifacts/mda_f/predictions/f1-validation.npz
+    semantic_limitation: SEMANTIC_PROVENANCE_UNRESOLVED
+  elliptic_feature_hgb:
+    status: HISTORICAL_EVIDENCE_PROTOCOL_REVIEW_REQUIRED
+  amlsim_models:
+    status: SYNTHETIC_ONLY_SEPARATE_GOVERNANCE_ROLE

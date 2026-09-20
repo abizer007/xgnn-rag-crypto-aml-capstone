@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "provider_evaluation",
+  "payload": {
+    "run_id": "phase17-provisional-v1-runtime-ready",
+    "local": {
+      "cases_attempted": 6,
+      "cases_completed": 0,
+      "schema_valid_first_pass": 0,
+      "parse_failures": 0,
+      "failure_count": 6,
+      "fixture": {
+        "provider_id": "local_transformers",
+        "model_id": "Qwen/Qwen3-1.7B",
+        "case_id_hash": "fixture-ethereum",
+        "attempted": true,
+        "parse_success": true,
+        "schema_valid": true,
+        "required_field_completeness": true,
+        "invalid_citation_ids": 0,
+        "native_schema_enforcement": false,
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "failure": null,
+        "input_tokens": 1591,
+        "output_tokens": 390,
+        "latency_seconds": 26.05035439998028,
+        "tokens_per_second": 14.97100553842351,
+        "peak_allocated_vram_mib": 3909.0400390625,
+        "peak_reserved_vram_mib": 3982.0,
+        "api_cost_usd": null,
+        "output_cap_reached": false,
+        "output_sha256": "3257063c24db450759ec435c1e5090b48a14a8120883f34018fa1c0d3cbd74e7"
+      },
+      "latency_mean_seconds": null,
+      "latency_median_seconds": null,
+      "latency_p95_seconds": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "runtime": {
+        "dtype": "torch.bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "device": "cuda:0",
+        "transformers": "4.57.1",
+        "torch": "2.8.0+cu128",
+        "load_seconds": 80.25559230000363
+      },
+      "execution_status": "LOCAL_RESOURCE_BLOCKED",
+      "oom_count": null,
+      "fallback_count": 0,
+      "provider_failures": 6,
+      "outputs_received": 0,
+      "schema_valid_attempt_rate": 0.0,
+      "schema_valid_received_output_rate": null,
+      "token_statistics_status": "UNAVAILABLE_PROVIDER_FAILED_BEFORE_USAGE_CAPTURE",
+      "confirmed_diagnostic_oom_count": 1,
+      "diagnostic_provider_calls": 1,
+      "total_provider_calls_including_fixture_and_diagnostic": 8,
+      "canonical_provider_calls": 6,
+      "confirmed_diagnostic_error": "CUDA error: out of memory",
+      "correction_note": "Original six errors retain AcceleratorError; no provider output was received, so these are not JSON parse failures. OOM confirmed by one separate unchanged-context diagnostic. Initial error stages were not captured."
+    },
+    "api": {
+      "provider_type": "OPENAI_RESPONSES",
+      "model_id": "gpt-5.6-luna",
+      "availability_documentation": "https://developers.openai.com/api/docs/models/gpt-5.6-luna",
+      "availability_verified_date": "2026-09-09",
+      "native_schema_enforcement": true,
+      "credential_present": false,
+      "execution_status": "API_EXECUTION_BLOCKED_NO_CREDENTIAL",
+      "real_context_status": "API_REAL_CONTEXT_EXECUTION_BLOCKED_RIGHTS",
+      "rights_basis": "knowledge_registry/phase12_v2_sources.json; PERMITTED_LOCAL_RESEARCH_ONLY",
+      "rights_registry_sha256": "c685d489be0391cab2aa328df01891c02a01ad52e1e1aec2dd0c41b43a51b0b5",
+      "fixture_testing": "MOCK_TRANSPORT_ONLY_NOT_PROVIDER_EXECUTION",
+      "store": false,
+      "tools": [],
+      "cost": "UNAVAILABLE_NO_API_EXECUTION"
+    },
+    "scope": "ENGINEERING_ONLY_NO_REPORT_QUALITY_RANKING"
+  }
+}

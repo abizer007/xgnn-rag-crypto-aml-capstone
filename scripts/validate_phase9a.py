@@ -30,6 +30,12 @@ def _json(path: str) -> dict[str, Any]:
     return cast(dict[str, Any], value)
 
 
+def _canonical_text_sha256(path: Path) -> str:
+    """Hash tracked text with repository-canonical LF line endings."""
+    text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def validate() -> list[str]:
     """Return Phase 9A contract errors; an empty result means success."""
     errors: list[str] = []
@@ -120,7 +126,7 @@ def validate() -> list[str]:
             path = ROOT / str(entry["artifact"])
             if not path.is_file():
                 errors.append(f"tracked artifact missing: {entry['artifact']}")
-            elif hashlib.sha256(path.read_bytes()).hexdigest() != entry.get("sha256"):
+            elif _canonical_text_sha256(path) != entry.get("sha256"):
                 errors.append(f"tracked artifact checksum mismatch: {entry['artifact']}")
     return errors
 

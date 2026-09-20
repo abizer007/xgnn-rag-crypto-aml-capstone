@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase18_comparison/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "const": "IMPLEMENTATION_ONLY_NO_REAL_COMPARISON"
+    },
+    "conditions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "condition": {
+            "enum": [
+              "MODEL_ONLY",
+              "LLM_ONLY",
+              "MODEL_PLUS_RAG"
+            ]
+          },
+          "case_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "common_facts_fingerprint": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "context": {
+            "type": "object"
+          },
+          "generation_method": {
+            "enum": [
+              "DETERMINISTIC_NON_LLM",
+              "BOUNDED_LLM_FUTURE_ONLY"
+            ]
+          },
+          "output_schema_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "max_output_tokens": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "tools_allowed": {
+            "const": false
+          },
+          "web_allowed": {
+            "const": false
+          }
+        },
+        "required": [
+          "condition",
+          "case_fingerprint",
+          "common_facts_fingerprint",
+          "context",
+          "generation_method",
+          "output_schema_id",
+          "max_output_tokens",
+          "tools_allowed",
+          "web_allowed"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "status",
+    "conditions"
+  ]
+}

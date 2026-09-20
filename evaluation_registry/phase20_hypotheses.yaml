@@ -1,0 +1,32 @@
+schema_version: 1.0.0
+hypotheses:
+- id: H20.1
+  statement: Frozen package content is projected without recomputing scientific evidence
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: H20.2
+  statement: Display types separate saved risk, governance, explanation and source
+    provenance
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: H20.3
+  statement: Unavailable content stays explicit and never becomes a replacement score
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: H20.4
+  statement: Evidence retains source metadata and candidate historical status
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: H20.5
+  statement: Append-only workflow feedback and redacted export preserve scientific
+    packages
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+- id: H20.6
+  statement: Automated view-model contracts are reproducible; actual UI testing is
+    separately gated
+  status: SUPPORTED_ENGINEERING_RUNTIME
+  evidence: tests/test_phase20.py; tests/test_phase20_app.py; evaluation_registry/phase20_verification.json
+runtime_scope: Automated engineering workflows only; human usability NOT_ASSESSED;
+  no scientific readiness.
+historical_evidence: evaluation_registry/phase20_history/phase20_hypotheses.yaml

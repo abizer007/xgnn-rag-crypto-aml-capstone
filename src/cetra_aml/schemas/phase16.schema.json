@@ -1,0 +1,1001 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase16/1.0.0",
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "candidate_id": {
+          "type": "string"
+        },
+        "query_id": {
+          "type": "string"
+        },
+        "query_text": {
+          "type": "string"
+        },
+        "dataset": {
+          "type": "string"
+        },
+        "evidence_text": {
+          "type": "string"
+        },
+        "source_authority": {
+          "type": "string"
+        },
+        "source_title": {
+          "type": "string"
+        },
+        "currentness": {
+          "type": "string"
+        },
+        "procedural_status": {
+          "type": "string"
+        },
+        "section_caution": {
+          "type": "string"
+        },
+        "publication_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "section": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "candidate_id",
+        "query_id",
+        "query_text",
+        "dataset",
+        "evidence_text",
+        "source_authority",
+        "source_title",
+        "currentness",
+        "procedural_status",
+        "section_caution",
+        "publication_date",
+        "pages",
+        "section"
+      ]
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "annotator": {
+          "enum": [
+            "ANN_A",
+            "ANN_B",
+            "ADJUDICATOR"
+          ]
+        },
+        "candidate_id": {
+          "type": "string"
+        },
+        "judgment": {
+          "enum": [
+            0,
+            1,
+            2,
+            3,
+            "X"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "protocol_fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "previous_checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "annotator",
+        "candidate_id",
+        "judgment",
+        "note",
+        "timestamp",
+        "protocol_fingerprint",
+        "position",
+        "previous_checksum"
+      ]
+    },
+    "manifest": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "status": {
+          "const": "ANNOTATION_REQUIRED"
+        },
+        "protocol_fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "PRIMARY": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "DEPTH_AUDIT": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "SENSITIVITY": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "CORPUS_VERSION": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "PRIMARY",
+            "DEPTH_AUDIT",
+            "SENSITIVITY",
+            "CORPUS_VERSION"
+          ]
+        },
+        "total_items": {
+          "type": "integer"
+        },
+        "per_annotator": {
+          "type": "integer"
+        },
+        "two_annotator_total": {
+          "type": "integer"
+        },
+        "judgments": {
+          "const": 0
+        },
+        "blinding_validated": {
+          "const": true
+        },
+        "candidate_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          }
+        },
+        "package_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "mapping_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "status",
+        "protocol_fingerprint",
+        "counts",
+        "total_items",
+        "per_annotator",
+        "two_annotator_total",
+        "judgments",
+        "blinding_validated",
+        "candidate_ids",
+        "package_sha256",
+        "mapping_sha256"
+      ]
+    },
+    "session": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "annotator": {
+          "enum": [
+            "ANN_A",
+            "ANN_B",
+            "ADJUDICATOR"
+          ]
+        },
+        "protocol_fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "human_attestation": {
+          "const": true
+        },
+        "independent_attestation": {
+          "const": true
+        },
+        "person_token_hash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "required": [
+        "schema_version",
+        "annotator",
+        "protocol_fingerprint",
+        "started_at",
+        "human_attestation",
+        "independent_attestation",
+        "person_token_hash"
+      ]
+    },
+    "protocol": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "protocol_id": {
+          "type": "string"
+        },
+        "freeze_timestamp": {
+          "type": "string"
+        },
+        "plan_fingerprint": {
+          "type": "string"
+        },
+        "secondary_fingerprint": {
+          "type": "string"
+        },
+        "scale": {
+          "type": "object",
+          "properties": {
+            "0": {
+              "type": "string"
+            },
+            "1": {
+              "type": "string"
+            },
+            "2": {
+              "type": "string"
+            },
+            "3": {
+              "type": "string"
+            },
+            "X": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "X"
+          ],
+          "additionalProperties": false
+        },
+        "binary_threshold": {
+          "type": "integer"
+        },
+        "gains": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "K": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "primary_metric": {
+          "type": "string"
+        },
+        "secondary_metrics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "metric_formulas": {
+          "type": "object",
+          "properties": {
+            "Precision@K": {
+              "type": "string"
+            },
+            "POOLED_RECALL@K": {
+              "type": "string"
+            },
+            "DCG@K": {
+              "type": "string"
+            },
+            "IDCG@K": {
+              "type": "string"
+            },
+            "nDCG@K": {
+              "type": "string"
+            },
+            "MRR@5": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "Precision@K",
+            "POOLED_RECALL@K",
+            "DCG@K",
+            "IDCG@K",
+            "nDCG@K",
+            "MRR@5"
+          ],
+          "additionalProperties": false
+        },
+        "pool_denominator": {
+          "type": "string"
+        },
+        "annotators": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "independence": {
+          "type": "string"
+        },
+        "adjudication": {
+          "type": "string"
+        },
+        "agreement": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "bootstrap": {
+          "type": "object",
+          "properties": {
+            "seed": {
+              "type": "integer"
+            },
+            "replicates": {
+              "type": "integer"
+            },
+            "confidence": {
+              "type": "number"
+            },
+            "unit": {
+              "type": "string"
+            },
+            "claims": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "seed",
+            "replicates",
+            "confidence",
+            "unit",
+            "claims"
+          ],
+          "additionalProperties": false
+        },
+        "depth_gate": {
+          "type": "object",
+          "properties": {
+            "binary_rate_strictly_greater_than": {
+              "type": "number"
+            },
+            "grade3_query_count_at_least": {
+              "type": "integer"
+            },
+            "action": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "binary_rate_strictly_greater_than",
+            "grade3_query_count_at_least",
+            "action"
+          ],
+          "additionalProperties": false
+        },
+        "P108": {
+          "type": "string"
+        },
+        "secondary_pairs": {
+          "type": "object",
+          "properties": {
+            "ethereum": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "elliptic2": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "amlsim": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "ethereum",
+            "elliptic2",
+            "amlsim"
+          ],
+          "additionalProperties": false
+        },
+        "selection": {
+          "type": "object",
+          "properties": {
+            "hierarchy": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "effectiveness_tolerance_absolute": {
+              "type": "number"
+            },
+            "complexity_order": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "hierarchy",
+            "effectiveness_tolerance_absolute",
+            "complexity_order"
+          ],
+          "additionalProperties": false
+        },
+        "rights": {
+          "type": "string"
+        },
+        "package_sha256": {
+          "type": "string"
+        },
+        "mapping_sha256": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "protocol_id",
+        "freeze_timestamp",
+        "plan_fingerprint",
+        "secondary_fingerprint",
+        "scale",
+        "binary_threshold",
+        "gains",
+        "K",
+        "primary_metric",
+        "secondary_metrics",
+        "metric_formulas",
+        "pool_denominator",
+        "annotators",
+        "independence",
+        "adjudication",
+        "agreement",
+        "bootstrap",
+        "depth_gate",
+        "P108",
+        "secondary_pairs",
+        "selection",
+        "rights",
+        "package_sha256",
+        "mapping_sha256",
+        "fingerprint"
+      ],
+      "additionalProperties": false
+    },
+    "plan": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "frozen_at": {
+          "type": "string"
+        },
+        "query_fingerprint": {
+          "type": "string"
+        },
+        "bindings": {
+          "type": "object",
+          "properties": {
+            "knowledge_registry/phase12_snapshot.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase12_v2_snapshot.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase15_query_snapshot.json": {
+              "type": "string"
+            },
+            "evaluation_registry/phase15_retrieval_results.json": {
+              "type": "string"
+            },
+            "evaluation_registry/phase16_candidate_pool_manifest.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase15_cases.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase15_queries.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase15_retrieval_routes.json": {
+              "type": "string"
+            },
+            "evaluation_registry/phase15_capability_matrix.yaml": {
+              "type": "string"
+            },
+            "knowledge_registry/phase15_templates.json": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "knowledge_registry/phase12_snapshot.json",
+            "knowledge_registry/phase12_v2_snapshot.json",
+            "knowledge_registry/phase15_query_snapshot.json",
+            "evaluation_registry/phase15_retrieval_results.json",
+            "evaluation_registry/phase16_candidate_pool_manifest.json",
+            "knowledge_registry/phase15_cases.json",
+            "knowledge_registry/phase15_queries.json",
+            "knowledge_registry/phase15_retrieval_routes.json",
+            "evaluation_registry/phase15_capability_matrix.yaml",
+            "knowledge_registry/phase15_templates.json"
+          ],
+          "additionalProperties": false
+        },
+        "subset": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "selection": {
+          "type": "string"
+        },
+        "depth_subset": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "variants": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "query_id": {
+                "type": "string"
+              },
+              "canonical_query_id": {
+                "type": "string"
+              },
+              "case_id": {
+                "type": "string"
+              },
+              "dataset": {
+                "type": "string"
+              },
+              "family": {
+                "type": "string"
+              },
+              "variant": {
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              },
+              "route": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "query_id",
+              "canonical_query_id",
+              "case_id",
+              "dataset",
+              "family",
+              "variant",
+              "text",
+              "route"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "v1_acquired_source_checksums": {
+          "type": "object",
+          "properties": {
+            "OFAC_VC_GUIDANCE_2021": {
+              "type": "string"
+            },
+            "OFAC_VC_FAQS": {
+              "type": "string"
+            },
+            "FINCEN_CVC_GUIDANCE_2019": {
+              "type": "string"
+            },
+            "FINCEN_CVC_ADVISORY_2019": {
+              "type": "string"
+            },
+            "FINCEN_SCAM_ALERT_2026": {
+              "type": "string"
+            },
+            "FINCEN_KIOSK_2025": {
+              "type": "string"
+            },
+            "FINCEN_SCAM_TRENDS_2026": {
+              "type": "string"
+            },
+            "FINCEN_PAXFUL_2025": {
+              "type": "string"
+            },
+            "DOJ_HUIONE_2026": {
+              "type": "string"
+            },
+            "OFAC_SDN": {
+              "type": "string"
+            },
+            "OFAC_NON_SDN": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "OFAC_VC_GUIDANCE_2021",
+            "OFAC_VC_FAQS",
+            "FINCEN_CVC_GUIDANCE_2019",
+            "FINCEN_CVC_ADVISORY_2019",
+            "FINCEN_SCAM_ALERT_2026",
+            "FINCEN_KIOSK_2025",
+            "FINCEN_SCAM_TRENDS_2026",
+            "FINCEN_PAXFUL_2025",
+            "DOJ_HUIONE_2026",
+            "OFAC_SDN",
+            "OFAC_NON_SDN"
+          ],
+          "additionalProperties": false
+        },
+        "version_design": {
+          "type": "string"
+        },
+        "qrel_transfer": {
+          "type": "string"
+        },
+        "primary_pool": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "frozen_at",
+        "query_fingerprint",
+        "bindings",
+        "subset",
+        "selection",
+        "depth_subset",
+        "variants",
+        "v1_acquired_source_checksums",
+        "version_design",
+        "qrel_transfer",
+        "primary_pool",
+        "fingerprint"
+      ],
+      "additionalProperties": false
+    },
+    "secondary": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "type": "string"
+        },
+        "plan_fingerprint": {
+          "type": "string"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "query_id",
+              "lane",
+              "route",
+              "method",
+              "result",
+              "executed_at"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "query_id": {
+                "type": "string"
+              },
+              "lane": {
+                "enum": [
+                  "SENSITIVITY",
+                  "CORPUS_VERSION"
+                ]
+              },
+              "route": {
+                "const": "REGULATION_TYPOLOGY"
+              },
+              "method": {
+                "enum": [
+                  "bm25",
+                  "dense",
+                  "hybrid",
+                  "hybrid_reranked"
+                ]
+              },
+              "result": {
+                "type": "object"
+              },
+              "executed_at": {
+                "type": "string",
+                "format": "date-time"
+              }
+            }
+          }
+        },
+        "compute": {
+          "type": "object",
+          "properties": {
+            "query_encodes": {
+              "type": "integer"
+            },
+            "embedding": {
+              "type": "object",
+              "properties": {
+                "device": {
+                  "type": "string"
+                },
+                "gpu": {
+                  "type": "string"
+                },
+                "torch": {
+                  "type": "string"
+                },
+                "cuda_runtime": {
+                  "type": "string"
+                },
+                "dtype": {
+                  "type": "string"
+                },
+                "batch_size": {
+                  "type": "integer"
+                },
+                "oom_count": {
+                  "type": "integer"
+                },
+                "backoffs": {
+                  "type": "array"
+                },
+                "model_calls": {
+                  "type": "integer"
+                },
+                "seconds": {
+                  "type": "number"
+                },
+                "peak_allocated_bytes": {
+                  "type": "integer"
+                },
+                "peak_reserved_bytes": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "device",
+                "gpu",
+                "torch",
+                "cuda_runtime",
+                "dtype",
+                "batch_size",
+                "oom_count",
+                "backoffs",
+                "model_calls",
+                "seconds",
+                "peak_allocated_bytes",
+                "peak_reserved_bytes"
+              ],
+              "additionalProperties": false
+            },
+            "reranker_pairs_this_execution": {
+              "type": "integer"
+            },
+            "reranker": {
+              "type": "object",
+              "properties": {
+                "device": {
+                  "type": "string"
+                },
+                "gpu": {
+                  "type": "string"
+                },
+                "torch": {
+                  "type": "string"
+                },
+                "cuda_runtime": {
+                  "type": "string"
+                },
+                "dtype": {
+                  "type": "string"
+                },
+                "batch_size": {
+                  "type": "integer"
+                },
+                "oom_count": {
+                  "type": "integer"
+                },
+                "backoffs": {
+                  "type": "array"
+                },
+                "model_calls": {
+                  "type": "integer"
+                },
+                "seconds": {
+                  "type": "number"
+                },
+                "peak_allocated_bytes": {
+                  "type": "integer"
+                },
+                "peak_reserved_bytes": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "device",
+                "gpu",
+                "torch",
+                "cuda_runtime",
+                "dtype",
+                "batch_size",
+                "oom_count",
+                "backoffs",
+                "model_calls",
+                "seconds",
+                "peak_allocated_bytes",
+                "peak_reserved_bytes"
+              ],
+              "additionalProperties": false
+            },
+            "canonical_reruns": {
+              "type": "integer"
+            },
+            "training": {
+              "type": "integer"
+            },
+            "predictive_inference": {
+              "type": "integer"
+            },
+            "SHAP": {
+              "type": "integer"
+            },
+            "calibration": {
+              "type": "integer"
+            },
+            "LLM": {
+              "type": "integer"
+            },
+            "downloads": {
+              "type": "integer"
+            },
+            "source_reparse": {
+              "type": "integer"
+            },
+            "embedding_rebuild": {
+              "type": "integer"
+            },
+            "canonical_index_rebuild": {
+              "type": "integer"
+            },
+            "analysis_subset_BM25_build": {
+              "type": "integer"
+            },
+            "analysis_subset_FAISS_build": {
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query_encodes",
+            "embedding",
+            "reranker_pairs_this_execution",
+            "reranker",
+            "canonical_reruns",
+            "training",
+            "predictive_inference",
+            "SHAP",
+            "calibration",
+            "LLM",
+            "downloads",
+            "source_reparse",
+            "embedding_rebuild",
+            "canonical_index_rebuild",
+            "analysis_subset_BM25_build",
+            "analysis_subset_FAISS_build"
+          ],
+          "additionalProperties": false
+        },
+        "v1_narrative_chunks": {
+          "type": "integer"
+        },
+        "v1_route_chunks": {
+          "type": "integer"
+        },
+        "canonical_route_chunks": {
+          "type": "integer"
+        },
+        "fingerprint": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "plan_fingerprint",
+        "records",
+        "compute",
+        "v1_narrative_chunks",
+        "v1_route_chunks",
+        "canonical_route_chunks",
+        "fingerprint"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

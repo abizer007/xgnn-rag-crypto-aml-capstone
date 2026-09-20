@@ -20,7 +20,17 @@ import yaml
 from cetra_aml.data.models import JsonRecord
 
 INFRASTRUCTURE_FOLDERS = frozenset(
-    {"cache", "downloads", "generated", "interim", "manifests", "prepared", "processed", "raw"}
+    {
+        "cache",
+        "downloads",
+        "generated",
+        "interim",
+        "knowledge",
+        "manifests",
+        "prepared",
+        "processed",
+        "raw",
+    }
 )
 URL_RE = re.compile(r"https?://[^\s]+", re.IGNORECASE)
 

@@ -1,0 +1,33 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+allowed_statuses:
+- HYPOTHESIS
+- SUPPORTED_DEVELOPMENT
+- SUPPORTED_SINGLE_SEED_TEST
+- NOT_SUPPORTED
+- INCONCLUSIVE
+- FAILED_PROVENANCE_AUDIT
+hypotheses:
+  H-F1:
+    statement: The selected topology-free model materially exceeds Elliptic2 prevalence on the fixed canonical test.
+    status: SUPPORTED_SINGLE_SEED_TEST
+  H-F2:
+    statement: The topology-free node+edge representation consistently exceeds topology-free node-only on validation
+      across all preregistered seeds.
+    status: NOT_SUPPORTED
+  H-F3:
+    statement: The topology-free neural representation materially exceeds the feature-only HGB baseline on the fixed
+      canonical test.
+    status: SUPPORTED_SINGLE_SEED_TEST
+  H-F4:
+    statement: No direct target-label, identifier, split-membership, or known annotation proxy is present in the
+      model feature path.
+    status: SUPPORTED_DEVELOPMENT
+  H-F5:
+    statement: Predictive signal is not completely reducible to one feature or one obvious source identifier or
+      proxy.
+    status: SUPPORTED_DEVELOPMENT
+  H-F6:
+    statement: Elliptic2 topology-free evidence is suitable for Phase 11 calibration and governance.
+    status: SUPPORTED_SINGLE_SEED_TEST
+evidence_scope: MDA_F_DEVELOPMENT_AND_SINGLE_CANONICAL_TEST

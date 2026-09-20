@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase16-20260908T115122083749",
+  "hypothesis": "Human-judged frozen retrieval evaluation",
+  "changed_variable": "Preregistered secondary query form and corpus membership only",
+  "expected_observation": "Blinded independent human judgments required",
+  "stopping_rule": "Fail closed on lineage or human gate",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "5531ab873520a6490c35c558af94e0e86c2b83aae439b34235a56317fdab807e",
+  "dataset_checksum": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+  "split_identifier": "FROZEN_PHASE15_QUERY_BENCHMARK",
+  "feature_manifest_identifier": "evaluation_registry/phase16_analysis_plan.json",
+  "seed": 1600,
+  "model": "Frozen Phase14 retrieval models for secondary preparation only",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "NOT_APPLICABLE",
+  "hardware": "CPU; CUDA model details and peaks in phase16_secondary_retrieval.json when executed",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-08T11:51:22.083749+00:00",
+  "end_time": "2026-09-08T11:51:29.432268+00:00",
+  "elapsed_time": 7.348173400008818,
+  "peak_ram": 72.91520404815674,
+  "peak_ram_scope": "TRACEMALLOC_PYTHON_ALLOCATIONS_MIB_NOT_PROCESS_RSS",
+  "peak_vram": 0.0,
+  "checkpoint_path": "data/knowledge/phase14-models",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "NOT_APPLICABLE",
+  "retrieval_outputs_path": "evaluation_registry/phase16_secondary_retrieval.json",
+  "metrics": {
+    "outcome": {
+      "schema_version": "1.0.0",
+      "stage": "ANNOTATION_REQUIRED",
+      "decision": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+      "counts": {
+        "PRIMARY": 734,
+        "DEPTH_AUDIT": 150,
+        "SENSITIVITY": 362,
+        "CORPUS_VERSION": 119
+      },
+      "per_annotator": 1365,
+      "two_annotator_total": 2730,
+      "judgments_observed": {
+        "ANN_A": 0,
+        "ANN_B": 0
+      },
+      "ledger": {
+        "complete": 81,
+        "PARTIAL": 4,
+        "planned": 113,
+        "partial": 2
+      },
+      "task_statuses": {
+        "P103": "planned",
+        "P104": "planned",
+        "P105": "planned",
+        "P106": "planned",
+        "P107": "planned",
+        "P108": "planned"
+      },
+      "phase17_ready": false,
+      "compute": {
+        "query_encodes": 30,
+        "embedding": {
+          "device": "cuda",
+          "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+          "torch": "2.8.0+cu128",
+          "cuda_runtime": "12.8",
+          "dtype": "float32",
+          "batch_size": 4,
+          "oom_count": 0,
+          "backoffs": [],
+          "model_calls": 1,
+          "seconds": 4.862073900003452,
+          "peak_allocated_bytes": 634603520,
+          "peak_reserved_bytes": 645922816
+        },
+        "reranker_pairs_this_execution": 1500,
+        "reranker": {
+          "device": "cuda",
+          "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+          "torch": "2.8.0+cu128",
+          "cuda_runtime": "12.8",
+          "dtype": "float32",
+          "batch_size": 1,
+          "oom_count": 0,
+          "backoffs": [],
+          "model_calls": 1500,
+          "seconds": 321.2352501999994,
+          "peak_allocated_bytes": 2342817280,
+          "peak_reserved_bytes": 2499805184
+        },
+        "canonical_reruns": 0,
+        "training": 0,
+        "predictive_inference": 0,
+        "SHAP": 0,
+        "calibration": 0,
+        "LLM": 0,
+        "downloads": 0,
+        "source_reparse": 0,
+        "embedding_rebuild": 0,
+        "canonical_index_rebuild": 0,
+        "analysis_subset_BM25_build": 1,
+        "analysis_subset_FAISS_build": 1
+      },
+      "quality_claims": "NOT_EVALUATED_HUMAN_REQUIRED"
+    }
+  },
+  "failure_status": "SUCCEEDED",
+  "artifacts": {
+    "failure": null,
+    "vram_measurement": "per-model statistics in secondary retrieval artifact; no fabricated process peak"
+  },
+  "phase_boundary": "PHASE_16_HUMAN_GATED_RETRIEVAL_EVALUATION"
+}

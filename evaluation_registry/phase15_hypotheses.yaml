@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "hypotheses",
+  "payload": [
+    {
+      "id": "H15.1",
+      "statement": "Supported queries are deterministic and use inference-time evidence only.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.2",
+      "statement": "Real prediction baselines require no restoration of AMLSim outputs.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.3",
+      "statement": "Structural summaries assign no semantics to anonymous native fields.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.4",
+      "statement": "Saved Ethereum TreeSHAP conditions queries without recomputation or causal interpretation; unverified feature names are withheld.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.5",
+      "statement": "Registered AMLSim motifs remain synthetic structural indicators.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.6",
+      "statement": "Saved Phase11 governance conditions real-data queries without changing scores.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.7",
+      "statement": "Three source routes preserve citation lineage.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    },
+    {
+      "id": "H15.8",
+      "statement": "Primary candidate pools are frozen before human judgments.",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": [
+        "evaluation_registry/phase15_retrieval_results.json",
+        "evaluation_registry/phase16_candidate_pool_manifest.json"
+      ],
+      "retrieval_quality_claim": false
+    }
+  ]
+}

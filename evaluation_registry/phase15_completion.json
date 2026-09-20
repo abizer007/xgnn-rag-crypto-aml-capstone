@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_bindings": {
+    "evaluation_registry/phase15_retrieval_results.json": "e1e583cd7864ee7ea4b203ce5d178760ddfe83db669281297f214fe41b1b22e0",
+    "evaluation_registry/phase16_candidate_pool_manifest.json": "77716ed7eee0e21cb58afe675604368c805baa95b659dc67b7bab08208d52a2b",
+    "evaluation_registry/phase15_query_leakage_audit.yaml": "c565d46c81cb6f57669b2232398a5794f62b0f9294812b8fd27d7e0bbb6238d5",
+    "evaluation_registry/phase15_hypotheses.yaml": "7ff33a3b8f5642b48605b410d4a30035e274a198edd042e1fc002ad71af0e8d2",
+    "evaluation_registry/research_claims_phase15.yaml": "5b64f612853deb4cd85759bb1db39a828e7563ddb7c5e2feacc8c8f06c377203"
+  },
+  "decision": "QUERY-PATH-2 — READY_WITH_GRAPH_EXPLANATION_GAP",
+  "readiness": "READY",
+  "task_statuses": {
+    "P094": "complete",
+    "P095": "complete",
+    "P096": "partial",
+    "P097": "complete",
+    "P098": "complete",
+    "P099": "complete",
+    "P100": "complete",
+    "P101": "complete",
+    "P102": "complete"
+  },
+  "ledger": {
+    "complete": 81,
+    "PARTIAL": 4,
+    "planned": 113,
+    "partial": 2
+  },
+  "validation": {
+    "status": "READY",
+    "queries": 48,
+    "method_runs": 228,
+    "parent_bindings_checked": 25,
+    "orphan_ids": 0,
+    "anchor_failures": 0,
+    "source_checksum_mismatches": 0,
+    "leakage_violations": 0
+  }
+}

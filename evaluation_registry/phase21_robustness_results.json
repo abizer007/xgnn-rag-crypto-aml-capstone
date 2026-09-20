@@ -1,0 +1,314 @@
+{
+  "graph_robustness": "HISTORICAL_PHASE7_ONLY",
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "results": [
+    {
+      "absolute_delta": -0.0018209892128117078,
+      "changed_record_count": 590,
+      "changed_value_count": 1176,
+      "clean_ap": 0.996220139646435,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.13683249999985492,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.033462621567698046,
+        "confusion_matrix": {
+          "fn": 8,
+          "fp": 12,
+          "tn": 363,
+          "tp": 320
+        },
+        "ece_10_equal_width": 0.0807515802662706,
+        "illicit_f1": 0.9696969696969697,
+        "illicit_pr_auc": 0.9943991504336233,
+        "mcc": 0.9429506875684174,
+        "precision": 0.963855421686747,
+        "predicted_positive_count": 332,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.975609756097561,
+        "roc_auc": 0.995739837398374,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "random_forest",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+        "sha256": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-27cfea0be84c50e3.npz",
+        "sha256": "991f562a20c7d56325cc563f3c53fd6181d7be744d7b039df333326238cbf4c4"
+      },
+      "relative_delta": -0.0018278984135554504,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 169.53515625
+      },
+      "run_id": "phase21-robustness-27cfea0be84c50e3",
+      "seed": 42,
+      "severity": 0.05,
+      "status": "VALID"
+    },
+    {
+      "absolute_delta": -0.005079550304447289,
+      "changed_record_count": 701,
+      "changed_value_count": 3625,
+      "clean_ap": 0.996220139646435,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.11426279999977851,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.0646828229931147,
+        "confusion_matrix": {
+          "fn": 13,
+          "fp": 15,
+          "tn": 360,
+          "tp": 315
+        },
+        "ece_10_equal_width": 0.1613615932001586,
+        "illicit_f1": 0.9574468085106383,
+        "illicit_pr_auc": 0.9911405893419877,
+        "mcc": 0.9200293191161167,
+        "precision": 0.9545454545454546,
+        "predicted_positive_count": 330,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.9603658536585366,
+        "roc_auc": 0.991658536585366,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "random_forest",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+        "sha256": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-f816b461307cb5dc.npz",
+        "sha256": "731cead63b846fc4faf6a6e7871f00b0190d28ff74f8bcac6bc25ba989e4261e"
+      },
+      "relative_delta": -0.005098823143898752,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 169.81640625
+      },
+      "run_id": "phase21-robustness-f816b461307cb5dc",
+      "seed": 42,
+      "severity": 0.15,
+      "status": "VALID"
+    },
+    {
+      "absolute_delta": -0.03275913003380038,
+      "changed_record_count": 703,
+      "changed_value_count": 7237,
+      "clean_ap": 0.996220139646435,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.08650520000037432,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.11486532503149621,
+        "confusion_matrix": {
+          "fn": 31,
+          "fp": 44,
+          "tn": 331,
+          "tp": 297
+        },
+        "ece_10_equal_width": 0.1855488995084812,
+        "illicit_f1": 0.8878923766816144,
+        "illicit_pr_auc": 0.9634610096126346,
+        "mcc": 0.7867421618090803,
+        "precision": 0.8709677419354839,
+        "predicted_positive_count": 341,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.9054878048780488,
+        "roc_auc": 0.9661463414634146,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "random_forest",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+        "sha256": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-26f202ed80d216bd.npz",
+        "sha256": "f9665e75bd5eac1b5a9962ba2667a4cce23bd84680f4d34cff36dad6b665325d"
+      },
+      "relative_delta": -0.032883424787443875,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 169.87890625
+      },
+      "run_id": "phase21-robustness-26f202ed80d216bd",
+      "seed": 42,
+      "severity": 0.3,
+      "status": "VALID"
+    },
+    {
+      "absolute_delta": -0.0031087831132672328,
+      "changed_record_count": 590,
+      "changed_value_count": 1176,
+      "clean_ap": 0.9976123240665082,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.0476384000003236,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.032262180026153435,
+        "confusion_matrix": {
+          "fn": 7,
+          "fp": 24,
+          "tn": 351,
+          "tp": 321
+        },
+        "ece_10_equal_width": 0.028988266741635862,
+        "illicit_f1": 0.9539375928677564,
+        "illicit_pr_auc": 0.994503540953241,
+        "mcc": 0.9127681698303376,
+        "precision": 0.9304347826086956,
+        "predicted_positive_count": 345,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.9786585365853658,
+        "roc_auc": 0.9950243902439024,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "histogram_gradient_boosting",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+        "sha256": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-0682c1a2d884140e.npz",
+        "sha256": "1bfc09a8461996edbf270df88a3ef7368ebf3b6aa5c668e2a69588e89ba37a16"
+      },
+      "relative_delta": -0.0031162236454688966,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 170.72265625
+      },
+      "run_id": "phase21-robustness-0682c1a2d884140e",
+      "seed": 42,
+      "severity": 0.05,
+      "status": "VALID"
+    },
+    {
+      "absolute_delta": -0.019263570071135327,
+      "changed_record_count": 701,
+      "changed_value_count": 3625,
+      "clean_ap": 0.9976123240665082,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.027757800000017596,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.0663200216036641,
+        "confusion_matrix": {
+          "fn": 11,
+          "fp": 47,
+          "tn": 328,
+          "tp": 317
+        },
+        "ece_10_equal_width": 0.058548530743361346,
+        "illicit_f1": 0.9161849710982659,
+        "illicit_pr_auc": 0.9783487539953729,
+        "mcc": 0.8397793277256519,
+        "precision": 0.8708791208791209,
+        "predicted_positive_count": 364,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.9664634146341463,
+        "roc_auc": 0.9801869918699186,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "histogram_gradient_boosting",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+        "sha256": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-3e499aaa508a9c28.npz",
+        "sha256": "3d521eb6103c521114c4cd9b7a68d27ae681c73f306cd80e143a375aae043040"
+      },
+      "relative_delta": -0.019309675318176078,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 170.72265625
+      },
+      "run_id": "phase21-robustness-3e499aaa508a9c28",
+      "seed": 42,
+      "severity": 0.15,
+      "status": "VALID"
+    },
+    {
+      "absolute_delta": -0.07979011216756715,
+      "changed_record_count": 703,
+      "changed_value_count": 7237,
+      "clean_ap": 0.9976123240665082,
+      "dataset": "ethereum_fraud",
+      "elapsed_seconds": 0.026784899999711342,
+      "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+      "labels_unchanged": true,
+      "metrics": {
+        "actual_positive_count": 328,
+        "brier": 0.11565735004506747,
+        "confusion_matrix": {
+          "fn": 21,
+          "fp": 85,
+          "tn": 290,
+          "tp": 307
+        },
+        "ece_10_equal_width": 0.09672686144355469,
+        "illicit_f1": 0.8527777777777777,
+        "illicit_pr_auc": 0.9178222118989411,
+        "mcc": 0.7124670159390406,
+        "precision": 0.7831632653061225,
+        "predicted_positive_count": 392,
+        "prevalence": 0.4665718349928876,
+        "recall": 0.9359756097560976,
+        "roc_auc": 0.9333739837398373,
+        "sample_count": 703,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "histogram_gradient_boosting",
+      "parent": {
+        "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+        "sha256": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d"
+      },
+      "perturbation_seed": 210164,
+      "prediction": {
+        "path": "artifacts/phase21/phase21-robustness-12615a2abee9d91d.npz",
+        "sha256": "43cab1e88d192acee28bf62d0c6d553b4d3bda646be71d4177ac0831c0c5c050"
+      },
+      "relative_delta": -0.07998108106997258,
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 170.72265625
+      },
+      "run_id": "phase21-robustness-12615a2abee9d91d",
+      "seed": 42,
+      "severity": 0.3,
+      "status": "VALID"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scope": "SINGLE_SEED_OFFLINE_MISSING_MEASUREMENT_STRESS_NOT_CRIMINAL_STRATEGY"
+}

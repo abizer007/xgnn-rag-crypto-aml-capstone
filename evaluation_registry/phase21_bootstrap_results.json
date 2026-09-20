@@ -1,0 +1,206 @@
+{
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "results": [
+    {
+      "confidence": 0.95,
+      "group_count": 703,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.9924357034795764,
+          "low": 0.9724763207589253,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.9993266737391092,
+          "low": 0.9953091196910445,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.9857497487619888,
+          "low": 0.9486929191516231,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 703,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.9794721407624634,
+          "low": 0.951611126900668,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.9987905383101492,
+          "low": 0.9923142659326576,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.960232254215565,
+          "low": 0.9108728788924079,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.7482041107041106,
+          "low": 0.012268068232829572,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.7820334707054178,
+          "low": 0.02855814008338498,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.733371195719821,
+          "low": -0.002920172849657748,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.13888930646538644,
+          "low": 0.029587463978262743,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.0831072475004016,
+          "low": 0.014608822683875507,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.08001629577201548,
+          "low": -0.02164785580044899,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.5355285961871751,
+          "low": 0.0,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.6508375395932566,
+          "low": 0.013176200735946234,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.570277720448685,
+          "low": -0.0114354979440248,
+          "undefined_resamples": 6,
+          "valid_resamples": 1994
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.2512111022898862,
+          "low": 0.0,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.6231808692339948,
+          "low": 0.01220378781903834,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.3646502186619049,
+          "low": -0.003820479867656761,
+          "undefined_resamples": 56,
+          "valid_resamples": 1944
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.16377467522992076,
+          "low": 0.031220087592336663,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.41666343251817783,
+          "low": 0.03053975195334837,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.09539544932611162,
+          "low": 0.04120958945267283,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf",
+      "resamples": 2000,
+      "seed": 210167
+    }
+  ],
+  "schema_version": "1.0.0",
+  "unavailable": {
+    "amlsim": "account/alert dependence groups not bound",
+    "elliptic2": "shared-context dependence unresolved"
+  }
+}

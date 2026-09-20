@@ -1,0 +1,274 @@
+{
+  "schema_version": "1.0.0",
+  "topics": {
+    "AML": {
+      "candidate_source_ids": [
+        "FATF_REC_2026",
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026",
+        "FINCEN_CVC_GUIDANCE_2019"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "CASE_EXAMPLE": {
+      "candidate_source_ids": [
+        "FINCEN_PAXFUL_2025",
+        "DOJ_HUIONE_2026",
+        "DOJ_AUDIA6_2026",
+        "DOJ_SCAM_FORFEITURE_2026",
+        "DOJ_FORCE_2015"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_PAXFUL_2025",
+        "DOJ_HUIONE_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "CFT": {
+      "candidate_source_ids": [
+        "FATF_REC_2026"
+      ],
+      "acquired_source_ids": [],
+      "status": "ACQUISITION_GAP"
+    },
+    "CVC": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "CVC_KIOSK": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_KIOSK_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "DARKNET": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "DOJ_FORCE_2015"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "DEFI": {
+      "candidate_source_ids": [
+        "FATF_DEFI_2026"
+      ],
+      "acquired_source_ids": [],
+      "status": "ACQUISITION_GAP"
+    },
+    "ENFORCEMENT": {
+      "candidate_source_ids": [
+        "FINCEN_PAXFUL_2025",
+        "DOJ_HUIONE_2026",
+        "DOJ_AUDIA6_2026",
+        "DOJ_SCAM_FORFEITURE_2026",
+        "DOJ_FORCE_2015"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_PAXFUL_2025",
+        "DOJ_HUIONE_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "INVESTMENT_SCAM": {
+      "candidate_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026",
+        "DOJ_SCAM_FORFEITURE_2026"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "LAUNDERING_SERVICE": {
+      "candidate_source_ids": [
+        "FATF_DEFI_2026",
+        "DOJ_HUIONE_2026",
+        "DOJ_AUDIA6_2026"
+      ],
+      "acquired_source_ids": [
+        "DOJ_HUIONE_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "P2P": {
+      "candidate_source_ids": [
+        "FATF_VASP_2021",
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "PIG_BUTCHERING": {
+      "candidate_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "RANSOMWARE": {
+      "candidate_source_ids": [
+        "FATF_DEFI_2026"
+      ],
+      "acquired_source_ids": [],
+      "status": "ACQUISITION_GAP"
+    },
+    "RED_FLAG": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_KIOSK_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_KIOSK_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "REGULATORY_SUPERVISION": {
+      "candidate_source_ids": [
+        "FATF_REC_2026",
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026",
+        "FATF_DEFI_2026",
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019",
+        "FINCEN_PAXFUL_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "RISK_BASED_APPROACH": {
+      "candidate_source_ids": [
+        "FATF_REC_2026",
+        "FATF_VASP_2021",
+        "OFAC_VC_GUIDANCE_2021"
+      ],
+      "acquired_source_ids": [
+        "OFAC_VC_GUIDANCE_2021"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "SANCTIONS": {
+      "candidate_source_ids": [
+        "OFAC_VC_GUIDANCE_2021",
+        "OFAC_VC_FAQS",
+        "OFAC_SDN",
+        "OFAC_NON_SDN"
+      ],
+      "acquired_source_ids": [
+        "OFAC_VC_GUIDANCE_2021",
+        "OFAC_VC_FAQS",
+        "OFAC_SDN",
+        "OFAC_NON_SDN"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "SANCTIONS_EVASION": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "SCAM_CENTER": {
+      "candidate_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026",
+        "DOJ_HUIONE_2026",
+        "DOJ_SCAM_FORFEITURE_2026"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_SCAM_TRENDS_2026",
+        "DOJ_HUIONE_2026"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "SUSPICIOUS_ACTIVITY_REPORTING": {
+      "candidate_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_KIOSK_2025"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_ADVISORY_2019",
+        "FINCEN_SCAM_ALERT_2026",
+        "FINCEN_KIOSK_2025"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "TRAVEL_RULE": {
+      "candidate_source_ids": [
+        "FATF_REC_2026",
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026"
+      ],
+      "acquired_source_ids": [],
+      "status": "ACQUISITION_GAP"
+    },
+    "VASP": {
+      "candidate_source_ids": [
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026",
+        "FINCEN_CVC_GUIDANCE_2019"
+      ],
+      "acquired_source_ids": [
+        "FINCEN_CVC_GUIDANCE_2019"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    },
+    "VIRTUAL_ASSET": {
+      "candidate_source_ids": [
+        "FATF_VASP_2021",
+        "FATF_UPDATE_2026",
+        "FATF_DEFI_2026",
+        "OFAC_VC_GUIDANCE_2021",
+        "OFAC_VC_FAQS"
+      ],
+      "acquired_source_ids": [
+        "OFAC_VC_GUIDANCE_2021",
+        "OFAC_VC_FAQS"
+      ],
+      "status": "ACQUIRED_SOURCE_COVERAGE"
+    }
+  }
+}

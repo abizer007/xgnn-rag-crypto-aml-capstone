@@ -1,0 +1,133 @@
+{
+  "ci": {
+    "confidence": 0.95,
+    "group_count": 8,
+    "intervals": {
+      "illicit_f1": {
+        "high": 0.0,
+        "low": -0.2843281727996532,
+        "undefined_resamples": 0,
+        "valid_resamples": 2000
+      },
+      "illicit_pr_auc": {
+        "high": 0.002312650796720404,
+        "low": -0.0545882418109491,
+        "undefined_resamples": 0,
+        "valid_resamples": 2000
+      },
+      "mcc": {
+        "high": 0.008300615717742934,
+        "low": -0.20902827338216956,
+        "undefined_resamples": 56,
+        "valid_resamples": 1944
+      }
+    },
+    "method": "PAIRED_GROUP_PERCENTILE",
+    "resamples": 2000,
+    "seed": 210167
+  },
+  "comparison": {
+    "a": "cetra_motif_elliptic",
+    "b": "temporal_gnn",
+    "dataset": "elliptic"
+  },
+  "elapsed_seconds": 66.19535140000016,
+  "id_checksum": "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+  "individual_intervals": [
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.2512111022898862,
+          "low": 0.0,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.6231808692339948,
+          "low": 0.01220378781903834,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.3646502186619049,
+          "low": -0.003820479867656761,
+          "undefined_resamples": 56,
+          "valid_resamples": 1944
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 8,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.5355285961871751,
+          "low": 0.0,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.6508375395932566,
+          "low": 0.013176200735946234,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.570277720448685,
+          "low": -0.0114354979440248,
+          "undefined_resamples": 6,
+          "valid_resamples": 1994
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7",
+      "resamples": 2000,
+      "seed": 210167
+    }
+  ],
+  "label_checksum": "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933",
+  "limitations": [
+    "Previously exposed historical benchmark; not pristine confirmatory test",
+    "Few temporal blocks and cross-block dependence limit Elliptic inference"
+  ],
+  "paired_unit": "native_time_step",
+  "prediction_bindings": [
+    {
+      "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6.predictions.npz",
+      "sha256": "15cb22a21333d84ae4181dff4ae1c92b26bada715e276d05530026caad6f3e81"
+    },
+    {
+      "path": "artifacts/mda_b/mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7.predictions.npz",
+      "sha256": "de9fa1c08e511479a2d412b18c412bf84a2f50773a7b92c879bde2c334ef07d2"
+    }
+  ],
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 156.59765625
+  },
+  "run_id": "phase21-statistics-5c09e39e4a5e3c63",
+  "sample_count": 8841,
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "status": "VALID",
+  "test": {
+    "alternative": "two-sided",
+    "assumption": "model-score exchangeability within independently sampled groups",
+    "effect_size_ap": -0.0364096614307568,
+    "interpretation": "non-significance does not establish equivalence",
+    "paired_unit_count": 8,
+    "raw_p": 0.9675162418790605,
+    "relative_ap_difference": -0.09304349678028094,
+    "resamples": 2000,
+    "sample_count": 8841,
+    "seed": 210168,
+    "test": "PAIRED_GROUP_PERMUTATION"
+  }
+}

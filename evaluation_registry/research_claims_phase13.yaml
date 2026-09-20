@@ -1,0 +1,41 @@
+schema_version: 1.0.0
+claims:
+- id: C13-1
+  claim: All required narratives parse without generative processing.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim
+- id: C13-2
+  claim: Every narrative chunk has exact local anchor lineage.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim
+- id: C13-3
+  claim: Authority, jurisdiction, dates, currentness and procedural metadata survive
+    normalization.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim
+- id: C13-4
+  claim: Structural chunks preserve recognized section boundaries with explicit atomic
+    size exceptions.
+  status: PARTIAL
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim
+- id: C13-5
+  claim: OFAC structured snapshots remain separate from narrative evidence.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim
+- id: C13-6
+  claim: Frozen corpus passes deterministic provenance gates; retrieval quality remains
+    untested.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+  scope: Mechanical implementation only; no retrieval, RAG or investigator utility
+    claim

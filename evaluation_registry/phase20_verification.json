@@ -1,0 +1,942 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-09-16T03:00:24.343953+00:00",
+  "checks": [
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.779863900039345,
+      "output": "17 files already formatted\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.1090816999785602,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "src/cetra_aml/dashboard"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.351864299969748,
+      "output": "Success: no issues found in 11 source files\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.22051749995444,
+      "output": ".......................ss                                                [100%]\n=========================== short test summary info ===========================\nSKIPPED [2] tests\\test_phase20_app.py:20: could not import 'plotly': No module named 'plotly'\n23 passed, 2 skipped in 4.83s\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase19.py",
+        "tests/test_phase17.py",
+        "tests/test_phase18.py",
+        "tests/test_phase18_evaluation.py",
+        "tests/test_phase18_integration.py",
+        "tests/test_phase18_safety.py",
+        "tests/test_smoke_graph.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.478094700025395,
+      "output": "........................................................................ [ 64%]\n........................................                                 [100%]\n112 passed in 8.53s\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--real-local",
+        "--validate"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7279501000302844,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 18, \"fixture_only\": false}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--fixture",
+        "--validate"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.28465879999566823,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 3, \"fixture_only\": true}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--fixture",
+        "--smoke"
+      ],
+      "exit_code": 2,
+      "elapsed_seconds": 0.28122579999035224,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 3, \"fixture_only\": true}\nDASHBOARD_DEPENDENCY_UNAVAILABLE:streamlit\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.2502372000017203,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.506136600044556,
+      "output": "Generated master documentation matches the YAML ledger.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.132094300002791,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.24838199996156618,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase15.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.879224399977829,
+      "output": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase17.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.0141514000133611,
+      "output": "{\n  \"status\": \"VALID_PARTIAL_PARALLEL_ENGINEERING\",\n  \"artifacts_checked\": 15,\n  \"real_local_reports_verified\": 0,\n  \"phase18\": \"NOT_READY_FINAL_RETRIEVER_PENDING\"\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase18.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.1273401000071317,
+      "output": "{\n  \"status\": \"ENGINEERING_READY\",\n  \"decision\": \"SAFETY-PATH-1\",\n  \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\",\n  \"real_local\": false,\n  \"real_local_scope\": \"Fixture replay and parent hashes only; no judgments or real generation\",\n  \"engineering_required\": false,\n  \"policy\": \"knowledge_registry/phase18_policy_registry.yaml\",\n  \"state\": {\n    \"phase\": \"PHASE_18P\",\n    \"phase16_status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n    \"phase17_decision\": \"GEN-PATH-3\",\n    \"real_reports\": 0,\n    \"status_counts_case_sensitive\": {\n      \"complete\": 88,\n      \"PARTIAL\": 4,\n      \"planned\": 71,\n      \"partial\": 37\n    },\n    \"tasks\": [\n      {\n        \"id\": \"P116\",\n        \"title\": \"Unsupported-Claim Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P117\",\n        \"title\": \"Contradiction Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P118\",\n        \"title\": \"Evidence Sufficiency Classification\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P119\",\n        \"title\": \"Hallucination Guardrails\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P120\",\n        \"title\": \"Legal-Conclusion Prevention Rules\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P121\",\n        \"title\": \"Risk-versus-Proof Language Controls\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P122\",\n        \"title\": \"Report Regeneration After Evidence Changes\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P123\",\n        \"title\": \"Citation Precision and Citation Coverage Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P124\",\n        \"title\": \"Unsupported-Claim Rate Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P125\",\n        \"title\": \"Blinded Investigation-Report Assessment\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P126\",\n        \"title\": \"GNN-Only, LLM-Only and GNN\\u2013RAG Comparison\",\n        \"status\": \"partial\"\n      }\n    ],\n    \"policy_fingerprint\": \"814c4d7d2c73ded0f9e9d348923f9d0f4d7ba11bb88ff9a7e6137f50734bfdca\",\n    \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\"\n  }\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase19.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.020907600002829,
+      "output": "{\n  \"status\": \"ENGINEERING_READY_PROVISIONAL\",\n  \"real_local\": false,\n  \"packages\": 18,\n  \"scientific_status\": \"SCIENTIFIC_INTEGRATION_PENDING\"\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9057042000349611,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": null,\n  \"missing_dependencies\": [\n    \"streamlit\",\n    \"plotly\"\n  ],\n  \"scientific_ready\": false\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.1549894999479875,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [\n    \"streamlit\",\n    \"plotly\"\n  ],\n  \"scientific_ready\": false\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--require-engineering-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.9874415000085719,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"DASHBOARD_DEPENDENCIES_UNAVAILABLE:streamlit,plotly\"}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.5685403000097722,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"SCIENTIFIC_DASHBOARD_VALIDATION_PENDING: Phase16 human retrieval evaluation incomplete; canonical retriever not selected; real Phase17 reports absent; real Phase18 report evaluation absent; human dashboard usability study absent\"}\n"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "warning: in the working copy of 'PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/cetra_aml/dashboard/__init__.py', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.5358203000505455,
+      "output": "17 files already formatted\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 1.9738530999748036,
+      "output": "I001 [*] Import block is un-sorted or un-formatted\n   --> tests\\test_phase20.py:322:5\n    |\n321 |   def test_config_schema_refuses_remote_or_mutable_policy(tmp_path: Path) -> None:\n322 | /     import yaml\n323 | |     from cetra_aml.dashboard.loader import CONFIG, configuration\n    | |________________________________________________________________^\n324 |\n325 |       config = yaml.safe_load((ROOT / CONFIG).read_text(encoding=\"utf-8\"))\n    |\nhelp: Organize imports\n    |\n322 |     import yaml\n323 +\n324 |     from cetra_aml.dashboard.loader import CONFIG, configuration\n    |\n\nFound 1 error.\n[*] 1 fixable with the `--fix` option.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "src/cetra_aml/dashboard"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 7.4332694000331685,
+      "output": "Success: no issues found in 11 source files\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 9.73227500001667,
+      "output": ".........................ss                                              [100%]\n=========================== short test summary info ===========================\nSKIPPED [2] tests\\test_phase20_app.py:26: could not import 'plotly': No module named 'plotly'\n25 passed, 2 skipped in 5.22s\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/report_phase20.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.8547510000062175,
+      "output": "{\"packages\": 18, \"normalized_ledger\": {\"complete\": 88, \"partial\": 41, \"planned\": 71}, \"ui_passed\": false, \"missing_dependencies\": [\"streamlit\", \"plotly\"]}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.4918130000005476,
+      "output": "Rendered 200 tasks to docs\\master_execution_plan.md.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.6348466000054032,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": null,\n  \"missing_dependencies\": [\n    \"streamlit\",\n    \"plotly\"\n  ],\n  \"scientific_ready\": false\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9905362999998033,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [\n    \"streamlit\",\n    \"plotly\"\n  ],\n  \"scientific_ready\": false\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--require-engineering-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.9447363999788649,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"DASHBOARD_DEPENDENCIES_UNAVAILABLE:streamlit,plotly\"}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.6271701999939978,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"SCIENTIFIC_DASHBOARD_VALIDATION_PENDING: Phase16 human retrieval evaluation incomplete; canonical retriever not selected; real Phase17 reports absent; real Phase18 report evaluation absent; human dashboard usability study absent\"}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.2876600999734364,
+      "output": "17 files already formatted\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.4573450000025332,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/report_phase20.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.4155019000172615,
+      "output": "{\"packages\": 18, \"normalized_ledger\": {\"complete\": 88, \"partial\": 41, \"planned\": 71}, \"ui_passed\": false, \"missing_dependencies\": [\"streamlit\", \"plotly\"]}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase20.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9813369999756105,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [\n    \"streamlit\",\n    \"plotly\"\n  ],\n  \"scientific_ready\": false\n}\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5600052999798208,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n"
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.41661889996612445,
+      "output": "Generated master documentation matches the YAML ledger.\n"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase19.py",
+        "tests/test_phase20.py",
+        "tests/test_smoke_graph.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 30.209783600002993,
+      "output": "..........................................................               [100%]\n58 passed in 19.21s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:18:35.322171+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.585841799969785,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:19:34.487627+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.46028180001303554,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:19:35.300079+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.3483187000383623,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:19:35.773717+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_phase19.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.882640399970114,
+      "output": "{\n  \"status\": \"ENGINEERING_READY_PROVISIONAL\",\n  \"real_local\": false,\n  \"packages\": 18,\n  \"scientific_status\": \"SCIENTIFIC_INTEGRATION_PENDING\"\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:19:41.787847+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-c",
+        "import platform, streamlit, plotly, pandas, cetra_aml.dashboard; print(platform.python_version(), streamlit.__version__, plotly.__version__, pandas.__version__)"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.263338899996597,
+      "output": "3.12.14 1.64.0 6.9.0 3.0.5\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:20:12.614890+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.331439100031275,
+      "output": "..........................                                               [100%]\n26 passed in 3.06s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:20:20.159864+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--junitxml=tmp/phase20r/app.xml"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 4.199177399976179,
+      "output": "FF.                                                                      [100%]\n================================== FAILURES ===================================\n________________________ test_streamlit_workflow[True] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-168/test_streamlit_workflow_True_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD60C185F0>\nfixture = True\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        def blocked(*args: Any, **kwargs: Any) -> Any:\n            raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        monkeypatch.setattr(socket.socket, \"connect\", blocked)\n        monkeypatch.setattr(socket, \"create_connection\", blocked)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n>       ).run()\n          ^^^^^\n\ntests\\test_phase20_app.py:52: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\app_test.py:568: in run\n    return self._tree.run(timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\element_tree.py:2693: in run\n    return self._runner._run(widget_states, timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\app_test.py:488: in _run\n    script_runner = LocalScriptRunner(\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py:62: in __init__\n    self._owned_event_loop = asyncio.new_event_loop()\n                             ^^^^^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\events.py:823: in new_event_loop\n    return get_event_loop_policy().new_event_loop()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\events.py:720: in new_event_loop\n    return self._loop_factory()\n           ^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\windows_events.py:316: in __init__\n    super().__init__(proactor)\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py:640: in __init__\n    self._make_self_pipe()\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py:787: in _make_self_pipe\n    self._ssock, self._csock = socket.socketpair()\n                               ^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\socket.py:623: in _fallback_socketpair\n    csock.connect((addr, port))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nargs = (<socket.socket [closed] fd=-1, family=2, type=1, proto=0>, ('127.0.0.1', 49825))\nkwargs = {}\n\n    def blocked(*args: Any, **kwargs: Any) -> Any:\n>       raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\nE       AssertionError: UNEXPECTED_DASHBOARD_NETWORK_CALL\n\ntests\\test_phase20_app.py:33: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:50:21.599 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n_______________________ test_streamlit_workflow[False] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-168/test_streamlit_workflow_False_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001AD632E2870>\nfixture = False\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        def blocked(*args: Any, **kwargs: Any) -> Any:\n            raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        monkeypatch.setattr(socket.socket, \"connect\", blocked)\n        monkeypatch.setattr(socket, \"create_connection\", blocked)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n>       ).run()\n          ^^^^^\n\ntests\\test_phase20_app.py:52: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\app_test.py:568: in run\n    return self._tree.run(timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\element_tree.py:2693: in run\n    return self._runner._run(widget_states, timeout=timeout)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\app_test.py:488: in _run\n    script_runner = LocalScriptRunner(\n.venv-dashboard\\Lib\\site-packages\\streamlit\\testing\\v1\\local_script_runner.py:62: in __init__\n    self._owned_event_loop = asyncio.new_event_loop()\n                             ^^^^^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\events.py:823: in new_event_loop\n    return get_event_loop_policy().new_event_loop()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\events.py:720: in new_event_loop\n    return self._loop_factory()\n           ^^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\windows_events.py:316: in __init__\n    super().__init__(proactor)\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py:640: in __init__\n    self._make_self_pipe()\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py:787: in _make_self_pipe\n    self._ssock, self._csock = socket.socketpair()\n                               ^^^^^^^^^^^^^^^^^^^\nc:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\socket.pyD:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\_pytest\\unraisableexception.py:67: PytestUnraisableExceptionWarning: Exception ignored in: <function BaseEventLoop.__del__ at 0x000001AD5EF777E0>\n\nTraceback (most recent call last):\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\base_events.py\", line 732, in __del__\n    self.close()\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py\", line 697, in close\n    self._close_self_pipe()\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\asyncio\\proactor_events.py\", line 779, in _close_self_pipe\n    self._ssock.close()\n    ^^^^^^^^^^^\nAttributeError: 'ProactorEventLoop' object has no attribute '_ssock'\n\nEnable tracemalloc to get traceback where the object was allocated.\nSee https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n  warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))\n:623: in _fallback_socketpair\n    csock.connect((addr, port))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nargs = (<socket.socket [closed] fd=-1, family=2, type=1, proto=0>, ('127.0.0.1', 49827))\nkwargs = {}\n\n    def blocked(*args: Any, **kwargs: Any) -> Any:\n>       raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\nE       AssertionError: UNEXPECTED_DASHBOARD_NETWORK_CALL\n\ntests\\test_phase20_app.py:33: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:50:23.662 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n------------------------------ Captured log call ------------------------------\nWARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:479 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n=========================== short test summary info ===========================\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[True] - AssertionEr...\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[False] - AssertionE...\n2 failed, 1 passed in 3.55s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:20:24.434079+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--junitxml=tmp/phase20r/app.xml"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 7.9057125999825075,
+      "output": "FF.                                                                      [100%]\n================================== FAILURES ===================================\n________________________ test_streamlit_workflow[True] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-169/test_streamlit_workflow_True_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026DFF43EE10>\nfixture = True\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        original_connect = socket.socket.connect\n        original_resolve = socket.getaddrinfo\n        remote_attempts: list[str] = []\n    \n        def check(host: str) -> None:\n            if host not in (\"127.0.0.1\", \"::1\", \"localhost\"):\n                remote_attempts.append(host)\n                raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        def connect(sock: Any, address: Any) -> Any:\n            check(address[0])\n            return original_connect(sock, address)\n    \n        def resolve(host: Any, *args: Any, **kwargs: Any) -> Any:\n            check(host)\n            return original_resolve(host, *args, **kwargs)\n    \n        monkeypatch.setattr(socket.socket, \"connect\", connect)\n        monkeypatch.setattr(socket, \"getaddrinfo\", resolve)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n        ).run()\n        assert not at.exception\n        for dataset in (\"ethereum\", \"elliptic2\", \"amlsim\"):\n            widget(at.selectbox, \"Dataset\").select(dataset).run()\n            assert not at.exception\n            for panel in PANELS:\n                widget(at.radio, \"Investigation panel\").set_value(panel).run()\n                assert not at.exception, (dataset, panel, list(at.exception))\n                text = visible_text(at)\n                if dataset == \"amlsim\":\n                    assert \"SYNTHETIC CASE\" in text\n                if panel == \"Risk & Confidence\":\n                    if dataset == \"amlsim\":\n                        assert \"NO CANONICAL SAVED PREDICTION\" in text\n                        assert \"Confidence unavailable\" in text\n                    else:\n                        assert \"BASE SCORE\" in text and \"CONFIDENCE\" in text\n                        assert \"ALERT TIER\" in text\n                if panel == \"Explanation\" and dataset == \"ethereum\":\n>                   assert \"SEMANTICS_UNVERIFIED\" in text\nE                   AssertionError: assert 'SEMANTICS_UNVERIFIED' in 'SYNTHETIC-UI-ethereum | COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES | PACKAGE INTEGRITY VERIFIED\\nMethod: TreeSHA...e\\n0              NODE COUNT           3\\n1  TIME SPAN SOURCE UNITS           2\\n2       TRANSACTION COUNT           2'\n\ntests\\test_phase20_app.py:85: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:51:18.134 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-09-16 08:51:19.537 Serialization of dataframe to Arrow table was unsuccessful. Applying automatic fixes for column types to make the dataframe Arrow-compatible.\nTraceback (most recent call last):\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\streamlit\\dataframe_util.py\", line 959, in convert_pandas_df_to_arrow_table\n    return pa.Table.from_pandas(df, preserve_index=preserve_index)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/table.pxi\", line 4769, in pyarrow.lib.Table.from_pandas\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 656, in dataframe_to_arrays\n    arrays = [convert_column(c, f)\n              ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 644, in convert_column\n    raise e\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 638, in convert_column\n    result = pa.array(col, type=type_, from_pandas=True, safe=safe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/array.pxi\", line 408, in pyarrow.lib.array\n  File \"pyarrow/array.pxi\", line 91, in pyarrow.lib._ndarray_to_array\n  File \"pyarrow/error.pxi\", line 92, in pyarrow.lib.check_status\npyarrow.lib.ArrowTypeError: (\"Expected bytes, got a 'float' object\", 'Conversion failed for column Confidence with type object')\n_______________________ test_streamlit_workflow[False] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-169/test_streamlit_workflow_False_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000026D821D5EB0>\nfixture = False\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        original_connect = socket.socket.connect\n        original_resolve = socket.getaddrinfo\n        remote_attempts: list[str] = []\n    \n        def check(host: str) -> None:\n            if host not in (\"127.0.0.1\", \"::1\", \"localhost\"):\n                remote_attempts.append(host)\n                raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        def connect(sock: Any, address: Any) -> Any:\n            check(address[0])\n            return original_connect(sock, address)\n    \n        def resolve(host: Any, *args: Any, **kwargs: Any) -> Any:\n            check(host)\n            return original_resolve(host, *args, **kwargs)\n    \n        monkeypatch.setattr(socket.socket, \"connect\", connect)\n        monkeypatch.setattr(socket, \"getaddrinfo\", resolve)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n        ).run()\n        assert not at.exception\n        for dataset in (\"ethereum\", \"elliptic2\", \"amlsim\"):\n            widget(at.selectbox, \"Dataset\").select(dataset).run()\n            assert not at.exception\n            for panel in PANELS:\n                widget(at.radio, \"Investigation panel\").set_value(panel).run()\n                assert not at.exception, (dataset, panel, list(at.exception))\n                text = visible_text(at)\n                if dataset == \"amlsim\":\n                    assert \"SYNTHETIC CASE\" in text\n                if panel == \"Risk & Confidence\":\n                    if dataset == \"amlsim\":\n                        assert \"NO CANONICAL SAVED PREDICTION\" in text\n                        assert \"Confidence unavailable\" in text\n                    else:\n                        assert \"BASE SCORE\" in text and \"CONFIDENCE\" in text\n                        assert \"ALERT TIER\" in text\n                if panel == \"Explanation\" and dataset == \"ethereum\":\n>                   assert \"SEMANTICS_UNVERIFIED\" in text\nE                   AssertionError: assert 'SEMANTICS_UNVERIFIED' in 'p15-23d296c31bd78627efd1cf48 | PARTIAL_PROVIDER_BLOCKED | PACKAGE INTEGRITY VERIFIED\\nMethod: TreeSHAP\\nphase20-provi..._GATED. CAPABILITY_NOT_ESTABLISHED\\nETHEREUM � account_address\\nFEATURE\\nGRAPH MASK\\nINTRINSIC MASK\\nMOTIFS\\nSTRUCTURE'\n\ntests\\test_phase20_app.py:85: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:51:20.445 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n2026-09-16 08:51:21.084 Serialization of dataframe to Arrow table was unsuccessful. Applying automatic fixes for column types to make the dataframe Arrow-compatible.\nTraceback (most recent call last):\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\streamlit\\dataframe_util.py\", line 959, in convert_pandas_df_to_arrow_table\n    return pa.Table.from_pandas(df, preserve_index=preserve_index)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/table.pxi\", line 4769, in pyarrow.lib.Table.from_pandas\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 656, in dataframe_to_arrays\n    arrays = [convert_column(c, f)\n              ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 644, in convert_column\n    raise e\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 638, in convert_column\n    result = pa.array(col, type=type_, from_pandas=True, safe=safe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/array.pxi\", line 408, in pyarrow.lib.array\n  File \"pyarrow/array.pxi\", line 91, in pyarrow.lib._ndarray_to_array\n  File \"pyarrow/error.pxi\", line 92, in pyarrow.lib.check_status\npyarrow.lib.ArrowTypeError: (\"Expected bytes, got a 'float' object\", 'Conversion failed for column Confidence with type object')\n------------------------------ Captured log call ------------------------------\nWARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:479 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\nINFO     streamlit.dataframe_util:dataframe_util.py:961 Serialization of dataframe to Arrow table was unsuccessful. Applying automatic fixes for column types to make the dataframe Arrow-compatible.\nTraceback (most recent call last):\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\streamlit\\dataframe_util.py\", line 959, in convert_pandas_df_to_arrow_table\n    return pa.Table.from_pandas(df, preserve_index=preserve_index)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/table.pxi\", line 4769, in pyarrow.lib.Table.from_pandas\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 656, in dataframe_to_arrays\n    arrays = [convert_column(c, f)\n              ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 644, in convert_column\n    raise e\n  File \"D:\\Capstone\\.venv-dashboard\\Lib\\site-packages\\pyarrow\\pandas_compat.py\", line 638, in convert_column\n    result = pa.array(col, type=type_, from_pandas=True, safe=safe)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"pyarrow/array.pxi\", line 408, in pyarrow.lib.array\n  File \"pyarrow/array.pxi\", line 91, in pyarrow.lib._ndarray_to_array\n  File \"pyarrow/error.pxi\", line 92, in pyarrow.lib.check_status\npyarrow.lib.ArrowTypeError: (\"Expected bytes, got a 'float' object\", 'Conversion failed for column Confidence with type object')\n=========================== short test summary info ===========================\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[True] - AssertionEr...\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[False] - AssertionE...\n2 failed, 1 passed in 6.89s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:21:24.957985+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--junitxml=tmp/phase20r/app.xml"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 7.095316499995533,
+      "output": "FF.                                                                      [100%]\n================================== FAILURES ===================================\n________________________ test_streamlit_workflow[True] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-170/test_streamlit_workflow_True_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000022ABD5BD6D0>\nfixture = True\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        original_connect = socket.socket.connect\n        original_resolve = socket.getaddrinfo\n        remote_attempts: list[str] = []\n    \n        def check(host: str) -> None:\n            if host not in (\"127.0.0.1\", \"::1\", \"localhost\"):\n                remote_attempts.append(host)\n                raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        def connect(sock: Any, address: Any) -> Any:\n            check(address[0])\n            return original_connect(sock, address)\n    \n        def resolve(host: Any, *args: Any, **kwargs: Any) -> Any:\n            check(host)\n            return original_resolve(host, *args, **kwargs)\n    \n        monkeypatch.setattr(socket.socket, \"connect\", connect)\n        monkeypatch.setattr(socket, \"getaddrinfo\", resolve)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n        ).run()\n        assert not at.exception\n        for dataset in (\"ethereum\", \"elliptic2\", \"amlsim\"):\n            widget(at.selectbox, \"Dataset\").select(dataset).run()\n            assert not at.exception\n            for panel in PANELS:\n                widget(at.radio, \"Investigation panel\").set_value(panel).run()\n                assert not at.exception, (dataset, panel, list(at.exception))\n                text = visible_text(at)\n                if dataset == \"amlsim\":\n                    assert \"SYNTHETIC CASE\" in text\n                if panel == \"Risk & Confidence\":\n                    if dataset == \"amlsim\":\n                        assert \"NO CANONICAL SAVED PREDICTION\" in text\n                        assert \"Confidence unavailable\" in text\n                    else:\n                        assert \"BASE SCORE\" in text and \"CONFIDENCE\" in text\n                        assert \"ALERT TIER\" in text\n                if panel == \"Explanation\" and dataset == \"ethereum\":\n                    assert \"SEMANTICS_UNVERIFIED\" in text\n                if panel == \"Evidence\":\n                    assert len(at.expander) > 1\n>                   assert \"SEMANTIC SUPPORT NOT ASSESSED\" in text\nE                   AssertionError: assert 'SEMANTIC SUPPORT NOT ASSESSED' in 'SYNTHETIC-UI-ethereum | COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES | PACKAGE INTEGRITY VERIFIED\\nFictional examp...bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb...\\n14       SOURCE TITLE                        Fictional training guidance'\n\ntests\\test_phase20_app.py:88: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:52:19.022 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n_______________________ test_streamlit_workflow[False] ________________________\n\ntmp_path = WindowsPath('C:/Users/abize/AppData/Local/Temp/pytest-of-abize/pytest-170/test_streamlit_workflow_False_0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000022B18C86630>\nfixture = False\n\n    @pytest.mark.parametrize(\"fixture\", [True, False])\n    def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fixture: bool) -> None:\n        original_connect = socket.socket.connect\n        original_resolve = socket.getaddrinfo\n        remote_attempts: list[str] = []\n    \n        def check(host: str) -> None:\n            if host not in (\"127.0.0.1\", \"::1\", \"localhost\"):\n                remote_attempts.append(host)\n                raise AssertionError(\"UNEXPECTED_DASHBOARD_NETWORK_CALL\")\n    \n        def connect(sock: Any, address: Any) -> Any:\n            check(address[0])\n            return original_connect(sock, address)\n    \n        def resolve(host: Any, *args: Any, **kwargs: Any) -> Any:\n            check(host)\n            return original_resolve(host, *args, **kwargs)\n    \n        monkeypatch.setattr(socket.socket, \"connect\", connect)\n        monkeypatch.setattr(socket, \"getaddrinfo\", resolve)\n        pytest.importorskip(\"plotly\")\n        testing = pytest.importorskip(\"streamlit.testing.v1\")\n        if not fixture and not (ROOT / \"data/investigations/phase19-provisional-v1-locked\").exists():\n            pytest.skip(\"Local packages absent\")\n        # Route only operational writes to temporary storage, preserving real loader boundary.\n        import cetra_aml.dashboard.app as app\n        from cetra_aml.dashboard.feedback import append_event, history, review_state\n    \n        monkeypatch.setattr(app, \"append_event\", lambda root, *a, **k: append_event(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"history\", lambda root, *a, **k: history(tmp_path, *a, **k))\n        monkeypatch.setattr(app, \"review_state\", lambda root, *a, **k: review_state(tmp_path, *a, **k))\n        monkeypatch.setenv(\"CETRA_DASHBOARD_FIXTURE\", \"1\" if fixture else \"0\")\n        before_packages = load_cases(ROOT).packages if not fixture else None\n        at = testing.AppTest.from_file(\n            str(ROOT / \"dashboard/streamlit_app.py\"), default_timeout=60\n        ).run()\n        assert not at.exception\n        for dataset in (\"ethereum\", \"elliptic2\", \"amlsim\"):\n            widget(at.selectbox, \"Dataset\").select(dataset).run()\n            assert not at.exception\n            for panel in PANELS:\n                widget(at.radio, \"Investigation panel\").set_value(panel).run()\n                assert not at.exception, (dataset, panel, list(at.exception))\n                text = visible_text(at)\n                if dataset == \"amlsim\":\n                    assert \"SYNTHETIC CASE\" in text\n                if panel == \"Risk & Confidence\":\n                    if dataset == \"amlsim\":\n                        assert \"NO CANONICAL SAVED PREDICTION\" in text\n                        assert \"Confidence unavailable\" in text\n                    else:\n                        assert \"BASE SCORE\" in text and \"CONFIDENCE\" in text\n                        assert \"ALERT TIER\" in text\n                if panel == \"Explanation\" and dataset == \"ethereum\":\n                    assert \"SEMANTICS_UNVERIFIED\" in text\n                if panel == \"Evidence\":\n                    assert len(at.expander) > 1\n>                   assert \"SEMANTIC SUPPORT NOT ASSESSED\" in text\nE                   AssertionError: assert 'SEMANTIC SUPPORT NOT ASSESSED' in 'p15-23d296c31bd78627efd1cf48 | PARTIAL_PROVIDER_BLOCKED | PACKAGE INTEGRITY VERIFIED\\n50 \\uf07c UPDATED GUIDANCE: A R...954e130c8ead813d2755a6590d35bb4130c8ebece...\\n14       SOURCE TITLE  Targeted Report on Regulatory Challenges from ...'\n\ntests\\test_phase20_app.py:88: AssertionError\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:52:20.278 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n------------------------------ Captured log call ------------------------------\nWARNING  streamlit.runtime.scriptrunner_utils.script_run_context:script_run_context.py:479 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n=========================== short test summary info ===========================\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[True] - AssertionEr...\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[False] - AssertionE...\n2 failed, 1 passed in 6.31s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:22:24.949364+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--tb=short",
+        "--junitxml=tmp/phase20r/app.xml"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 32.459991300012916,
+      "output": "F..                                                                      [100%]\n================================== FAILURES ===================================\n________________________ test_streamlit_workflow[True] ________________________\ntests\\test_phase20_app.py:95: in test_streamlit_workflow\n    assert term in text\nE   assert 'claim' in 'SYNTHETIC-UI-ethereum | COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES | PACKAGE INTEGRITY VERIFIED\\nSYNTHETIC-UI-et...:\"fixture-v1\",\"8\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"9\":\"2026-09-14T00:00:00+00:00\"}}'\n---------------------------- Captured stderr call -----------------------------\n2026-09-16 08:52:40.280 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.\n=========================== short test summary info ===========================\nFAILED tests/test_phase20_app.py::test_streamlit_workflow[True] - assert 'cla...\n1 failed, 2 passed in 31.40s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:23:11.249777+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--tb=short",
+        "--junitxml=tmp/phase20r/app.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 48.48203279997688,
+      "output": ".............................                                            [100%]\n29 passed in 47.35s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:25:55.392432+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--fixture",
+        "--validate"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.4971503000124358,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 3, \"fixture_only\": true}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:26:39.212147+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--real-local",
+        "--validate"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.811764599988237,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 18, \"fixture_only\": false}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:26:40.098447+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--fixture",
+        "--smoke"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.907844199973624,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 3, \"fixture_only\": true}\n{\"status\": \"LOCAL_SERVER_SMOKE_PASSED\", \"fixture_only\": true, \"startup_seconds\": 8.630030500004068, \"health_probe\": true, \"server_address\": \"127.0.0.1\", \"port\": 8501, \"shutdown\": \"TERMINATED_AND_REAPED\", \"process_running\": false, \"remote_network_attempt_detected\": false, \"server_output\": \"2026-09-16 08:56:48.994 Uvicorn server started on 127.0.0.1:8501\\n\\n  You can now view your Streamlit app in your browser.\\n\\n  URL: http://127.0.0.1:8501\\n\\n\"}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:26:49.086844+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/run_phase20_dashboard.py",
+        "--real-local",
+        "--smoke"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.655197199957911,
+      "output": "{\"status\": \"PACKAGES_VALIDATED\", \"cases\": 18, \"fixture_only\": false}\n{\"status\": \"LOCAL_SERVER_SMOKE_PASSED\", \"fixture_only\": false, \"startup_seconds\": 1.1497453000047244, \"health_probe\": true, \"server_address\": \"127.0.0.1\", \"port\": 8501, \"shutdown\": \"TERMINATED_AND_REAPED\", \"process_running\": false, \"remote_network_attempt_detected\": false, \"server_output\": \"2026-09-16 08:56:52.794 Uvicorn server started on 127.0.0.1:8501\\n\\n  You can now view your Streamlit app in your browser.\\n\\n  URL: http://127.0.0.1:8501\\n\\n\"}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-16T03:26:52.902118+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.111080599999923,
+      "output": "18 files already formatted\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:39:52.183714+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src/cetra_aml/dashboard",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "scripts/run_phase20_dashboard.py",
+        "scripts/validate_phase20.py",
+        "scripts/report_phase20.py",
+        "dashboard/streamlit_app.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.7419701999999688,
+      "output": "All checks passed!\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:39:53.023650+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "mypy",
+        "src/cetra_aml/dashboard"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 5.749355600000172,
+      "output": "Success: no issues found in 12 source files\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:39:58.916519+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase20.py",
+        "tests/test_phase20_app.py",
+        "-q",
+        "--junitxml=tmp/phase20r/final.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 106.5137274000001,
+      "output": "..............................                                           [100%]\n30 passed in 103.00s (0:01:42)\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:41:45.670217+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/render_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5459402999999838,
+      "output": "Rendered 200 tasks to docs\\master_execution_plan.md.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:03.306204+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9877667000000656,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [],\n  \"scientific_ready\": false\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:04.419210+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--require-engineering-ready"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9559398999999758,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [],\n  \"scientific_ready\": false\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:05.472659+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.5836715000000368,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"SCIENTIFIC_DASHBOARD_VALIDATION_PENDING: Phase16 human retrieval evaluation incomplete; canonical retriever not selected; real Phase17 reports absent; real Phase18 report evaluation absent; human dashboard usability study absent\"}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:06.180886+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "tmp/phase20r/finalize.py"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.7430405000000064,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\tmp\\phase20r\\finalize.py\", line 82, in <module>\n    assert ctypes.windll.psapi.GetProcessMemoryInfo(getprocess(),ctypes.byref(mem),mem.cb)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nctypes.ArgumentError: argument 1: OverflowError: int too long to convert\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:34.143080+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "tmp/phase20r/finalize.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.1082042000000456,
+      "output": "{\"statuses\": {\"P138\": \"complete\", \"P139\": \"partial\", \"P140\": \"partial\", \"P141\": \"partial\", \"P142\": \"partial\", \"P143\": \"complete\", \"P144\": \"complete\", \"P145\": \"complete\", \"P146\": \"complete\", \"P147\": \"partial\", \"P148\": \"complete\", \"P149\": \"complete\", \"P150\": \"partial\"}, \"counts\": {\"complete\": 93, \"partial\": 36, \"planned\": 71}, \"measurements\": {\"fixture_graph_figure_construction_seconds\": 0.0976336999999603, \"fixture_server_startup_seconds\": 8.630030500004068, \"real_local_server_startup_seconds\": 1.1497453000047244, \"single_case_browser_render_seconds\": null}}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:52.439296+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5157919000000675,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:53.040748+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.39619119999997565,
+      "output": "Generated master documentation matches the YAML ledger.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:53.524575+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.1814084999998613,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:53.799791+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_smoke_graph.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.877713999999969,
+      "output": "...                                                                      [100%]\n3 passed in 1.19s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:42:57.761837+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase19.py",
+        "tests/test_phase20.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 7.405799200000047,
+      "output": ".........................................................                [100%]\n57 passed in 6.83s\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:43:05.282584+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.7544310999999198,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [],\n  \"scientific_ready\": false\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:21.026099+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--require-engineering-ready"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.9034120000001167,
+      "output": "{\n  \"status\": \"VALIDATED\",\n  \"scope\": \"ENGINEERING_ARTIFACTS_ONLY\",\n  \"fixture_views\": 3,\n  \"real_package_count\": 18,\n  \"missing_dependencies\": [],\n  \"scientific_ready\": false\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:22.025455+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "scripts/validate_phase20.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.5270998000000873,
+      "output": "{\"status\": \"FAILED\", \"reason\": \"SCIENTIFIC_DASHBOARD_VALIDATION_PENDING: Phase16 human retrieval evaluation incomplete; canonical retriever not selected; real Phase17 reports absent; real Phase18 report evaluation absent; human dashboard usability study absent\"}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:22.674227+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "tmp/phase20r/environment.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 4.831589399999984,
+      "output": "{\"schema_version\": \"1.0.0\", \"authorization_date\": \"2026-09-16\", \"scope\": \"DASHBOARD_RUNTIME_ONLY\", \"environment_path\": \"D:\\\\Capstone\\\\.venv-dashboard\", \"python\": \"3.12.14\", \"versions\": {\"streamlit\": \"1.64.0\", \"plotly\": \"6.9.0\", \"pandas\": \"3.0.5\"}, \"installation_command\": [\"D:\\\\Capstone\\\\.venv-dashboard\\\\Scripts\\\\python.exe\", \"-m\", \"pip\", \"install\", \"-e\", \".[dev,dashboard]\", \"--report\", \"tmp/phase20r/install_report.json\"], \"installed_at\": \"2026-09-16T03:19:48+00:00\", \"python_311_check\": \"py -3.11 --version: launcher unavailable; using supported repository Python 3.12.14\", \"scientific_environment_unchanged\": true, \"torch_installed_in_dashboard\": false}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:27.589328+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.2550134999999045,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:27.934896+00:00"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_phase19.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.7142099000000144,
+      "output": "{\n  \"status\": \"ENGINEERING_READY_PROVISIONAL\",\n  \"real_local\": false,\n  \"packages\": 18,\n  \"scientific_status\": \"SCIENTIFIC_INTEGRATION_PENDING\"\n}\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:29.735576+00:00"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.10548659999994925,
+      "output": "warning: in the working copy of 'PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/cetra_aml/dashboard/__init__.py', LF will be replaced by CRLF the next time Git touches it\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:29.946746+00:00"
+    },
+    {
+      "command": [
+        ".venv-dashboard/Scripts/python.exe",
+        "tmp/phase20r/final_state.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.17595180000012078,
+      "output": "Runtime records schema-valid; 127.0.0.1:8501 is free (no lingering server).\n",
+      "scope": "PHASE20R",
+      "recorded_at": "2026-09-20T04:45:49.013352+00:00"
+    }
+  ]
+}

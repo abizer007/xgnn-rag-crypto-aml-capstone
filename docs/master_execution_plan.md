@@ -797,118 +797,118 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 60
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P059
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P060: Prediction Probability Calibration.
 - Acceptance: The deliverable for 'Prediction Probability Calibration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P061 — Platt Scaling Integration
 
 - Canonical number: 61
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P060
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P061: Platt Scaling Integration.
 - Acceptance: The deliverable for 'Platt Scaling Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P062 — Isotonic Regression Integration
 
 - Canonical number: 62
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P061
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P062: Isotonic Regression Integration.
 - Acceptance: The deliverable for 'Isotonic Regression Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P063 — Reliability and Calibration Analysis
 
 - Canonical number: 63
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P062
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P063: Reliability and Calibration Analysis.
 - Acceptance: The deliverable for 'Reliability and Calibration Analysis' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P064 — Confidence-Interval Estimation
 
 - Canonical number: 64
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P063
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P064: Confidence-Interval Estimation.
 - Acceptance: The deliverable for 'Confidence-Interval Estimation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P065 — Low-Confidence Abstention Mechanism
 
 - Canonical number: 65
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P064
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P065: Low-Confidence Abstention Mechanism.
 - Acceptance: The deliverable for 'Low-Confidence Abstention Mechanism' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P066 — Selective GNN-to-LLM Escalation
 
 - Canonical number: 66
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P065
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P066: Selective GNN-to-LLM Escalation.
 - Acceptance: The deliverable for 'Selective GNN-to-LLM Escalation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P067 — Fixed Alert-Budget Thresholding
 
 - Canonical number: 67
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P066
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P067: Fixed Alert-Budget Thresholding.
 - Acceptance: The deliverable for 'Fixed Alert-Budget Thresholding' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ### P068 — Investigator Review-Capacity Evaluation
 
 - Canonical number: 68
 - Category: Confidence and Decision Governance
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P067
-- Datasets: none declared
+- Datasets: ethereum_fraud, elliptic2
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P068: Investigator Review-Capacity Evaluation.
 - Acceptance: The deliverable for 'Investigator Review-Capacity Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_11_report.md, docs/risk_governance_contract.md, evaluation_registry/phase11_evidence.json
 
 ## Phase 12
 
@@ -916,131 +916,131 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 69
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P068
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P069: AML Knowledge-Corpus Source Definition.
 - Acceptance: The deliverable for 'AML Knowledge-Corpus Source Definition' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P070 — FATF Document Collection
 
 - Canonical number: 70
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P069
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P070: FATF Document Collection.
 - Acceptance: The deliverable for 'FATF Document Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P071 — OFAC Guidance and Sanctions Document Collection
 
 - Canonical number: 71
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P070
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P071: OFAC Guidance and Sanctions Document Collection.
 - Acceptance: The deliverable for 'OFAC Guidance and Sanctions Document Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P072 — Virtual-Asset Regulatory Guidance Collection
 
 - Canonical number: 72
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P071
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P072: Virtual-Asset Regulatory Guidance Collection.
 - Acceptance: The deliverable for 'Virtual-Asset Regulatory Guidance Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P073 — Public Enforcement-Case Collection
 
 - Canonical number: 73
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P072
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P073: Public Enforcement-Case Collection.
 - Acceptance: The deliverable for 'Public Enforcement-Case Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P074 — Cryptocurrency Laundering-Typology Collection
 
 - Canonical number: 74
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P073
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P074: Cryptocurrency Laundering-Typology Collection.
 - Acceptance: The deliverable for 'Cryptocurrency Laundering-Typology Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P075 — Public Threat-Intelligence Report Collection
 
 - Canonical number: 75
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P074
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P075: Public Threat-Intelligence Report Collection.
 - Acceptance: The deliverable for 'Public Threat-Intelligence Report Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P076 — Historical Cryptocurrency Crime-Case Collection
 
 - Canonical number: 76
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P075
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P076: Historical Cryptocurrency Crime-Case Collection.
 - Acceptance: The deliverable for 'Historical Cryptocurrency Crime-Case Collection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P077 — Knowledge-Corpus Licensing and Provenance Audit
 
 - Canonical number: 77
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P076
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P077: Knowledge-Corpus Licensing and Provenance Audit.
 - Acceptance: The deliverable for 'Knowledge-Corpus Licensing and Provenance Audit' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ### P078 — Document Versioning and Checksum Registry
 
 - Canonical number: 78
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P077
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P078: Document Versioning and Checksum Registry.
 - Acceptance: The deliverable for 'Document Versioning and Checksum Registry' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_12_recovery_report.md, knowledge_registry/phase12_v2_sources.json, knowledge_registry/phase12_v2_snapshot.json, evaluation_registry/phase12_recovery_evidence.json, docs/knowledge_corpus_contract.md, docs/phase_12_report.md, knowledge_registry/phase12_sources.json, knowledge_registry/phase12_snapshot.json, evaluation_registry/phase12_corpus_evidence.json
 
 ## Phase 13
 
@@ -1048,66 +1048,66 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 79
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P078
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P079: PDF, HTML and Structured-Document Parsing.
 - Acceptance: The deliverable for 'PDF, HTML and Structured-Document Parsing' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_13_report.md, docs/knowledge_preparation_contract.md, knowledge_registry/phase13_normalized_snapshot.json, knowledge_registry/phase13_documents.json, knowledge_registry/phase13_chunks.json, knowledge_registry/phase13_anchors.json, knowledge_registry/phase13_structured_authority.json, knowledge_registry/phase13_chunking_policy.yaml, knowledge_registry/phase13_page_assessment.json, src/cetra_aml/schemas/phase13.schema.json, src/cetra_aml/schemas/phase13_acceptance.schema.json, evaluation_registry/phase13_evidence.json, evaluation_registry/research_claims_phase13.yaml, scripts/build_phase13_corpus.py, scripts/validate_phase13.py, tests/test_phase13.py
 
 ### P080 — Document Cleaning and Deduplication
 
 - Canonical number: 80
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P079
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P080: Document Cleaning and Deduplication.
 - Acceptance: The deliverable for 'Document Cleaning and Deduplication' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_13_report.md, docs/knowledge_preparation_contract.md, knowledge_registry/phase13_normalized_snapshot.json, knowledge_registry/phase13_documents.json, knowledge_registry/phase13_chunks.json, knowledge_registry/phase13_anchors.json, knowledge_registry/phase13_structured_authority.json, knowledge_registry/phase13_chunking_policy.yaml, knowledge_registry/phase13_page_assessment.json, src/cetra_aml/schemas/phase13.schema.json, src/cetra_aml/schemas/phase13_acceptance.schema.json, evaluation_registry/phase13_evidence.json, evaluation_registry/research_claims_phase13.yaml, scripts/build_phase13_corpus.py, scripts/validate_phase13.py, tests/test_phase13.py
 
 ### P081 — AML-Specific Chunking Strategy
 
 - Canonical number: 81
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P080
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P081: AML-Specific Chunking Strategy.
 - Acceptance: The deliverable for 'AML-Specific Chunking Strategy' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_13_report.md, docs/knowledge_preparation_contract.md, knowledge_registry/phase13_normalized_snapshot.json, knowledge_registry/phase13_documents.json, knowledge_registry/phase13_chunks.json, knowledge_registry/phase13_anchors.json, knowledge_registry/phase13_structured_authority.json, knowledge_registry/phase13_chunking_policy.yaml, knowledge_registry/phase13_page_assessment.json, src/cetra_aml/schemas/phase13.schema.json, src/cetra_aml/schemas/phase13_acceptance.schema.json, evaluation_registry/phase13_evidence.json, evaluation_registry/research_claims_phase13.yaml, scripts/build_phase13_corpus.py, scripts/validate_phase13.py, tests/test_phase13.py
 
 ### P082 — Page, Section, Jurisdiction and Date Metadata Extraction
 
 - Canonical number: 82
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P081
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P082: Page, Section, Jurisdiction and Date Metadata Extraction.
 - Acceptance: The deliverable for 'Page, Section, Jurisdiction and Date Metadata Extraction' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_13_report.md, docs/knowledge_preparation_contract.md, knowledge_registry/phase13_normalized_snapshot.json, knowledge_registry/phase13_documents.json, knowledge_registry/phase13_chunks.json, knowledge_registry/phase13_anchors.json, knowledge_registry/phase13_structured_authority.json, knowledge_registry/phase13_chunking_policy.yaml, knowledge_registry/phase13_page_assessment.json, src/cetra_aml/schemas/phase13.schema.json, src/cetra_aml/schemas/phase13_acceptance.schema.json, evaluation_registry/phase13_evidence.json, evaluation_registry/research_claims_phase13.yaml, scripts/build_phase13_corpus.py, scripts/validate_phase13.py, tests/test_phase13.py
 
 ### P083 — Knowledge-Corpus Quality Validation
 
 - Canonical number: 83
 - Category: AML Knowledge Base Development
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P082
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P083: Knowledge-Corpus Quality Validation.
 - Acceptance: The deliverable for 'Knowledge-Corpus Quality Validation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_13_report.md, docs/knowledge_preparation_contract.md, knowledge_registry/phase13_normalized_snapshot.json, knowledge_registry/phase13_documents.json, knowledge_registry/phase13_chunks.json, knowledge_registry/phase13_anchors.json, knowledge_registry/phase13_structured_authority.json, knowledge_registry/phase13_chunking_policy.yaml, knowledge_registry/phase13_page_assessment.json, src/cetra_aml/schemas/phase13.schema.json, src/cetra_aml/schemas/phase13_acceptance.schema.json, evaluation_registry/phase13_evidence.json, evaluation_registry/research_claims_phase13.yaml, scripts/build_phase13_corpus.py, scripts/validate_phase13.py, tests/test_phase13.py
 
 ## Phase 14
 
@@ -1115,131 +1115,131 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 84
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P083
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P084: Sentence-Transformer Embedding Pipeline.
 - Acceptance: The deliverable for 'Sentence-Transformer Embedding Pipeline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P085 — FAISS Vector Index Development
 
 - Canonical number: 85
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P084
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P085: FAISS Vector Index Development.
 - Acceptance: The deliverable for 'FAISS Vector Index Development' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P086 — ChromaDB Vector Index Alternative
 
 - Canonical number: 86
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P085
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P086: ChromaDB Vector Index Alternative.
 - Acceptance: The deliverable for 'ChromaDB Vector Index Alternative' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P087 — BM25 Lexical Retrieval Baseline
 
 - Canonical number: 87
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P086
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P087: BM25 Lexical Retrieval Baseline.
 - Acceptance: The deliverable for 'BM25 Lexical Retrieval Baseline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P088 — Dense Semantic Retrieval Baseline
 
 - Canonical number: 88
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P087
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P088: Dense Semantic Retrieval Baseline.
 - Acceptance: The deliverable for 'Dense Semantic Retrieval Baseline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P089 — Hybrid Lexical-Semantic Retrieval
 
 - Canonical number: 89
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P088
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P089: Hybrid Lexical-Semantic Retrieval.
 - Acceptance: The deliverable for 'Hybrid Lexical-Semantic Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P090 — Metadata-Filtered Retrieval
 
 - Canonical number: 90
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P089
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P090: Metadata-Filtered Retrieval.
 - Acceptance: The deliverable for 'Metadata-Filtered Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P091 — Jurisdiction-Aware Retrieval
 
 - Canonical number: 91
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P090
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P091: Jurisdiction-Aware Retrieval.
 - Acceptance: The deliverable for 'Jurisdiction-Aware Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P092 — Date- and Version-Aware Retrieval
 
 - Canonical number: 92
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P091
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P092: Date- and Version-Aware Retrieval.
 - Acceptance: The deliverable for 'Date- and Version-Aware Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ### P093 — Cross-Encoder Reranking
 
 - Canonical number: 93
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P092
 - Datasets: none declared
-- Metrics: recall_at_k, precision_at_k, mrr, ndcg
+- Metrics: index_integrity, citation_lineage, backend_parity, engineering_latency
 - Expected output: Versioned, reviewable artifact(s) for P093: Cross-Encoder Reranking.
 - Acceptance: The deliverable for 'Cross-Encoder Reranking' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_14_report.md, docs/retrieval_contract.md, evaluation_registry/phase14_evidence.json, knowledge_registry/phase14_retrieval_snapshot.json, scripts/validate_phase14.py
 
 ## Phase 15
 
@@ -1247,118 +1247,118 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 94
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P093
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P094: Prediction-Only Retrieval Query Baseline.
 - Acceptance: The deliverable for 'Prediction-Only Retrieval Query Baseline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P095 — Raw Transaction-Summary Query Baseline
 
 - Canonical number: 95
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P094
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P095: Raw Transaction-Summary Query Baseline.
 - Acceptance: The deliverable for 'Raw Transaction-Summary Query Baseline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P096 — Graph-Explanation Serialization
 
 - Canonical number: 96
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P095
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P096: Graph-Explanation Serialization.
 - Acceptance: The deliverable for 'Graph-Explanation Serialization' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P097 — Explanation-Conditioned Structured Query Generation
 
 - Canonical number: 97
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P096
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P097: Explanation-Conditioned Structured Query Generation.
 - Acceptance: The deliverable for 'Explanation-Conditioned Structured Query Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P098 — Motif-Aware Retrieval Query Generation
 
 - Canonical number: 98
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P097
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P098: Motif-Aware Retrieval Query Generation.
 - Acceptance: The deliverable for 'Motif-Aware Retrieval Query Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P099 — Confidence-Aware Retrieval Query Generation
 
 - Canonical number: 99
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P098
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P099: Confidence-Aware Retrieval Query Generation.
 - Acceptance: The deliverable for 'Confidence-Aware Retrieval Query Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P100 — Similar Historical-Case Retrieval
 
 - Canonical number: 100
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P099
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P100: Similar Historical-Case Retrieval.
 - Acceptance: The deliverable for 'Similar Historical-Case Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P101 — Regulation and Typology Retrieval
 
 - Canonical number: 101
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P100
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P101: Regulation and Typology Retrieval.
 - Acceptance: The deliverable for 'Regulation and Typology Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ### P102 — Threat-Intelligence Retrieval
 
 - Canonical number: 102
 - Category: Retrieval-Augmented Generation Pipeline
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P101
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P102: Threat-Intelligence Retrieval.
 - Acceptance: The deliverable for 'Threat-Intelligence Retrieval' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/retrieval_query_contract.md, docs/phase_15_report.md, knowledge_registry/phase15_query_snapshot.json, evaluation_registry/phase15_retrieval_results.json, scripts/validate_phase15.py
 
 ## Phase 16
 
@@ -1446,92 +1446,92 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 109
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P108
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P109: Open-Source and API-Based LLM Evaluation.
 - Acceptance: The deliverable for 'Open-Source and API-Based LLM Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P110 — Prompt and Output-Schema Design
 
 - Canonical number: 110
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P109
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P110: Prompt and Output-Schema Design.
 - Acceptance: The deliverable for 'Prompt and Output-Schema Design' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P111 — Structured Investigation-Context Builder
 
 - Canonical number: 111
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P110
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P111: Structured Investigation-Context Builder.
 - Acceptance: The deliverable for 'Structured Investigation-Context Builder' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P112 — Prediction–Explanation–Evidence Fusion
 
 - Canonical number: 112
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P111
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P112: Prediction–Explanation–Evidence Fusion.
 - Acceptance: The deliverable for 'Prediction–Explanation–Evidence Fusion' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P113 — Evidence-Grounded AML Report Generator
 
 - Canonical number: 113
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P112
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P113: Evidence-Grounded AML Report Generator.
 - Acceptance: The deliverable for 'Evidence-Grounded AML Report Generator' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P114 — Passage-Level Citation Generation
 
 - Canonical number: 114
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P113
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P114: Passage-Level Citation Generation.
 - Acceptance: The deliverable for 'Passage-Level Citation Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ### P115 — Citation-to-Source Verification
 
 - Canonical number: 115
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P114
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P115: Citation-to-Source Verification.
 - Acceptance: The deliverable for 'Citation-to-Source Verification' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_17_report.md, docs/grounded_report_contract.md, evaluation_registry/phase17_evidence.json, knowledge_registry/phase17_plan.json
 
 ## Phase 18
 
@@ -1539,144 +1539,144 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 116
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P115
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P116: Unsupported-Claim Detection.
 - Acceptance: The deliverable for 'Unsupported-Claim Detection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P117 — Contradiction Detection
 
 - Canonical number: 117
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P116
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P117: Contradiction Detection.
 - Acceptance: The deliverable for 'Contradiction Detection' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P118 — Evidence Sufficiency Classification
 
 - Canonical number: 118
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P117
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P118: Evidence Sufficiency Classification.
 - Acceptance: The deliverable for 'Evidence Sufficiency Classification' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P119 — Hallucination Guardrails
 
 - Canonical number: 119
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P118
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P119: Hallucination Guardrails.
 - Acceptance: The deliverable for 'Hallucination Guardrails' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P120 — Legal-Conclusion Prevention Rules
 
 - Canonical number: 120
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P119
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P120: Legal-Conclusion Prevention Rules.
 - Acceptance: The deliverable for 'Legal-Conclusion Prevention Rules' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P121 — Risk-versus-Proof Language Controls
 
 - Canonical number: 121
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P120
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P121: Risk-versus-Proof Language Controls.
 - Acceptance: The deliverable for 'Risk-versus-Proof Language Controls' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P122 — Report Regeneration After Evidence Changes
 
 - Canonical number: 122
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P121
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P122: Report Regeneration After Evidence Changes.
 - Acceptance: The deliverable for 'Report Regeneration After Evidence Changes' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P123 — Citation Precision and Citation Coverage Evaluation
 
 - Canonical number: 123
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P122
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P123: Citation Precision and Citation Coverage Evaluation.
 - Acceptance: The deliverable for 'Citation Precision and Citation Coverage Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P124 — Unsupported-Claim Rate Evaluation
 
 - Canonical number: 124
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P123
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P124: Unsupported-Claim Rate Evaluation.
 - Acceptance: The deliverable for 'Unsupported-Claim Rate Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P125 — Blinded Investigation-Report Assessment
 
 - Canonical number: 125
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P124
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P125: Blinded Investigation-Report Assessment.
 - Acceptance: The deliverable for 'Blinded Investigation-Report Assessment' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ### P126 — GNN-Only, LLM-Only and GNN–RAG Comparison
 
 - Canonical number: 126
 - Category: Grounded LLM and Report Generation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P125
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P126: GNN-Only, LLM-Only and GNN–RAG Comparison.
 - Acceptance: The deliverable for 'GNN-Only, LLM-Only and GNN–RAG Comparison' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_18_report.md, docs/report_safety_contract.md, docs/report_assessment_contract.md, knowledge_registry/phase18_policy_registry.yaml, evaluation_registry/phase18_fixture_results.json, evaluation_registry/phase18_evidence.json
 
 ## Phase 19
 
@@ -1684,144 +1684,144 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 127
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P126
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P127: Contrastive Temporal GNN Integration.
 - Acceptance: The deliverable for 'Contrastive Temporal GNN Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P128 — Node and Subgraph Detection Integration
 
 - Canonical number: 128
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P127
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P128: Node and Subgraph Detection Integration.
 - Acceptance: The deliverable for 'Node and Subgraph Detection Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P129 — Intrinsic Explanation-Mask Integration
 
 - Canonical number: 129
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P128
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P129: Intrinsic Explanation-Mask Integration.
 - Acceptance: The deliverable for 'Intrinsic Explanation-Mask Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P130 — Calibrated Confidence Integration
 
 - Canonical number: 130
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P129
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P130: Calibrated Confidence Integration.
 - Acceptance: The deliverable for 'Calibrated Confidence Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P131 — Explanation-to-Retrieval Alignment
 
 - Canonical number: 131
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P130
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P131: Explanation-to-Retrieval Alignment.
 - Acceptance: The deliverable for 'Explanation-to-Retrieval Alignment' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P132 — Retrieval-to-Report Integration
 
 - Canonical number: 132
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P131
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P132: Retrieval-to-Report Integration.
 - Acceptance: The deliverable for 'Retrieval-to-Report Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P133 — End-to-End CETRA-AML Inference Pipeline
 
 - Canonical number: 133
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P132
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P133: End-to-End CETRA-AML Inference Pipeline.
 - Acceptance: The deliverable for 'End-to-End CETRA-AML Inference Pipeline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P134 — Machine-Readable Investigation Package Generation
 
 - Canonical number: 134
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P133
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P134: Machine-Readable Investigation Package Generation.
 - Acceptance: The deliverable for 'Machine-Readable Investigation Package Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P135 — Batch Case-Processing Pipeline
 
 - Canonical number: 135
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P134
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P135: Batch Case-Processing Pipeline.
 - Acceptance: The deliverable for 'Batch Case-Processing Pipeline' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P136 — Failure Recovery and Audit Logging
 
 - Canonical number: 136
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P135
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P136: Failure Recovery and Audit Logging.
 - Acceptance: The deliverable for 'Failure Recovery and Audit Logging' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ### P137 — End-to-End Latency and Resource Profiling
 
 - Canonical number: 137
 - Category: Full CETRA-AML Integration
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P136
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P137: End-to-End Latency and Resource Profiling.
 - Acceptance: The deliverable for 'End-to-End Latency and Resource Profiling' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/phase_19_report.md, docs/cetra_aml_integration_contract.md, evaluation_registry/phase19_evidence.json, evaluation_registry/phase19_batch_manifest.json, tests/test_phase19.py
 
 ## Phase 20
 
@@ -1829,170 +1829,170 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 138
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P137
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P138: Investigator Dashboard Requirements.
 - Acceptance: The deliverable for 'Investigator Dashboard Requirements' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P139 — Interactive Transaction-Graph Viewer
 
 - Canonical number: 139
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P138
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P139: Interactive Transaction-Graph Viewer.
 - Acceptance: The deliverable for 'Interactive Transaction-Graph Viewer' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P140 — Wallet and Transaction Explorer
 
 - Canonical number: 140
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P139
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P140: Wallet and Transaction Explorer.
 - Acceptance: The deliverable for 'Wallet and Transaction Explorer' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P141 — Suspicious Path and Subgraph Highlighting
 
 - Canonical number: 141
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P140
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P141: Suspicious Path and Subgraph Highlighting.
 - Acceptance: The deliverable for 'Suspicious Path and Subgraph Highlighting' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P142 — Temporal Fund-Flow Visualization
 
 - Canonical number: 142
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P141
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P142: Temporal Fund-Flow Visualization.
 - Acceptance: The deliverable for 'Temporal Fund-Flow Visualization' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P143 — Model Risk and Confidence Panel
 
 - Canonical number: 143
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P142
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P143: Model Risk and Confidence Panel.
 - Acceptance: The deliverable for 'Model Risk and Confidence Panel' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P144 — Explanation Panel
 
 - Canonical number: 144
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P143
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P144: Explanation Panel.
 - Acceptance: The deliverable for 'Explanation Panel' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P145 — Retrieved Evidence and Citation Panel
 
 - Canonical number: 145
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P144
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P145: Retrieved Evidence and Citation Panel.
 - Acceptance: The deliverable for 'Retrieved Evidence and Citation Panel' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P146 — Similar Historical-Case Panel
 
 - Canonical number: 146
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P145
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P146: Similar Historical-Case Panel.
 - Acceptance: The deliverable for 'Similar Historical-Case Panel' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P147 — Investigation Report Review and Export
 
 - Canonical number: 147
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P146
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P147: Investigation Report Review and Export.
 - Acceptance: The deliverable for 'Investigation Report Review and Export' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P148 — Analyst Feedback Capture
 
 - Canonical number: 148
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P147
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P148: Analyst Feedback Capture.
 - Acceptance: The deliverable for 'Analyst Feedback Capture' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P149 — Streamlit Dashboard Integration
 
 - Canonical number: 149
 - Category: Investigator Platform
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P148
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P149: Streamlit Dashboard Integration.
 - Acceptance: The deliverable for 'Streamlit Dashboard Integration' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ### P150 — Dashboard Usability and Workflow Testing
 
 - Canonical number: 150
 - Category: Investigator Platform
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P149
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P150: Dashboard Usability and Workflow Testing.
 - Acceptance: The deliverable for 'Dashboard Usability and Workflow Testing' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase20_evidence.json, evaluation_registry/phase20_requirements.json, docs/phase_20_report.md
 
 ## Phase 21
 
@@ -2000,235 +2000,235 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 151
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P150
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P151: Unified Predictive Evaluation Framework.
 - Acceptance: The deliverable for 'Unified Predictive Evaluation Framework' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P152 — PR-AUC and Minority-Class Performance Evaluation
 
 - Canonical number: 152
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P151
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P152: PR-AUC and Minority-Class Performance Evaluation.
 - Acceptance: The deliverable for 'PR-AUC and Minority-Class Performance Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P153 — Temporal Generalization Evaluation
 
 - Canonical number: 153
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P152
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P153: Temporal Generalization Evaluation.
 - Acceptance: The deliverable for 'Temporal Generalization Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P154 — Rolling-Fold Evaluation
 
 - Canonical number: 154
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P153
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P154: Rolling-Fold Evaluation.
 - Acceptance: The deliverable for 'Rolling-Fold Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P155 — Inductive Unseen-Entity Evaluation
 
 - Canonical number: 155
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P154
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P155: Inductive Unseen-Entity Evaluation.
 - Acceptance: The deliverable for 'Inductive Unseen-Entity Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P156 — Held-Out Laundering-Typology Evaluation
 
 - Canonical number: 156
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P155
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P156: Held-Out Laundering-Typology Evaluation.
 - Acceptance: The deliverable for 'Held-Out Laundering-Typology Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P157 — Cross-Dataset Transfer Evaluation
 
 - Canonical number: 157
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P156
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P157: Cross-Dataset Transfer Evaluation.
 - Acceptance: The deliverable for 'Cross-Dataset Transfer Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P158 — Bitcoin-to-Ethereum Stress Evaluation
 
 - Canonical number: 158
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P157
 - Datasets: elliptic, ethereum_fraud
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P158: Bitcoin-to-Ethereum Stress Evaluation.
 - Acceptance: The deliverable for 'Bitcoin-to-Ethereum Stress Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P159 — Explanation Evaluation Framework
 
 - Canonical number: 159
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P158
 - Datasets: none declared
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P159: Explanation Evaluation Framework.
 - Acceptance: The deliverable for 'Explanation Evaluation Framework' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P160 — RAG Retrieval Evaluation Framework
 
 - Canonical number: 160
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P159
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P160: RAG Retrieval Evaluation Framework.
 - Acceptance: The deliverable for 'RAG Retrieval Evaluation Framework' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P161 — Generated-Report Evaluation Framework
 
 - Canonical number: 161
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P160
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P161: Generated-Report Evaluation Framework.
 - Acceptance: The deliverable for 'Generated-Report Evaluation Framework' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P162 — Operational Latency and Throughput Evaluation
 
 - Canonical number: 162
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P161
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P162: Operational Latency and Throughput Evaluation.
 - Acceptance: The deliverable for 'Operational Latency and Throughput Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P163 — Peak RAM and VRAM Evaluation
 
 - Canonical number: 163
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P162
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P163: Peak RAM and VRAM Evaluation.
 - Acceptance: The deliverable for 'Peak RAM and VRAM Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P164 — Robustness and Adversarial-Camouflage Evaluation
 
 - Canonical number: 164
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P163
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P164: Robustness and Adversarial-Camouflage Evaluation.
 - Acceptance: The deliverable for 'Robustness and Adversarial-Camouflage Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P165 — Fairness and Governance Diagnostics
 
 - Canonical number: 165
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P164
 - Datasets: none declared
 - Metrics: inference_latency, peak_ram, throughput, review_load
 - Expected output: Versioned, reviewable artifact(s) for P165: Fairness and Governance Diagnostics.
 - Acceptance: The deliverable for 'Fairness and Governance Diagnostics' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P166 — Five-Seed Experimental Protocol
 
 - Canonical number: 166
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P165
 - Datasets: none declared
 - Metrics: five_seed_protocol, paired_bootstrap_ci, effect_sizes, paired_significance_tests
 - Expected output: Versioned, reviewable artifact(s) for P166: Five-Seed Experimental Protocol.
 - Acceptance: The deliverable for 'Five-Seed Experimental Protocol' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P167 — Bootstrap Confidence-Interval Analysis
 
 - Canonical number: 167
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P166
 - Datasets: none declared
 - Metrics: five_seed_protocol, paired_bootstrap_ci, effect_sizes, paired_significance_tests
 - Expected output: Versioned, reviewable artifact(s) for P167: Bootstrap Confidence-Interval Analysis.
 - Acceptance: The deliverable for 'Bootstrap Confidence-Interval Analysis' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ### P168 — Statistical Significance and Effect-Size Analysis
 
 - Canonical number: 168
 - Category: Evaluation and Research Validation
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P167
 - Datasets: none declared
 - Metrics: five_seed_protocol, paired_bootstrap_ci, effect_sizes, paired_significance_tests
 - Expected output: Versioned, reviewable artifact(s) for P168: Statistical Significance and Effect-Size Analysis.
 - Acceptance: The deliverable for 'Statistical Significance and Effect-Size Analysis' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase21_evidence.json, docs/phase_21_report.md
 
 ## Phase 22
 

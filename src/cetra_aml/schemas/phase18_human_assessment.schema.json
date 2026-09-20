@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase18_human_assessment/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "SYNTHETIC_TEST_ONLY"
+    },
+    "package_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "report_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assessor_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "evidence_consistency": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "investigative_usefulness": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "clarity": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "appropriate_uncertainty": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "citation_usefulness": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "risk_proof_distinction": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "professional_tone": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        }
+      },
+      "required": [
+        "evidence_consistency",
+        "investigative_usefulness",
+        "clarity",
+        "appropriate_uncertainty",
+        "citation_usefulness",
+        "risk_proof_distinction",
+        "professional_tone"
+      ]
+    },
+    "comment": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "scope",
+    "package_fingerprint",
+    "report_label",
+    "assessor_id",
+    "scores",
+    "comment"
+  ]
+}

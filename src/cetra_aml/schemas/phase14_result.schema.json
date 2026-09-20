@@ -1,0 +1,181 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "query_id",
+    "query_text_hash",
+    "retrieval_method",
+    "retrieval_config_fingerprint",
+    "filters",
+    "jurisdiction_policy",
+    "requested_jurisdiction",
+    "version_policy",
+    "as_of",
+    "status",
+    "filter_trace",
+    "candidate_union_count",
+    "final_candidate_count",
+    "result_count",
+    "hits"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "query_id": {
+      "type": "string"
+    },
+    "query_text_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "retrieval_method": {
+      "enum": [
+        "bm25",
+        "dense",
+        "hybrid",
+        "hybrid_reranked"
+      ]
+    },
+    "retrieval_config_fingerprint": {
+      "type": "string"
+    },
+    "filters": {
+      "type": "object"
+    },
+    "jurisdiction_policy": {
+      "enum": [
+        "ANY",
+        "STRICT",
+        "REQUESTED_PLUS_GLOBAL_STANDARD"
+      ]
+    },
+    "requested_jurisdiction": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "version_policy": {
+      "enum": [
+        "ALL_VALID",
+        "CURRENT_ONLY",
+        "AS_OF_DATE_STRICT",
+        "INCLUDE_HISTORICAL_COMPANIONS"
+      ]
+    },
+    "as_of": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "OK",
+        "EMPTY_ELIGIBLE_CORPUS"
+      ]
+    },
+    "filter_trace": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "candidate_union_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "final_candidate_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "result_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "hits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rank",
+          "chunk_id",
+          "score",
+          "score_type",
+          "source_id",
+          "source_sha256",
+          "anchor_ids",
+          "metadata",
+          "pdf_pages",
+          "section_path",
+          "structure_status",
+          "fusion"
+        ],
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "chunk_id": {
+            "type": "string"
+          },
+          "score": {
+            "type": "number"
+          },
+          "score_type": {
+            "enum": [
+              "BM25_SCORE",
+              "COSINE_SIMILARITY",
+              "RRF_SCORE",
+              "CROSS_ENCODER_LOGIT"
+            ]
+          },
+          "source_id": {
+            "type": "string"
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "anchor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "metadata": {
+            "type": "object"
+          },
+          "pdf_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "section_path": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "structure_status": {
+            "const": "HEURISTIC_METADATA"
+          },
+          "fusion": {
+            "type": [
+              "object",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase14_result/1.0.0"
+}

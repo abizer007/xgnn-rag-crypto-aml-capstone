@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.1.0",
+  "snapshot_id": "phase12-corpus-v2-2026-09-06",
+  "snapshot_fingerprint": "6ef2e7f66749a308e67398997daab579039021df8539c106923c6b181eb6cec1",
+  "recovery_path": "KB-RECOVERY-PATH-1",
+  "status": "SOURCE_FOUNDATION_READY",
+  "task_statuses": {
+    "P069": "complete",
+    "P070": "complete",
+    "P071": "complete",
+    "P072": "complete",
+    "P073": "complete",
+    "P074": "complete",
+    "P075": "complete",
+    "P076": "complete",
+    "P077": "complete",
+    "P078": "complete"
+  },
+  "task_reasons": {
+    "P069": "Predeclared primary-only source selection and bounded 18-source inventory retained.",
+    "P070": "All four required FATF versions verified from native cover and citing reference; historical 2021 companion preserved.",
+    "P071": "OFAC guidance, FAQs and two dated structured lists reused with unchanged checksums.",
+    "P072": "Six FinCEN official sources reused with unchanged identity and provenance.",
+    "P073": "Four DOJ records acquired: one reused, three exact official API identities recovered; procedural status retained.",
+    "P074": "Controlled 23-topic taxonomy retained; coverage recomputed from accepted source content and bounded FATF probes.",
+    "P075": "Official threat-pattern evidence retained, including FinCEN trend analysis; no model-derived source selection.",
+    "P076": "Historical Force/Silk Road sentencing record recovered by exact title, date, URL and UUID.",
+    "P077": "Local research processing and provenance reviewed separately from unresolved redistribution; both Git permissions false.",
+    "P078": "Immutable v2 membership and checksums frozen with supersession link; v1 evidence and quarantine preserved."
+  },
+  "compute": {
+    "llm_calls": 0,
+    "embeddings": 0,
+    "gpu_runs": 0,
+    "predictive_models": 0,
+    "fatf_downloads": 0,
+    "valid_v1_redownloads": 0
+  },
+  "network": {
+    "doj_api_requests": 4,
+    "new_fatf_requests": 0
+  },
+  "quality": {
+    "acquired": 18,
+    "reused": 11,
+    "manual_recovered": 4,
+    "api_recovered": 3,
+    "blocked": 0,
+    "quarantined_active": 0,
+    "quarantined_historical": 3,
+    "structured": 2,
+    "normalized_documents": 0,
+    "real_anchors": 0
+  },
+  "artifacts": {
+    "src/cetra_aml/knowledge/recovery.py": "8f976294a55c4f3e3334e30438d3f95aafd4e13c8d83abb10808e187dc2e39bc",
+    "src/cetra_aml/schemas/phase12_recovery.schema.json": "793f85576aeaa0876cb8eb5832f25d4277118ed7fd359aa0f2b2ffc364f439ca",
+    "scripts/recover_phase12.py": "cb0d7b5444d3e95cc8d8326af89c7e74b10aba68775137a7090ef56d5460d34d",
+    "scripts/validate_phase12.py": "1c53c34d8321b5baaf7b540a9bde63fb00924b38afe5debb192b01c377963f6e",
+    "tests/test_phase12_recovery.py": "9e77135a70ac24ab26ba3e9caa2791d2c88823c32c54bfacfc28539773cd4953",
+    "docs/knowledge_recovery_contract.md": "1d889abbda3b4ea61336142162e60b926d269aeb48c04b10f6588350506db2d1"
+  }
+}

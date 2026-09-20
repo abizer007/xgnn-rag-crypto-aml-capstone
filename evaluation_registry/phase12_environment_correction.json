@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "original_artifact": "evaluation_registry/phase12_acquisition_events.json",
+  "original_sha256": "5c2a1ad24fb33b914dd0ee90d907e8aa36052b4ce411340f5611815de5dd1af2",
+  "field": "environment",
+  "original_value": "Python 3.11; pypdf 6.10.0; standard library HTTP",
+  "corrected_value": "Python 3.12.14; pypdf 6.10.0; standard library HTTP",
+  "verified_at": "2026-09-06T05:06:49.698668+00:00",
+  "verification_command": ".\\.venv\\Scripts\\python.exe -c \"import sys; print(sys.version)\"",
+  "observed_python_version": "3.12.14",
+  "reason": "The initial activity metadata incorrectly copied requested Python 3.11 instead of inspecting the existing venv. Full pytest and sys.version establish 3.12.14. Append-only correction; raw sources and frozen event bytes unchanged."
+}

@@ -7,6 +7,35 @@ authority_order:
   - research_sources/capstone_scope.pdf
   - research_sources/research_context.docx
 observations:
+  - id: SRC-027
+    severity: evidence_availability
+    sources:
+      - evaluation_registry/mda_d_development_trials.yaml
+      - evaluation_registry/ethereum_validation_prediction_recovery.yaml
+    issue: >-
+      MDA-D persisted float64 preprocessing checksums but not their arrays, and
+      omitted the Ethereum validation probability vector. The older prepared
+      float32 state does not match the MDA-D preprocessing checksums.
+    resolution: >-
+      Explicitly authorized checksum-gated reconstruction from immutable training
+      rows reproduced both full historical float64 checksums exactly. Frozen HGB
+      validation inference then reproduced historical metrics with zero delta.
+      Preserve the float32 artifact for its original use; it is not authoritative
+      for MDA-D recovery. No model fitting or test inference occurred.
+  - id: SRC-028
+    severity: planning_conflict
+    sources:
+      - docs/canonical_200_point_plan.md
+      - planning/master_work_breakdown.yaml
+      - docs/phase_11_report.md
+    issue: >-
+      The Phase 11 brief says seven complete plus one partial, while P060-P068
+      contains nine tasks and its explicit statuses specify eight complete plus
+      P066 partial. Sequential dependencies also include deferred graph XAI.
+    resolution: >-
+      Preserve canonical IDs and record eight evidence-backed completions plus
+      P066 partial. The explicit model-agnostic Phase 11 scope permits governance
+      independently of unsupported graph explainers; no Phase 9/10 task is promoted.
   - id: SRC-001
     severity: material
     sources:
@@ -313,6 +342,22 @@ observations:
       boundary-role model as a literature-adapted baseline. Keep CETRA-SHAPE unimplemented unless
       the preregistered topology-value development gate passes, and retain a pending broader
       novelty audit before any novelty language.
+  - id: SRC-MDA-F-001
+    severity: method_provenance
+    sources:
+      - src/cetra_aml/evaluation/mda_e.py
+      - src/cetra_aml/models/subgraph.py
+      - docs/mda_f_topology_free_semantics.md
+    issue: >-
+      The MDA-E none control replaces destinations with sources rather than deleting edges.
+      It retains source incidence and bounded context derived from the original graph.
+      The same immutable component test was previously evaluated under MDA-D's core-only protocol.
+    resolution: >-
+      Describe MDA-F as no cross-node propagation and MODEL_PROTOCOL_HELD_OUT confirmation.
+      Do not claim arbitrary adjacency invariance or a never-exposed dataset test.
+      Native anonymous feature semantics remain SEMANTIC_PROVENANCE_UNRESOLVED.
+      Record the parameterization difference between the existing node-only and edge-aware
+      classes as a limitation of attributing their entire validation delta to edge fields.
   - id: SRC-026
     severity: evidence_availability
     sources:
@@ -326,3 +371,345 @@ observations:
       Register the absence explicitly. Use primary publisher/proceedings pages and official SHAP
       documentation for the Phase 9A method audit, preserve verified DOI metadata, and retain local
       PDF inspection as PENDING_VERIFICATION if the lawful local bundle becomes available.
+
+  - id: SRC-PHASE12-001
+    severity: phase_scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - docs/knowledge_corpus_contract.md
+    issue: >-
+      The Phase 12 brief requests normalized parsing and real citation anchors, but the immutable
+      plan assigns parsing P079, cleaning P080 and page/section extraction P082 to Phase 13.
+    resolution: >-
+      Follow the brief's explicit master-plan precedence. Implement acquisition integrity and
+      versioned future citation contracts only. No real normalized corpus/anchors or Phase 13 work.
+  - id: SRC-PHASE12-002
+    severity: evidence_availability
+    sources:
+      - evaluation_registry/phase12_acquisition_events.json
+      - knowledge_registry/phase12_sources.json
+    issue: >-
+      Four official FATF PDF endpoints returned HTTP 403. Three DOJ source URLs returned HTTP 200
+      bot-verification HTML instead of the expected publication. Search/page availability is not
+      proof of locally acquired publication bytes.
+    resolution: >-
+      Mark FATF ACQUISITION_BLOCKED and affected DOJ sources QUARANTINED_SOURCE. Preserve observed
+      failures and ignored quarantine bytes. No mirrors, current-version hashes or grounding claims
+      are invented. KB-PATH-4 blocks further readiness until official acquisition is resolved.
+  - id: SRC-PHASE12-003
+    severity: currentness_and_source_version
+    sources:
+      - https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html
+      - https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html
+      - https://www.fincen.gov/resources/advisories/fincen-advisory-fin-2019-a003
+      - https://www.fincen.gov/news/news-releases/fincen-identifies-nearly-13-billion-linked-suspected-digital-asset-scams
+    issue: >-
+      The 2021 FATF guidance explicitly excludes later standard revisions. FinCEN search results
+      included an obsolete A002 representation alongside the authoritative A003 landing-page link.
+      FinCEN's latest scam trend report has an August 2026 cover but a September 3 public release.
+    resolution: >-
+      Record the FATF current Recommendations companion as a curation requirement, not domestic
+      law or inferred supersession. Acquire only the official A003 linked PDF. Keep the FinCEN
+      cover and publication dates distinct. Never use URL directory dates as publication evidence.
+  - id: SRC-PHASE12-004
+    severity: licensing_and_transport
+    sources:
+      - https://www.fatf-gafi.org/en/pages/terms-conditions.html
+      - https://ofac.treasury.gov/sanctions-list-service
+      - knowledge_registry/phase12_sources.json
+    issue: >-
+      Current FATF terms license written content CC BY 4.0 with exceptions, which differs from
+      assuming blanket restricted copyright. OFAC SLS redirects to its dedicated AWS GovCloud
+      publication bucket using transient signed query parameters.
+    resolution: >-
+      Record actual terms but retain local-only files pending per-item review. Allow only the exact
+      observed official OFAC delegated transport host, retain official endpoint and sanitized final
+      path, and omit signed query credentials from tracked evidence. No sanctions matching executes.
+  - id: SRC-PHASE12-005
+    severity: measurement_availability
+    sources:
+      - src/cetra_aml/schemas/experiment_result.schema.json
+      - evaluation_registry/phase12_experiment_records.json
+    issue: >-
+      Acquisition peak RAM was not measured. The existing experiment-result schema required a
+      number, which cannot honestly represent an unavailable measurement.
+    resolution: >-
+      Permit null RAM only for explicitly nonpredictive PHASE_12_ACQUISITION_ONLY activity with
+      NOT_MEASURED_SOURCE_ACQUISITION scope. Preserve all predictive record requirements.
+
+  - id: SRC-PHASE12-006
+    severity: runtime_metadata_correction
+    sources:
+      - evaluation_registry/phase12_acquisition_events.json
+      - evaluation_registry/phase12_environment_correction.json
+      - docs/phase_12_verification.md
+    issue: >-
+      Acquisition metadata copied the requested Python 3.11 string instead of inspecting the
+      existing virtual environment. Actual full pytest and sys.version report Python 3.12.14.
+    resolution: >-
+      Preserve frozen event and source snapshot bytes. Append a checksum-linked correction and
+      use the corrected runtime in derived acquisition run records. Future builders inspect
+      platform.python_version. Python 3.11 checks were not run; no compliance claim is made.
+
+  - id: SRC-PHASE12R-001
+    severity: licensing_conflict
+    sources:
+      - knowledge_registry/phase12_v2_sources.json
+      - evaluation_registry/phase12_recovery_audit.json
+      - https://www.fatf-gafi.org/en/pages/terms-conditions.html
+    issue: >-
+      All four manually acquired FATF PDFs contain all-rights-reserved imprints while current
+      website written-content terms permit attributed reuse with exceptions. Browser acquisition
+      time is not independently observed. The filename of the July update ends in (1) but no
+      duplicate checksum was present in the four-file inbox.
+    resolution: >-
+      Preserve the conflict and UNKNOWN browser time. Permit scoped local research processing
+      of officially published user-acquired copies; do not infer blanket redistribution rights.
+      Raw and future normalized text remain excluded from Git. Record observed ingestion time,
+      native cover/version/citing-reference identity, page counts and hashes in v2 only.
+  - id: SRC-PHASE12R-002
+    severity: recovery_lineage
+    sources:
+      - knowledge_registry/phase12_snapshot.json
+      - knowledge_registry/phase12_v2_snapshot.json
+      - https://www.justice.gov/developer/api-documentation/api_v1
+    issue: >-
+      Three v1 DOJ payloads were bot verification pages. Exact AudiA6 API title lookup returned
+      zero results; a bounded title query returned two, including one unrelated record.
+    resolution: >-
+      Preserve v1 snapshot, evidence and quarantined bytes. Admit only exact full title, UTC date,
+      canonical article URL and unique UUID matches from official API envelopes. Unselected API
+      results are transport bytes, not corpus members. Preserve allegation and procedural language.
+      Archive the v1 validator bytes so its original implementation checksum remains verifiable.
+      Eleven valid v1 sources are reused unchanged; no source expansion or Phase 13 execution.
+
+  - id: SRC-PHASE13-001
+    severity: structural_limitation
+    sources:
+      - knowledge_registry/phase13_normalized_snapshot.json
+      - knowledge_registry/phase13_page_assessment.json
+      - docs/knowledge_preparation_contract.md
+    issue: >-
+      Native extraction leaves OFAC guidance physical pages 1, 2 and 4 without text.
+      Rendered inspection identifies cover metadata, publisher branding and a decorative
+      map, respectively. The frozen text snapshot initially blocks readiness. PDF table
+      geometry, running headers and full legal section hierarchy remain limited.
+    resolution: >-
+      Preserve the frozen text snapshot, parent bytes and anchors. Bind a separate
+      versioned page-disposition audit to source/page/render checksums. No substantive
+      guidance is omitted on these three pages and OCR is unnecessary. The validator
+      derives CORPUS-PATH-2 readiness from this audit plus complete lineage checks.
+      Full semantic/human corpus review remains PENDING_VERIFICATION. C13-4/H13.4 are
+      PARTIAL for complete legal hierarchy; no retrieval-quality claim is made.
+  - id: SRC-PHASE13-002
+    severity: validator_lineage
+    sources:
+      - knowledge_registry/history/phase12r_recovery.py.txt
+      - knowledge_registry/history/phase12r_validator.py.txt
+      - evaluation_registry/phase13_evidence.json
+    issue: >-
+      Phase 12R validators asserted that Phase 13 must remain planned and froze their
+      own implementation checksums. Legitimate later-phase ledger progression requires
+      compatibility without rewriting historical source or recovery evidence.
+    resolution: >-
+      Preserve exact Phase 12R implementation bytes in history and verify against the
+      original evidence hashes. Updated validators require matching Phase 13 ledger
+      evidence; Phase 13 independently validates current implementation hashes.
+  - id: SRC-PHASE14-001
+    severity: phase_boundary_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - docs/retrieval_contract.md
+    issue: Generic P084-P093 ledger metric placeholders include future relevance metrics.
+    resolution: Preserve canonical IDs and titles; register engineering-only metrics for Phase 14. Relevance evaluation remains Phase 16. No judgments accessed.
+  - id: SRC-PHASE14-002
+    severity: validator_lineage
+    sources:
+      - knowledge_registry/history/phase13_corpus_quality.py.txt
+      - evaluation_registry/phase13_evidence.json
+    issue: Historical Phase 13 validator requires every P084+ task to remain planned.
+    resolution: Archive exact original validator bytes at their original evidence checksum. Require matching Phase 14 ledger and snapshot evidence for progression, keep P094+ planned, and bind the current validator in Phase 14 implementation evidence. Parent corpus bytes and evidence remain unchanged.
+  - id: SRC-PHASE14-003
+    severity: backend_numerical_semantics
+    sources:
+      - knowledge_registry/phase14_indices.json
+      - docs/retrieval_contract.md
+    issue: Chroma cosine storage changes normalized float32 components by at most 1.4901161193847656e-08 on the observed corpus.
+    resolution: Validate absolute component tolerance 1e-6 with zero relative tolerance, exact ID and metadata parity. FAISS remains the exact canonical backend; no retrieval-quality claim.
+
+  - id: SRC-PHASE15-001
+    severity: evidence_availability
+    sources:
+      - evaluation_registry/phase15_preflight.json
+      - evaluation_registry/phase7_artifact_registry.yaml
+      - evaluation_registry/phase8_artifact_registry.yaml
+      - src/cetra_aml/evaluation/phase7.py
+      - docs/phase_15_report.md
+    issue: >-
+      Phase 15 preflight verifies the post-fix full suite (427 passed, four warnings),
+      but the 22 saved Phase 7/8 canonical NPZ exports contain transaction_id and
+      embedding only, with no per-case prediction scores. Phase 7 learned subgraph
+      risk cannot be reconstructed from aggregate metrics or transaction embeddings
+      without new predictive inference. Older Phase 6 transaction scores do exist;
+      they are a different model/target contract and are not a substitute for saved
+      Phase 7 subgraph scores. Ethereum and Elliptic2 governance and Ethereum
+      TreeSHAP artifacts are available and checksum-valid.
+    resolution: >-
+      UNAVAILABLE for saved Phase 7/8 case scores. Record QUERY-PATH-3 at preflight
+      under the explicit Phase 15 section 6 stop rule. No predictive replay, query
+      selection, retrieval, or task promotion occurred. A reduced AMLSim raw/motif
+      lane or alternative model/target scope is a separate unresolved decision;
+      this finding does not imply all possible AMLSim diagnostic queries are impossible.
+      Restore saved score/target/lineage artifacts or explicitly resolve capability
+      scope before proceeding. Preserve frozen Phase 14 and historical preflight evidence.
+  - id: SRC-PHASE15C-001
+    severity: scope_resolution
+    sources:
+      - evaluation_registry/phase15_scope_resolution.json
+      - docs/retrieval_query_contract.md
+    issue: Historical AMLSim Phase7/8 case scores were never persisted.
+    resolution: User-authorized permanent reduced raw/motif lane for Phase15 v1; no restoration, Phase6 substitution, or predictive inference. Historical preflight remains unchanged.
+  - id: SRC-PHASE15C-002
+    severity: frozen_validator_scope_conflict
+    sources:
+      - src/cetra_aml/knowledge/retrieval_validation.py
+      - src/cetra_aml/knowledge/corpus_quality.py
+      - docs/retrieval_query_contract.md
+    issue: Frozen Phase13/14 validation requires all P094+ tasks planned, conflicting with authorized Phase15 ledger progression.
+    resolution: Preserve every Phase14 binding. Record exact legacy validator failures after ledger progression; Phase15 validates current scope separately. No frozen validator is patched or bypassed to claim a passing legacy gate.
+  - id: SRC-PHASE15C-003
+    severity: historical_registry_checksum_discrepancy
+    sources:
+      - evaluation_registry/phase3_artifacts.yaml
+      - docs/retrieval_query_contract.md
+    issue: Phase3 motif registry manifest checksum fa30424591738159d2d32fd8eaf0d7b94aa2b45b91b468c2e3da24fc2c9d7537 differs from current manifest byte checksum 144949259a033b9227df7aa0c76534e1642268e1c1ecbb6565e5b94ea9f8758e. Historical cause is PENDING_VERIFICATION.
+    resolution: Preserve both observations. Source and configuration fingerprints still match the historical registry; current manifest's exact saved match payload checksum 9a2fe76f526ea955a8193a3068b2a8ddaf8c9a7c6ad339a04dacc383c3fc4920 matches matches.jsonl. Bind current artifacts explicitly without regenerating or claiming historical byte parity.
+  - id: SRC-PHASE15C-004
+    severity: semantic_capability_limitation
+    sources:
+      - evaluation_registry/ethereum_feature_provenance.yaml
+      - docs/retrieval_query_contract.md
+    issue: All Ethereum fields remain semantics-unverified; no approved behavioral feature names can condition rendered queries.
+    resolution: Preserve top-five positive SHAP provenance structurally, render only their count and model-behavior caveat. Do not claim a semantic explanation retrieval experiment or infer behavioral meanings. AMLSim structural summaries describe saved match-footprint unions, not complete original subgraphs.
+  - id: SRC-PHASE16-001
+    severity: source_membership_interpretation
+    sources:
+      - knowledge_registry/phase12_snapshot.json
+      - knowledge_registry/phase12_v2_snapshot.json
+      - evaluation_registry/phase16_analysis_plan.json
+    issue: Phase12 v1 source_ids lists intended sources, including unavailable sources; only 11 source_checksums establish acquired membership, and two are structured OFAC snapshots.
+    resolution: P107 uses only checksum-backed acquired v1 sources, verifies unchanged v2 checksums and excludes structured records from narrative retrieval. This is project acquisition membership sensitivity, never historical legal backtesting.
+
+  - id: SRC-PHASE17-PARALLEL-SCOPE
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - docs/grounded_report_contract.md
+    issue: >-
+      P109-P115 retain canonical sequential dependencies on incomplete P108 and
+      list citation precision/coverage, unsupported-claim and contradiction metrics.
+      The explicit Phase17P brief authorizes parallel engineering, forbids Phase16
+      judgment access and reserves semantic quality evaluation for Phase18.
+    resolution: >-
+      Preserve dependencies and canonical metric declarations; do not execute those
+      metrics or promote tasks complete. Record implementation as partial, use frozen
+      provisional Phase15 results, and require a new selected-retriever replay later.
+      API context processing remains blocked: existing local-research permissions
+      do not grant remote processing. No rights registry is weakened.
+
+  - id: SRC-PHASE17-QWEN-CONTEXT
+    severity: metadata_conflict
+    sources:
+      - knowledge_registry/phase17_models.yaml
+      - https://huggingface.co/Qwen/Qwen3-1.7B/blob/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/README.md
+      - https://huggingface.co/Qwen/Qwen3-1.7B/blob/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/config.json
+    issue: >-
+      Official pinned model card states context length 32768, but the pinned
+      config.json declares max_position_embeddings 40960.
+    resolution: >-
+      Preserve both values explicitly. Engineering input remains frozen at 8192
+      tokens plus 1800 output tokens, below both limits. Do not infer tested
+      long-context capability from the configuration field.
+
+  - id: SRC-PHASE18-PARALLEL-SCOPE
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - docs/report_safety_contract.md
+      - docs/report_assessment_contract.md
+    issue: >-
+      P116-P126 have sequential completion gates beginning at incomplete P115.
+      The Phase18P brief authorizes fixture-only parallel engineering, with no
+      Phase16 human-label access and no successful real Phase17 reports.
+    resolution: >-
+      Preserve canonical titles, dependencies and scientific acceptance semantics.
+      Record all eleven tasks partial, with implementation evidence only. Real
+      semantic citation, unsupported-claim, human assessment and comparative metrics
+      remain NOT_AVAILABLE. Phase17 Qwen OOM remains unresolved. Phase19 is not ready.
+
+  - id: SRC-PHASE19-PROVISIONAL-INTEGRATION
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - docs/cetra_aml_integration_contract.md
+      - evaluation_registry/phase19_evidence.json
+    issue: >-
+      Canonical P127-P137 dependencies remain sequential, while the authorized
+      Phase19P scope explicitly permits engineering integration of frozen saved
+      artifacts despite incomplete Phase16-18 scientific parents. No Phase10
+      intrinsic mask is registered. No canonical retriever or real report exists.
+    resolution: >-
+      Preserve all titles, dependencies and earlier task statuses. Complete only
+      the engineering deliverables P128, P130, P134, P135 and P136, supported by
+      saved-artifact packages and recovery tests. These completions do not discharge
+      the canonical scientific dependencies. P127, P129, P131, P132, P133 and P137
+      remain partial. Scientific readiness explicitly fails; Phase20 is not started.
+      Phase15 query IDs are P095 for structural context and P098 for motifs; the
+      initial adapter mapping error failed closed and its artifacts remain preserved.
+
+  - id: SRC-PHASE20-RUNTIME-BOUNDARY
+    severity: planning_conflict
+    sources:
+      - docs/investigator_dashboard_requirements.md
+      - docs/investigator_dashboard_contract.md
+      - docs/phase_20_report.md
+    issue: >-
+      Phase20P requires demonstrated Streamlit execution but budgets zero downloads;
+      Streamlit and Plotly are absent locally. None of its four decision labels describes
+      an otherwise valid package implementation blocked solely by runtime dependencies.
+      The brief also requests original package export while forbidding disclosure of
+      local filesystem paths present in those packages, and requires both fail-closed
+      startup and continued access to valid cases after a case-local corruption.
+    resolution: >-
+      PENDING_VERIFICATION for actual UI execution. Do not assign a READY path or a false
+      package-failure path. Preserve the zero-download constraint pending user approval.
+      Export a labeled redacted projection with the original hash explicitly scoped to
+      the original scientific content. Fail closed on global manifest/config issues and
+      quarantine case-local failures; strict validation still rejects any corrupt case.
+      P138-P150 alone may change; no earlier task is promoted by display implementation.
+
+  - id: SRC-PHASE20R-RUNTIME-AMENDMENT
+    severity: scope_conflict
+    sources:
+      - docs/investigator_dashboard_contract.md
+      - evaluation_registry/phase20_dashboard_environment.json
+      - evaluation_registry/phase20_history/phase20_evidence.json
+    issue: >-
+      The 2026-09-16 Phase20R instruction explicitly amends Phase20P's zero-download
+      restriction for declared dashboard/dev installation in an isolated environment.
+      Canonical task dependencies remain sequential despite authorized runtime closure.
+    resolution: >-
+      Preserve the original dependency-blocked artifacts and failed command receipts.
+      Install only the declared dev/dashboard extras in .venv-dashboard. Keep scientific
+      .venv, packages, models and Phase16-19 scientific artifacts unchanged. Runtime-based
+      engineering status reassessment applies only to P138-P150; it does not discharge
+      incomplete scientific dependencies or authorize Phase21. Python 3.11 launcher is
+      unavailable; verification uses the repository's supported Python 3.12.14.
+
+  - id: SRC-PHASE21-SCOPE
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - evaluation_registry/phase21_protocol.yaml
+    issue: Phase21 user authorization permits independent predictive lanes despite sequential canonical dependencies and blocked upstream human evidence. Historical test exposure and mixed CPU/CUDA seed execution limit inference.
+    resolution: Preserve canonical numbering and upstream statuses. Update only P151-P168 with bounded evidence. P160/P161 remain partial; no pristine-test, transfer, demographic fairness or full scientific readiness claim. Dataset terms and Elliptic2 semantics remain unresolved.

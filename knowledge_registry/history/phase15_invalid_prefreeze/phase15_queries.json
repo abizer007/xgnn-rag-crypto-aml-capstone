@@ -1,0 +1,1689 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "queries",
+  "payload": [
+    {
+      "query_id": "p15-45e5c7268009ae5a05d3cce4-P094",
+      "case_id": "p15-45e5c7268009ae5a05d3cce4",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "04a666a2517eed922c10be86514f2a549b35b3e808175e220362a4064400136e",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999496679398233,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        }
+      }
+    },
+    {
+      "query_id": "p15-45e5c7268009ae5a05d3cce4-P097",
+      "case_id": "p15-45e5c7268009ae5a05d3cce4",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "7f4aa7dba972af7f706ca70fe78c885c4723f0fc792084a0da1ff6433a96b13c",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999496679398233,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        },
+        "explanation": {
+          "explanation_checksum": "e35f28dad553c3668bf3a5b7ddbab30443437fd65d4fef804b433245bd494423",
+          "explanation_id": "p9a-0fcd928374167ee80afe8953",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "0fcd928374167ee80afe8953",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Total ERC20 tnxs",
+              "feature_id": "total_erc20_tnxs",
+              "imputed_for_model": true,
+              "model_input_value": 0.0,
+              "rank": 1,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.19068417450514002,
+              "source_name": "Total_ERC20_tnxs",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": null,
+              "source_value_status": "MISSING",
+              "train_percentile": null,
+              "train_range_status": "MISSING"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "ERC20 min val rec",
+              "feature_id": "erc20_min_val_rec",
+              "imputed_for_model": true,
+              "model_input_value": 0.0,
+              "rank": 2,
+              "semantic_family": "TOKEN_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.11134337405034789,
+              "source_name": "ERC20_min_val_rec",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": null,
+              "source_value_status": "MISSING",
+              "train_percentile": null,
+              "train_range_status": "MISSING"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Time Diff between first and last (Mins)",
+              "feature_id": "time_diff_between_first_and_last_mins",
+              "imputed_for_model": false,
+              "model_input_value": -0.5404734015464783,
+              "rank": 3,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.04324535469065884,
+              "source_name": "Time_Diff_between_first_and_last_(Mins)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0,
+              "source_value_status": "ZERO",
+              "train_percentile": 6.286326093606608,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total transactions (including tnx to create contract)",
+              "feature_id": "total_transactions_including_tnx_to_create_contract",
+              "imputed_for_model": false,
+              "model_input_value": -0.1922687590122223,
+              "rank": 4,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.038401046821359225,
+              "source_name": "total_transactions_(including_tnx_to_create_contract)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0,
+              "source_value_status": "ZERO",
+              "train_percentile": 5.735698990516978,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "avg val received",
+              "feature_id": "avg_val_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.03160855919122696,
+              "rank": 5,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.03254017286038444,
+              "source_name": "avg_val_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0,
+              "source_value_status": "ZERO",
+              "train_percentile": 7.219333129397369,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-45e5c7268009ae5a05d3cce4-P099",
+      "case_id": "p15-45e5c7268009ae5a05d3cce4",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, priority review.",
+      "text_hash": "c1c6736f387f6858df1a0004730671724bb306ef4bc5a3b8e07073eb91209af1",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999496679398233,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        },
+        "governance": {
+          "case_id_hash": "421753c6b8bbdca5",
+          "base_score": 0.9999496679398233,
+          "calibrated_probability": 0.9999496679398233,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_A_PRIORITY_REVIEW",
+          "alert": true,
+          "abstain": false,
+          "confidence": 0.9999496679398233
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P094",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a01c53de2c11510c28d0adf6f117b8756b66002ac352708fef634803cc2d7571",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P097",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "e579b10addf6b40c3a4c4356818792bf2b448bb37b0dea9ae30f84c64938d2ff",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        },
+        "explanation": {
+          "explanation_checksum": "002e4521f2fdacb9b35554f4c9829d93fce468038478a2a7ed394c065c4485f7",
+          "explanation_id": "p9a-c1a0f6d1d32a2158838880f7",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "c1a0f6d1d32a2158838880f7",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Total ERC20 tnxs",
+              "feature_id": "total_erc20_tnxs",
+              "imputed_for_model": false,
+              "model_input_value": -0.0631934180855751,
+              "rank": 1,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.2758755408065051,
+              "source_name": "Total_ERC20_tnxs",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 6.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 86.62444113263786,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Unique Received From Addresses",
+              "feature_id": "unique_received_from_addresses",
+              "imputed_for_model": false,
+              "model_input_value": -0.08450650423765182,
+              "rank": 2,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.1388925707111448,
+              "source_name": "Unique_Received_From_Addresses",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 12.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 85.54603854389721,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "avg val received",
+              "feature_id": "avg_val_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.03141144663095474,
+              "rank": 3,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.04730145170010463,
+              "source_name": "avg_val_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.9824180006980896,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 45.640868767207095,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total transactions (including tnx to create contract)",
+              "feature_id": "total_transactions_including_tnx_to_create_contract",
+              "imputed_for_model": false,
+              "model_input_value": -0.1821698695421219,
+              "rank": 5,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.042497029780278375,
+              "source_name": "total_transactions_(including_tnx_to_create_contract)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 15.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 66.22820434383604,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Avg min between received tnx",
+              "feature_id": "avg_min_between_received_tnx",
+              "imputed_for_model": false,
+              "model_input_value": -0.2720734477043152,
+              "rank": 6,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.03813616434073066,
+              "source_name": "Avg_min_between_received_tnx",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 266.8500061035156,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 56.19455490975834,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P099",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: manual review, low confidence, abstention.",
+      "text_hash": "00c844af0cab509605b9597cf51af55fc9059a6065a39a7407b360bf24618cef",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        },
+        "governance": {
+          "case_id_hash": "68d4bb3fb163e62a",
+          "base_score": 0.9810866093073441,
+          "calibrated_probability": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_C_LOW_CONFIDENCE_REVIEW",
+          "alert": false,
+          "abstain": true,
+          "confidence": 0.9810866093073441
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P094",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a01c53de2c11510c28d0adf6f117b8756b66002ac352708fef634803cc2d7571",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P097",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "e579b10addf6b40c3a4c4356818792bf2b448bb37b0dea9ae30f84c64938d2ff",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        },
+        "explanation": {
+          "explanation_checksum": "0e8040038d84bf5113bfcb8c856499e21fa594669b7adff2225744c42750f6fc",
+          "explanation_id": "p9a-903fdd70d01213e5b97434e3",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "903fdd70d01213e5b97434e3",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Time Diff between first and last (Mins)",
+              "feature_id": "time_diff_between_first_and_last_mins",
+              "imputed_for_model": false,
+              "model_input_value": -0.5375770330429077,
+              "rank": 8,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.00488293926138789,
+              "source_name": "Time_Diff_between_first_and_last_(Mins)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 711.27001953125,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 37.717956561639646,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "ERC20 total Ether received",
+              "feature_id": "erc20_total_ether_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.020655643194913864,
+              "rank": 11,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.004253984335007767,
+              "source_name": "ERC20_total_Ether_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0,
+              "source_value_status": "ZERO",
+              "train_percentile": 20.491803278688526,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "avg val received",
+              "feature_id": "avg_val_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.03156724199652672,
+              "rank": 15,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0022091040206916692,
+              "source_name": "avg_val_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.20591400563716888,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 22.23921688589783,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total ether balance",
+              "feature_id": "total_ether_balance",
+              "imputed_for_model": false,
+              "model_input_value": -0.002421831013634801,
+              "rank": 16,
+              "semantic_family": "BALANCE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0021943812917838566,
+              "source_name": "total_ether_balance",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0009126359946094453,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 35.34720097889263,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Avg min between received tnx",
+              "feature_id": "avg_min_between_received_tnx",
+              "imputed_for_model": false,
+              "model_input_value": -0.2675779461860657,
+              "rank": 17,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0017053643597253658,
+              "source_name": "Avg_min_between_received_tnx",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 348.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 57.90761700825941,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P099",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, deprioritized review.",
+      "text_hash": "cccec06d9814a8e88ee92da38443f943699e31076916cce56262b210ad6d5e49",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1"
+        },
+        "governance": {
+          "case_id_hash": "65a4bad4ea0b2d0c",
+          "base_score": 0.00016105211132431407,
+          "calibrated_probability": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "5b9aabe457b426c8f569c5b170df5bfb4b6e7eea16a06aad81b019609e8b28a1",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_D_DEPRIORITIZED",
+          "alert": false,
+          "abstain": false,
+          "confidence": 0.9998389478886757
+        }
+      }
+    },
+    {
+      "query_id": "p15-8269424e5b2031fc934ed2ff-P094",
+      "case_id": "p15-8269424e5b2031fc934ed2ff",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "04a666a2517eed922c10be86514f2a549b35b3e808175e220362a4064400136e",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999577584184409,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        }
+      }
+    },
+    {
+      "query_id": "p15-8269424e5b2031fc934ed2ff-P097",
+      "case_id": "p15-8269424e5b2031fc934ed2ff",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "7f4aa7dba972af7f706ca70fe78c885c4723f0fc792084a0da1ff6433a96b13c",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999577584184409,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        },
+        "explanation": {
+          "explanation_checksum": "689a1011fa8d30cb6d0cedd15f625e1d660d2e5648017ef47f44a320c25ba6dd",
+          "explanation_id": "p9a-d6e7113addb13343bbdbce18",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "d6e7113addb13343bbdbce18",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Total ERC20 tnxs",
+              "feature_id": "total_erc20_tnxs",
+              "imputed_for_model": true,
+              "model_input_value": 0.0,
+              "rank": 1,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.188579191430423,
+              "source_name": "Total_ERC20_tnxs",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": null,
+              "source_value_status": "MISSING",
+              "train_percentile": null,
+              "train_range_status": "MISSING"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "ERC20 min val rec",
+              "feature_id": "erc20_min_val_rec",
+              "imputed_for_model": true,
+              "model_input_value": 0.0,
+              "rank": 2,
+              "semantic_family": "TOKEN_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.12469958296803371,
+              "source_name": "ERC20_min_val_rec",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": null,
+              "source_value_status": "MISSING",
+              "train_percentile": null,
+              "train_range_status": "MISSING"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total transactions (including tnx to create contract)",
+              "feature_id": "total_transactions_including_tnx_to_create_contract",
+              "imputed_for_model": false,
+              "model_input_value": -0.19092223048210144,
+              "rank": 3,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0382016637270563,
+              "source_name": "total_transactions_(including_tnx_to_create_contract)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 2.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 17.038849801162435,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Time Diff between first and last (Mins)",
+              "feature_id": "time_diff_between_first_and_last_mins",
+              "imputed_for_model": false,
+              "model_input_value": -0.5026321411132812,
+              "rank": 4,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.03750478649263244,
+              "source_name": "Time_Diff_between_first_and_last_(Mins)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 9292.830078125,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 49.06699296420924,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "ERC20 avg val sent",
+              "feature_id": "erc20_avg_val_sent",
+              "imputed_for_model": true,
+              "model_input_value": 0.0,
+              "rank": 5,
+              "semantic_family": "OUTGOING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.02962712570166802,
+              "source_name": "ERC20_avg_val_sent",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": null,
+              "source_value_status": "MISSING",
+              "train_percentile": null,
+              "train_range_status": "MISSING"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-8269424e5b2031fc934ed2ff-P099",
+      "case_id": "p15-8269424e5b2031fc934ed2ff",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, priority review.",
+      "text_hash": "c1c6736f387f6858df1a0004730671724bb306ef4bc5a3b8e07073eb91209af1",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9999577584184409,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038"
+        },
+        "governance": {
+          "case_id_hash": "12a661b0958457f0",
+          "base_score": 0.9999577584184409,
+          "calibrated_probability": 0.9999577584184409,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "2ec8c8c0c6712d5a9b699f1268338e751cc1664da8d0cc50ec6081a9e41a9038",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_A_PRIORITY_REVIEW",
+          "alert": true,
+          "abstain": false,
+          "confidence": 0.9999577584184409
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P094",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a01c53de2c11510c28d0adf6f117b8756b66002ac352708fef634803cc2d7571",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P097",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "e579b10addf6b40c3a4c4356818792bf2b448bb37b0dea9ae30f84c64938d2ff",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        },
+        "explanation": {
+          "explanation_checksum": "002e4521f2fdacb9b35554f4c9829d93fce468038478a2a7ed394c065c4485f7",
+          "explanation_id": "p9a-c1a0f6d1d32a2158838880f7",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "c1a0f6d1d32a2158838880f7",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Total ERC20 tnxs",
+              "feature_id": "total_erc20_tnxs",
+              "imputed_for_model": false,
+              "model_input_value": -0.0631934180855751,
+              "rank": 1,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.2758755408065051,
+              "source_name": "Total_ERC20_tnxs",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 6.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 86.62444113263786,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Unique Received From Addresses",
+              "feature_id": "unique_received_from_addresses",
+              "imputed_for_model": false,
+              "model_input_value": -0.08450650423765182,
+              "rank": 2,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.1388925707111448,
+              "source_name": "Unique_Received_From_Addresses",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 12.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 85.54603854389721,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "avg val received",
+              "feature_id": "avg_val_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.03141144663095474,
+              "rank": 3,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.04730145170010463,
+              "source_name": "avg_val_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.9824180006980896,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 45.640868767207095,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total transactions (including tnx to create contract)",
+              "feature_id": "total_transactions_including_tnx_to_create_contract",
+              "imputed_for_model": false,
+              "model_input_value": -0.1821698695421219,
+              "rank": 5,
+              "semantic_family": "TRANSACTION_COUNTS",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.042497029780278375,
+              "source_name": "total_transactions_(including_tnx_to_create_contract)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 15.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 66.22820434383604,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Avg min between received tnx",
+              "feature_id": "avg_min_between_received_tnx",
+              "imputed_for_model": false,
+              "model_input_value": -0.2720734477043152,
+              "rank": 6,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.03813616434073066,
+              "source_name": "Avg_min_between_received_tnx",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 266.8500061035156,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 56.19455490975834,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-48b60a4bce37d7c027914883-P099",
+      "case_id": "p15-48b60a4bce37d7c027914883",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: manual review, low confidence, abstention.",
+      "text_hash": "00c844af0cab509605b9597cf51af55fc9059a6065a39a7407b360bf24618cef",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        },
+        "governance": {
+          "case_id_hash": "68d4bb3fb163e62a",
+          "base_score": 0.9810866093073441,
+          "calibrated_probability": 0.9810866093073441,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_C_LOW_CONFIDENCE_REVIEW",
+          "alert": false,
+          "abstain": true,
+          "confidence": 0.9810866093073441
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P094",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a01c53de2c11510c28d0adf6f117b8756b66002ac352708fef634803cc2d7571",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P097",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P097",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "text_hash": "e579b10addf6b40c3a4c4356818792bf2b448bb37b0dea9ae30f84c64938d2ff",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        },
+        "explanation": {
+          "explanation_checksum": "0e8040038d84bf5113bfcb8c856499e21fa594669b7adff2225744c42750f6fc",
+          "explanation_id": "p9a-903fdd70d01213e5b97434e3",
+          "model_fingerprint": "1007927e0197851c1d22ab5f3087287443816995f44eaa7bd14efead986b9f29",
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "target_hash": "903fdd70d01213e5b97434e3",
+          "feature_order_fingerprint": "a9d877407bad6dc95de618cadef72fd0c7eab1d79eb85b6cba7253b6308f917d",
+          "non_causal": true,
+          "output_space": "probability",
+          "features": [
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Time Diff between first and last (Mins)",
+              "feature_id": "time_diff_between_first_and_last_mins",
+              "imputed_for_model": false,
+              "model_input_value": -0.5375770330429077,
+              "rank": 8,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.00488293926138789,
+              "source_name": "Time_Diff_between_first_and_last_(Mins)",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 711.27001953125,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 37.717956561639646,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "ERC20 total Ether received",
+              "feature_id": "erc20_total_ether_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.020655643194913864,
+              "rank": 11,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.004253984335007767,
+              "source_name": "ERC20_total_Ether_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0,
+              "source_value_status": "ZERO",
+              "train_percentile": 20.491803278688526,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "avg val received",
+              "feature_id": "avg_val_received",
+              "imputed_for_model": false,
+              "model_input_value": -0.03156724199652672,
+              "rank": 15,
+              "semantic_family": "INCOMING_VALUE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0022091040206916692,
+              "source_name": "avg_val_received",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.20591400563716888,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 22.23921688589783,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "total ether balance",
+              "feature_id": "total_ether_balance",
+              "imputed_for_model": false,
+              "model_input_value": -0.002421831013634801,
+              "rank": 16,
+              "semantic_family": "BALANCE",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0021943812917838566,
+              "source_name": "total_ether_balance",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 0.0009126359946094453,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 35.34720097889263,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            },
+            {
+              "direction": "RISK_INCREASING_MODEL_EVIDENCE",
+              "display_name": "Avg min between received tnx",
+              "feature_id": "avg_min_between_received_tnx",
+              "imputed_for_model": false,
+              "model_input_value": -0.2675779461860657,
+              "rank": 17,
+              "semantic_family": "TEMPORAL_ACTIVITY",
+              "semantics_status": "SEMANTICS_UNVERIFIED",
+              "shap_value": 0.0017053643597253658,
+              "source_name": "Avg_min_between_received_tnx",
+              "source_provenance": "data/Ethereum/Complete.csv; DOI 10.34894/GKAQYN",
+              "source_raw_value": 348.0,
+              "source_value_status": "OBSERVED",
+              "train_percentile": 57.90761700825941,
+              "train_range_status": "WITHIN_TRAIN_RANGE"
+            }
+          ],
+          "rendered_feature_names": 0
+        }
+      }
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P099",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, deprioritized review.",
+      "text_hash": "cccec06d9814a8e88ee92da38443f943699e31076916cce56262b210ad6d5e49",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a"
+        },
+        "governance": {
+          "case_id_hash": "65a4bad4ea0b2d0c",
+          "base_score": 0.00016105211132431407,
+          "calibrated_probability": 0.00016105211132431407,
+          "model_id": "mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa",
+          "model_fingerprint": "7bf8d8779af17f5200c724a222d5f80961724a8fbdc8a1b9d1f632a9e6476f14",
+          "policy_fingerprint": "db265c5ac7a374c2e4af8906d05036dba42a03b7273e954f1074f3c70674f92a",
+          "target_unit": "account_address",
+          "alert_tier": "TIER_D_DEPRIORITIZED",
+          "alert": false,
+          "abstain": false,
+          "confidence": 0.9998389478886757
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P094",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "ab586961b1d8e132a6e2887d7320cf895dbf7365ad7405347b0d5f64fd55fb0f",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9998642206192017,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P095",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=1; component node count=2. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "dacca050d15113b8872ad954463116fc7d505e674d39bf3568e9bbfc91e4202a",
+      "structured": {
+        "structure": {
+          "component_node_count": 2,
+          "component_edge_count": 1
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P099",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, priority review.",
+      "text_hash": "4e14b9ec8fe78d09bb398fa6b40e85a790da13b3c57c14077d83f1dd9d654634",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9998642206192017,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        },
+        "governance": {
+          "case_id_hash": "70714bd9010ea21df76bae537cb3861b88073d976c35b72baedccb6ae615e607",
+          "base_score": 0.9998642206192017,
+          "calibrated_probability": 0.9940871474161662,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_A_PRIORITY_REVIEW",
+          "alert": true,
+          "abstain": false,
+          "confidence": 0.9940871474161662
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P094",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "ab586961b1d8e132a6e2887d7320cf895dbf7365ad7405347b0d5f64fd55fb0f",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9990649819374084,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P095",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=1; component node count=2. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "dacca050d15113b8872ad954463116fc7d505e674d39bf3568e9bbfc91e4202a",
+      "structured": {
+        "structure": {
+          "component_node_count": 2,
+          "component_edge_count": 1
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P099",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: manual review, low confidence, abstention.",
+      "text_hash": "36615d25fca1016cc2bdde815820e4c8671203f4bb54293afbe866b24a888d39",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9990649819374084,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        },
+        "governance": {
+          "case_id_hash": "988cf0d50bbd126271a73097c237a75b9812e4ead0620cf0cbf8a1d411cd1df9",
+          "base_score": 0.9990649819374084,
+          "calibrated_probability": 0.9625158109847051,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_B_REVIEW",
+          "alert": true,
+          "abstain": true,
+          "confidence": 0.9625158109847051
+        }
+      }
+    },
+    {
+      "query_id": "p15-169f6aa4a74eb652c66cfa18-P094",
+      "case_id": "p15-169f6aa4a74eb652c66cfa18",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "4db0c74d8443cccb434d94439b80ea41b728461e59a96e755d96f4b708d41b9a",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.4370293915271759,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        }
+      }
+    },
+    {
+      "query_id": "p15-169f6aa4a74eb652c66cfa18-P095",
+      "case_id": "p15-169f6aa4a74eb652c66cfa18",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=1; component node count=2. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "dacca050d15113b8872ad954463116fc7d505e674d39bf3568e9bbfc91e4202a",
+      "structured": {
+        "structure": {
+          "component_node_count": 2,
+          "component_edge_count": 1
+        }
+      }
+    },
+    {
+      "query_id": "p15-169f6aa4a74eb652c66cfa18-P099",
+      "case_id": "p15-169f6aa4a74eb652c66cfa18",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: manual review, low confidence, abstention.",
+      "text_hash": "ac3003d203986a2d2c15f407912823406d5721df4413056f9d87af85977bfee6",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.4370293915271759,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        },
+        "governance": {
+          "case_id_hash": "578574faed98658a3017a9e48177c390ced053e602045ae59154c34bf5625e31",
+          "base_score": 0.4370293915271759,
+          "calibrated_probability": 0.022103835563066932,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_C_LOW_CONFIDENCE_REVIEW",
+          "alert": false,
+          "abstain": true,
+          "confidence": 0.9778961644369331
+        }
+      }
+    },
+    {
+      "query_id": "p15-622416b04c925d086cb70785-P094",
+      "case_id": "p15-622416b04c925d086cb70785",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "4db0c74d8443cccb434d94439b80ea41b728461e59a96e755d96f4b708d41b9a",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.043723300099372864,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        }
+      }
+    },
+    {
+      "query_id": "p15-622416b04c925d086cb70785-P095",
+      "case_id": "p15-622416b04c925d086cb70785",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=5; component node count=6. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "8fab86932fd13b80f55c987e36856b1f2b9da13c3d054e23b6f140308a887367",
+      "structured": {
+        "structure": {
+          "component_node_count": 6,
+          "component_edge_count": 5
+        }
+      }
+    },
+    {
+      "query_id": "p15-622416b04c925d086cb70785-P099",
+      "case_id": "p15-622416b04c925d086cb70785",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: below alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, deprioritized review.",
+      "text_hash": "471cedb647f6b84957cface002c869a62f453b533ea8812cad036c07a1c188aa",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.043723300099372864,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7"
+        },
+        "governance": {
+          "case_id_hash": "fdd019d16004c7d96d60b6549280f8a8a77c49c38e4cc0afea63a04b02e11b77",
+          "base_score": 0.043723300099372864,
+          "calibrated_probability": 0.0014332501202966234,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "147187c04b1abfbe9f7cc7db8ea200144a03a2258e9c22a4b8ff3b67dd21a8b7",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_D_DEPRIORITIZED",
+          "alert": false,
+          "abstain": false,
+          "confidence": 0.9985667498797034
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P094",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "ab586961b1d8e132a6e2887d7320cf895dbf7365ad7405347b0d5f64fd55fb0f",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9998642206192017,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9"
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P095",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=1; component node count=2. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "dacca050d15113b8872ad954463116fc7d505e674d39bf3568e9bbfc91e4202a",
+      "structured": {
+        "structure": {
+          "component_node_count": 2,
+          "component_edge_count": 1
+        }
+      }
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P099",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: high confidence, priority review.",
+      "text_hash": "4e14b9ec8fe78d09bb398fa6b40e85a790da13b3c57c14077d83f1dd9d654634",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9998642206192017,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9"
+        },
+        "governance": {
+          "case_id_hash": "70714bd9010ea21df76bae537cb3861b88073d976c35b72baedccb6ae615e607",
+          "base_score": 0.9998642206192017,
+          "calibrated_probability": 0.9940871474161662,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_A_PRIORITY_REVIEW",
+          "alert": true,
+          "abstain": false,
+          "confidence": 0.9940871474161662
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P094",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "ab586961b1d8e132a6e2887d7320cf895dbf7365ad7405347b0d5f64fd55fb0f",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9990649819374084,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9"
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P095",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=1; component node count=2. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "dacca050d15113b8872ad954463116fc7d505e674d39bf3568e9bbfc91e4202a",
+      "structured": {
+        "structure": {
+          "component_node_count": 2,
+          "component_edge_count": 1
+        }
+      }
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P099",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "template_version": "1.0.0",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Retrieve AML investigation guidance and risk indicators. Frozen governance: manual review, low confidence, abstention.",
+      "text_hash": "36615d25fca1016cc2bdde815820e4c8671203f4bb54293afbe866b24a888d39",
+      "structured": {
+        "saved_prediction": {
+          "base_score": 0.9990649819374084,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9"
+        },
+        "governance": {
+          "case_id_hash": "988cf0d50bbd126271a73097c237a75b9812e4ead0620cf0cbf8a1d411cd1df9",
+          "base_score": 0.9990649819374084,
+          "calibrated_probability": 0.9625158109847051,
+          "model_id": "mda-f-ec2083846bd1b088",
+          "model_fingerprint": "e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7",
+          "policy_fingerprint": "4c2dcfe17e152d2af7cc43e1fb107155fd5f13e999550e0d9e1cd8986d5c94b9",
+          "target_unit": "connected_component_subgraph",
+          "alert_tier": "TIER_B_REVIEW",
+          "alert": true,
+          "abstain": true,
+          "confidence": 0.9625158109847051
+        }
+      }
+    },
+    {
+      "query_id": "p15-603089fff10c836ac3097a6b-P095",
+      "case_id": "p15-603089fff10c836ac3097a6b",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=8; transaction count=5. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "3bca532f67fa901804bde74803a2b61c53fa14f0c7ff690bb57256d24bdcb2f0",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 8.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-603089fff10c836ac3097a6b-P098",
+      "case_id": "p15-603089fff10c836ac3097a6b",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=8; transaction count=5. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: directed cycle, rapid pass through, transfer chain. These indicators are not proof of criminal activity.",
+      "text_hash": "7b75bbb8441840f34f87ccf99ee310d968797f344473f97ea03cc011452746a3",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 8.0
+        },
+        "motifs": [
+          {
+            "motif_id": "directed_cycle",
+            "motif_name": "directed cycle",
+            "instance_hash": "9e1999d23e1321caf1057e084c2bec7845145a2842807739f9edbecd44123e7d",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-603089fff10c836ac3097a6b",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "rapid_pass_through",
+            "motif_name": "rapid pass through",
+            "instance_hash": "32b0487c791adf3c44a6f031dd52f1c6615aa3b249d4a6a6ebc12de43fd9c7c0",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-603089fff10c836ac3097a6b",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "transfer_chain",
+            "motif_name": "transfer chain",
+            "instance_hash": "3acfca724c7a83b69952cb83a04c1172a7249fccf24e70dce30c57e4920530f2",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-603089fff10c836ac3097a6b",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "p15-5628e81ce1276f3da6d200f1-P095",
+      "case_id": "p15-5628e81ce1276f3da6d200f1",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "16f071ec6dc341fe7dba6155e94b9c0b27de803f186d1f923d16d41a95d45a04",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-5628e81ce1276f3da6d200f1-P098",
+      "case_id": "p15-5628e81ce1276f3da6d200f1",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. These indicators are not proof of criminal activity.",
+      "text_hash": "5cdaf4da4010dd66cd8f86d7ffaa404fe1a400b5cc07d30a1641528e258fae44",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        },
+        "motifs": [
+          {
+            "motif_id": "fan_in",
+            "motif_name": "fan in",
+            "instance_hash": "6b7e0687bfe81c8c1e2d45b0ee678ef405ff399f0be922838de75275d9253eed",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-5628e81ce1276f3da6d200f1",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "hub_and_spoke",
+            "motif_name": "hub and spoke",
+            "instance_hash": "5ae5ad9ee23d9277a9d22ae87c7d3c63a2887b439d49a2d9a6e0897ab23deffe",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-5628e81ce1276f3da6d200f1",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "p15-bfe50473abf52819ebc96beb-P095",
+      "case_id": "p15-bfe50473abf52819ebc96beb",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "16f071ec6dc341fe7dba6155e94b9c0b27de803f186d1f923d16d41a95d45a04",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-bfe50473abf52819ebc96beb-P098",
+      "case_id": "p15-bfe50473abf52819ebc96beb",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: hub and spoke, fan in. These indicators are not proof of criminal activity.",
+      "text_hash": "a115bb134f785ba90fa5d7ab9e21a2e1510d117eb078c8e6f0e453f39e58a07a",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        },
+        "motifs": [
+          {
+            "motif_id": "hub_and_spoke",
+            "motif_name": "hub and spoke",
+            "instance_hash": "b176f63b4a5c761141136c2385c3a68453d6b9c1508574e8dc4ab5387ee55327",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-bfe50473abf52819ebc96beb",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "fan_in",
+            "motif_name": "fan in",
+            "instance_hash": "c4e150e616b32282208ab3adb547f9aab5a88b7edf30a6aeadba7e8c3056f8cc",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-bfe50473abf52819ebc96beb",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "p15-772f2f693a81583f38fe9e5a-P095",
+      "case_id": "p15-772f2f693a81583f38fe9e5a",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=7; transaction count=5. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a155fef53a320fdbd9d756ff6e06e1ec4178836760b8322f83f9a487bf8a1079",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 7.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-772f2f693a81583f38fe9e5a-P098",
+      "case_id": "p15-772f2f693a81583f38fe9e5a",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=7; transaction count=5. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: rapid pass through, directed cycle, transfer chain. These indicators are not proof of criminal activity.",
+      "text_hash": "d3b53ce2bd3f5c0d75b174042d837d9d76e85d7e8012d28f2e1ec68728ad8eab",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 7.0
+        },
+        "motifs": [
+          {
+            "motif_id": "rapid_pass_through",
+            "motif_name": "rapid pass through",
+            "instance_hash": "cf2e507e58755686af824c36378413bc5129899d7d2425727156a6fef2c16e9a",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-772f2f693a81583f38fe9e5a",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "directed_cycle",
+            "motif_name": "directed cycle",
+            "instance_hash": "51708849363618bd0870d09d3c99a68c8e23441aead156dd987ec4bd3fbf84aa",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-772f2f693a81583f38fe9e5a",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "transfer_chain",
+            "motif_name": "transfer chain",
+            "instance_hash": "447b0961e16a5f11d0cd33c501062911dea27798ae70cd0f377f309c83b7143d",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-772f2f693a81583f38fe9e5a",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "p15-8c88a2da2c1ba5b7a87e636d-P095",
+      "case_id": "p15-8c88a2da2c1ba5b7a87e636d",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=7; transaction count=5. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "a155fef53a320fdbd9d756ff6e06e1ec4178836760b8322f83f9a487bf8a1079",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 7.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-8c88a2da2c1ba5b7a87e636d-P098",
+      "case_id": "p15-8c88a2da2c1ba5b7a87e636d",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=7; transaction count=5. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: transfer chain, directed cycle, rapid pass through. These indicators are not proof of criminal activity.",
+      "text_hash": "461ca35af72befe12da8c80e9d596a3f0680a7015eb5d6d92a8630201c1c17eb",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 5,
+          "time_span_source_units": 7.0
+        },
+        "motifs": [
+          {
+            "motif_id": "transfer_chain",
+            "motif_name": "transfer chain",
+            "instance_hash": "33ff2411696ec4d7d08a401e7793c4fe8e55fe13d002709b6904d2d1ab7d09c7",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-8c88a2da2c1ba5b7a87e636d",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "directed_cycle",
+            "motif_name": "directed cycle",
+            "instance_hash": "a58927a4190c75eca8726d62fc530417c3489a937a4c0d60a9853949387abce6",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-8c88a2da2c1ba5b7a87e636d",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "rapid_pass_through",
+            "motif_name": "rapid pass through",
+            "instance_hash": "fdf39e52970cd04be161996b39520411058945ec0423cf99474655e73538e96d",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-8c88a2da2c1ba5b7a87e636d",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P095",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P095",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators.",
+      "text_hash": "16f071ec6dc341fe7dba6155e94b9c0b27de803f186d1f923d16d41a95d45a04",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        }
+      }
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P098",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P098",
+      "template_version": "1.0.0",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Retrieve AML investigation guidance and risk indicators. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. These indicators are not proof of criminal activity.",
+      "text_hash": "5cdaf4da4010dd66cd8f86d7ffaa404fe1a400b5cc07d30a1641528e258fae44",
+      "structured": {
+        "structure": {
+          "node_count": 5,
+          "transaction_count": 4,
+          "time_span_source_units": 6.0
+        },
+        "motifs": [
+          {
+            "motif_id": "fan_in",
+            "motif_name": "fan in",
+            "instance_hash": "455470c4495bb8f0bb906d24414c6acd0bd9c431e2957890d8ae18be1567a40a",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-d33ba5c661f3a21165f549f8",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          },
+          {
+            "motif_id": "hub_and_spoke",
+            "motif_name": "hub and spoke",
+            "instance_hash": "86c3a3574c643172ae0044ea9a0490af777abfb1ffd396dd8be18c8080cfc8b2",
+            "detector_version": "1.0.0",
+            "source_subgraph": "p15-d33ba5c661f3a21165f549f8",
+            "evidence_type": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC",
+            "status": "SUPPORTED_SYNTHETIC"
+          }
+        ]
+      }
+    }
+  ]
+}

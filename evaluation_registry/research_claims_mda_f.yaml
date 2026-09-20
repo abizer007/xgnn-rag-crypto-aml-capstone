@@ -1,0 +1,32 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+claims:
+  C-F1:
+    statement: The topology-free attribute/context representation generalizes to the fixed Elliptic2 canonical test.
+    status: SUPPORTED_SINGLE_SEED_TEST
+    evidence:
+    - mda_f_f1_canonical_result.json
+  C-F2:
+    statement: Native edge attributes provide stable development benefit independently of cross-node message passing.
+    status: NOT_SUPPORTED
+    evidence:
+    - mda_f_edge_isolation.json
+  C-F3:
+    statement: The topology-free neural representation materially outperforms the classical feature baseline on
+      canonical Elliptic2 ranking.
+    status: SUPPORTED_SINGLE_SEED_TEST
+    evidence:
+    - mda_f_f0_canonical_result.json
+    - mda_f_f1_canonical_result.json
+  C-F4:
+    statement: No direct known label, identifier, or split proxy is present in the predictive representation.
+    status: SUPPORTED_MULTI_SEED_DEVELOPMENT
+    evidence:
+    - mda_f_feature_provenance.yaml
+    limitation: SEMANTIC_PROVENANCE_UNRESOLVED
+  C-F5:
+    statement: Explicit adjacency-based message passing was unnecessary for the strongest supported Elliptic2 predictor.
+    status: SUPPORTED_SINGLE_SEED_TEST
+    evidence:
+    - mda_e_graph_utility.json
+    - mda_f_f1_canonical_result.json

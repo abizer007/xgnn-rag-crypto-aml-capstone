@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase18_evaluation/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "decision",
+    "decision_name",
+    "scientific_status",
+    "policy_fingerprint",
+    "parent_bindings",
+    "implementation_bindings",
+    "fixture_results_fingerprint",
+    "real_reports",
+    "human_assessments",
+    "real_metrics",
+    "compute",
+    "task_statuses",
+    "scope",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "phase": {
+      "const": "PHASE_18P"
+    },
+    "decision": {
+      "enum": [
+        "SAFETY-PATH-1",
+        "SAFETY-PATH-2",
+        "SAFETY-PATH-3"
+      ]
+    },
+    "decision_name": {
+      "type": "string"
+    },
+    "scientific_status": {
+      "const": "SCIENTIFIC_EVALUATION_PENDING"
+    },
+    "policy_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "parent_bindings": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "implementation_bindings": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      }
+    },
+    "fixture_results_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "real_reports": {
+      "const": 0
+    },
+    "human_assessments": {
+      "const": 0
+    },
+    "real_metrics": {
+      "type": "object",
+      "additionalProperties": {
+        "const": "NOT_AVAILABLE"
+      }
+    },
+    "compute": {
+      "type": "object",
+      "minProperties": 8,
+      "additionalProperties": {
+        "const": 0
+      }
+    },
+    "task_statuses": {
+      "type": "object",
+      "required": [
+        "P116",
+        "P117",
+        "P118",
+        "P119",
+        "P120",
+        "P121",
+        "P122",
+        "P123",
+        "P124",
+        "P125",
+        "P126"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "P116": {
+          "const": "partial"
+        },
+        "P117": {
+          "const": "partial"
+        },
+        "P118": {
+          "const": "partial"
+        },
+        "P119": {
+          "const": "partial"
+        },
+        "P120": {
+          "const": "partial"
+        },
+        "P121": {
+          "const": "partial"
+        },
+        "P122": {
+          "const": "partial"
+        },
+        "P123": {
+          "const": "partial"
+        },
+        "P124": {
+          "const": "partial"
+        },
+        "P125": {
+          "const": "partial"
+        },
+        "P126": {
+          "const": "partial"
+        }
+      }
+    },
+    "scope": {
+      "const": "FIXTURE_ONLY_NO_REAL_SCIENTIFIC_COMPLETION"
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    }
+  }
+}

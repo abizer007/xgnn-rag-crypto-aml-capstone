@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase14-20260906T121811414386",
+  "hypothesis": "Exact baselines preserve frozen narrative citation lineage without judgments",
+  "changed_variable": "Phase 14 local retrieval infrastructure",
+  "expected_observation": "Deterministic exact backend and metadata integrity",
+  "stopping_rule": "Fail on provenance, token length or backend integrity error",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "87f43467aec8ae0130d6d618ab6b9e016bb7d287c2ec8b039401eaae3b6471a3",
+  "dataset_checksum": "5baaa3694d50a0ee77d420e5777af5c0449760979dbd3ff42530d8cac29637dd",
+  "split_identifier": "NOT_APPLICABLE_FROZEN_NARRATIVE_CORPUS",
+  "feature_manifest_identifier": "NOT_APPLICABLE",
+  "seed": 0,
+  "model": "modernbert-embed-base + bge-reranker-v2-m3",
+  "loss": "NOT_APPLICABLE_INFERENCE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "NOT_APPLICABLE",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-06T12:18:11.414386+00:00",
+  "end_time": "2026-09-06T12:20:19.338012+00:00",
+  "elapsed_time": 127.92332179999994,
+  "peak_ram": 227.5114917755127,
+  "peak_ram_scope": "TRACEMALLOC_PYTHON_ALLOCATIONS_MIB_NOT_PROCESS_RSS",
+  "peak_vram": 2254.33837890625,
+  "checkpoint_path": "data/knowledge/phase14-models",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "NOT_APPLICABLE",
+  "retrieval_outputs_path": "evaluation_registry/phase14_evidence.json",
+  "metrics": {
+    "outcome": {
+      "status": "BUILT",
+      "snapshot_fingerprint": "b40d2fa2c56e9de273997aecc76c03a6e71117b862dac2ac02f26b6b24c3c713"
+    }
+  },
+  "failure_status": "SUCCEEDED",
+  "artifacts": {
+    "failure": null
+  },
+  "phase_boundary": "PHASE_14_RETRIEVAL_ENGINEERING_ONLY"
+}

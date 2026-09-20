@@ -1,0 +1,52 @@
+{
+  "hypotheses": [
+    {
+      "adjusted_p": 1.0,
+      "effect": 0.0013921844200732725,
+      "hypothesis": "histogram_gradient_boosting and random_forest differ in AP on ethereum_fraud",
+      "id": "H21.1",
+      "limitation": "Seed42 conditional paired comparison; historical test exposure; no universal superiority",
+      "preregistration": "phase21_protocol.yaml primary_comparisons",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "adjusted_p": 0.37181409295352325,
+      "effect": 0.48988138158881095,
+      "hypothesis": "feature_baseline and gcn differ in AP on elliptic",
+      "id": "H21.2",
+      "limitation": "Seed42 conditional paired comparison; historical test exposure; no universal superiority",
+      "preregistration": "phase21_protocol.yaml primary_comparisons",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "adjusted_p": 0.029985007496251874,
+      "effect": 0.34426050041434275,
+      "hypothesis": "temporal_gnn and gcn differ in AP on elliptic",
+      "id": "H21.3",
+      "limitation": "Seed42 conditional paired comparison; historical test exposure; no universal superiority",
+      "preregistration": "phase21_protocol.yaml primary_comparisons",
+      "status": "SUPPORTED"
+    },
+    {
+      "adjusted_p": 1.0,
+      "effect": -0.0364096614307568,
+      "hypothesis": "cetra_motif_elliptic and temporal_gnn differ in AP on elliptic",
+      "id": "H21.4",
+      "limitation": "Seed42 conditional paired comparison; historical test exposure; no universal superiority",
+      "preregistration": "phase21_protocol.yaml primary_comparisons",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "adjusted_p": 1.0,
+      "effect": -0.13225469455861102,
+      "hypothesis": "cetra_rare_adapted and cetra_motif_elliptic differ in AP on elliptic",
+      "id": "H21.5",
+      "limitation": "Seed42 conditional paired comparison; historical test exposure; no universal superiority",
+      "preregistration": "phase21_protocol.yaml primary_comparisons",
+      "status": "INCONCLUSIVE"
+    }
+  ],
+  "other_hypotheses": "No retrospective confirmatory hypotheses; descriptive negatives below remain exploratory",
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "schema_version": "1.0.0"
+}

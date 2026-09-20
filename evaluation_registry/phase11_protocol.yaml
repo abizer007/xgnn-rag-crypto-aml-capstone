@@ -1,0 +1,68 @@
+{
+  "bin_counts": [
+    5,
+    10,
+    15
+  ],
+  "budgets": [
+    0.005,
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "capacity_ties": "INCLUDE_ALL_AT_THRESHOLD_REPORT_OVERRUN",
+  "coverage_grid": [
+    1.0,
+    0.95,
+    0.9,
+    0.8,
+    0.7,
+    0.5
+  ],
+  "epsilon": 1e-12,
+  "folds": 5,
+  "interval": "WILSON_95_DESCRIPTIVE",
+  "limitations": [
+    "CROSS_FITTED_CALIBRATION_ON_REUSED_VALIDATION_PARTITION",
+    "NO_ORIGINAL_OOF_BASE_MODEL_PREDICTIONS",
+    "TASK_SPECIFIC_PROBABILITIES_NOT_INTERCHANGEABLE",
+    "MDA_F_SINGLE_SEED_MODEL_PROTOCOL_HELD_OUT_CONFIRMATION",
+    "ELLIPTIC2_SEMANTIC_PROVENANCE_UNRESOLVED",
+    "P066_LLM_EXECUTION_DEFERRED_TO_PHASES_17_19",
+    "PREDICTIVE_CONFIDENCE_NOT_EPISTEMIC_UNCERTAINTY",
+    "NO_PROSPECTIVE_PRODUCTION_POPULATION",
+    "PREVALENCE_SHIFT_MAY_DEGRADE_CALIBRATION",
+    "FINAL_PERFORMANCE_BOOTSTRAP_CONFIDENCE_INTERVALS_REMAIN_PHASE_21",
+    "EXPERIMENTAL_SCENARIOS_NOT_INSTITUTIONAL_STAFFING_POLICY"
+  ],
+  "materiality_floor": "NONE",
+  "methods": [
+    "identity",
+    "platt",
+    "isotonic"
+  ],
+  "platt_C": 1000000.0,
+  "policy_threshold_source": "SELECTED_CROSS_FITTED_VALIDATION_PROBABILITIES",
+  "ranking_ties": "LEXICOGRAPHIC_HASH",
+  "scenarios": {
+    "HIGH_CAPACITY": 0.1,
+    "LOW_CAPACITY": 0.01,
+    "MEDIUM_CAPACITY": 0.05
+  },
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "selection": [
+    "mean_fold_brier",
+    "log_loss",
+    "ece",
+    "slope_intercept_quality",
+    "simplicity"
+  ],
+  "test_comparators_preregistered": [
+    "identity",
+    "platt",
+    "isotonic"
+  ]
+}

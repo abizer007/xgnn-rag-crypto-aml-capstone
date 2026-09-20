@@ -1,0 +1,26 @@
+schema_version: 1.0.0
+hypotheses:
+- id: H13.1
+  question: Can all required narrative sources be parsed?
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+- id: H13.2
+  question: Can every chunk resolve exactly to source and anchors?
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+- id: H13.3
+  question: Does structured metadata survive without rewriting?
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+- id: H13.4
+  question: Are full AML/legal structural units preserved under the size rules?
+  status: PARTIAL
+  evidence: evaluation_registry/phase13_evidence.json
+- id: H13.5
+  question: Does every enforcement chunk inherit procedural status?
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json
+- id: H13.6
+  question: Can the frozen corpus be reproduced without network or LLM use?
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase13_evidence.json

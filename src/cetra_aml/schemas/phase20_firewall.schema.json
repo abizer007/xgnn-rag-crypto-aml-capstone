@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase20_firewall/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "scope": {
+      "const": "PHASE20_DASHBOARD_RUNTIME_AND_TESTS"
+    },
+    "prohibited_actions": {
+      "const": {
+        "phase16_human_labels_accessed": false,
+        "phase16_qrels_accessed": false,
+        "predictive_training": false,
+        "predictive_inference": false,
+        "SHAP_recomputation": false,
+        "calibration_refit": false,
+        "retrieval_inference": false,
+        "LLM_generation": false,
+        "external_network_calls": false,
+        "raw_dataset_fallback": false,
+        "ground_truth_labels_displayed": false,
+        "feedback_used_as_ground_truth": false,
+        "Phase21_tasks_executed": false
+      }
+    },
+    "evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ui_rendering_verified": {
+      "type": "boolean"
+    },
+    "runtime_closure": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "authorized_on": {"const": "2026-09-16"},
+        "package_install_network_only": {"const": true},
+        "scientific_external_network_calls": {"const": false},
+        "environment": {"const": ".venv-dashboard"},
+        "telemetry_disabled": {"const": true},
+        "server_address": {"const": "127.0.0.1"}
+      },
+      "required": ["authorized_on", "package_install_network_only", "scientific_external_network_calls", "environment", "telemetry_disabled", "server_address"]
+    }
+  },
+  "required": [
+    "schema_version",
+    "scope",
+    "prohibited_actions",
+    "evidence",
+    "ui_rendering_verified"
+  ]
+}

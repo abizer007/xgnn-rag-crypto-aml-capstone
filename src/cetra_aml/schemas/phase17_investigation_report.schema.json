@@ -1,0 +1,318 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "$ref": "#/$defs/content"
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "pattern": "^E[1-9][0-9]*$"
+          },
+          "chunk_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "text_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "anchor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "pdf_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 0
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "authority": {
+                "type": "string",
+                "minLength": 1
+              },
+              "jurisdiction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "publication_date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "currentness": {
+                "type": "string",
+                "minLength": 1
+              },
+              "procedural_status": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "authority",
+              "jurisdiction",
+              "publication_date",
+              "currentness",
+              "procedural_status"
+            ]
+          },
+          "route": {
+            "enum": [
+              "REGULATION_TYPOLOGY",
+              "HISTORICAL_CASE",
+              "THREAT_INTELLIGENCE"
+            ]
+          }
+        },
+        "required": [
+          "evidence_id",
+          "chunk_id",
+          "source_id",
+          "source_sha256",
+          "text_sha256",
+          "anchor_ids",
+          "pdf_pages",
+          "metadata",
+          "route"
+        ]
+      },
+      "minItems": 0
+    },
+    "retriever_selection_status": {
+      "enum": [
+        "PROVISIONAL_PENDING_PHASE16",
+        "CANONICAL_SELECTED"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "context_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "prompt_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "schema_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "provider_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "config": {
+          "type": "object"
+        },
+        "timestamp": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_lineage": {
+          "type": "object"
+        },
+        "case_artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      },
+      "required": [
+        "context_fingerprint",
+        "prompt_fingerprint",
+        "schema_fingerprint",
+        "provider_id",
+        "model_id",
+        "revision",
+        "config",
+        "timestamp",
+        "input_lineage",
+        "case_artifact_fingerprint"
+      ]
+    },
+    "report_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "report_id",
+    "content",
+    "citations",
+    "retriever_selection_status",
+    "provenance",
+    "report_hash"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase17_investigation_report/1.0.0",
+  "$defs": {
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "case_id_hash": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataset": {
+          "enum": [
+            "ethereum",
+            "elliptic2",
+            "amlsim"
+          ]
+        },
+        "target_unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_risk_summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "model_evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[MX][1-9][0-9]*$"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "statement",
+              "reference_ids"
+            ]
+          },
+          "minItems": 0
+        },
+        "external_evidence_findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "claim_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^E[1-9][0-9]*$"
+                },
+                "minItems": 1
+              },
+              "scope": {
+                "enum": [
+                  "REGULATION_TYPOLOGY",
+                  "HISTORICAL_CASE",
+                  "THREAT_INTELLIGENCE"
+                ]
+              },
+              "uncertainty": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "claim_id",
+              "statement",
+              "evidence_ids",
+              "scope",
+              "uncertainty"
+            ]
+          },
+          "minItems": 0
+        },
+        "uncertainties": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "investigative_next_steps": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "non_conclusion_notice": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "case_id_hash",
+        "dataset",
+        "target_unit",
+        "model_risk_summary",
+        "model_evidence",
+        "external_evidence_findings",
+        "uncertainties",
+        "investigative_next_steps",
+        "non_conclusion_notice"
+      ]
+    }
+  }
+}

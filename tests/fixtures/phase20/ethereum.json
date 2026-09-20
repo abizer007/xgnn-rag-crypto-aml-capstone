@@ -1,0 +1,461 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "p19-64af86c39125af33f5bf7365",
+  "content_hash": "64af86c39125af33f5bf736571e048eed27361d1f37e246972066645a19ee402",
+  "content": {
+    "schema_version": "1.0.0",
+    "case_id": "SYNTHETIC-UI-ethereum",
+    "dataset": "ethereum",
+    "target_unit": "account_address",
+    "fixture_only": true,
+    "input_fingerprint": "7fc2fa005323a48b4e60e9f5c036dda5a762831cc958207a92f64973fd26d875",
+    "pipeline_status": "COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES",
+    "integration_status": "PROVISIONAL_PENDING_PHASE16_AND_PHASE17",
+    "prediction": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "raw_score": 0.4,
+        "task_id": "fictional-task",
+        "model_id": "fictional-model",
+        "calibration_id": "fictional-calibration"
+      }
+    },
+    "governance": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "review_status": "REQUIRES_REVIEW",
+        "saved_case": {
+          "abstain": true,
+          "base_score": 0.4,
+          "calibrated_probability": 0.3,
+          "confidence": 0.7,
+          "alert_tier": "TIER_C_LOW_CONFIDENCE_REVIEW",
+          "alert_budget_status": "BELOW_FROZEN_THRESHOLD",
+          "alert": false
+        },
+        "saved_policy": {
+          "threshold": 0.8,
+          "budget": 0.05
+        }
+      }
+    },
+    "structure": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "type": "STRUCTURAL_CONTEXT",
+        "explanation_method": "STRUCTURAL_SUMMARY",
+        "content": {
+          "node_count": 3,
+          "transaction_count": 2,
+          "time_span_source_units": 2,
+          "dashboard_display": {
+            "schema_version": "1.0.0",
+            "scope": "SYNTHETIC UI FIXTURE",
+            "graph": {
+              "nodes": [
+                {
+                  "id": "node-a"
+                },
+                {
+                  "id": "node-b"
+                },
+                {
+                  "id": "node-c"
+                }
+              ],
+              "edges": [
+                {
+                  "id": "fictional-t1",
+                  "source": "node-a",
+                  "target": "node-c"
+                },
+                {
+                  "id": "fictional-t2",
+                  "source": "node-b",
+                  "target": "node-c"
+                }
+              ],
+              "highlight_edges": [
+                "fictional-t1",
+                "fictional-t2"
+              ],
+              "highlight_type": "MOTIF FOOTPRINT"
+            },
+            "transactions": [
+              {
+                "id": "fictional-t1",
+                "source": "node-a",
+                "target": "node-c",
+                "step": 1,
+                "amount": 12
+              },
+              {
+                "id": "fictional-t2",
+                "source": "node-b",
+                "target": "node-c",
+                "step": 3,
+                "amount": 7
+              }
+            ],
+            "timeline": [
+              {
+                "id": "fictional-t1",
+                "source": "node-a",
+                "target": "node-c",
+                "step": 1,
+                "amount": 12
+              },
+              {
+                "id": "fictional-t2",
+                "source": "node-b",
+                "target": "node-c",
+                "step": 3,
+                "amount": 7
+              }
+            ]
+          }
+        }
+      }
+    },
+    "motifs": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "type": "MOTIF_CONTEXT",
+        "explanation_method": "MOTIF_CONTEXT",
+        "content": [
+          {
+            "motif_id": "fictional-fan-in",
+            "status": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC"
+          }
+        ]
+      }
+    },
+    "explanation": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "feature": {
+          "status": "SUPPORTED",
+          "reason": null,
+          "value": {
+            "type": "FEATURE_ATTRIBUTION",
+            "explanation_method": "TreeSHAP",
+            "content": {
+              "features": [
+                {
+                  "anonymous_feature_id": "fixture-feature-01",
+                  "shap_value": 0.1
+                },
+                {
+                  "anonymous_feature_id": "fixture-feature-02",
+                  "shap_value": -0.2
+                }
+              ]
+            }
+          }
+        },
+        "structure": {
+          "status": "SUPPORTED",
+          "reason": null,
+          "value": {
+            "type": "STRUCTURAL_CONTEXT",
+            "explanation_method": "STRUCTURAL_SUMMARY",
+            "content": {
+              "node_count": 3,
+              "transaction_count": 2,
+              "time_span_source_units": 2,
+              "dashboard_display": {
+                "schema_version": "1.0.0",
+                "scope": "SYNTHETIC UI FIXTURE",
+                "graph": {
+                  "nodes": [
+                    {
+                      "id": "node-a"
+                    },
+                    {
+                      "id": "node-b"
+                    },
+                    {
+                      "id": "node-c"
+                    }
+                  ],
+                  "edges": [
+                    {
+                      "id": "fictional-t1",
+                      "source": "node-a",
+                      "target": "node-c"
+                    },
+                    {
+                      "id": "fictional-t2",
+                      "source": "node-b",
+                      "target": "node-c"
+                    }
+                  ],
+                  "highlight_edges": [
+                    "fictional-t1",
+                    "fictional-t2"
+                  ],
+                  "highlight_type": "MOTIF FOOTPRINT"
+                },
+                "transactions": [
+                  {
+                    "id": "fictional-t1",
+                    "source": "node-a",
+                    "target": "node-c",
+                    "step": 1,
+                    "amount": 12
+                  },
+                  {
+                    "id": "fictional-t2",
+                    "source": "node-b",
+                    "target": "node-c",
+                    "step": 3,
+                    "amount": 7
+                  }
+                ],
+                "timeline": [
+                  {
+                    "id": "fictional-t1",
+                    "source": "node-a",
+                    "target": "node-c",
+                    "step": 1,
+                    "amount": 12
+                  },
+                  {
+                    "id": "fictional-t2",
+                    "source": "node-b",
+                    "target": "node-c",
+                    "step": 3,
+                    "amount": 7
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "motifs": {
+          "status": "SUPPORTED",
+          "reason": null,
+          "value": {
+            "type": "MOTIF_CONTEXT",
+            "explanation_method": "MOTIF_CONTEXT",
+            "content": [
+              {
+                "motif_id": "fictional-fan-in",
+                "status": "SYNTHETIC_STRUCTURAL_DIAGNOSTIC"
+              }
+            ]
+          }
+        },
+        "graph_mask": {
+          "status": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "reason": "GRAPH_VALUE_NOT_SUPPORTED",
+          "value": null
+        },
+        "intrinsic_mask": {
+          "status": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "reason": "P052_P059_PLANNED_NO_MASK",
+          "value": null
+        }
+      }
+    },
+    "query_alignment": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": [
+        {
+          "query_id": "fictional-query"
+        }
+      ]
+    },
+    "retrieval": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "method": "SAVED_FICTIONAL_RANKING",
+        "passages": [
+          {
+            "source_id": "FICTIONAL_GUIDANCE",
+            "source_title": "Fictional training guidance",
+            "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "chunk_id": "fictional-chunk-1",
+            "pdf_pages": [
+              1
+            ],
+            "reference_id": "E1",
+            "route": "REGULATION_TYPOLOGY",
+            "text": "Fictional example: inspect available evidence. This is not a real authority document.",
+            "metadata": {
+              "authority": "FICTIONAL AUTHORITY",
+              "jurisdiction": "FICTIONAL",
+              "publication_date": "2026-01-01",
+              "currentness": "FICTIONAL",
+              "procedural_status": "CHARGED_NOT_CONVICTED"
+            },
+            "origin": {
+              "value": {
+                "rank": 1
+              }
+            }
+          },
+          {
+            "source_id": "FICTIONAL_GUIDANCE",
+            "source_title": "Fictional training guidance",
+            "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "chunk_id": "fictional-chunk-1",
+            "pdf_pages": [
+              1
+            ],
+            "reference_id": "E1",
+            "route": "HISTORICAL_CASE",
+            "text": "Fictional example: inspect available evidence. This is not a real authority document.",
+            "metadata": {
+              "authority": "FICTIONAL AUTHORITY",
+              "jurisdiction": "FICTIONAL",
+              "publication_date": "2026-01-01",
+              "currentness": "FICTIONAL",
+              "procedural_status": "CHARGED_NOT_CONVICTED"
+            },
+            "origin": {
+              "value": {
+                "rank": 2
+              }
+            }
+          }
+        ]
+      }
+    },
+    "investigation_context": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "context": {
+          "CASE": {
+            "value": {
+              "case_id_hash": "SYNTHETIC-UI-ethereum"
+            }
+          }
+        }
+      }
+    },
+    "report": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "schema_version": "1.0.0",
+        "report_id": "fixture-report-ethereum",
+        "content": {
+          "case_id_hash": "SYNTHETIC-UI-ethereum",
+          "dataset": "ethereum",
+          "target_unit": "account_address",
+          "model_risk_summary": "Fictional UI example; no model was executed.",
+          "model_evidence": [],
+          "external_evidence_findings": [
+            {
+              "claim_id": "SYNTHETIC-CLAIM-1",
+              "statement": "Fictional training guidance asks reviewers to inspect available evidence.",
+              "evidence_ids": [
+                "E1"
+              ],
+              "scope": "REGULATION_TYPOLOGY",
+              "uncertainty": "SYNTHETIC UI FIXTURE; no real authority or semantic evaluation."
+            }
+          ],
+          "uncertainties": [
+            "SYNTHETIC UI FIXTURE"
+          ],
+          "investigative_next_steps": [
+            "Verify real evidence separately."
+          ],
+          "non_conclusion_notice": "Not a legal determination. Human review required."
+        },
+        "citations": [
+          {
+            "evidence_id": "E1",
+            "chunk_id": "fictional-chunk-1",
+            "source_id": "FICTIONAL_GUIDANCE",
+            "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+            "text_sha256": "ef9f3ec2b52bb78ee083fd0961dca085dfa818d5a67e53fcbd96a7676029a2d1",
+            "anchor_ids": [
+              "fictional-anchor-1"
+            ],
+            "pdf_pages": [
+              1
+            ],
+            "route": "REGULATION_TYPOLOGY",
+            "metadata": {
+              "authority": "FICTIONAL AUTHORITY",
+              "jurisdiction": "FICTIONAL",
+              "publication_date": "2026-01-01",
+              "currentness": "FICTIONAL",
+              "procedural_status": "CHARGED_NOT_CONVICTED"
+            }
+          }
+        ],
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "provenance": {
+          "context_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "prompt_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "schema_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "case_artifact_fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "provider_id": "HAND_AUTHORED_UI_FIXTURE",
+          "model_id": "NONE_EXECUTED",
+          "revision": "fixture-v1",
+          "config": {},
+          "timestamp": "2026-09-14T00:00:00+00:00",
+          "input_lineage": {}
+        },
+        "report_hash": "b761fc7cf6ff472d0a955cf0f5e32255a3303f9c8bca6365fedf0369d86f74fd"
+      }
+    },
+    "report_safety": {
+      "status": "SUPPORTED",
+      "reason": null,
+      "value": {
+        "status": "SYNTHETIC_UI_FIXTURE_NOT_REAL_SAFETY_EVALUATION"
+      }
+    },
+    "citations": [
+      {
+        "evidence_id": "E1",
+        "chunk_id": "fictional-chunk-1",
+        "source_id": "FICTIONAL_GUIDANCE",
+        "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "text_sha256": "ef9f3ec2b52bb78ee083fd0961dca085dfa818d5a67e53fcbd96a7676029a2d1",
+        "anchor_ids": [
+          "fictional-anchor-1"
+        ],
+        "pdf_pages": [
+          1
+        ],
+        "route": "REGULATION_TYPOLOGY",
+        "metadata": {
+          "authority": "FICTIONAL AUTHORITY",
+          "jurisdiction": "FICTIONAL",
+          "publication_date": "2026-01-01",
+          "currentness": "FICTIONAL",
+          "procedural_status": "CHARGED_NOT_CONVICTED"
+        }
+      }
+    ],
+    "limitations": [
+      "SYNTHETIC UI FIXTURE",
+      "NOT_CROSS_DATASET_COMPARABLE"
+    ],
+    "provenance": {
+      "parent_bindings": {},
+      "case_source_bindings": {},
+      "integration_config_fingerprint": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    "runtime": {
+      "authority": "SEPARATE_PIPELINE_RUN_ENVELOPE"
+    },
+    "audit": {
+      "authority": "APPEND_ONLY_HASH_CHAIN"
+    }
+  }
+}

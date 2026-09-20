@@ -1,0 +1,17 @@
+{
+  "combined_review": "union(alert, abstain); report capacity overruns",
+  "decision_contract": "MODEL_AGNOSTIC_ESCALATION_CONTRACT_COMPLETE",
+  "future_reviewer_may_change_frozen_score": false,
+  "future_route": "INVESTIGATOR_OR_GROUNDED_LLM",
+  "llm_executed": false,
+  "llm_execution": "DEFERRED_TO_PHASES_17_19",
+  "rules": {
+    "ABSTENTION": "manual review; never drop or auto-clear",
+    "HIGH_RISK": "p >= frozen capacity threshold",
+    "LOW_CONFIDENCE": "max(p,1-p) < frozen confidence threshold"
+  },
+  "schema": "src/cetra_aml/schemas/phase11_case.schema.json",
+  "schema_version": "1.0.0",
+  "status": "partial",
+  "task": "P066"
+}

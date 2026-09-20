@@ -1,0 +1,58 @@
+{
+  "claims": [
+    {
+      "claim": "The registered feature baseline exceeds the registered GCN on mean temporal Elliptic AP across the five specified runs",
+      "evidence": "phase21_seed_results.json",
+      "id": "C21-1",
+      "limitations": [
+        "single snapshot",
+        "mixed historical CPU/new CUDA execution for neural models",
+        "not all possible graph models"
+      ],
+      "status": "SUPPORTED"
+    },
+    {
+      "claim": "Some registered neural models show substantial between-run variation on temporal Elliptic",
+      "evidence": "phase21_seed_results.json",
+      "id": "C21-2",
+      "limitations": [
+        "five runs",
+        "device and seed are not fully separated"
+      ],
+      "status": "PARTIALLY_SUPPORTED"
+    },
+    {
+      "claim": "Explicit topology has universal incremental value",
+      "evidence": "phase21_graph_utility.json",
+      "id": "C21-3",
+      "limitations": [
+        "matched controls are historical development evidence",
+        "unrelated model comparisons cannot establish graph value"
+      ],
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "claim": "Final retrieval and real generated-report quality",
+      "evidence": [
+        "phase21_rag_status.json",
+        "phase21_report_status.json"
+      ],
+      "id": "C21-4",
+      "limitations": [
+        "no final human qrels",
+        "zero real reports"
+      ],
+      "status": "BLOCKED_UPSTREAM"
+    },
+    {
+      "claim": "Bitcoin-to-Ethereum predictive transfer",
+      "evidence": "phase21_cross_chain_results.json",
+      "id": "C21-5",
+      "limitations": [
+        "no verified common feature and target semantics"
+      ],
+      "status": "INCONCLUSIVE"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

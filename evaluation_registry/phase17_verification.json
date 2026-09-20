@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "verification",
+  "payload": {
+    "commands": [
+      {
+        "command": ".venv/Scripts/python.exe -m ruff format src/cetra_aml/knowledge/grounded_generation.py src/cetra_aml/knowledge/grounded_providers.py",
+        "exit_code": 0,
+        "output": "2 files reformatted\n",
+        "elapsed_seconds": 1.1621677000075579
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff format --check",
+        "exit_code": 0,
+        "output": "327 files already formatted\n",
+        "elapsed_seconds": 0.8601427999965381
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff check",
+        "exit_code": 0,
+        "output": "All checks passed!\n",
+        "elapsed_seconds": 0.6796490999986418
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m mypy src/cetra_aml/knowledge/grounded_context.py src/cetra_aml/knowledge/grounded_generation.py src/cetra_aml/knowledge/grounded_providers.py src/cetra_aml/knowledge/grounded_fixtures.py src/cetra_aml/knowledge/grounded_run.py src/cetra_aml/knowledge/grounded_validation.py",
+        "exit_code": 0,
+        "output": "Success: no issues found in 6 source files\n",
+        "elapsed_seconds": 5.041756300022826
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_phase17.py tests/test_phase11.py tests/test_phase13.py tests/test_phase15.py tests/test_phase15_preflight.py tests/test_schemas.py tests/test_plan_contract.py -q",
+        "exit_code": 0,
+        "output": "........................................................................ [ 61%]\n.............................................                            [100%]\n117 passed in 26.49s\n",
+        "elapsed_seconds": 30.48661719998927
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_master_plan.py",
+        "exit_code": 0,
+        "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+        "elapsed_seconds": 0.6510559000016656
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/render_master_plan.py --check",
+        "exit_code": 0,
+        "output": "Generated master documentation matches the YAML ledger.\n",
+        "elapsed_seconds": 0.6818537999934051
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_dataset_registry.py",
+        "exit_code": 0,
+        "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+        "elapsed_seconds": 0.2597261999908369
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_evidence_matrix.py",
+        "exit_code": 0,
+        "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+        "elapsed_seconds": 0.24009740000474267
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_phase15.py",
+        "exit_code": 0,
+        "output": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+        "elapsed_seconds": 1.1923152999952435
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_smoke_graph.py -q",
+        "exit_code": 0,
+        "output": "...                                                                      [100%]\n3 passed in 0.52s\n",
+        "elapsed_seconds": 1.5323558000090998
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff format src/cetra_aml/knowledge/grounded_run.py",
+        "exit_code": 0,
+        "output": "1 file reformatted\n",
+        "elapsed_seconds": 0.5416721000219695
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff format --check",
+        "exit_code": 0,
+        "output": "328 files already formatted\n",
+        "elapsed_seconds": 0.925556400034111
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff check",
+        "exit_code": 0,
+        "output": "All checks passed!\n",
+        "elapsed_seconds": 0.4299672999768518
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m mypy src/cetra_aml/knowledge/grounded_context.py src/cetra_aml/knowledge/grounded_generation.py src/cetra_aml/knowledge/grounded_providers.py src/cetra_aml/knowledge/grounded_fixtures.py src/cetra_aml/knowledge/grounded_run.py src/cetra_aml/knowledge/grounded_validation.py",
+        "exit_code": 0,
+        "output": "Success: no issues found in 6 source files\n",
+        "elapsed_seconds": 5.516473600000609
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_phase17.py -q",
+        "exit_code": 0,
+        "output": "....................................                                     [100%]\n36 passed in 0.68s\n",
+        "elapsed_seconds": 1.3984489000285976
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_master_plan.py",
+        "exit_code": 0,
+        "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+        "elapsed_seconds": 0.6398424000362866
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/render_master_plan.py --check",
+        "exit_code": 0,
+        "output": "Generated master documentation matches the YAML ledger.\n",
+        "elapsed_seconds": 0.4693041000282392
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_dataset_registry.py",
+        "exit_code": 0,
+        "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+        "elapsed_seconds": 0.19858430000022054
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_evidence_matrix.py",
+        "exit_code": 0,
+        "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+        "elapsed_seconds": 0.21133379999082536
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_phase15.py",
+        "exit_code": 0,
+        "output": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+        "elapsed_seconds": 1.8892723000026308
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_phase17.py",
+        "exit_code": 0,
+        "output": "{\n  \"status\": \"VALID_PARTIAL_PARALLEL_ENGINEERING\",\n  \"artifacts_checked\": 13,\n  \"real_local_reports_verified\": 0,\n  \"phase18\": \"NOT_READY_FINAL_RETRIEVER_PENDING\"\n}\n",
+        "elapsed_seconds": 0.4891112000332214
+      },
+      {
+        "command": ".venv/Scripts/python.exe scripts/validate_phase17.py --real-local",
+        "exit_code": 0,
+        "output": "{\n  \"status\": \"VALID_PARTIAL_PARALLEL_ENGINEERING\",\n  \"artifacts_checked\": 13,\n  \"real_local_reports_verified\": 0,\n  \"phase18\": \"NOT_READY_FINAL_RETRIEVER_PENDING\"\n}\n",
+        "elapsed_seconds": 1.093760400020983
+      },
+      {
+        "command": "git diff --check",
+        "exit_code": 0,
+        "output": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'Makefile', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\n",
+        "elapsed_seconds": 0.13819700002204627
+      },
+      {
+        "command": "git diff --cached --stat",
+        "exit_code": 0,
+        "output": "warning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\n",
+        "elapsed_seconds": 0.08149249997222796
+      }
+    ],
+    "full_suite_status": "FULL_SUITE_NOT_RERUN_PARALLEL_ENGINEERING",
+    "reason": "Only isolated Phase17 code and optional dependency group added; no shared core implementation changed in this sprint."
+  }
+}

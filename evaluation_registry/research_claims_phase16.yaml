@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "claim": "Frozen pooled human annotation infrastructure prepared",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "evidence": "evaluation_registry/phase16_annotation_manifest.json"
+    },
+    {
+      "claim": "Any retrieval method or query family improves human relevance",
+      "status": "NOT_EVALUATED_HUMAN_REQUIRED",
+      "evidence": null
+    }
+  ],
+  "negative_results_policy": "Report BM25/dense wins, null hybrid benefit, or harmful reranking honestly; no requirement for complex methods to win"
+}

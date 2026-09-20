@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "firewall",
+  "payload": {
+    "phase16_human_labels_accessed": false,
+    "phase16_qrels_accessed": false,
+    "phase16_metrics_accessed": false,
+    "final_retriever_selected": false,
+    "provisional_retriever": "HYBRID_RRF_CROSSENCODER",
+    "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+    "predictive_ground_truth_used": false,
+    "LLM_used_for_retrieval": false,
+    "LLM_used_for_context_construction": false,
+    "external_web_search_used_by_generation": false,
+    "remote_real_context_allowed": false,
+    "Phase18_tasks_executed": false,
+    "human_files_read_or_written_by_phase17": false,
+    "rights_gate": "API_REAL_CONTEXT_EXECUTION_BLOCKED_RIGHTS"
+  }
+}

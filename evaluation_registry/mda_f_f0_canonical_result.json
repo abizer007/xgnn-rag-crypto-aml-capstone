@@ -1,0 +1,82 @@
+{
+  "calibration_status": "UNCALIBRATED",
+  "candidate_id": "F0",
+  "commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_fingerprint": "17f992acf18c7a5cad07090cc37c6f27c2bb831144eccec84f65a8bb38614a5a",
+  "dataset_id": "elliptic2",
+  "environment": {
+    "cuda_available": true,
+    "cuda_runtime": "12.8",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch_version": "2.8.0+cu128"
+  },
+  "evidence_fingerprint": "29bc8f302c16b14f730607f98c9d5f3b9f5fb15dc621f20fae58890598ee8060",
+  "implementation_model_class": "HistGradientBoostingClassifier",
+  "metrics": {
+    "actual_positive_count": 415,
+    "balanced_accuracy": 0.8521800495744879,
+    "confusion_matrix": {
+      "fn": 81,
+      "fp": 1794,
+      "tn": 16064,
+      "tp": 334
+    },
+    "f2": 0.4408658922914467,
+    "illicit_f1": 0.2626818718049548,
+    "illicit_pr_auc": 0.4906545392062183,
+    "mcc": 0.32713752760096293,
+    "positive_prediction_count": 2128,
+    "positive_prevalence": 0.022711103814370928,
+    "pr_lift_over_prevalence": 21.604169626301754,
+    "precision": 0.15695488721804512,
+    "recall": 0.8048192771084337,
+    "roc_auc": 0.9365059296430879,
+    "score_summary": {
+      "maximum": 0.9909085925413936,
+      "mean": 0.1660472339280737,
+      "median": 0.055002170092521986,
+      "minimum": 0.0036789629647056236
+    },
+    "specificity": 0.8995408220405421
+  },
+  "model_fingerprint": "cca9d73e26ef044cd08e5092d3c0c94feb24f7ac1cdc716c38029ee1146fb5fc",
+  "partition": "test",
+  "prediction_artifact": {
+    "appropriate_for_calibration_fitting": false,
+    "bytes": 1156553,
+    "candidate_id": "F0",
+    "hashed_identifiers": true,
+    "in_sample": false,
+    "labels_binary": true,
+    "model_fit_partition": "train",
+    "partition": "test",
+    "partition_provenance": "elliptic2_subgraph_random_v1:test",
+    "path": "artifacts/mda_f/predictions/f0-test.npz",
+    "prediction_origin": "test",
+    "raw_identifiers_exported": false,
+    "rows": 18273,
+    "scores_finite": true,
+    "sha256": "ec9d4b7f4f901805f132d1f0f8b0dae040f0991b564af9aa67a04313f95beaac",
+    "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c"
+  },
+  "prediction_unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+  "runtime": {
+    "cuda_oom_count": 0,
+    "device": "cpu",
+    "inference_seconds": 3.104126999998698,
+    "peak_allocated_vram_bytes": 0,
+    "peak_reserved_vram_bytes": 0,
+    "silent_cpu_fallback": "NOT_APPLICABLE_CLASSICAL_MODEL",
+    "training_seconds": 92.60270930000115
+  },
+  "schema_version": "1.0.0",
+  "scientific_display_name": "Feature HGB",
+  "seed": 42,
+  "split_fingerprint": "f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c",
+  "split_id": "elliptic2_subgraph_random_v1",
+  "sprint_id": "MDA_F",
+  "status": "CANONICAL_TEST_EXECUTED_ONCE",
+  "test_exposure_classification": "MODEL_PROTOCOL_HELD_OUT",
+  "threshold": 0.5,
+  "threshold_optimized": false
+}

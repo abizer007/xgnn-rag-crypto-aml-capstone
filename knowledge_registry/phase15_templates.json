@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "templates",
+  "payload": {
+    "version": "1.0.0",
+    "renderer_sha256": "971ac00aceb792f4e118691c37649dbd8aa49a403cd6509520cfc587e799153d",
+    "families": {
+      "ethereum": [
+        "P094",
+        "P097",
+        "P099"
+      ],
+      "elliptic2": [
+        "P094",
+        "P095",
+        "P099"
+      ],
+      "amlsim": [
+        "P095",
+        "P098"
+      ]
+    },
+    "caps": {
+      "raw_facts": 8,
+      "shap": 5,
+      "motifs": 3,
+      "confidence": 3
+    },
+    "risk_category": "SAVED_ALERT_THRESHOLD_STATE_WITHOUT_CONFIDENCE",
+    "ethereum_explanation_policy": "TOP5_POSITIVE_STRUCTURED; UNVERIFIED_NAMES_EXCLUDED; COUNT_ONLY_TEXT_WHEN_ALL_UNVERIFIED"
+  }
+}

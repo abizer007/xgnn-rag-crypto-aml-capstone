@@ -1,0 +1,349 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "recorded_at",
+    "record_kind",
+    "decision",
+    "status",
+    "PHASE14_POSTFIX_FULL_SUITE_PASS",
+    "regression_gate",
+    "parent_snapshot_id",
+    "parent_fingerprint",
+    "parent_checks",
+    "available_case_artifacts",
+    "amlsim_exports",
+    "blocker",
+    "alternative_evidence",
+    "scope_interpretation",
+    "task_statuses",
+    "ledger",
+    "case_selection_started",
+    "query_snapshot_created",
+    "phase15_retrieval_runs",
+    "phase16_judgments_accessed",
+    "phase16_metrics_computed",
+    "predictive_inference_runs",
+    "canonical_training_runs",
+    "shap_recomputations",
+    "calibration_runs",
+    "corpus_reparses",
+    "index_rebuilds",
+    "model_downloads",
+    "query_encodes",
+    "reranker_pairs",
+    "llm_query_generation_calls",
+    "canonical_gpu_runtime_seconds",
+    "compute_scope"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "recorded_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_kind": {
+      "const": "PREFLIGHT_AUDIT_NOT_EXPERIMENT"
+    },
+    "decision": {
+      "const": "QUERY-PATH-3"
+    },
+    "status": {
+      "const": "CASE_OR_EXPLANATION_ARTIFACT_BLOCKED"
+    },
+    "PHASE14_POSTFIX_FULL_SUITE_PASS": {
+      "const": true
+    },
+    "regression_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command",
+        "exit_code",
+        "passed",
+        "warnings",
+        "pytest_seconds",
+        "full_suite_invocations",
+        "python"
+      ],
+      "properties": {
+        "command": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exit_code": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "passed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "warnings": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pytest_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "full_suite_invocations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "python": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "parent_snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_fingerprint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "expected_sha256",
+          "actual_sha256",
+          "matches"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "actual_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "matches": {
+            "const": true
+          }
+        }
+      }
+    },
+    "available_case_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "expected_sha256",
+          "actual_sha256",
+          "matches"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "expected_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "actual_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "matches": {
+            "const": true
+          }
+        }
+      }
+    },
+    "amlsim_exports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256",
+          "keys"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1
+          },
+          "keys": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "blocker": {
+      "type": "string",
+      "minLength": 1
+    },
+    "alternative_evidence": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope_interpretation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_statuses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "P094",
+        "P095",
+        "P096",
+        "P097",
+        "P098",
+        "P099",
+        "P100",
+        "P101",
+        "P102"
+      ],
+      "properties": {
+        "P094": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P095": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P096": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P097": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P098": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P099": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P100": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P101": {
+          "type": "string",
+          "minLength": 1
+        },
+        "P102": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ledger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "complete",
+        "PARTIAL",
+        "planned",
+        "partial"
+      ],
+      "properties": {
+        "complete": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "PARTIAL": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "planned": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "partial": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "case_selection_started": {
+      "const": false
+    },
+    "query_snapshot_created": {
+      "const": false
+    },
+    "phase15_retrieval_runs": {
+      "const": 0
+    },
+    "phase16_judgments_accessed": {
+      "const": false
+    },
+    "phase16_metrics_computed": {
+      "const": false
+    },
+    "predictive_inference_runs": {
+      "const": 0
+    },
+    "canonical_training_runs": {
+      "const": 0
+    },
+    "shap_recomputations": {
+      "const": 0
+    },
+    "calibration_runs": {
+      "const": 0
+    },
+    "corpus_reparses": {
+      "const": 0
+    },
+    "index_rebuilds": {
+      "const": 0
+    },
+    "model_downloads": {
+      "const": 0
+    },
+    "query_encodes": {
+      "const": 0
+    },
+    "reranker_pairs": {
+      "const": 0
+    },
+    "llm_query_generation_calls": {
+      "const": 0
+    },
+    "canonical_gpu_runtime_seconds": {
+      "const": 0
+    },
+    "compute_scope": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase15_preflight/1.0.0",
+  "title": "Historical Phase 15 blocked preflight audit; not a readiness certificate"
+}

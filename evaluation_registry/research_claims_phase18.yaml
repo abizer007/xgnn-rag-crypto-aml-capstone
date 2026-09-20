@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_18P",
+  "records": [
+    {
+      "id": "C18-1",
+      "claim": "Deterministic structured claim provenance mapping",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    },
+    {
+      "id": "C18-2",
+      "claim": "Layered unsupported and contradictory fixture claim detection",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    },
+    {
+      "id": "C18-3",
+      "claim": "Legal and risk-to-proof controls before presentation",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    },
+    {
+      "id": "C18-4",
+      "claim": "Frozen semantic-label metric computation",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    },
+    {
+      "id": "C18-5",
+      "claim": "Context changes invalidate report lineage",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    },
+    {
+      "id": "C18-6",
+      "claim": "Blinded common-schema condition comparison tooling",
+      "status": "SUPPORTED_IMPLEMENTATION",
+      "scope": "Implementation validated on synthetic fixtures only; NOT_ASSESSED_REAL",
+      "evidence": "evaluation_registry/phase18_fixture_results.json"
+    }
+  ],
+  "not_claimed": [
+    "hallucination solved",
+    "real unsupported-claim rate",
+    "citation factuality",
+    "human usefulness",
+    "system superiority"
+  ]
+}

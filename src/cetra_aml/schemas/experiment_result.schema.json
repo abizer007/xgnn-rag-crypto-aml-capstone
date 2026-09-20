@@ -115,7 +115,7 @@
       "type": "number"
     },
     "peak_ram": {
-      "type": "number"
+      "type": ["number", "null"]
     },
     "peak_vram": {
       "type": "number"
@@ -189,6 +189,35 @@
           "artifacts",
           "phase_boundary"
         ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "peak_ram": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "peak_ram"
+        ]
+      },
+      "then": {
+        "required": [
+          "peak_ram_scope",
+          "phase_boundary"
+        ],
+        "properties": {
+          "model": {
+            "const": "NOT_APPLICABLE_SOURCE_ACQUISITION"
+          },
+          "peak_ram_scope": {
+            "const": "NOT_MEASURED_SOURCE_ACQUISITION"
+          },
+          "phase_boundary": {
+            "const": "PHASE_12_ACQUISITION_ONLY"
+          }
+        }
       }
     }
   ]

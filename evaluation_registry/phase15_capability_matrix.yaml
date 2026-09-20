@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "capabilities",
+  "payload": {
+    "ethereum": {
+      "prediction": "SUPPORTED_SAVED",
+      "raw_summary": "NOT_SUPPORTED_SEMANTICS_UNVERIFIED",
+      "feature_explanation": "SUPPORTED_TREESHAP",
+      "graph_explanation": "UNAVAILABLE_EVIDENCE_GATED",
+      "motif": "NOT_ESTABLISHED",
+      "confidence": "SUPPORTED_PHASE11"
+    },
+    "elliptic2": {
+      "prediction": "SUPPORTED_SAVED",
+      "raw_summary": "SUPPORTED_STRUCTURAL_ONLY",
+      "feature_explanation": "UNAVAILABLE_SEMANTICS_LIMITED",
+      "graph_explanation": "UNAVAILABLE_EVIDENCE_GATED",
+      "motif": "NOT_ESTABLISHED",
+      "confidence": "SUPPORTED_PHASE11"
+    },
+    "amlsim": {
+      "prediction": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+      "raw_summary": "SUPPORTED_SOURCE_STRUCTURE",
+      "feature_explanation": "NOT_CANONICAL_FOR_THIS_LANE",
+      "graph_explanation": "UNAVAILABLE_EVIDENCE_GATED",
+      "motif": "SUPPORTED_SYNTHETIC",
+      "confidence": "UNAVAILABLE_FOR_THIS_LANE"
+    }
+  }
+}

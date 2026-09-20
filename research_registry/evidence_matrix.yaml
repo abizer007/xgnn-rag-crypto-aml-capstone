@@ -639,3 +639,16 @@ bibliography_cleaning_status:
   - Venue and publication-date verification
   - DOI verification for P14, P16, P19 and S1
   - Result-level extraction and limitation verification
+
+operational_evidence_registry:
+  path: knowledge_registry/phase12_v2_sources.json
+  scope: Primary official AML sources; separate from academic evidence and predictive labels.
+  status: SOURCE_FOUNDATION_READY
+
+knowledge_preparation_evidence:
+  path: evaluation_registry/phase13_evidence.json
+  source_registry: knowledge_registry/phase12_v2_sources.json
+  normalized_snapshot: knowledge_registry/phase13_normalized_snapshot.json
+  page_assessment: knowledge_registry/phase13_page_assessment.json
+  scope: Deterministic evidence preparation only; no retrieval or model-label claims.
+  status: READY_WITH_LIMITED_STRUCTURE

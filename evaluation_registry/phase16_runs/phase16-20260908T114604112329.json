@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase16-20260908T114604112329",
+  "hypothesis": "Human-judged frozen retrieval evaluation",
+  "changed_variable": "Preregistered secondary query form and corpus membership only",
+  "expected_observation": "Blinded independent human judgments required",
+  "stopping_rule": "Fail closed on lineage or human gate",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "5531ab873520a6490c35c558af94e0e86c2b83aae439b34235a56317fdab807e",
+  "dataset_checksum": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+  "split_identifier": "FROZEN_PHASE15_QUERY_BENCHMARK",
+  "feature_manifest_identifier": "evaluation_registry/phase16_analysis_plan.json",
+  "seed": 1600,
+  "model": "Frozen Phase14 retrieval models for secondary preparation only",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "NOT_APPLICABLE",
+  "hardware": "CPU; CUDA model details and peaks in phase16_secondary_retrieval.json when executed",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-08T11:46:04.112329+00:00",
+  "end_time": "2026-09-08T11:46:04.600875+00:00",
+  "elapsed_time": 0.4886753000027966,
+  "peak_ram": 46.86977291107178,
+  "peak_ram_scope": "TRACEMALLOC_PYTHON_ALLOCATIONS_MIB_NOT_PROCESS_RSS",
+  "peak_vram": 0.0,
+  "checkpoint_path": "data/knowledge/phase14-models",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "NOT_APPLICABLE",
+  "retrieval_outputs_path": "evaluation_registry/phase16_secondary_retrieval.json",
+  "metrics": {
+    "outcome": {
+      "schema_version": "1.0.0",
+      "status": "ANNOTATION_REQUIRED",
+      "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+      "counts": {
+        "PRIMARY": 734,
+        "DEPTH_AUDIT": 150,
+        "SENSITIVITY": 362,
+        "CORPUS_VERSION": 119
+      },
+      "total_items": 1365,
+      "per_annotator": 1365,
+      "two_annotator_total": 2730,
+      "judgments": 0,
+      "blinding_validated": true,
+      "package_sha256": "d3c09391b34d9da44c6ce76c0430e176ab00352dc3a63e8abeeb6b5608cf31ac",
+      "mapping_sha256": "5503bcc89588fded6659e2420f626422c9170c03c1986dc9ed50014fde653c4c"
+    }
+  },
+  "failure_status": "SUCCEEDED",
+  "artifacts": {
+    "failure": null,
+    "vram_measurement": "per-model statistics in secondary retrieval artifact; no fabricated process peak"
+  },
+  "phase_boundary": "PHASE_16_HUMAN_GATED_RETRIEVAL_EVALUATION"
+}

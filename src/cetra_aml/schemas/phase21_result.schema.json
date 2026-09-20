@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase21_result/1.0.0",
+  "title": "Phase21 prediction evaluation",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "protocol_fingerprint",
+    "results"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "protocol_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "run_id",
+          "status",
+          "dataset",
+          "task_id",
+          "target_unit",
+          "model",
+          "seed",
+          "split",
+          "split_fingerprint",
+          "prediction",
+          "checkpoint",
+          "label_checksum",
+          "id_checksum",
+          "metrics",
+          "threshold_source"
+        ],
+        "properties": {
+          "status": {
+            "const": "VALID"
+          },
+          "seed": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "prediction": {
+            "$ref": "#/$defs/binding"
+          },
+          "checkpoint": {
+            "$ref": "#/$defs/binding"
+          },
+          "metrics": {
+            "type": "object",
+            "required": [
+              "illicit_pr_auc",
+              "roc_auc",
+              "precision",
+              "recall",
+              "illicit_f1",
+              "mcc",
+              "actual_positive_count",
+              "predicted_positive_count",
+              "prevalence"
+            ],
+            "properties": {
+              "illicit_pr_auc": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "roc_auc": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "precision": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "recall": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "illicit_f1": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "mcc": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "binding": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    }
+  }
+}

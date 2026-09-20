@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase20_dashboard_artifact/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "artifact_type": {
+      "enum": [
+        "requirements",
+        "evidence",
+        "usability",
+        "performance"
+      ]
+    },
+    "scope": {
+      "const": "PHASE20_ENGINEERING_ONLY"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "artifact_type",
+    "scope",
+    "payload"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "requirements"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "rows"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "evidence"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "config_fingerprint",
+              "task_statuses",
+              "implementation_bindings",
+              "real_package_outcomes",
+              "automated_ui_status",
+              "scientific_ready",
+              "engineering_ready"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "usability"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "automated_workflow_tests",
+              "real_human_usability_participants",
+              "human_usability_status"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "performance"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "required": [
+              "measurement_scope",
+              "measurements_seconds",
+              "environment",
+              "generated_at"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "artifact_type": {
+            "const": "usability"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "properties": {
+              "real_human_usability_participants": {
+                "const": 0
+              },
+              "human_usability_status": {
+                "const": "NOT_ASSESSED"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

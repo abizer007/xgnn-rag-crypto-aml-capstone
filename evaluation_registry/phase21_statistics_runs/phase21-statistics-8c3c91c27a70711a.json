@@ -1,0 +1,133 @@
+{
+  "ci": {
+    "confidence": 0.95,
+    "group_count": 703,
+    "intervals": {
+      "illicit_f1": {
+        "high": 0.02902051418334572,
+        "low": 0.006041559003324615,
+        "undefined_resamples": 0,
+        "valid_resamples": 2000
+      },
+      "illicit_pr_auc": {
+        "high": 0.0034696709098978144,
+        "low": 4.777125095130651e-05,
+        "undefined_resamples": 0,
+        "valid_resamples": 2000
+      },
+      "mcc": {
+        "high": 0.05430590514603008,
+        "low": 0.011399339310148034,
+        "undefined_resamples": 0,
+        "valid_resamples": 2000
+      }
+    },
+    "method": "PAIRED_GROUP_PERCENTILE",
+    "resamples": 2000,
+    "seed": 210167
+  },
+  "comparison": {
+    "a": "histogram_gradient_boosting",
+    "b": "random_forest",
+    "dataset": "ethereum_fraud"
+  },
+  "elapsed_seconds": 50.799854700000196,
+  "id_checksum": "7295876a875cd5ce9db2c19af51b79db8850b78f06d9100bc941344b050f3209",
+  "individual_intervals": [
+    {
+      "confidence": 0.95,
+      "group_count": 703,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.9924357034795764,
+          "low": 0.9724763207589253,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.9993266737391092,
+          "low": 0.9953091196910445,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.9857497487619888,
+          "low": 0.9486929191516231,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3",
+      "resamples": 2000,
+      "seed": 210167
+    },
+    {
+      "confidence": 0.95,
+      "group_count": 703,
+      "intervals": {
+        "illicit_f1": {
+          "high": 0.9794721407624634,
+          "low": 0.951611126900668,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "illicit_pr_auc": {
+          "high": 0.9987905383101492,
+          "low": 0.9923142659326576,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        },
+        "mcc": {
+          "high": 0.960232254215565,
+          "low": 0.9108728788924079,
+          "undefined_resamples": 0,
+          "valid_resamples": 2000
+        }
+      },
+      "method": "GROUP_PERCENTILE",
+      "model_id": "mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759",
+      "resamples": 2000,
+      "seed": 210167
+    }
+  ],
+  "label_checksum": "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6",
+  "limitations": [
+    "Previously exposed historical benchmark; not pristine confirmatory test",
+    "Independent-account assumption conditional on source benchmark; hidden relations unavailable"
+  ],
+  "paired_unit": "account_address",
+  "prediction_bindings": [
+    {
+      "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3.predictions.npz",
+      "sha256": "1f2411e1f875289467da89623b761100e2a79d59e37f9249fa2db1f8206ceb4d"
+    },
+    {
+      "path": "artifacts/mda_d/mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759.predictions.npz",
+      "sha256": "d7608e8a3881ea840814bcbee8ea83fa38b1afd7dc9515a39d8b78f2d8743e5e"
+    }
+  ],
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 156.59765625
+  },
+  "run_id": "phase21-statistics-8c3c91c27a70711a",
+  "sample_count": 703,
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "status": "VALID",
+  "test": {
+    "alternative": "two-sided",
+    "assumption": "model-score exchangeability within independently sampled groups",
+    "effect_size_ap": 0.0013921844200732725,
+    "interpretation": "non-significance does not establish equivalence",
+    "paired_unit_count": 703,
+    "raw_p": 0.4007996001999001,
+    "relative_ap_difference": 0.0013974666488547078,
+    "resamples": 2000,
+    "sample_count": 703,
+    "seed": 210168,
+    "test": "PAIRED_GROUP_PERMUTATION"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.1.0",
+  "snapshot_id": "phase12-corpus-v2-2026-09-06",
+  "manual_inputs": [
+    {
+      "source_id": "FATF_UPDATE_2026",
+      "document_version_observed": "july 2026",
+      "citing_reference": "FATF (2026)",
+      "native_text_available": true,
+      "identity_result": "PASSED",
+      "identity_pages": [
+        1,
+        2
+      ],
+      "probe_page_count": 8,
+      "topic_pages": {
+        "AML": 2,
+        "CFT": 2,
+        "RISK_BASED_APPROACH": 8,
+        "TRAVEL_RULE": 3,
+        "REGULATORY_SUPERVISION": 3,
+        "VIRTUAL_ASSET": 1,
+        "VASP": 1,
+        "P2P": 5,
+        "DEFI": 3,
+        "RANSOMWARE": 8
+      },
+      "embedded_rights_notice": "ALL_RIGHTS_RESERVED",
+      "filename": "7th-targeted-update-on-implementation-fatf-standards-vas-vasps-2026.pdf.coredownload (1).pdf",
+      "content_length": 3467117,
+      "page_count": 34,
+      "raw_sha256": "fbe6ed7c80df0c80c4c40b3a3a68ebab0e1f18160065603d36af4a251b049587",
+      "manual_input_path": "data/knowledge/manual_inbox/7th-targeted-update-on-implementation-fatf-standards-vas-vasps-2026.pdf.coredownload (1).pdf",
+      "input_status": "VALIDATED_MANUAL_INPUT"
+    },
+    {
+      "source_id": "FATF_REC_2026",
+      "document_version_observed": "updated june 2026",
+      "citing_reference": "FATF (2012-2026)",
+      "native_text_available": true,
+      "identity_result": "PASSED",
+      "identity_pages": [
+        1,
+        2
+      ],
+      "probe_page_count": 8,
+      "topic_pages": {
+        "AML": 1,
+        "CFT": 1,
+        "RISK_BASED_APPROACH": 6,
+        "REGULATORY_SUPERVISION": 7
+      },
+      "embedded_rights_notice": "ALL_RIGHTS_RESERVED",
+      "filename": "fatf-recommendations-2012.pdf",
+      "content_length": 1512520,
+      "page_count": 151,
+      "raw_sha256": "3c2553430fdff2c181c1e4c590373c1ad36c5adba36eda50c82a2bbb219f5919",
+      "manual_input_path": "data/knowledge/manual_inbox/fatf-recommendations-2012.pdf",
+      "input_status": "VALIDATED_MANUAL_INPUT"
+    },
+    {
+      "source_id": "FATF_DEFI_2026",
+      "document_version_observed": "july 2026",
+      "citing_reference": "FATF (2026)",
+      "native_text_available": true,
+      "identity_result": "PASSED",
+      "identity_pages": [
+        1,
+        2
+      ],
+      "probe_page_count": 8,
+      "topic_pages": {
+        "AML": 2,
+        "CFT": 2,
+        "RISK_BASED_APPROACH": 4,
+        "REGULATORY_SUPERVISION": 3,
+        "VIRTUAL_ASSET": 4,
+        "VASP": 3,
+        "DEFI": 1,
+        "RANSOMWARE": 4,
+        "LAUNDERING_SERVICE": 4
+      },
+      "embedded_rights_notice": "ALL_RIGHTS_RESERVED",
+      "filename": "targeted-report-decentralised-finance-2026.pdf.coredownload.pdf",
+      "content_length": 5851347,
+      "page_count": 49,
+      "raw_sha256": "d3f22954e130c8ead813d2755a6590d35bb4130c8ebecebe85742f44fb0d992e",
+      "manual_input_path": "data/knowledge/manual_inbox/targeted-report-decentralised-finance-2026.pdf.coredownload.pdf",
+      "input_status": "VALIDATED_MANUAL_INPUT"
+    },
+    {
+      "source_id": "FATF_VASP_2021",
+      "document_version_observed": "october 2021",
+      "citing_reference": "FATF (2021)",
+      "native_text_available": true,
+      "identity_result": "PASSED",
+      "identity_pages": [
+        1,
+        2
+      ],
+      "probe_page_count": 8,
+      "topic_pages": {
+        "AML": 2,
+        "CFT": 2,
+        "RISK_BASED_APPROACH": 1,
+        "TRAVEL_RULE": 3,
+        "REGULATORY_SUPERVISION": 3,
+        "VIRTUAL_ASSET": 1,
+        "VASP": 1,
+        "P2P": 5,
+        "DEFI": 5
+      },
+      "embedded_rights_notice": "ALL_RIGHTS_RESERVED",
+      "filename": "Updated-Guidance-VA-VASP.pdf.coredownload.inline.pdf",
+      "content_length": 3574282,
+      "page_count": 111,
+      "raw_sha256": "85240528438654b9adb9d0272675afdd3d4b16962ba0298a7569a4097197371c",
+      "manual_input_path": "data/knowledge/manual_inbox/Updated-Guidance-VA-VASP.pdf.coredownload.inline.pdf",
+      "input_status": "VALIDATED_MANUAL_INPUT"
+    }
+  ],
+  "duplicates": 0,
+  "api_attempts": [
+    {
+      "official_api_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Cryptocurrency+Money+Laundering+Service&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "retrieved_at": "2026-09-06T05:27:43.705111+00:00",
+      "status": 200,
+      "mime_type": "application/json",
+      "final_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Cryptocurrency+Money+Laundering+Service&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "raw_sha256": "c44521266b70cfb08349657bbc6bbdf90e508cb3bcc71a6e4c33a4b101f86513",
+      "bytes": 24778,
+      "elapsed_seconds": 2.498200799978804,
+      "raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_AUDIA6_2026-bounded-query.json",
+      "result_count": 2
+    },
+    {
+      "official_api_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Two+Charged+in+Connection+With+Cryptocurrency+Money+Laundering+Service+That+Allegedly+Laundered+Over+%24389+Million+in+Unlawful+Transactions&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "retrieved_at": "2026-09-06T05:27:14.223968+00:00",
+      "status": 200,
+      "mime_type": "application/json",
+      "final_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Two+Charged+in+Connection+With+Cryptocurrency+Money+Laundering+Service+That+Allegedly+Laundered+Over+%24389+Million+in+Unlawful+Transactions&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "raw_sha256": "216b7b0f4e2abb55cae8e2302c1be5d3d08c3321dadee3d2b2345e50f1b039ad",
+      "bytes": 126,
+      "elapsed_seconds": 0.6195252999896184,
+      "raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_AUDIA6_2026.json",
+      "result_count": 0
+    },
+    {
+      "official_api_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Former+Silk+Road+Task+Force+Agent+Sentenced+To+78+Months+In+Prison+For+Extortion%2C+Money+Laundering%2C+And+Obstruction&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "retrieved_at": "2026-09-06T05:27:17.198447+00:00",
+      "status": 200,
+      "mime_type": "application/json",
+      "final_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Former+Silk+Road+Task+Force+Agent+Sentenced+To+78+Months+In+Prison+For+Extortion%2C+Money+Laundering%2C+And+Obstruction&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "raw_sha256": "7af164c50f16a44c71401180351dac86cd0f90292406124e284b88f5a7501761",
+      "bytes": 10659,
+      "elapsed_seconds": 2.7100004000240006,
+      "raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_FORCE_2015.json",
+      "result_count": 1
+    },
+    {
+      "official_api_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Investigations+into+Cryptocurrency+Scams+Result+in+Seizure+of+More+Than+%2425+Million&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "retrieved_at": "2026-09-06T05:27:14.846666+00:00",
+      "status": 200,
+      "mime_type": "application/json",
+      "final_url": "https://www.justice.gov/api/v1/press_releases.json?parameters%5Btitle%5D=Investigations+into+Cryptocurrency+Scams+Result+in+Seizure+of+More+Than+%2425+Million&fields=title%2Cdate%2Curl%2Cuuid%2Cbody&pagesize=5",
+      "raw_sha256": "354b51e4b2cbde8651e737d54f62719cbe5c491ea68fbd5ba4b9a90b0633a0db",
+      "bytes": 7961,
+      "elapsed_seconds": 2.3493871999671683,
+      "raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_SCAM_FORFEITURE_2026.json",
+      "result_count": 1
+    }
+  ],
+  "quarantine_replacements": [
+    {
+      "source_id": "DOJ_AUDIA6_2026",
+      "old_raw_path": "data/knowledge/phase12-corpus-v1-2026-09-05/DOJ_AUDIA6_2026.raw",
+      "old_sha256": "fc5071ef050b1c9d3a8a878b5293adedbc70b5d9097c1b4732293348f15f7c4b",
+      "old_state": "QUARANTINED_SOURCE",
+      "reason": "BOT_VERIFICATION_HTML",
+      "new_raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_AUDIA6_2026-bounded-query.json",
+      "new_sha256": "c44521266b70cfb08349657bbc6bbdf90e508cb3bcc71a6e4c33a4b101f86513",
+      "api_uuid": "39d0fe1d-8be2-4a1a-83c1-8501c4f9b51b"
+    },
+    {
+      "source_id": "DOJ_SCAM_FORFEITURE_2026",
+      "old_raw_path": "data/knowledge/phase12-corpus-v1-2026-09-05/DOJ_SCAM_FORFEITURE_2026.raw",
+      "old_sha256": "f4bb5672deef01b896afdcef4c581b64832acc73df8151cc5fe4a5e6d02a5e07",
+      "old_state": "QUARANTINED_SOURCE",
+      "reason": "BOT_VERIFICATION_HTML",
+      "new_raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_SCAM_FORFEITURE_2026.json",
+      "new_sha256": "354b51e4b2cbde8651e737d54f62719cbe5c491ea68fbd5ba4b9a90b0633a0db",
+      "api_uuid": "b0214ad3-df1f-4beb-8496-da814fcb628c"
+    },
+    {
+      "source_id": "DOJ_FORCE_2015",
+      "old_raw_path": "data/knowledge/phase12-corpus-v1-2026-09-05/DOJ_FORCE_2015.raw",
+      "old_sha256": "062328c7344c0c8946a755ccd967563eabf65292c0a2ee61747cf99926709a0f",
+      "old_state": "QUARANTINED_SOURCE",
+      "reason": "BOT_VERIFICATION_HTML",
+      "new_raw_path": "data/knowledge/phase12-corpus-v2-2026-09-06/api/DOJ_FORCE_2015.json",
+      "new_sha256": "7af164c50f16a44c71401180351dac86cd0f90292406124e284b88f5a7501761",
+      "api_uuid": "f2474d88-eb48-4a7b-8920-73dd0b20a2cb"
+    }
+  ],
+  "rights_review": "Scoped local research only: official public publication and user-acquired local copy. FATF current written-content terms permit attributed use subject to exceptions; PDF imprints say all rights reserved. Conflict retained, no blanket redistribution grant. Raw and future normalized text stay ignored; third-party material requires review.",
+  "api_selection_note": "Full AudiA6 title query returned zero; one bounded query returned two records. Only exact title/date/URL/UUID admitted; unrelated result remains solely transport envelope.",
+  "manual_time_note": "Ingestion time observed; exact earlier browser download time UNKNOWN."
+}

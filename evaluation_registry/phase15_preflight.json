@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.0.0",
+  "recorded_at": "2026-09-06T12:57:51.831775+00:00",
+  "record_kind": "PREFLIGHT_AUDIT_NOT_EXPERIMENT",
+  "decision": "QUERY-PATH-3",
+  "status": "CASE_OR_EXPLANATION_ARTIFACT_BLOCKED",
+  "PHASE14_POSTFIX_FULL_SUITE_PASS": true,
+  "regression_gate": {
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest",
+    "exit_code": 0,
+    "passed": 427,
+    "warnings": 4,
+    "pytest_seconds": 74.88,
+    "full_suite_invocations": 1,
+    "python": "3.12.14"
+  },
+  "parent_snapshot_id": "phase14-retrieval-v1-2026-09-06",
+  "parent_fingerprint": "b40d2fa2c56e9de273997aecc76c03a6e71117b862dac2ac02f26b6b24c3c713",
+  "parent_checks": [
+    {
+      "path": "configs/retrieval/phase14.json",
+      "expected_sha256": "0238168d5f51cf8a00c967bcc24a4fe08ac3d626a07e894df0b0a83bb2d19d39",
+      "actual_sha256": "0238168d5f51cf8a00c967bcc24a4fe08ac3d626a07e894df0b0a83bb2d19d39",
+      "matches": true
+    },
+    {
+      "path": "data/knowledge/phase14-retrieval-v1-2026-09-06/bm25.json",
+      "expected_sha256": "de959e808b9d141292480534976a2560e8b685dc70f38b7a563a99e4c9c4debc",
+      "actual_sha256": "de959e808b9d141292480534976a2560e8b685dc70f38b7a563a99e4c9c4debc",
+      "matches": true
+    },
+    {
+      "path": "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy",
+      "expected_sha256": "1cb8f48325f8f0f8025ed4477a04cf9b1955e587a72d82f39f43b6651556be01",
+      "actual_sha256": "1cb8f48325f8f0f8025ed4477a04cf9b1955e587a72d82f39f43b6651556be01",
+      "matches": true
+    },
+    {
+      "path": "data/knowledge/phase14-retrieval-v1-2026-09-06/exact.faiss",
+      "expected_sha256": "32db7b9d9b55062d6c78c8d77934c0bd021fdcc3c6356723cac9352d0661b174",
+      "actual_sha256": "32db7b9d9b55062d6c78c8d77934c0bd021fdcc3c6356723cac9352d0661b174",
+      "matches": true
+    },
+    {
+      "path": "docs/retrieval_contract.md",
+      "expected_sha256": "b7b70607fe1f8e413bd50ebafea03c5f2308ab434fff8ae9a85d6ca2b7c38de2",
+      "actual_sha256": "b7b70607fe1f8e413bd50ebafea03c5f2308ab434fff8ae9a85d6ca2b7c38de2",
+      "matches": true
+    },
+    {
+      "path": "evaluation_registry/phase14_evidence.json",
+      "expected_sha256": "46011eb4105efb6050f65640079722a48c4290ec86e9a1348356bc25d20dd9db",
+      "actual_sha256": "46011eb4105efb6050f65640079722a48c4290ec86e9a1348356bc25d20dd9db",
+      "matches": true
+    },
+    {
+      "path": "evaluation_registry/phase14_hypotheses.yaml",
+      "expected_sha256": "638f0de8f828709944220ca5269247255070ebabb4cd107b02210de00fa3a0c0",
+      "actual_sha256": "638f0de8f828709944220ca5269247255070ebabb4cd107b02210de00fa3a0c0",
+      "matches": true
+    },
+    {
+      "path": "evaluation_registry/phase14_offline_smoke.json",
+      "expected_sha256": "80a4598c5af7b57f775278237671f2953dca19cd5043645bed2f3484742c1c86",
+      "actual_sha256": "80a4598c5af7b57f775278237671f2953dca19cd5043645bed2f3484742c1c86",
+      "matches": true
+    },
+    {
+      "path": "evaluation_registry/phase14_retrieval_firewall.yaml",
+      "expected_sha256": "605d72a1eedcc136d08ca4812fd03838ad2b8c80e3c567bf81f246dc6e08cbd8",
+      "actual_sha256": "605d72a1eedcc136d08ca4812fd03838ad2b8c80e3c567bf81f246dc6e08cbd8",
+      "matches": true
+    },
+    {
+      "path": "evaluation_registry/research_claims_phase14.yaml",
+      "expected_sha256": "f05937a15a12fad1e67419c5c5fc93cb7671f1541346e6df1d4857138a4dc9f3",
+      "actual_sha256": "f05937a15a12fad1e67419c5c5fc93cb7671f1541346e6df1d4857138a4dc9f3",
+      "matches": true
+    },
+    {
+      "path": "knowledge_registry/history/phase13_corpus_quality.py.txt",
+      "expected_sha256": "aabe41e3526561920873c39911d0fd902beff7c5c87514cdeee6d9bbfa39785b",
+      "actual_sha256": "aabe41e3526561920873c39911d0fd902beff7c5c87514cdeee6d9bbfa39785b",
+      "matches": true
+    },
+    {
+      "path": "knowledge_registry/phase14_embeddings.json",
+      "expected_sha256": "9e6d103b0e7c85dd6dc123920e758d9b8d013b56666464095e9859cc1170e0b4",
+      "actual_sha256": "9e6d103b0e7c85dd6dc123920e758d9b8d013b56666464095e9859cc1170e0b4",
+      "matches": true
+    },
+    {
+      "path": "knowledge_registry/phase14_indices.json",
+      "expected_sha256": "2635cdc818e488664a811acd04f19bf51ce6febe65735796d33d297e1bef4bd5",
+      "actual_sha256": "2635cdc818e488664a811acd04f19bf51ce6febe65735796d33d297e1bef4bd5",
+      "matches": true
+    },
+    {
+      "path": "knowledge_registry/phase14_models.yaml",
+      "expected_sha256": "ec86239a4cd79addfb3eb5355a1ba12b4e32d18f84fed150ed06a2259bf91f71",
+      "actual_sha256": "ec86239a4cd79addfb3eb5355a1ba12b4e32d18f84fed150ed06a2259bf91f71",
+      "matches": true
+    },
+    {
+      "path": "knowledge_registry/phase14_retrieval_snapshot.json",
+      "expected_sha256": "f7b608cc64dccd79890085fa1ca6b5c36b4ec3667c835bf869ecd059dc652244",
+      "actual_sha256": "f7b608cc64dccd79890085fa1ca6b5c36b4ec3667c835bf869ecd059dc652244",
+      "matches": true
+    },
+    {
+      "path": "scripts/build_phase14_retrieval.py",
+      "expected_sha256": "f72980fcdfc232bbaf38e063f731713b8900de357a0605bfbe4891ceef570b3b",
+      "actual_sha256": "f72980fcdfc232bbaf38e063f731713b8900de357a0605bfbe4891ceef570b3b",
+      "matches": true
+    },
+    {
+      "path": "scripts/validate_phase14.py",
+      "expected_sha256": "9f1105b81fd3ba9129470bad0271a293e22ac743123dacbe98df180ff3fb44d2",
+      "actual_sha256": "9f1105b81fd3ba9129470bad0271a293e22ac743123dacbe98df180ff3fb44d2",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/knowledge/corpus_quality.py",
+      "expected_sha256": "378247106e863fa7533e225d7aeee583389457439e3322f3768cb2e8aff3ce3d",
+      "actual_sha256": "378247106e863fa7533e225d7aeee583389457439e3322f3768cb2e8aff3ce3d",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/knowledge/retrieval.py",
+      "expected_sha256": "bf8b2a809d1cfaae8fce390f1a02858e1b21a414aa081ff6281aacb4d4ff5006",
+      "actual_sha256": "bf8b2a809d1cfaae8fce390f1a02858e1b21a414aa081ff6281aacb4d4ff5006",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/knowledge/retrieval_build.py",
+      "expected_sha256": "8ce8eb63c63db75f4c7655f856784dee62b60ffcff8947e82ab035964b1ffdd9",
+      "actual_sha256": "8ce8eb63c63db75f4c7655f856784dee62b60ffcff8947e82ab035964b1ffdd9",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/knowledge/retrieval_models.py",
+      "expected_sha256": "b8bd039dab11c21193ae4df5d9e17d69bc7e1022c5329706bc09c3d4b1529b92",
+      "actual_sha256": "b8bd039dab11c21193ae4df5d9e17d69bc7e1022c5329706bc09c3d4b1529b92",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/knowledge/retrieval_validation.py",
+      "expected_sha256": "09ea2f65a0ed4677479eee025660cc90da44a6c773cb4b6c5d023b9ef014e472",
+      "actual_sha256": "09ea2f65a0ed4677479eee025660cc90da44a6c773cb4b6c5d023b9ef014e472",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/schemas/phase14_artifacts.schema.json",
+      "expected_sha256": "ff8c6bab8d5ebe0e1e7ea6c77b663d78ffec9ac82befd2b0d4378a52745d7b0e",
+      "actual_sha256": "ff8c6bab8d5ebe0e1e7ea6c77b663d78ffec9ac82befd2b0d4378a52745d7b0e",
+      "matches": true
+    },
+    {
+      "path": "src/cetra_aml/schemas/phase14_result.schema.json",
+      "expected_sha256": "6d147b1872bb2aa320035291731d004415cb2abd92f0ebc1ce82d9720d6a46ac",
+      "actual_sha256": "6d147b1872bb2aa320035291731d004415cb2abd92f0ebc1ce82d9720d6a46ac",
+      "matches": true
+    },
+    {
+      "path": "tests/test_phase14.py",
+      "expected_sha256": "2a669c7916926e34dd335605bd2d2dfb2302c1116c79e7b83eb21d71862d3fff",
+      "actual_sha256": "2a669c7916926e34dd335605bd2d2dfb2302c1116c79e7b83eb21d71862d3fff",
+      "matches": true
+    }
+  ],
+  "available_case_artifacts": [
+    {
+      "path": "artifacts/phase11/elliptic2_feature_hgb-cases.json",
+      "expected_sha256": "2a2f389b6f771c672cb4c230022db91499a2f803dc8c6018d344ead5df2c9e90",
+      "actual_sha256": "2a2f389b6f771c672cb4c230022db91499a2f803dc8c6018d344ead5df2c9e90",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_feature_hgb-crossfit-probabilities.npz",
+      "expected_sha256": "a38aba9bdeb488f473bb8fc20d71db404eb648562ddb9748d706a3f38dc7105f",
+      "actual_sha256": "a38aba9bdeb488f473bb8fc20d71db404eb648562ddb9748d706a3f38dc7105f",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_topology_free_native_context-cases.json",
+      "expected_sha256": "a0a42d90e43c63fd2cac5590a61029bf84bfba7345e585d5273fc68be5e45944",
+      "actual_sha256": "a0a42d90e43c63fd2cac5590a61029bf84bfba7345e585d5273fc68be5e45944",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_topology_free_native_context-crossfit-probabilities.npz",
+      "expected_sha256": "ef2243763904a0a1e6f837bcbaa4e3510f01997c2868587cf19e0589210eb7d4",
+      "actual_sha256": "ef2243763904a0a1e6f837bcbaa4e3510f01997c2868587cf19e0589210eb7d4",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase11/ethereum_hgb-cases.json",
+      "expected_sha256": "58e9fa00c89653a2bb29dc753e58c7605608ab87d779faeff20b4b3944193ad5",
+      "actual_sha256": "58e9fa00c89653a2bb29dc753e58c7605608ab87d779faeff20b4b3944193ad5",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase11/ethereum_hgb-crossfit-probabilities.npz",
+      "expected_sha256": "d7358b4a9d51ee4bf2534f0f9752e1e62da71bb325fd5ade4657c6276ade11a1",
+      "actual_sha256": "d7358b4a9d51ee4bf2534f0f9752e1e62da71bb325fd5ade4657c6276ade11a1",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase9a/canonical_explanations.npz",
+      "expected_sha256": "f5bfd486b1f062877e2fe4d1439f26c96906bd593f35619179946d1ff75b9f60",
+      "actual_sha256": "f5bfd486b1f062877e2fe4d1439f26c96906bd593f35619179946d1ff75b9f60",
+      "matches": true
+    },
+    {
+      "path": "artifacts/phase9a/canonical_local_explanations.jsonl",
+      "expected_sha256": "cd65595e7bc3b4071173d00ac7ea14b8a872fa9807ca6532366dc58777eb0619",
+      "actual_sha256": "cd65595e7bc3b4071173d00ac7ea14b8a872fa9807ca6532366dc58777eb0619",
+      "matches": true
+    }
+  ],
+  "amlsim_exports": [
+    {
+      "path": "artifacts/phase7/phase7-canonical-full-cetra_motif-amlsim_stratified_random_v1-s42-b01db6387e/embeddings.npz",
+      "sha256": "210cb0ba2f951ad62aa68b9d7573616b3a098a3beca7fdc8dfd4f6ffadb7813f",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase7/phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33/embeddings.npz",
+      "sha256": "2a0ba7db6c16bdadad54047eaa2c0191f7b2565d05c05c4cecf2141ffd4fbaf8",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-asymmetric_focal-amlsim_stratified_random_v1-s42-c5c0c9769d/test_embeddings.npz",
+      "sha256": "fd9cc8538163a72016e21cc2e6876e6619a11f26086b0c600a8ad8625427667b",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-asymmetric_focal-amlsim_temporal_v1-s42-bc6485ce93/test_embeddings.npz",
+      "sha256": "451300aecdf1ec2f638cfd39c29ad2139df00b70f65b28e71fc89458b03d4efa",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-causal_augmentation-amlsim_stratified_random_v1-s42-3803e5b4bf/test_embeddings.npz",
+      "sha256": "624abded297b718b25098791729d1518de2810995f8912a4c55ba31657b39881",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-causal_augmentation-amlsim_temporal_v1-s42-b320e9c875/test_embeddings.npz",
+      "sha256": "c030905e78a18a4e17671ca982bcf4c3ff11a0eb3c363c1cff6d511dfd06c528",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-cetra_rare-amlsim_stratified_random_v1-s42-99cf94c673/test_embeddings.npz",
+      "sha256": "9f7a8229356bae717e3fd932daee8ad751e4b0c6ac675200d8e7c45fd1ced38e",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-cetra_rare-amlsim_temporal_v1-s42-5e3e9b71d1/test_embeddings.npz",
+      "sha256": "f1724f0338f014452fed57d53ff1a790f9b93372b791733ac551848870aa5c59",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-effective_number_bce-amlsim_stratified_random_v1-s42-4022f27be0/test_embeddings.npz",
+      "sha256": "c740561fb29757f4ba935cc9987750bb084478a7bee33e8fcc1f2678c4ca902a",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-effective_number_bce-amlsim_temporal_v1-s42-0f53406e37/test_embeddings.npz",
+      "sha256": "75d8c750c7084c5e1e63ba8b171db8b50a1186183a6d09db6d5516d878e46839",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-focal-amlsim_stratified_random_v1-s42-eae4550950/test_embeddings.npz",
+      "sha256": "debf50986b01bd173b889ce76ea50830e7b464980f6d9126d8ce587621f487c1",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-focal-amlsim_temporal_v1-s42-d720a4c340/test_embeddings.npz",
+      "sha256": "90eb806a72b17539194db2ef3ce35fa002763685b494b8f73c770f52d10c4372",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-graph_transmote_adapted-amlsim_stratified_random_v1-s42-c76d5a4c5a/test_embeddings.npz",
+      "sha256": "e9514b52283558812c58e477b144bae6d3c975358ce106568f42f94442bcc094",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-graph_transmote_adapted-amlsim_temporal_v1-s42-e0ae4dcc89/test_embeddings.npz",
+      "sha256": "b0e4f464162ea78b0a0df45fe1e07c4158bdd73b198d5d0526395df0730515ac",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-inverse_frequency_bce-amlsim_stratified_random_v1-s42-5e86c030ba/test_embeddings.npz",
+      "sha256": "750851c5e7474e2ad5258f5ac1b8814e7a5000ae84f5630d76a8f3e8b83799e5",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-inverse_frequency_bce-amlsim_temporal_v1-s42-44104a0ecc/test_embeddings.npz",
+      "sha256": "6875a3293b93cfbe28279f66c68d7dfe7745c256d5d3db09a48c185299303775",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-smote-amlsim_stratified_random_v1-s42-68491fcc1a/test_embeddings.npz",
+      "sha256": "e9514b52283558812c58e477b144bae6d3c975358ce106568f42f94442bcc094",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-smote-amlsim_temporal_v1-s42-3080f3c4b1/test_embeddings.npz",
+      "sha256": "b0e4f464162ea78b0a0df45fe1e07c4158bdd73b198d5d0526395df0730515ac",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-smote_tomek-amlsim_stratified_random_v1-s42-3dbecb5fdb/test_embeddings.npz",
+      "sha256": "e9514b52283558812c58e477b144bae6d3c975358ce106568f42f94442bcc094",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-smote_tomek-amlsim_temporal_v1-s42-944934b718/test_embeddings.npz",
+      "sha256": "b0e4f464162ea78b0a0df45fe1e07c4158bdd73b198d5d0526395df0730515ac",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-weighted_bce-amlsim_stratified_random_v1-s42-2d0b8e46b1/test_embeddings.npz",
+      "sha256": "52d23a34821197c62616c8380d48607352cf8a812cdcb4154af8812913166f74",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    },
+    {
+      "path": "artifacts/phase8/phase8-canonical-canonical-weighted_bce-amlsim_temporal_v1-s42-76a10c7ce9/test_embeddings.npz",
+      "sha256": "e9f916a4adb63954cd9c1f72c410caa73b015d6faf994e4276900106d98a4a02",
+      "keys": [
+        "transaction_id",
+        "embedding"
+      ]
+    }
+  ],
+  "blocker": "AMLSIM_CETRA_MOTIF_SAVED_CASE_SCORES_UNAVAILABLE",
+  "alternative_evidence": "Phase 6 contains historical transaction-level scores; no substitution or aggregation into Phase 7 learned subgraph scores was performed. Reduced-capability or alternate-target benchmark scope remains an explicit unresolved decision.",
+  "scope_interpretation": "The stop applies to the requested Phase 7/8 case lane, not a claim that every possible AMLSim diagnostic is impossible.",
+  "task_statuses": {
+    "P094": "planned",
+    "P095": "planned",
+    "P096": "planned",
+    "P097": "planned",
+    "P098": "planned",
+    "P099": "planned",
+    "P100": "planned",
+    "P101": "planned",
+    "P102": "planned"
+  },
+  "ledger": {
+    "complete": 73,
+    "PARTIAL": 4,
+    "planned": 122,
+    "partial": 1
+  },
+  "case_selection_started": false,
+  "query_snapshot_created": false,
+  "phase15_retrieval_runs": 0,
+  "phase16_judgments_accessed": false,
+  "phase16_metrics_computed": false,
+  "predictive_inference_runs": 0,
+  "canonical_training_runs": 0,
+  "shap_recomputations": 0,
+  "calibration_runs": 0,
+  "corpus_reparses": 0,
+  "index_rebuilds": 0,
+  "model_downloads": 0,
+  "query_encodes": 0,
+  "reranker_pairs": 0,
+  "llm_query_generation_calls": 0,
+  "canonical_gpu_runtime_seconds": 0,
+  "compute_scope": "Phase 15 canonical work only; initial pytest includes offline synthetic training/inference fixtures."
+}

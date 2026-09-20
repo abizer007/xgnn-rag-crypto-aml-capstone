@@ -1,0 +1,252 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase13-acceptance/1.0.0",
+  "$defs": {
+    "claims": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "claims": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^C13-[1-6]$"
+              },
+              "claim": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "SUPPORTED_IMPLEMENTATION",
+                  "PARTIAL",
+                  "NOT_SUPPORTED",
+                  "BLOCKED"
+                ]
+              },
+              "evidence": {
+                "const": "evaluation_registry/phase13_evidence.json"
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "id",
+              "claim",
+              "status",
+              "evidence",
+              "scope"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "claims"
+      ],
+      "additionalProperties": false
+    },
+    "hypotheses": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "hypotheses": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^H13\\.[1-6]$"
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "status": {
+                "enum": [
+                  "SUPPORTED_IMPLEMENTATION",
+                  "PARTIAL",
+                  "NOT_SUPPORTED",
+                  "BLOCKED"
+                ]
+              },
+              "evidence": {
+                "const": "evaluation_registry/phase13_evidence.json"
+              }
+            },
+            "required": [
+              "id",
+              "question",
+              "status",
+              "evidence"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "schema_version",
+        "hypotheses"
+      ],
+      "additionalProperties": false
+    },
+    "policy": {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "policy_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "soft_target": {
+          "const": 450
+        },
+        "preferred_range": {
+          "const": [
+            250,
+            650
+          ]
+        },
+        "hard_max": {
+          "const": 900
+        },
+        "minimum": {
+          "const": 80
+        },
+        "overlap_words": {
+          "const": 0
+        },
+        "overlap_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_boundary_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "atomic_block_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_type_exceptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "normalization": {
+          "type": "object",
+          "properties": {
+            "unicode": {
+              "type": "string",
+              "minLength": 1
+            },
+            "whitespace": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hyphenation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "repeated_elements": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pdf_structure": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "unicode",
+            "whitespace",
+            "hyphenation",
+            "repeated_elements",
+            "pdf_structure"
+          ],
+          "additionalProperties": false
+        },
+        "anchor_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acceptance": {
+          "type": "object",
+          "properties": {
+            "narrative_sources": {
+              "const": 16
+            },
+            "structured_sources": {
+              "const": 2
+            },
+            "orphan_chunks": {
+              "const": 0
+            },
+            "orphan_anchors": {
+              "const": 0
+            },
+            "duplicate_ids": {
+              "const": 0
+            },
+            "lineage_failures": {
+              "const": 0
+            },
+            "procedural_failures": {
+              "const": 0
+            },
+            "substantive_block_coverage": {
+              "const": 1.0
+            }
+          },
+          "required": [
+            "narrative_sources",
+            "structured_sources",
+            "orphan_chunks",
+            "orphan_anchors",
+            "duplicate_ids",
+            "lineage_failures",
+            "procedural_failures",
+            "substantive_block_coverage"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "schema_version",
+        "policy_version",
+        "soft_target",
+        "preferred_range",
+        "hard_max",
+        "minimum",
+        "overlap_words",
+        "overlap_rule",
+        "section_boundary_rule",
+        "atomic_block_policy",
+        "document_type_exceptions",
+        "normalization",
+        "anchor_policy",
+        "acceptance"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

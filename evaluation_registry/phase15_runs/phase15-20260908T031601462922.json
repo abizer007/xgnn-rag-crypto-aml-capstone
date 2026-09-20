@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase15-20260908T031601462922",
+  "hypothesis": "Capability-aware queries preserve evidence and citation lineage",
+  "changed_variable": "Query information and explicit evidence route",
+  "expected_observation": "Frozen deterministic queries and blinded unjudged pools",
+  "stopping_rule": "Fail on capability, fingerprint, token or lineage violation",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "87f43467aec8ae0130d6d618ab6b9e016bb7d287c2ec8b039401eaae3b6471a3",
+  "dataset_checksum": "b40d2fa2c56e9de273997aecc76c03a6e71117b862dac2ac02f26b6b24c3c713",
+  "split_identifier": "SAVED_TEST_CASES_AND_SYNTHETIC_SOURCE_MOTIFS",
+  "feature_manifest_identifier": "knowledge_registry/phase15_cases.json",
+  "seed": 0,
+  "model": "Frozen ModernBERT and BGE",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "SAVED_PHASE11_ONLY",
+  "hardware": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-08T03:16:01.462922+00:00",
+  "end_time": "2026-09-08T03:16:13.129241+00:00",
+  "elapsed_time": 11.666538099991158,
+  "peak_ram": 195.48130416870117,
+  "peak_ram_scope": "TRACEMALLOC_PYTHON_ALLOCATIONS_MIB_NOT_PROCESS_RSS",
+  "peak_vram": 0.0,
+  "checkpoint_path": "data/knowledge/phase14-models",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "artifacts/phase9a/canonical_local_explanations.jsonl",
+  "retrieval_outputs_path": "evaluation_registry/phase15_retrieval_results.json",
+  "metrics": {
+    "outcome": null
+  },
+  "failure_status": "FAILED",
+  "artifacts": {
+    "failure": "AssertionError: "
+  },
+  "phase_boundary": "PHASE_15_QUERY_IMPLEMENTATION_ONLY"
+}

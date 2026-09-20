@@ -1,0 +1,130 @@
+{
+  "aggregates": {
+    "real_minus_no_edge": {
+      "all_positive": false,
+      "direction_consistency": "ALL_NEGATIVE",
+      "maximum": -0.03929573143664278,
+      "mean": -0.04747829338314313,
+      "median": -0.048615569084681676,
+      "minimum": -0.054523579628104946
+    },
+    "real_minus_shuffled": {
+      "all_positive": true,
+      "direction_consistency": "ALL_POSITIVE",
+      "maximum": 0.059620544620457405,
+      "mean": 0.038442853325363936,
+      "median": 0.03737181969383352,
+      "minimum": 0.01833619566180089
+    }
+  },
+  "answers": {
+    "edge_attributes_helped_materially": "SUPPORTED_SINGLE_SEED_DEVELOPMENT_ONLY",
+    "graph_gate_passed": false,
+    "native_attributes_helped": "SUPPORTED_DEVELOPMENT_ONLY",
+    "real_beat_no_edge_materially": "NOT_SUPPORTED_REAL_LOWER_ALL_SEEDS",
+    "real_beat_shuffled_materially": "NOT_SUPPORTED_RELATIVE_FLOOR_FAILED_ALL_SEEDS"
+  },
+  "comparisons": {
+    "feature_only_seed_42_pr_auc": 0.47862753595073126,
+    "node_edge_minus_node_only_seed_42": 0.13086091667141742,
+    "node_edge_real_seed_42_pr_auc": 0.7469854235914515,
+    "node_only_real_seed_42_pr_auc": 0.6161245069200341
+  },
+  "decision": "E-PATH-2_FEATURE_VALUE_SUPPORTED_GRAPH_VALUE_NOT_SUPPORTED",
+  "decision_display": "E-PATH-2 \u2014 FEATURE_VALUE_SUPPORTED_GRAPH_VALUE_NOT_SUPPORTED",
+  "decision_rule": {
+    "checks": {
+      "all_audits_pass": true,
+      "bounded_compute_complete": true,
+      "feature_only_absolute_materiality": true,
+      "feature_only_relative_materiality": true,
+      "minimum_real_pr_auc": true,
+      "no_edge_absolute_materiality": false,
+      "no_edge_all_positive": false,
+      "no_edge_median_absolute_delta": false,
+      "no_edge_relative_materiality": false,
+      "shuffled_absolute_materiality": true,
+      "shuffled_all_positive": true,
+      "shuffled_median_absolute_delta": true,
+      "shuffled_relative_materiality": false
+    },
+    "exact_rule": {
+      "audit_requirement": "ALL_PASS",
+      "compute_requirement": "bounded_index_and_inference_complete_without_full_graph_materialization",
+      "development_seed_requirement": "all_three_deltas_positive_and_median_absolute_delta_at_least_0.005",
+      "frozen_before_test": true,
+      "minimum_absolute_delta_over_feature_only": 0.005,
+      "minimum_absolute_delta_over_no_edge": 0.005,
+      "minimum_absolute_delta_over_shuffled": 0.005,
+      "minimum_absolute_native_delta_over_prior_topology_limited": 0.005,
+      "minimum_real_pr_auc": 0.0340585,
+      "minimum_relative_delta_over_each_control": 0.1,
+      "rationale": "A five-point absolute PR-AUC lift is materially larger than MDA-D's sub-one-point topology deltas; the relative floor guards against declaring tiny epsilon gains material. The real model must also exceed 1.5 times the historical 0.022711 prevalence reference."
+    },
+    "frozen_before_test": true,
+    "path": "configs/models/mda_e/canonical.yaml#decision_rule"
+  },
+  "freeze_status": "NOT_FROZEN_GATE_FAILED",
+  "graph_utility_conclusion": "GRAPH_VALUE_NOT_SUPPORTED",
+  "phase_9b_eligible": false,
+  "schema_version": "1.0.0",
+  "sprint_id": "MDA_E",
+  "status": "COMPLETE",
+  "test_accessed": false,
+  "three_seed_table": [
+    {
+      "no_edge_f1": 0.6276083467094703,
+      "no_edge_pr_auc": 0.7956009926761332,
+      "no_edge_roc_auc": 0.9908497432230666,
+      "real_f1": 0.549266247379455,
+      "real_minus_feature_only": 0.2683578876407202,
+      "real_minus_no_edge": -0.048615569084681676,
+      "real_minus_shuffled": 0.01833619566180089,
+      "real_pr_auc": 0.7469854235914515,
+      "real_roc_auc": 0.9892843007478359,
+      "relative_over_feature_only": 0.5606820909450231,
+      "relative_over_no_edge": -0.06110546559419856,
+      "relative_over_shuffled": 0.025164640212274002,
+      "seed": 42,
+      "shuffled_f1": 0.46598434677904876,
+      "shuffled_pr_auc": 0.7286492279296506,
+      "shuffled_roc_auc": 0.9849412901583405
+    },
+    {
+      "no_edge_f1": 0.5202833226014166,
+      "no_edge_pr_auc": 0.7898351871258876,
+      "no_edge_roc_auc": 0.9910736097482984,
+      "real_f1": 0.4288017195056421,
+      "real_minus_feature_only": 0.2566840715470514,
+      "real_minus_no_edge": -0.054523579628104946,
+      "real_minus_shuffled": 0.03737181969383352,
+      "real_pr_auc": 0.7353116074977827,
+      "real_roc_auc": 0.9874426435025008,
+      "relative_over_feature_only": 0.536291901879782,
+      "relative_over_no_edge": -0.06903159104180898,
+      "relative_over_shuffled": 0.05354590803803155,
+      "seed": 123,
+      "shuffled_f1": 0.43392070484581496,
+      "shuffled_pr_auc": 0.6979397878039492,
+      "shuffled_roc_auc": 0.9844102327697848
+    },
+    {
+      "no_edge_f1": 0.5524475524475524,
+      "no_edge_pr_auc": 0.8152947995979022,
+      "no_edge_roc_auc": 0.9908634051681109,
+      "real_f1": 0.5651857246904588,
+      "real_minus_feature_only": 0.29737153221052814,
+      "real_minus_no_edge": -0.03929573143664278,
+      "real_minus_shuffled": 0.059620544620457405,
+      "real_pr_auc": 0.7759990681612594,
+      "real_roc_auc": 0.9895416458017654,
+      "relative_over_feature_only": 0.6213005100507607,
+      "relative_over_no_edge": -0.04819818727658163,
+      "relative_over_shuffled": 0.08322491903550437,
+      "seed": 3407,
+      "shuffled_f1": 0.4679832435667265,
+      "shuffled_pr_auc": 0.716378523540802,
+      "shuffled_roc_auc": 0.9869420211400338
+    }
+  ]
+}

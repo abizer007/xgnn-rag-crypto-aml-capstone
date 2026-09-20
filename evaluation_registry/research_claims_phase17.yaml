@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "claims",
+  "payload": {
+    "records": [
+      {
+        "id": "C17-1",
+        "status": "SUPPORTED_ENGINEERING_EXECUTION",
+        "claim": "Six machine-readable contexts constructed from frozen saved evidence."
+      },
+      {
+        "id": "C17-2",
+        "status": "SUPPORTED_IMPLEMENTATION",
+        "claim": "Common schema validation implemented for local and Responses providers; enforcement mechanisms differ."
+      },
+      {
+        "id": "C17-3",
+        "status": "SUPPORTED_IMPLEMENTATION",
+        "claim": "Mechanical citation resolution implemented; only fixture output evidence, not canonical report evidence."
+      },
+      {
+        "id": "C17-4",
+        "status": "SUPPORTED_ENGINEERING_EXECUTION",
+        "claim": "Prediction, explanation/structure, and external evidence retain separate provenance in six saved contexts."
+      },
+      {
+        "id": "C17-5",
+        "status": "PARTIAL",
+        "claim": "Engineering instrumentation exists; no two-provider real-case comparison completed."
+      }
+    ],
+    "not_claimed": [
+      "factuality",
+      "hallucination prevention",
+      "semantic citation support",
+      "report usefulness",
+      "final retriever selection",
+      "RAG superiority"
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "artifacts": [
+    {
+      "path": "artifacts/phase11/elliptic2_feature_hgb-cases.json",
+      "sha256": "2a2f389b6f771c672cb4c230022db91499a2f803dc8c6018d344ead5df2c9e90"
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_feature_hgb-crossfit-probabilities.npz",
+      "sha256": "a38aba9bdeb488f473bb8fc20d71db404eb648562ddb9748d706a3f38dc7105f"
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_topology_free_native_context-cases.json",
+      "sha256": "a0a42d90e43c63fd2cac5590a61029bf84bfba7345e585d5273fc68be5e45944"
+    },
+    {
+      "path": "artifacts/phase11/elliptic2_topology_free_native_context-crossfit-probabilities.npz",
+      "sha256": "ef2243763904a0a1e6f837bcbaa4e3510f01997c2868587cf19e0589210eb7d4"
+    },
+    {
+      "path": "artifacts/phase11/ethereum_hgb-cases.json",
+      "sha256": "58e9fa00c89653a2bb29dc753e58c7605608ab87d779faeff20b4b3944193ad5"
+    },
+    {
+      "path": "artifacts/phase11/ethereum_hgb-crossfit-probabilities.npz",
+      "sha256": "d7358b4a9d51ee4bf2534f0f9752e1e62da71bb325fd5ade4657c6276ade11a1"
+    },
+    {
+      "path": "evaluation_registry/ethereum_validation_prediction_recovery.yaml",
+      "sha256": "f7172c80aa4cba7d4f14d3a790ace2c66d36adf5f1cbe2949786987e7638afbe"
+    },
+    {
+      "path": "evaluation_registry/phase11_abstention.json",
+      "sha256": "0a8022a293809fde89eec3c92234d806bb1e68d1da34a78c9a421eb20a167afd"
+    },
+    {
+      "path": "evaluation_registry/phase11_alert_capacity.json",
+      "sha256": "9ae720808a851a65f4f4d18a71db6b4f482d7b3fae5c53e0ffa3e1b2b963905c"
+    },
+    {
+      "path": "evaluation_registry/phase11_artifact_audit.yaml",
+      "sha256": "0514d350537f15347dfdf04af3fc4ad06954075c0d3f5bd9cdc7167793d5de95"
+    },
+    {
+      "path": "evaluation_registry/phase11_calibration_results.json",
+      "sha256": "a65fdd0ba8dee75c799c9de74f73d89608ee01b80fa36d6fbcf7e9722c79445f"
+    },
+    {
+      "path": "evaluation_registry/phase11_escalation_contract.yaml",
+      "sha256": "759c79561d5c401e613bcd519d97b03eeaa2f8244ac4abf9f50c2137707a9cb8"
+    },
+    {
+      "path": "evaluation_registry/phase11_experiment_records.json",
+      "sha256": "6f56728bbba64905764ac8fb010c723da0bab2bac35dfc4df08db27c5aa63756"
+    },
+    {
+      "path": "evaluation_registry/phase11_governance_policies.yaml",
+      "sha256": "62340ca55d0ffff7b305ad46841b139f4a6ed731857cd97de42855a1b008c3fb"
+    },
+    {
+      "path": "evaluation_registry/phase11_hypotheses.yaml",
+      "sha256": "f2b20f84c84cb414a3db3b0096d19c657d507d1936100a98a4524d55662d1adf"
+    },
+    {
+      "path": "evaluation_registry/phase11_protocol.yaml",
+      "sha256": "dbae5280f46704d8b4c6887548b1d4d0cbbc6e7dc348f8daf78b039ca98d7ed5"
+    },
+    {
+      "path": "evaluation_registry/phase11_reliability.json",
+      "sha256": "1b30f5140854c520dbff6ad12279957db8c7dda87f21f425a9ac34d7c1d1f048"
+    },
+    {
+      "path": "evaluation_registry/phase11_validation_diagnostics.json",
+      "sha256": "233e2fd7d3ea4caa453d5be9935a0746735cb7b3dd2feaaba86ee6b76b500dbe"
+    },
+    {
+      "path": "evaluation_registry/research_claims_phase11.yaml",
+      "sha256": "98aa0b01a53719df8a44ff81fd6d2bfed0953ec0ed81940ee3f24ceec5089184"
+    }
+  ],
+  "assessment_seconds": 6.621626900014235,
+  "base_models_retrained": 0,
+  "calibration_fit_replays": 30,
+  "calibration_seconds": 0.5983395999937784,
+  "cuda_runs": 0,
+  "decision": "GOV-PATH-3_GOVERNANCE_MODEL_SPECIFIC",
+  "device": "cpu",
+  "failure_state": null,
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "large_data_rebuilds": 0,
+  "ledger": {
+    "complete": 48,
+    "partial": 5,
+    "planned": 147,
+    "total": 200
+  },
+  "ledger_raw_status_counts": {
+    "PARTIAL": 4,
+    "complete": 48,
+    "partial": 1,
+    "planned": 147
+  },
+  "limitations": [
+    "CROSS_FITTED_CALIBRATION_ON_REUSED_VALIDATION_PARTITION",
+    "NO_ORIGINAL_OOF_BASE_MODEL_PREDICTIONS",
+    "TASK_SPECIFIC_PROBABILITIES_NOT_INTERCHANGEABLE",
+    "MDA_F_SINGLE_SEED_MODEL_PROTOCOL_HELD_OUT_CONFIRMATION",
+    "ELLIPTIC2_SEMANTIC_PROVENANCE_UNRESOLVED",
+    "P066_LLM_EXECUTION_DEFERRED_TO_PHASES_17_19",
+    "PREDICTIVE_CONFIDENCE_NOT_EPISTEMIC_UNCERTAINTY",
+    "NO_PROSPECTIVE_PRODUCTION_POPULATION",
+    "PREVALENCE_SHIFT_MAY_DEGRADE_CALIBRATION",
+    "FINAL_PERFORMANCE_BOOTSTRAP_CONFIDENCE_INTERVALS_REMAIN_PHASE_21",
+    "EXPERIMENTAL_SCENARIOS_NOT_INSTITUTIONAL_STAFFING_POLICY"
+  ],
+  "models": [
+    "ethereum_hgb",
+    "elliptic2_feature_hgb",
+    "elliptic2_topology_free_native_context"
+  ],
+  "new_test_inference": 0,
+  "peak_ram": "UNKNOWN_NOT_MEASURED",
+  "peak_vram": 0,
+  "python": "3.12.14",
+  "rationale": "Ethereum retains identity; Elliptic2 calibrates well; confidence-only abstention is unsuitable for automatic rare-positive resolution.",
+  "recovery_evidence": "evaluation_registry/ethereum_validation_prediction_recovery.yaml",
+  "schema_version": "1.0.0",
+  "sklearn": "1.9.0",
+  "status": "VERIFIED",
+  "task_statuses": {
+    "P060": "complete",
+    "P061": "complete",
+    "P062": "complete",
+    "P063": "complete",
+    "P064": "complete",
+    "P065": "complete",
+    "P066": "partial",
+    "P067": "complete",
+    "P068": "complete"
+  },
+  "validation_curve_export_seconds": 0.993786299979547,
+  "verification": {
+    "artifact": "evaluation_registry/phase11_verification.json",
+    "full_suite_invocations": 2,
+    "status": "PASS",
+    "verified_full_suite_tests": 296
+  }
+}

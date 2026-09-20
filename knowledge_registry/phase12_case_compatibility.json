@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "case_schema": "src/cetra_aml/schemas/phase11_case.schema.json",
+  "future_context_fields": [
+    "target_unit",
+    "alert_tier",
+    "reasons",
+    "explanation_status"
+  ],
+  "never_query_fields": [
+    "base_score",
+    "calibrated_probability",
+    "confidence",
+    "case_id_hash"
+  ],
+  "frozen_fields": [
+    "base_score",
+    "calibrated_probability",
+    "confidence",
+    "normalized_entropy",
+    "abstain",
+    "alert",
+    "alert_tier",
+    "capacity_rank",
+    "alert_budget_status",
+    "policy_fingerprint",
+    "model_fingerprint"
+  ],
+  "supported_review_reasons": [
+    "HIGH_RISK",
+    "LOW_CONFIDENCE",
+    "ABSTENTION"
+  ],
+  "manual_review_supported": true,
+  "query_generation_implemented": false,
+  "risk_mutation_allowed": false,
+  "phase11_files": {
+    "src/cetra_aml/schemas/phase11_case.schema.json": "f646ddf71b0169101c953e57d285b6ef7f1e850c9e36436ff6988461b74c65d4",
+    "evaluation_registry/phase11_escalation_contract.yaml": "759c79561d5c401e613bcd519d97b03eeaa2f8244ac4abf9f50c2137707a9cb8",
+    "evaluation_registry/phase11_evidence.json": "49de5d9488e2479331ca783bbfec5a1c88b853173df78607ae3eef509feaac5b",
+    "src/cetra_aml/governance.py": "f0b4533c3183548aedcef0e79e0df231068b4334f7f83a0dc18ab1900ea6d0ce",
+    "src/cetra_aml/governance_reporting.py": "44e94832c2a2f66468d17fa1742ce2ee6f80f328d6eb3749b76f9f1996dc266c",
+    "docs/risk_governance_contract.md": "84905972fb139ebca10c87c651864d01e3c48421483ae1c7deadb59013b62be2"
+  }
+}

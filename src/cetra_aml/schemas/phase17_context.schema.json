@@ -1,0 +1,388 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "retriever_selection_status": {
+      "enum": [
+        "PROVISIONAL_PENDING_PHASE16",
+        "CANONICAL_SELECTED"
+      ]
+    },
+    "CASE": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {}
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value"
+      ]
+    },
+    "MODEL_RISK": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {},
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[MX][1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value",
+        "reference_id"
+      ]
+    },
+    "GOVERNANCE": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {},
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[MX][1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value",
+        "reference_id"
+      ]
+    },
+    "MODEL_EXPLANATION": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {},
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[MX][1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value",
+        "reference_id"
+      ]
+    },
+    "STRUCTURAL_CONTEXT": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {},
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[MX][1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value",
+        "reference_id"
+      ]
+    },
+    "MOTIF_CONTEXT": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {},
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[MX][1-9][0-9]*$"
+        }
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value",
+        "reference_id"
+      ]
+    },
+    "LIMITATIONS": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "origin_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "origin_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "artifact_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "value": {}
+      },
+      "required": [
+        "origin_type",
+        "origin_id",
+        "artifact_fingerprint",
+        "value"
+      ]
+    },
+    "RETRIEVED_EVIDENCE": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "evidence_id": {
+            "type": "string",
+            "pattern": "^E[1-9][0-9]*$"
+          },
+          "chunk_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "text_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "anchor_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1
+          },
+          "pdf_pages": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "minItems": 0
+          },
+          "metadata": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "authority": {
+                "type": "string",
+                "minLength": 1
+              },
+              "jurisdiction": {
+                "type": "string",
+                "minLength": 1
+              },
+              "publication_date": {
+                "type": "string",
+                "minLength": 1
+              },
+              "currentness": {
+                "type": "string",
+                "minLength": 1
+              },
+              "procedural_status": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "authority",
+              "jurisdiction",
+              "publication_date",
+              "currentness",
+              "procedural_status"
+            ]
+          },
+          "route": {
+            "enum": [
+              "REGULATION_TYPOLOGY",
+              "HISTORICAL_CASE",
+              "THREAT_INTELLIGENCE"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "origin": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "origin_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "origin_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "artifact_fingerprint": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "value": {}
+            },
+            "required": [
+              "origin_type",
+              "origin_id",
+              "artifact_fingerprint",
+              "value"
+            ]
+          }
+        },
+        "required": [
+          "evidence_id",
+          "chunk_id",
+          "source_id",
+          "source_sha256",
+          "text_sha256",
+          "anchor_ids",
+          "pdf_pages",
+          "metadata",
+          "route",
+          "text",
+          "origin"
+        ]
+      },
+      "minItems": 1
+    },
+    "PROVENANCE": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "bundle_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bundle_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "parent_fingerprint": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "selection_artifact_fingerprint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "required": [
+        "bundle_id",
+        "bundle_fingerprint",
+        "parent_fingerprint",
+        "selection_artifact_fingerprint"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "retriever_selection_status",
+    "CASE",
+    "MODEL_RISK",
+    "GOVERNANCE",
+    "MODEL_EXPLANATION",
+    "STRUCTURAL_CONTEXT",
+    "MOTIF_CONTEXT",
+    "LIMITATIONS",
+    "RETRIEVED_EVIDENCE",
+    "PROVENANCE"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase17_context/1.0.0"
+}

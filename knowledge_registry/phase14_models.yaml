@@ -1,0 +1,63 @@
+schema_version: 1.0.0
+models:
+  embedding:
+    model_id: nomic-ai/modernbert-embed-base
+    resolved_revision: d556a88e332558790b210f7bdbe87da2fa94a8d8
+    task: embedding
+    license: apache-2.0
+    library: sentence-transformers
+    model_max_length: 8192
+    configured_max_length: 8192
+    dimension: 768
+    document_prefix: 'search_document: '
+    query_prefix: 'search_query: '
+    dtype: float32
+    device: cuda
+    batch_size: 4
+    local_path: data/knowledge/phase14-models/nomic-ai--modernbert-embed-base
+    local_cache_state: CACHED
+    acquired_at: '2026-09-06T12:03:17.936715+00:00'
+    files:
+      README.md: c3f3cf74b304397141dfb4c2dcf649d3c5d2a5e4003232c3fe80d50b3ee6ca98
+      config_sentence_transformers.json: 4d3adefab0a4c1eccd38fac58b37c240573a6008087ba33b9e7c674940067588
+      config.json: dea4708ed1a6df7306b483037750464a96e77ccb0c7e88f4f61a0116944a71dd
+      modules.json: 84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf
+      sentence_bert_config.json: eb9b44b13c0f52a3b3685c3b1cbdea1ba8b04bea123b98f61610048940776eb1
+      special_tokens_map.json: ea97ecdbcc73713039d8d64dbb05e3689495c96657fbd9a18f5bed381be81049
+      tokenizer.json: 6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30
+      tokenizer_config.json: 2966a59b9e9cf122279aec1249e22e5bc7ad8430c754e95031b13fd128d4e560
+      model.safetensors: 69f22ccd1ee0971b6173678c4fcadd29a49a3f5b6b8a6927002418abe4bd5b9c
+      1_Pooling/config.json: 1c8bc7bd750c5c20d8707f1c5c578f5d69bb3d1d5ebcf4b2fde5128de154ec1c
+    official_model_card: https://huggingface.co/nomic-ai/modernbert-embed-base/blob/d556a88e332558790b210f7bdbe87da2fa94a8d8/README.md
+    architecture:
+    - ModernBertModel
+    model_fingerprint: c75f1d0f6273945a3f4c4ee9ec4ed71276af5dcfa981bbd20ab87cf1510bb5a0
+  reranker:
+    model_id: BAAI/bge-reranker-v2-m3
+    resolved_revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+    task: reranker
+    license: apache-2.0
+    library: transformers
+    model_max_length: 8192
+    configured_max_length: 2048
+    dimension: null
+    document_prefix: ''
+    query_prefix: ''
+    dtype: float32
+    device: cuda
+    batch_size: 1
+    local_path: data/knowledge/phase14-models/BAAI--bge-reranker-v2-m3
+    local_cache_state: CACHED
+    acquired_at: '2026-09-06T12:03:19.456444+00:00'
+    files:
+      README.md: c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174
+      config.json: 13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a
+      sentencepiece.bpe.model: cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865
+      special_tokens_map.json: 8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835
+      tokenizer.json: 69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15
+      tokenizer_config.json: 7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4
+      model.safetensors: d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286
+    official_model_card: https://huggingface.co/BAAI/bge-reranker-v2-m3/blob/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/README.md
+    architecture:
+    - XLMRobertaForSequenceClassification
+    model_fingerprint: c2359e5478b2e40d6a419b2e5389f9833f5ec87056225cd29456868c0d61dfb7

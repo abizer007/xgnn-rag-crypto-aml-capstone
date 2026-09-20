@@ -1,0 +1,206 @@
+{
+  "baseline_profile": {
+    "baseline_batches_per_second": 0.13458960800589498,
+    "baseline_edges_per_second": 1229.92156073635,
+    "baseline_subgraphs_per_second": 93.9529676606751,
+    "data_wait_fraction": 0.9728138957987245,
+    "environment": {
+      "cuda_runtime": "12.8",
+      "driver_version": "592.82",
+      "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "power_w_before": 4.22,
+      "requested_device": "cuda",
+      "resolved_device": "cuda:0",
+      "temperature_c_before": 40.0,
+      "torch_version": "2.8.0+cu128"
+    },
+    "gpu_compute_fraction": 0.02276655054083015,
+    "h2d_fraction": 0.004417386028940198,
+    "loader": "original",
+    "major_profiler_operators": "-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                          ProfilerStep*         0.00%       0.000us         0.00%       0.000us       0.000us      55.171ms       100.24%      55.171ms      18.390ms             3  \n                                 aten::_index_put_impl_         0.01%       2.416ms         0.13%      24.548ms     818.267us      10.287ms        18.69%      17.384ms     579.477us            30  \n                                               aten::mm         0.01%       2.636ms         0.02%       3.936ms      93.714us       9.910ms        18.01%       9.910ms     235.953us            42  \n                                            aten::copy_         0.00%     538.100us         0.08%      15.132ms     296.704us       8.553ms        15.54%       8.553ms     167.701us            51  \n                       Memcpy HtoD (Pageable -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       7.091ms        12.88%       7.091ms     472.702us            15  \n                                            aten::fill_         0.02%       3.516ms         0.06%      11.209ms      23.499us       4.287ms         7.79%       4.287ms       8.987us           477  \n                                            aten::addmm         0.02%       2.896ms         0.02%       3.790ms     157.925us       4.091ms         7.43%       4.091ms     170.438us            24  \n_ZN14at_cuda_detail3cub29DeviceRadixSortOnesweepKern...         0.00%       0.000us         0.00%       0.000us       0.000us       4.047ms         7.35%       4.047ms      67.446us            60  \n_ZN44_GLOBAL__N__516f300d_11_Indexing_cu_2a2c434e24i...         0.00%       0.000us         0.00%       0.000us       0.000us       3.786ms         6.88%       3.786ms     210.324us            18  \n                        ampere_sgemm_32x32_sliced1x4_nt         0.00%       0.000us         0.00%       0.000us       0.000us       3.400ms         6.18%       3.400ms     424.967us             8  \n                               Optimizer.step#Adam.step         0.00%       0.000us         0.00%       0.000us       0.000us       2.767ms         5.03%       2.767ms     922.303us             3  \n                        ampere_sgemm_32x32_sliced1x4_tt         0.00%       0.000us         0.00%       0.000us       0.000us       2.766ms         5.03%       2.766ms     461.066us             6  \n                               aten::threshold_backward         0.00%     372.500us         0.00%     782.200us      37.248us       2.742ms         4.98%       2.742ms     130.583us            21  \n_ZN2at6native29vectorized_elementwise_kernelILi4ENS0...         0.00%       0.000us         0.00%       0.000us       0.000us       2.742ms         4.98%       2.742ms     130.583us            21  \n_ZN2at6native29vectorized_elementwise_kernelILi4ENS0...         0.00%       0.000us         0.00%       0.000us       0.000us       2.673ms         4.86%       2.673ms      12.377us           216  \n                                              aten::add         0.00%     287.300us         0.00%     570.700us      38.047us       2.148ms         3.90%       2.148ms     143.183us            15  \n_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22g...         0.00%       0.000us         0.00%       0.000us       0.000us       2.115ms         3.84%       2.115ms     176.251us            12  \n                                 ampere_sgemm_32x128_tn         0.00%       0.000us         0.00%       0.000us       0.000us       1.541ms         2.80%       1.541ms     192.590us             8  \n_ZN2at6native29vectorized_elementwise_kernelILi2ENS0...         0.00%       0.000us         0.00%       0.000us       0.000us       1.517ms         2.76%       1.517ms       7.661us           198  \n                                 ampere_sgemm_128x64_nn         0.00%       0.000us         0.00%       0.000us       0.000us       1.508ms         2.74%       1.508ms     188.550us             8  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \nSelf CPU time total: 18.228s\nSelf CUDA time total: 55.039ms\n",
+    "peak_allocated_vram_bytes": 194029568,
+    "peak_reserved_vram_bytes": 236978176,
+    "peak_rss_bytes": "NOT_MEASURED_PORTABLY",
+    "process_cpu_seconds": 612.46875,
+    "profile_kind": "OLD_PIPELINE_BASELINE",
+    "schema_version": "1.0.0",
+    "sprint_id": "MDA_E_COMPLETE",
+    "stage_fraction": {
+      "backward": 0.0056779375288664394,
+      "dataset_fetch_and_collation": 0.9728138957987245,
+      "forward": 0.013902280330923177,
+      "gpu_synchronization": 2.1676315051990346e-06,
+      "host_to_device": 0.004417386028940198,
+      "loss": 0.0006617553405556239,
+      "optimizer_step": 0.002524577340484911
+    },
+    "stage_seconds": {
+      "backward": 4.130563900078414,
+      "dataset_fetch_and_collation": 707.6988675997418,
+      "forward": 10.113576799980365,
+      "gpu_synchronization": 0.001576900132931769,
+      "host_to_device": 3.213542799843708,
+      "loss": 0.48141120019135997,
+      "optimizer_step": 1.8365697002736852
+    },
+    "startup_integrity_seconds": 13.482002899982035,
+    "wall_seconds": 742.9994148999976,
+    "workload": {
+      "completed_batches": 100,
+      "control": "real",
+      "edges": 913831,
+      "epoch": 0,
+      "nodes": 592613,
+      "requested_batches": 100,
+      "role": "node_edge",
+      "seed": 42,
+      "subgraphs": 69807
+    }
+  },
+  "cuda_oom_count": 0,
+  "cuda_verification": {
+    "cuda_runtime": "12.8",
+    "driver_version": "592.82",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "power_w_before": 4.19,
+    "requested_device": "cuda",
+    "resolved_device": "cuda:0",
+    "silent_cpu_fallback": false,
+    "temperature_c_before": 39.0,
+    "torch_version": "2.8.0+cu128"
+  },
+  "end_to_end_additional_wall_time": "NOT_MEASURED_END_TO_END",
+  "fast_path_fingerprint": "b56cde01b316dd2b395654430fd1e402946ea5d5ae1ed30c3da0f8ed0af78920",
+  "loader": {
+    "non_blocking": false,
+    "num_workers": 0,
+    "persistent_workers": false,
+    "pin_memory": false,
+    "prefetch_factor": null,
+    "selected_reason": "Pretransformation and memmap removed the dominant CPU work without Windows multiprocessing risk."
+  },
+  "optimized_profile": {
+    "baseline_batches_per_second": 8.40899360364746,
+    "baseline_edges_per_second": 76843.99033814762,
+    "baseline_subgraphs_per_second": 5870.066164898182,
+    "data_wait_fraction": 0.4137919622276581,
+    "environment": {
+      "cuda_runtime": "12.8",
+      "driver_version": "592.82",
+      "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "power_w_before": 4.75,
+      "requested_device": "cuda",
+      "resolved_device": "cuda:0",
+      "temperature_c_before": 40.0,
+      "torch_version": "2.8.0+cu128"
+    },
+    "gpu_compute_fraction": 0.5274672211935041,
+    "h2d_fraction": 0.05861958122410412,
+    "loader": "packed",
+    "major_profiler_operators": "-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg     Self CUDA   Self CUDA %    CUDA total  CUDA time avg    # of Calls  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \n                                          ProfilerStep*         0.00%       0.000us         0.00%       0.000us       0.000us      59.848ms       111.16%      59.848ms      19.949ms             3  \n                                 aten::_index_put_impl_         1.15%       2.610ms        10.43%      23.603ms     786.780us       9.854ms        18.30%      16.312ms     543.719us            30  \n                                               aten::mm         1.34%       3.021ms         1.95%       4.406ms     104.907us       9.629ms        17.88%       9.629ms     229.259us            42  \n                                            aten::copy_         0.20%     458.600us         7.94%      17.976ms     665.767us       8.280ms        15.38%       8.280ms     306.672us            27  \n                       Memcpy HtoD (Pageable -> Device)         0.00%       0.000us         0.00%       0.000us       0.000us       7.162ms        13.30%       7.162ms     477.496us            15  \n                        ampere_sgemm_32x32_sliced1x4_nt         0.00%       0.000us         0.00%       0.000us       0.000us       5.352ms         9.94%       5.352ms     486.501us            11  \n                               Optimizer.step#Adam.step         0.00%       0.000us         0.00%       0.000us       0.000us       4.472ms         8.31%       4.472ms       1.491ms             3  \n                                            aten::addmm         1.19%       2.690ms         1.71%       3.875ms     161.454us       4.096ms         7.61%       4.096ms     170.667us            24  \n                                            aten::fill_         1.63%       3.686ms         5.32%      12.044ms      26.587us       3.948ms         7.33%       3.948ms       8.715us           453  \n_ZN14at_cuda_detail3cub29DeviceRadixSortOnesweepKern...         0.00%       0.000us         0.00%       0.000us       0.000us       3.877ms         7.20%       3.877ms      64.622us            60  \n_ZN44_GLOBAL__N__516f300d_11_Indexing_cu_2a2c434e24i...         0.00%       0.000us         0.00%       0.000us       0.000us       3.620ms         6.72%       3.620ms     201.103us            18  \n_ZN2at6native29vectorized_elementwise_kernelILi4ENS0...         0.00%       0.000us         0.00%       0.000us       0.000us       2.574ms         4.78%       2.574ms      11.915us           216  \n                               aten::threshold_backward         0.18%     397.500us         0.37%     832.600us      39.648us       2.552ms         4.74%       2.552ms     121.521us            21  \n_ZN2at6native29vectorized_elementwise_kernelILi4ENS0...         0.00%       0.000us         0.00%       0.000us       0.000us       2.552ms         4.74%       2.552ms     121.521us            21  \n_ZN2at6native24vectorized_gather_kernelILi16ExEEvPcS...         0.00%       0.000us         0.00%       0.000us       0.000us       2.373ms         4.41%       2.373ms     131.815us            18  \n                                              aten::add         0.14%     306.100us         0.29%     667.000us      44.467us       2.100ms         3.90%       2.100ms     140.015us            15  \n_ZN2at6native18elementwise_kernelILi128ELi2EZNS0_22g...         0.00%       0.000us         0.00%       0.000us       0.000us       2.069ms         3.84%       2.069ms     172.443us            12  \n                                 ampere_sgemm_32x128_tn         0.00%       0.000us         0.00%       0.000us       0.000us       2.045ms         3.80%       2.045ms     170.419us            12  \n                                  ampere_sgemm_64x64_tn         0.00%       0.000us         0.00%       0.000us       0.000us       1.709ms         3.17%       1.709ms     284.802us             6  \n                                           aten::gather         0.10%     232.600us         0.23%     517.800us      43.150us       1.506ms         2.80%       1.506ms     125.518us            12  \n-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  \nSelf CPU time total: 226.270ms\nSelf CUDA time total: 53.838ms\n",
+    "peak_allocated_vram_bytes": 194029568,
+    "peak_reserved_vram_bytes": 236978176,
+    "peak_rss_bytes": "NOT_MEASURED_PORTABLY",
+    "process_cpu_seconds": 8.34375,
+    "profile_kind": "OPTIMIZED_PACKED_PIPELINE",
+    "schema_version": "1.0.0",
+    "sprint_id": "MDA_E_COMPLETE",
+    "stage_fraction": {
+      "backward": 0.16741272077751418,
+      "dataset_fetch_and_collation": 0.4137919622276581,
+      "forward": 0.29932919100805794,
+      "gpu_synchronization": 0.00012123535473362689,
+      "host_to_device": 0.05861958122410412,
+      "loss": 0.016616072178908113,
+      "optimizer_step": 0.04410923722902388
+    },
+    "stage_seconds": {
+      "backward": 1.9732923000119627,
+      "dataset_fetch_and_collation": 4.877362300059758,
+      "forward": 3.5281906001036987,
+      "gpu_synchronization": 0.0014290000835899264,
+      "host_to_device": 0.6909484997449908,
+      "loss": 0.19585349987028167,
+      "optimizer_step": 0.5199151998676825
+    },
+    "startup_integrity_seconds": 8.78073180001229,
+    "wall_seconds": 11.89202950001345,
+    "workload": {
+      "completed_batches": 100,
+      "control": "real",
+      "edges": 913831,
+      "epoch": 0,
+      "nodes": 592613,
+      "requested_batches": 100,
+      "role": "node_edge",
+      "seed": 42,
+      "subgraphs": 69807
+    }
+  },
+  "peak_ram": "NOT_MEASURED_PORTABLY",
+  "per_trial_runtime": [
+    {
+      "control": "none",
+      "gpu_utilization_mean_percent": 17.0,
+      "inference_seconds": 1.975900699995691,
+      "peak_allocated_vram_bytes": 194300928,
+      "seed": 42,
+      "subgraphs_per_second": 12272.903686736976,
+      "training_seconds": 20.84250040000188
+    },
+    {
+      "control": "shuffled",
+      "gpu_utilization_mean_percent": 24.0,
+      "inference_seconds": 1.993741600017529,
+      "peak_allocated_vram_bytes": 194549760,
+      "seed": 42,
+      "subgraphs_per_second": 12429.57972138557,
+      "training_seconds": 20.57977869999013
+    },
+    {
+      "control": "none",
+      "gpu_utilization_mean_percent": 18.4,
+      "inference_seconds": 2.003823899984127,
+      "peak_allocated_vram_bytes": 194546688,
+      "seed": 123,
+      "subgraphs_per_second": 12557.042332555086,
+      "training_seconds": 20.370879800000694
+    },
+    {
+      "control": "shuffled",
+      "gpu_utilization_mean_percent": 25.8,
+      "inference_seconds": 1.9959125999885146,
+      "peak_allocated_vram_bytes": 194546688,
+      "seed": 123,
+      "subgraphs_per_second": 12358.447384431038,
+      "training_seconds": 20.698231099988334
+    },
+    {
+      "control": "none",
+      "gpu_utilization_mean_percent": 19.0,
+      "inference_seconds": 2.0172325000166893,
+      "peak_allocated_vram_bytes": 193102848,
+      "seed": 3407,
+      "subgraphs_per_second": 12385.225753007211,
+      "training_seconds": 20.653479000000516
+    },
+    {
+      "control": "shuffled",
+      "gpu_utilization_mean_percent": 34.0,
+      "inference_seconds": 2.0786908000009134,
+      "peak_allocated_vram_bytes": 193102848,
+      "seed": 3407,
+      "subgraphs_per_second": 12606.946790523883,
+      "training_seconds": 20.29024189998745
+    }
+  ],
+  "profile_comparison": {
+    "parity_required": true,
+    "selected_loader": "packed",
+    "subgraphs_per_second_speedup": 62.478773274078854
+  },
+  "recorded_profile_and_control_seconds": 890.3918573999836,
+  "schema_version": "1.0.0",
+  "selected_data_path": "BOUNDED_CONTEXT_GLOBAL_MEMMAP",
+  "sprint_id": "MDA_E_COMPLETE"
+}

@@ -1,0 +1,62 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+dataset_id: elliptic2
+task_id: elliptic2_subgraph_v1
+split_id: elliptic2_subgraph_random_v1
+primary_metric: illicit_pr_auc
+threshold: 0.5
+development_seeds: [42, 123, 3407]
+canonical_test_seed: 42
+test_policy: EXACTLY_ONCE_PER_FROZEN_CONFIGURATION
+representation:
+  scientific_display_name: Topology-Free Node+Edge Context Encoder
+  implementation_model_class: EdgeAwareSubgraphClassifier
+  topology_control: source_self_message_no_cross_node_propagation
+  context_representation: BOUNDED_CONTEXT_GLOBAL_MEMMAP
+  source_endpoint_and_edge_multiplicity_retained: true
+  declared_target_connectivity_used: false
+models:
+  feature_only_hgb:
+    learning_rate: 0.08
+    max_iter: 200
+    max_leaf_nodes: 31
+    l2_regularization: 1.0
+  node_graphsage:
+    hidden_dim: 48
+    layers: 2
+    epochs: 3
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+  node_edge_graphsage:
+    hidden_dim: 48
+    layers: 2
+    epochs: 3
+    batch_size: 1024
+    learning_rate: 0.001
+    dropout: 0.1
+edge_attribute_rule:
+  all_three_node_edge_deltas_positive: true
+  minimum_median_absolute_pr_auc_gain: 0.005
+  minimum_median_relative_pr_auc_gain: 0.05
+  fallback_if_not_supported: topology_free_node_only
+concentration_rule:
+  strong_univariate_pr_auc: 0.20
+  dominant_single_retention: 0.90
+  low_dimensional_top5_retention: 0.90
+  rationale: Validation-only shortcut characterization thresholds fixed before the audit; they are not model-selection criteria.
+confirmation_rule:
+  minimum_absolute_pr_auc_over_prevalence: 0.005
+  minimum_pr_lift_over_prevalence: 1.5
+  neural_over_hgb_minimum_absolute_pr_auc: 0.005
+  neural_over_hgb_minimum_relative_pr_auc: 0.05
+  neural_development_reference: median_validation_pr_auc_across_preregistered_seeds
+  hgb_development_reference: canonical_seed_validation_pr_auc
+  generalization_gap_category: RAW_GAP_ONLY_NO_POST_HOC_CATEGORY
+phase11_eligibility:
+  require_clear_target_contract: true
+  require_supported_predictive_evidence: true
+  require_probability_output: true
+  require_no_direct_leakage_failure: true
+  require_leakage_safe_calibration_development_predictions: true
+  require_reconstructable_artifact_and_config: true

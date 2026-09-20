@@ -1,0 +1,458 @@
+{
+  "datasets": [
+    {
+      "canonical_models": [
+        "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d",
+        "mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e",
+        "mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5",
+        "mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4",
+        "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5",
+        "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4",
+        "mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce",
+        "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42",
+        "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f",
+        "mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55",
+        "mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4",
+        "mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f",
+        "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7",
+        "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6",
+        "mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee",
+        "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf"
+      ],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "elliptic",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "directed payment flow"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Source classes licit, illicit, and unknown are preserved independently.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "94 local features including time step",
+        "72 aggregated neighbor features"
+      ],
+      "preparation": "PASS_MDA_A_REAL_LOCAL",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.json",
+          "sha256": "b92a661311fdcbfbde73305adcfceff6df8d138f4454f01f8e98166e0c24f990"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.leakage.json",
+          "sha256": "1f481cedb931d7be175e45f398f7c138c8bc4de41de61b5eb76ab90817db3b35"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic/elliptic_temporal_v1.json",
+          "sha256": "6850401b432d2fdb975808910f5f0e693e51c466581a2d5ea602766dd3bbffc2"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic/elliptic_temporal_v1.leakage.json",
+          "sha256": "db325deab796bcfd35925bfed327074565ada365bef914a9501de4b096598ab5"
+        }
+      ],
+      "target_task": "transaction-node illicit classification",
+      "target_units": [
+        "transaction_node"
+      ],
+      "timestamps": "49 discrete time steps",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [
+        "mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4",
+        "mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84"
+      ],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "elliptic_plus_plus",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "transaction flow",
+        "address interaction",
+        "address-transaction"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Source transaction and address classes; exact release domains remain pending local verification.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "transaction features",
+        "address behavioural features"
+      ],
+      "preparation": "PASS_MDA_A_TRANSACTION_VIEW",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.json",
+          "sha256": "44d7e385308ff94aede43036fc32ac73033f99f2e4daf48d546ab132650ff7cb"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.leakage.json",
+          "sha256": "3206c1678c32b10391c543de0ada272031702404ee90b4107b1b93acadacc679"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.json",
+          "sha256": "0b259d0bd74f96ed61a2a93090003b89c12c0b2343c9f3ef7c1be6c395726996"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.leakage.json",
+          "sha256": "549974b3a7b9b5bb94ce3ec99b2d88e9c28c27a2dda667d2ddb5b6489a230275"
+        }
+      ],
+      "target_task": "transaction and address illicit classification",
+      "target_units": [
+        "transaction_node"
+      ],
+      "timestamps": "block/time fields are preserved without alignment assumptions.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [
+        "phase5-full-gat-amlsim_stratified_random_v1-s42-14b3f72af8",
+        "phase5-full-gat-amlsim_temporal_v1-s42-ac5ba80e69",
+        "phase5-full-gcn-amlsim_stratified_random_v1-s42-85a53a9fe6",
+        "phase5-full-gcn-amlsim_temporal_v1-s42-5e80688d37",
+        "phase5-full-gin-amlsim_stratified_random_v1-s42-9aa955cae8",
+        "phase5-full-gin-amlsim_temporal_v1-s42-e27c0e63f0",
+        "phase5-full-graphsage-amlsim_stratified_random_v1-s42-efc7e4887b",
+        "phase5-full-graphsage-amlsim_temporal_v1-s42-455449a6c4",
+        "phase5-full-skip_gcn-amlsim_stratified_random_v1-s42-388a8101d6",
+        "phase5-full-skip_gcn-amlsim_temporal_v1-s42-014c055447",
+        "phase6-full-contrastive_temporal-amlsim_stratified_random_v1-s42-8157a8f681",
+        "phase6-full-contrastive_temporal-amlsim_temporal_v1-s42-bc09a33bd1",
+        "phase6-full-temporal_gnn-amlsim_stratified_random_v1-s42-d4a39391df",
+        "phase6-full-temporal_gnn-amlsim_temporal_v1-s42-0f790e78d8",
+        "phase6-full-temporal_transformer-amlsim_stratified_random_v1-s42-1bd79384bb",
+        "phase6-full-temporal_transformer-amlsim_temporal_v1-s42-34bfedea4b",
+        "phase6-full-wavelet_temporal-amlsim_stratified_random_v1-s42-bb29ec1c7f",
+        "phase6-full-wavelet_temporal-amlsim_temporal_v1-s42-af12816329"
+      ],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "amlsim",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "directed synthetic transaction"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output.",
+      "license": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION",
+      "native_features": [
+        "account attributes",
+        "transaction attributes",
+        "scenario provenance"
+      ],
+      "preparation": "PASS_LOCAL_EXAMPLE",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_stratified_random_v1.json",
+          "sha256": "f47136730098aa43592dc4bed992fe4599a956cb4a8e287ffc32b2de62a919ed"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_stratified_random_v1.leakage.json",
+          "sha256": "9128a402bcf95e1b463454f3d7d5cd26d7dd75ce42e5c26567959308c42ccf07"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_subgraph_disjoint_v1.json",
+          "sha256": "f9a210c9db5d8e45f26020e173bebe79bc22f5dc9a7a5f27dae826d8f01261ba"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_subgraph_disjoint_v1.leakage.json",
+          "sha256": "9078e07995ebbc9e7f353161472d9c05422821f3c5d8d68f469192561a5f2ace"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_temporal_v1.json",
+          "sha256": "7974909b4a5ae3b65764f705930a7f993694e6c55befe3dc9f4c49e5689b4246"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_temporal_v1.leakage.json",
+          "sha256": "7ca4a0e4be6c0af08db161087dbaf2bac525f91ac180bc2a06198356750862ab"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_typology_held_out_v1.json",
+          "sha256": "f998223d22acbb2e9fc3d61fb7d5882d73c916e0a6829867e30c28cc4887926d"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/amlsim_typology_held_out_v1.leakage.json",
+          "sha256": "3aa5839c8f3f429db97e1a4a5903766c9b70779f2cbd3c0eb34c5da7d185e318"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/metadata.json",
+          "sha256": "97063a83fc9791e2115e090ffa959bb132cb1976d702ceb5f6644fc66d591eda"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/subgraph_disjoint.json",
+          "sha256": "495cb806fcaac16fb7d68be3df7b6c1986be488019d270904addaffc3397fd72"
+        },
+        {
+          "path": "data_registry/split_indices/amlsim/typology_holdout.json",
+          "sha256": "ce231fd4a59aed56a6de42f73220400c6a41975696bdc624f3ff35c62649b329"
+        }
+      ],
+      "target_task": "suspicious transaction and source-defined typology analysis",
+      "target_units": [
+        "transaction"
+      ],
+      "timestamps": "simulator step or generated timestamp",
+      "typology_labels": "SIMULATOR_SOURCE_ALERT_ONLY"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "ibm_aml_synthetic",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "directed synthetic financial transaction"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Is Laundering is preserved; typologies are exposed only when source-supplied.",
+      "license": "CDLA-Sharing-1.0 for the data",
+      "native_features": [
+        "bank and account identifiers",
+        "paid/received amounts and currencies",
+        "payment format"
+      ],
+      "preparation": "SCHEMA_PROFILED_NOT_PREPARED",
+      "prepared_manifest_available": false,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [],
+      "target_task": "laundering transaction classification",
+      "target_units": [],
+      "timestamps": "source timestamp",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [
+        "mda-d-test-mda-d-elliptic2-summary_hgb-e6dba20354c8-829236ee",
+        "mda-d-test-mda-d-elliptic2-deepsets-ba1ac217aea6-85c391b1",
+        "mda-d-test-mda-d-elliptic2-graphsage_subgraph-e0a58ec5edda-c26fd33f",
+        "mda-d-test-mda-d-elliptic2-boundary_gin-3ee13ed6c57f-a79ae5a2",
+        "mda_f_f0",
+        "mda_f_f1"
+      ],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "elliptic2",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "directed background transaction"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Suspicious and licit labels apply to subgraphs, not inferred node labels.",
+      "license": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION",
+      "native_features": [
+        "background nodes",
+        "background edges",
+        "subgraph membership",
+        "subgraph labels"
+      ],
+      "preparation": "PASS_MDA_A_SUBGRAPH_VIEW",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.json",
+          "sha256": "456f4e7a89c6b7398a5c90e3e439694bb7b8021e3987a8c6d532ee29395237ab"
+        },
+        {
+          "path": "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.leakage.json",
+          "sha256": "fe7f5a58c51258a0bdec523a1eae4beb25ec101669ea48b28357f02414596c4e"
+        }
+      ],
+      "target_task": "suspicious-subgraph classification",
+      "target_units": [
+        "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION",
+        "connected_component_subgraph"
+      ],
+      "timestamps": "Preserve only source-provided temporal fields.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [
+        "mda-d-test-mda-d-ethereum_fraud-logistic_regression-63902374f951-d4a8e2a5",
+        "mda-d-test-mda-d-ethereum_fraud-random_forest-017ad7aa20b3-8b4da759",
+        "mda-d-test-mda-d-ethereum_fraud-histogram_gradient_boosting-90983d5261aa-264d90e3",
+        "mda-d-test-mda-d-ethereum_fraud-mlp-d90c480b32b0-8aafa2ee"
+      ],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "ethereum_fraud",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "NOT_APPLICABLE_IN_SELECTED_RELEASE"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Community-flagged illicit versus selected normal accounts; label provenance must remain attached.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "account transaction-history aggregates",
+        "Ether and ERC20 aggregates"
+      ],
+      "preparation": "PASS_MDA_A_AFTER_QUARANTINE",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.json",
+          "sha256": "f5f2698b552dc4c56b3430011296f9ab8a730789da5a12e70454e4534b51dc11"
+        },
+        {
+          "path": "data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.leakage.json",
+          "sha256": "02149dd3ef700861237cb485ae702cd2f97e9f355bd97bc06cae90da40bae3d8"
+        }
+      ],
+      "target_task": "illicit-account classification",
+      "target_units": [
+        "account_address"
+      ],
+      "timestamps": "Aggregated time-derived account features; no native transaction timeline assumed.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "amlworld",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "directed transaction relation expected from paper"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "HI/LI dataset descriptions and illegal activity labels remain source-derived expectations.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "PENDING_VERIFICATION"
+      ],
+      "preparation": "BLOCKED_ACCESS",
+      "prepared_manifest_available": false,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [],
+      "target_task": "AML node classification expected from paper",
+      "target_units": [],
+      "timestamps": "PENDING_VERIFICATION",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "ieee_cis",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "NOT_APPLICABLE_PHASE_2"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "isFraud applies to transaction rows.",
+      "license": "Kaggle competition rules; acceptance required",
+      "native_features": [
+        "transaction",
+        "card/address",
+        "anonymized C/D/M/V",
+        "identity/device"
+      ],
+      "preparation": "BLOCKED_SCHEMA",
+      "prepared_manifest_available": false,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [],
+      "target_task": "transaction fraud classification",
+      "target_units": [],
+      "timestamps": "TransactionDT relative offset; not treated as a wall-clock timestamp without source evidence.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "paysim",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "future account graph not constructed in Phase 2"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "isFraud and isFlaggedFraud remain separate source fields.",
+      "license": "GPL-3.0 simulator; dataset terms PENDING_VERIFICATION",
+      "native_features": [
+        "transaction type and amount",
+        "origin/destination identifiers",
+        "before/after balances"
+      ],
+      "preparation": "SCHEMA_PROFILED_NOT_PREPARED",
+      "prepared_manifest_available": false,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [],
+      "target_task": "transaction fraud classification",
+      "target_units": [],
+      "timestamps": "step is a simulation time step.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "yelpchi",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "review-user-review",
+        "review-product-review",
+        "review-star-review"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Yelp filter-derived review labels; not AML labels.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "review features",
+        "separate relation matrices"
+      ],
+      "preparation": "PASS_MDA_A_REAL_LOCAL",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/yelpchi/yelpchi_inductive_node_v1.json",
+          "sha256": "b55f91938d74498bc3953e0f3e4a549a887fb5cf1137679630e461251b9436ae"
+        },
+        {
+          "path": "data_registry/split_indices/yelpchi/yelpchi_inductive_node_v1.leakage.json",
+          "sha256": "f4338ee1256c34fdacfbe95f67c067c3262650f3ff484db9793599efeac83bf2"
+        }
+      ],
+      "target_task": "review spam classification",
+      "target_units": [],
+      "timestamps": "No temporal protocol is assumed in Phase 2.",
+      "typology_labels": "UNAVAILABLE"
+    },
+    {
+      "canonical_models": [],
+      "cross_dataset_compatibility": "NO_VERIFIED_SHARED_SEMANTICS",
+      "dataset": "amazon_fraud_graph",
+      "edge_features": "SEE_DATASET_NATIVE_MANIFEST",
+      "graph_topology": [
+        "user-product-user",
+        "user-star-user",
+        "user-review-text-user"
+      ],
+      "inductive_split": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "label_semantics": "Benchmark fraud labels; not AML labels.",
+      "license": "PENDING_VERIFICATION",
+      "native_features": [
+        "user/review features",
+        "separate relation matrices"
+      ],
+      "preparation": "PASS_MDA_A_REAL_LOCAL",
+      "prepared_manifest_available": true,
+      "rights_to_process": "EXISTING_LOCAL_RESEARCH_SCOPE_ONLY_TERMS_UNRESOLVED",
+      "splits": [
+        {
+          "path": "data_registry/split_indices/amazon_fraud_graph/amazon_fraud_graph_inductive_node_v1.json",
+          "sha256": "e003f9d204cb805c85aa54c5d33dcc3b8caa3717cc3034146aa8ef8e0f23ad39"
+        },
+        {
+          "path": "data_registry/split_indices/amazon_fraud_graph/amazon_fraud_graph_inductive_node_v1.leakage.json",
+          "sha256": "64b9fb6d6f24fb5ec4a7fd339b94959bae1d7585dcbdd117288f6265b842a8ba"
+        }
+      ],
+      "target_task": "fraudulent-user classification",
+      "target_units": [],
+      "timestamps": "No temporal protocol is assumed in Phase 2.",
+      "typology_labels": "UNAVAILABLE"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

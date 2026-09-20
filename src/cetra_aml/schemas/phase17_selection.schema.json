@@ -1,0 +1,45 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "status": {
+      "const": "CANONICAL_SELECTED"
+    },
+    "phase16_status": {
+      "const": "COMPLETE"
+    },
+    "phase15_snapshot_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "retrieval_method": {
+      "enum": [
+        "bm25",
+        "dense",
+        "hybrid",
+        "hybrid_reranked"
+      ]
+    },
+    "retrieval_bundle_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "retrieval_bundle_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "status",
+    "phase16_status",
+    "phase15_snapshot_fingerprint",
+    "retrieval_method",
+    "retrieval_bundle_path",
+    "retrieval_bundle_sha256"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,46 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+status: PASSED_WITH_SEMANTIC_LIMITATION
+direct_leakage_result: NO_DIRECT_KNOWN_PROXY_FOUND
+semantic_limitation: SEMANTIC_PROVENANCE_UNRESOLVED
+model_input_sources:
+- category: NATIVE_NODE_FIELD
+  count: 43
+  classification: MODEL_ELIGIBLE_SEMANTICS_UNVERIFIED
+- category: NATIVE_EDGE_FIELD
+  count: 95
+  classification: MODEL_ELIGIBLE_SEMANTICS_UNVERIFIED
+- category: CONTEXT_DERIVED
+  count: 552
+  classification: MEAN_STD_MIN_MAX_OF_NATIVE_FIELDS
+- category: TRAIN_DERIVED
+  classification: IMPUTATION_SCALING_CONSTANT_FILTER_AND_UNIVARIATE_DIRECTION
+- category: IDENTIFIER
+  classification: EXCLUDED
+- category: LABEL
+  classification: EXCLUDED
+- category: SPLIT_METADATA
+  classification: EXCLUDED
+- category: UNKNOWN_SEMANTICS
+  count: 138
+  classification: VISIBLE_PUBLICATION_LIMITATION
+explicit_exclusions:
+- ccLabel
+- component_id
+- node_id
+- transaction_id
+- source_row
+- split_name
+- split_index
+- annotation_confidence
+- investigation_status
+- blacklist_membership
+- case_identifier
+direct_proxy_hits: []
+preprocessing_fingerprint: 560039c5ded86c96283a0f0512cf1dc7c0a21cd03df951c4996698c0e2ee35c5
+predictive_concentration_fingerprint: 47dd4755ccaa36cb050a567e90df36239ab4679813ece3588688c260bcab72eb
+concentration_finding: DISTRIBUTED_PREDICTIVE_SIGNAL
+shortcut_flag: NO_DIRECT_SHORTCUT_FOUND
+test_accessed: false
+runtime_seconds: 208.61520120000932
+fingerprint: 04e1a14a375f62aca3eeefa390f2cd61f8819c0e2e65c9d94694cfc1728cf6c9

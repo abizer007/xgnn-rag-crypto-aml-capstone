@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "performance",
+  "scope": "PHASE20_ENGINEERING_ONLY",
+  "payload": {
+    "measurement_scope": "CPU_LOCAL_DISPLAY_OPERATIONS_NOT_AML_REAL_TIME",
+    "measurements_seconds": {
+      "all_18_package_loading_and_validation": 0.16830929997377098,
+      "all_18_view_models": 0.21470379998208955,
+      "single_case_view_data_only": 0.010602599999401718,
+      "one_case_json_and_markdown_export": 0.006043999979738146,
+      "fixture_graph_figure_setup": null,
+      "streamlit_browser_startup": null,
+      "case_switch_browser_render": null
+    },
+    "environment": "Windows-11-10.0.26200-SP0; Python 3.12.14",
+    "generated_at": "2026-09-16T03:06:53.648073+00:00",
+    "sample_count": 1,
+    "null_reason": "NOT_MEASURED_OR_DEPENDENCY_UNAVAILABLE; never zero latency",
+    "parent_integration_latencies_reused": false,
+    "runtime_closure": {
+      "recorded_at": "2026-09-20T04:42:51.816008+00:00",
+      "measurements_seconds": {
+        "fixture_graph_figure_construction_seconds": 0.0976336999999603,
+        "fixture_server_startup_seconds": 8.630030500004068,
+        "real_local_server_startup_seconds": 1.1497453000047244,
+        "single_case_browser_render_seconds": null
+      },
+      "sample_count": 1,
+      "environment_manifest": "evaluation_registry/phase20_dashboard_environment.json",
+      "scope": "CPU_LOCAL_ENGINEERING_NOT_REAL_TIME_AML",
+      "null_reason": "Browser timing not measured; AppTest is not a browser benchmark.",
+      "original_measurements_preserved": true,
+      "startup_definition": "Process creation to successful localhost HTTP health probe; not browser render."
+    }
+  }
+}

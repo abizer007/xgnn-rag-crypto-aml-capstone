@@ -1,0 +1,33 @@
+schema_version: 1.0.0
+dashboard_id: phase20-provisional-v1
+phase19_manifest: evaluation_registry/phase19_resume_manifest.json
+phase19_manifest_sha256: b92b9213e668e1eee8ec1f61d8d99e5d7cff536f4072acb123fd1a9aaa24fe83
+integration_config: configs/integration/phase19_provisional_v1.yaml
+integration_fingerprint: 93838581e8463ec670ca36d49bb41043c08522dd716628a9711583367184e0dc
+allowed_package_statuses:
+- PARTIAL_PROVIDER_BLOCKED
+- COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES
+data_root: data/investigations/phase19-provisional-v1-locked
+fixture_root: tests/fixtures/phase20
+expected_case_count: 18
+dataset_counts:
+  ethereum: 6
+  elliptic2: 6
+  amlsim: 6
+graph_limits:
+  max_nodes: 100
+  max_edges: 200
+  layout: SORTED_CIRCULAR_DETERMINISTIC
+  layout_seed: 0
+  overflow: REJECT_VISUALIZATION_ONLY
+timeline_limits:
+  max_events: 200
+export_policy: APPROVED_REDACTED_PROJECTION_JSON_AND_MARKDOWN
+feedback_policy: LOCAL_APPEND_ONLY_NOT_SCIENTIFIC_LABEL
+review_policy: LOCAL_WORKFLOW_ONLY
+prototype_banner: true
+offline_only: true
+telemetry_disabled: true
+fingerprint: cea7a494f03ddc4e9752dae852dcfdf57da9c86ad9f41d56e16b9ee9005e671b
+source_registry: knowledge_registry/phase12_v2_sources.json
+source_registry_sha256: c685d489be0391cab2aa328df01891c02a01ad52e1e1aec2dd0c41b43a51b0b5

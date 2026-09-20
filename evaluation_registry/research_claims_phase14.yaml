@@ -1,0 +1,33 @@
+schema_version: 1.0.0
+snapshot_fingerprint: b40d2fa2c56e9de273997aecc76c03a6e71117b862dac2ac02f26b6b24c3c713
+claims:
+- id: C14-1
+  claim: A citation-preserving dense pipeline was constructed over the frozen corpus.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested
+- id: C14-2
+  claim: Exact dense, lexical and hybrid retrieval share deterministic provenance.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested
+- id: C14-3
+  claim: Authority, jurisdiction and dates constrain retrieval without changing evidence.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested
+- id: C14-4
+  claim: A cross-encoder reranks bounded candidates while retaining citations.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested
+- id: C14-5
+  claim: The stack is frozen before relevance evaluation.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested
+- id: C14-6
+  claim: FAISS and Chroma support the canonical embedding corpus.
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: evaluation_registry/phase14_evidence.json
+  scope: Engineering implementation only; retrieval quality untested

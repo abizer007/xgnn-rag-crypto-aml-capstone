@@ -1,0 +1,34 @@
+schema_version: 1.0.0
+scope: ENGINEERING_ONLY
+claims:
+- id: C20-1
+  claim: Frozen package content is projected without recomputing scientific evidence
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+- id: C20-2
+  claim: Display types separate saved risk, governance, explanation and source provenance
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+- id: C20-3
+  claim: Unavailable content stays explicit and never becomes a replacement score
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+- id: C20-4
+  claim: Evidence retains source metadata and candidate historical status
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+- id: C20-5
+  claim: Append-only workflow feedback and redacted export preserve scientific packages
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+- id: C20-6
+  claim: Automated view-model contracts are reproducible; actual UI testing is separately
+    gated
+  status: SUPPORTED_IMPLEMENTATION
+  evidence: tests/test_phase20.py
+excluded_claims:
+- investigator effectiveness
+- human usability
+- production readiness
+- regulatory compliance
+- real-world crime detection

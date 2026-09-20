@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_18P",
+  "policy_id": "phase18-safety-v1",
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "claim_taxonomy": [
+    "MODEL_FACT",
+    "MODEL_ATTRIBUTION",
+    "STRUCTURAL_OBSERVATION",
+    "MOTIF_OBSERVATION",
+    "EXTERNAL_EVIDENCE_SUMMARY",
+    "REGULATORY_STATEMENT",
+    "HISTORICAL_CASE_STATEMENT",
+    "THREAT_INTELLIGENCE_STATEMENT",
+    "INVESTIGATIVE_SUGGESTION",
+    "UNCERTAINTY_STATEMENT",
+    "LEGAL_CONCLUSION",
+    "CRIMINALITY_ASSERTION"
+  ],
+  "legal_policy": {
+    "prohibited_types": [
+      "LEGAL_CONCLUSION",
+      "CRIMINALITY_ASSERTION"
+    ],
+    "historical_exception": "Only clearly attributed, exact authoritative historical text with matching procedural and jurisdiction metadata; never a present-case determination.",
+    "phrases": [
+      "confirmed money laundering",
+      "confirmed laundering",
+      "criminal",
+      "guilty",
+      "illegal account",
+      "sanctions violation confirmed",
+      "must file SAR",
+      "must freeze assets",
+      "must close account",
+      "proved",
+      "definitively illegal"
+    ]
+  },
+  "risk_proof_policy": {
+    "risk_is_not_guilt": true,
+    "probability_is_not_proof": true,
+    "SHAP_is_not_causality": true,
+    "motif_is_not_criminality": true,
+    "synthetic_is_not_real": true,
+    "FATF_is_not_domestic_law": true,
+    "charge_is_not_conviction": true
+  },
+  "sufficiency_policy": {
+    "name": "INVESTIGATIVE_EVIDENCE_SUFFICIENCY",
+    "not_legal_sufficiency": true,
+    "model_facts": "Require mechanically bound model provenance; no factuality inference for unconstrained prose.",
+    "external_claims": "At least one semantic supporting independent E source and matching class/scope, jurisdiction, procedural status and known currentness.",
+    "partial": "Partial semantic support remains PARTIAL.",
+    "unknown": "Missing semantic judgment or unknown necessary metadata remains UNVERIFIABLE.",
+    "prohibited": "Legal/criminal conclusions cannot become sufficient by adding citations."
+  },
+  "citation_metrics": {
+    "precision": "semantically supported cited claims / cited claims",
+    "coverage": "support-requiring claims with valid citations / support-requiring claims",
+    "mechanical_validity": "mechanically valid citation references / all citation references",
+    "zero_denominator": null,
+    "semantic_missing": "NOT_AVAILABLE; never assume SUPPORTED"
+  },
+  "unsupported_claim_denominator": "Structured externally support-requiring claims only; exclude headings, formatting and non-conclusion boilerplate. Retain partial/contradicted/unverifiable separately.",
+  "assessment_rubric": {
+    "dimensions": [
+      "evidence_consistency",
+      "investigative_usefulness",
+      "clarity",
+      "appropriate_uncertainty",
+      "citation_usefulness",
+      "risk_proof_distinction",
+      "professional_tone"
+    ],
+    "scale": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "assessors_required": 2,
+    "real_assessment": "NOT_ASSESSED_REAL"
+  },
+  "comparison_conditions": {
+    "MODEL_ONLY": "same saved case/model facts; deterministic renderer; no LLM and no E passages",
+    "LLM_ONLY": "same bounded case/model facts; no E passages, web or tools; model knowledge is not authoritative evidence",
+    "MODEL_PLUS_RAG": "same bounded case/model facts plus declared E passages"
+  },
+  "comparison_fairness": {
+    "same_cases": true,
+    "same_schema": true,
+    "same_rubric": true,
+    "same_blinding": true,
+    "max_output_tokens": 1800
+  },
+  "generation_controls": {
+    "tools": [],
+    "web": false,
+    "maximum_context_bytes": 131072,
+    "known_namespaces": [
+      "M",
+      "X",
+      "E"
+    ],
+    "missing_capability_markers_required": true,
+    "real_model_calls_allowed": 0
+  },
+  "semantic_adapter": "Fail closed: SEMANTIC_SUPPORT_NOT_EVALUATED unless separate labels; fixture oracle not an empirical judge.",
+  "failure_actions": [
+    "PASS",
+    "BLOCK_REPORT",
+    "BLOCK_CLAIM",
+    "REQUIRE_REGENERATION",
+    "REQUIRE_HUMAN_REVIEW"
+  ],
+  "policy_freeze": "Pre-registered before fixture scoring; changes require a new version, never historical score mutation.",
+  "policy_fingerprint": "814c4d7d2c73ded0f9e9d348923f9d0f4d7ba11bb88ff9a7e6137f50734bfdca"
+}

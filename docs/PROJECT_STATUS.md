@@ -1,7 +1,7 @@
-# Project Status Moved to the Repository Root
+# Project status compatibility page
 
-The canonical current status snapshot is [`../PROJECT_STATUS.md`](../PROJECT_STATUS.md).
+The canonical current status is maintained at the repository root: [PROJECT_STATUS.md](../PROJECT_STATUS.md).
 
-This compatibility page preserves historical links from phase handoffs and external references.
-The root status is derived from the validated master ledger and points to the current Phase 9A
-evidence gate.
+The current checkpoint is **Phase 21 — `EVAL-PATH-2 — PARTIAL_PREDICTIVE_EVALUATION_COMPUTE_OR_DATA_BLOCKED`**. See the [Phase 21 report](phase_21_report.md) and [verification](phase_21_verification.md) for exact evidence, artifact bindings, limitations, and reproduction commands.
+
+Historical phase reports remain available in this directory and preserve the status language that was valid when each phase was handed off. They must not be read as a replacement for the root status or the Phase 21 report.

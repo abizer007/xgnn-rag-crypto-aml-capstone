@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "binding": "af38422525e52ef705d85437908c9286622ba45fd9c1883b6b5699f3aac091e0",
+  "faiss": {
+    "type": "IndexFlatIP",
+    "metric": "cosine_via_normalized_inner_product",
+    "vector_count": 603,
+    "dimension": 768,
+    "sha256": "32db7b9d9b55062d6c78c8d77934c0bd021fdcc3c6356723cac9352d0661b174",
+    "bytes": 1852461,
+    "build_seconds": 0.0454133000002912,
+    "oracle_mismatches": 0
+  },
+  "chroma": {
+    "count": 603,
+    "embedding_function": null,
+    "documents_stored": false,
+    "metric": "cosine",
+    "metadata_fields": [
+      "source_id",
+      "source_sha256",
+      "metadata_json",
+      "anchor_ids_json",
+      "authority",
+      "authority_type",
+      "jurisdiction",
+      "source_kind",
+      "publication_date",
+      "currentness",
+      "procedural_status"
+    ],
+    "fingerprint": "f31171596020635817948eebee458f50161e13a9978f41ec64379c416770e4ff",
+    "bytes": 7309476
+  },
+  "bm25": {
+    "document_count": 603,
+    "token_count": 184363,
+    "vocabulary_size": 8479,
+    "mean_document_length": 305.742951907131,
+    "parameters": {
+      "k1": 1.5,
+      "b": 0.75,
+      "epsilon": 0.25
+    },
+    "tokenizer": "[^\\W_]+(?:[/-][^\\W_]+)*",
+    "fingerprint": "ea726982896b0d3f2137659bf988c3ba87da4b2c23d13b46088f74edb5eeabe1"
+  },
+  "local_files": {
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy": {
+      "sha256": "1cb8f48325f8f0f8025ed4477a04cf9b1955e587a72d82f39f43b6651556be01",
+      "bytes": 1852544
+    },
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/exact.faiss": {
+      "sha256": "32db7b9d9b55062d6c78c8d77934c0bd021fdcc3c6356723cac9352d0661b174",
+      "bytes": 1852461
+    },
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/bm25.json": {
+      "sha256": "de959e808b9d141292480534976a2560e8b685dc70f38b7a563a99e4c9c4debc",
+      "bytes": 2889267
+    }
+  }
+}

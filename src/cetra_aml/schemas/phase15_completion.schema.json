@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase15_completion/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "artifact_bindings", "decision", "readiness", "task_statuses", "ledger", "validation"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "artifact_bindings": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "decision": {"const": "QUERY-PATH-2 — READY_WITH_GRAPH_EXPLANATION_GAP"},
+    "readiness": {"const": "READY"},
+    "task_statuses": {"type": "object", "minProperties": 9, "maxProperties": 9, "required": ["P094", "P095", "P096", "P097", "P098", "P099", "P100", "P101", "P102"], "properties": {"P096": {"const": "partial"}}, "additionalProperties": {"const": "complete"}},
+    "ledger": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "validation": {"type": "object"}
+  }
+}

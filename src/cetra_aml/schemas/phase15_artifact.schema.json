@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase15_artifact/1.0.0",
+  "title": "Phase 15 capability-aware artifact envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "kind", "payload"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "kind": {"enum": ["cases", "queries", "routes", "capabilities", "templates", "snapshot", "firewall", "scope", "results", "pool", "private_pool", "leakage", "hypotheses", "claims"]},
+    "payload": {"type": ["object", "array"]}
+  },
+  "allOf": [
+    {"if": {"properties": {"kind": {"const": "queries"}}}, "then": {"properties": {"payload": {"type": "array", "minItems": 1, "items": {"type": "object", "additionalProperties": false, "required": ["query_id", "case_id", "dataset", "family", "template_version", "text", "text_hash", "structured"], "properties": {"query_id": {"type": "string"}, "case_id": {"type": "string"}, "dataset": {"enum": ["ethereum", "elliptic2", "amlsim"]}, "family": {"enum": ["P094", "P095", "P097", "P098", "P099"]}, "template_version": {"const": "1.0.0"}, "text": {"type": "string", "minLength": 1}, "text_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "structured": {"type": "object"}}}}}}},
+    {"if": {"properties": {"kind": {"const": "cases"}}}, "then": {"properties": {"payload": {"type": "object", "required": ["records", "ground_truth_label_used_for_selection", "future_relevance_used_for_selection", "source_bindings"], "properties": {"records": {"type": "array", "minItems": 18, "maxItems": 18}, "ground_truth_label_used_for_selection": {"const": false}, "future_relevance_used_for_selection": {"const": false}, "source_bindings": {"type": "object"}}}}}},
+    {"if": {"properties": {"kind": {"const": "pool"}}}, "then": {"properties": {"payload": {"type": "object", "required": ["status", "judgment_count", "records"], "properties": {"status": {"const": "JUDGMENTS_NOT_STARTED"}, "judgment_count": {"const": 0}, "records": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["candidate_id", "query_id", "query_text", "local_evidence_reference", "source_authority", "publication_date", "currentness"], "properties": {"candidate_id": {"type": "string"}, "query_id": {"type": "string"}, "query_text": {"type": "string"}, "local_evidence_reference": {"type": "object"}, "source_authority": {"type": "string"}, "publication_date": {"type": "string"}, "currentness": {"type": "string"}}}}}}}}}
+  ]
+}

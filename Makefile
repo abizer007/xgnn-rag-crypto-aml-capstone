@@ -5,7 +5,7 @@ else
 PYTHON ?= .venv/bin/python
 endif
 
-.PHONY: install format format-check lint typecheck test validate-plan validate-datasets validate-evidence smoke all data-list data-status validate-data-contracts validate-data-fixtures test-data test-data-integration dataset-cards phase2-report validate-phase2 phase2-check dataset-catalog validate-phase3 test-phase3 phase3-check phase3-amlsim validate-phase4 test-phase4 phase4-smoke validate-phase5 test-phase5 phase5-check phase5-amlsim validate-phase6 test-phase6 phase6-check phase6-amlsim validate-phase7 test-phase7 phase7-check phase7-amlsim validate-phase8 test-phase8 phase8-check phase8-amlsim validate-multidata-a multidata-a-check multidata-a-local validate-multidata-b test-multidata-b multidata-b-check multidata-b-local validate-multidata-c test-multidata-c multidata-c-check multidata-c-freeze validate-multidata-d test-multidata-d multidata-d-check validate-phase9a test-phase9a phase9a-check
+.PHONY: install format format-check lint typecheck test validate-plan validate-datasets validate-evidence smoke all data-list data-status validate-data-contracts validate-data-fixtures test-data test-data-integration dataset-cards phase2-report validate-phase2 phase2-check dataset-catalog validate-phase3 test-phase3 phase3-check phase3-amlsim validate-phase4 test-phase4 phase4-smoke validate-phase5 test-phase5 phase5-check phase5-amlsim validate-phase6 test-phase6 phase6-check phase6-amlsim validate-phase7 test-phase7 phase7-check phase7-amlsim validate-phase8 test-phase8 phase8-check phase8-amlsim validate-multidata-a multidata-a-check multidata-a-local validate-multidata-b test-multidata-b multidata-b-check multidata-b-local validate-multidata-c test-multidata-c multidata-c-check multidata-c-freeze validate-multidata-d test-multidata-d multidata-d-check validate-phase9a test-phase9a phase9a-check validate-mda-e test-mda-e mda-e-check
 
 install:
 	$(BOOTSTRAP_PYTHON) -m venv .venv
@@ -202,9 +202,35 @@ multidata-d-check: format-check lint typecheck test validate-plan validate-datas
 validate-phase9a:
 	$(PYTHON) scripts/validate_phase9a.py
 
+validate-mda-e:
+	$(PYTHON) scripts/validate_mda_e.py
+
+test-mda-e:
+	$(PYTHON) -m pytest tests/test_mda_e.py -q
+
 test-phase9a:
 	$(PYTHON) -m pytest tests/test_phase9a.py -q
 
 phase9a-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d validate-phase9a smoke
 
-all: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d validate-phase9a smoke
+mda-e-check: format-check lint typecheck test validate-plan validate-datasets validate-evidence validate-phase2 dataset-catalog validate-phase3 validate-phase4 validate-phase5 validate-phase6 validate-phase7 validate-phase8 validate-multidata-a validate-multidata-b validate-multidata-c validate-multidata-d validate-phase9a validate-mda-e test-mda-e smoke
+
+validate-mda-f:
+	$(PYTHON) scripts/validate_mda_f.py
+
+test-mda-f:
+	$(PYTHON) -m pytest tests/test_mda_f.py -q
+
+mda-f-check: mda-e-check validate-mda-f test-mda-f
+
+all: mda-f-check
+
+.PHONY: validate-phase20 test-phase20 dashboard-phase20
+validate-phase20:
+	$(PYTHON) scripts/validate_phase20.py
+
+test-phase20:
+	$(PYTHON) -m pytest tests/test_phase20.py tests/test_phase20_app.py -q
+
+dashboard-phase20:
+	$(PYTHON) scripts/run_phase20_dashboard.py --real-local

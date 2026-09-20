@@ -1,0 +1,29 @@
+{
+  "hypotheses": {
+    "H11.1": {
+      "finding": "Neither calibrator improves Ethereum crossfit Brier.",
+      "status": "NOT_SUPPORTED"
+    },
+    "H11.2": {
+      "finding": "Elliptic2 topology-free Platt improves validation and test Brier.",
+      "status": "SUPPORTED_CANONICAL_ASSESSMENT"
+    },
+    "H11.3": {
+      "finding": "Restricted to topology-free Platt: test probability quality improves with unchanged ranking; not universal.",
+      "status": "SUPPORTED_CANONICAL_ASSESSMENT"
+    },
+    "H11.4": {
+      "finding": "Retained quality alone cannot establish benefit when abstention removes rare positives; policy-specific diagnostics only.",
+      "status": "INCONCLUSIVE"
+    },
+    "H11.5": {
+      "finding": "All reported frozen-threshold scenarios exceed analytical random-review expectation at the same realized alert count.",
+      "status": "SUPPORTED_CANONICAL_ASSESSMENT"
+    },
+    "H11.6": {
+      "finding": "Deterministic hashes, thresholds, case replay and schema tests; no deployment claim.",
+      "status": "SUPPORTED_SINGLE_PROTOCOL"
+    }
+  },
+  "schema_version": "1.0.0"
+}

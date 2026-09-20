@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "binding": "af38422525e52ef705d85437908c9286622ba45fd9c1883b6b5699f3aac091e0",
+  "token_audit": {
+    "count": 603,
+    "min": 8,
+    "mean": 437.38640132669985,
+    "median": 544.0,
+    "p95": 820.5999999999999,
+    "max": 1249,
+    "maximum_allowed": 8192,
+    "truncation_count": 0
+  },
+  "norms": {
+    "rows": 603,
+    "dimension": 768,
+    "nan_count": 0,
+    "inf_count": 0,
+    "zero_vectors": 0,
+    "mean_pre_norm": 1.0,
+    "min_pre_norm": 0.9999998807907104,
+    "max_pre_norm": 1.0000001192092896,
+    "post_norm_max_error": 1.1920928955078125e-07
+  },
+  "embedding_seconds": 23.528250299999854,
+  "chunks_per_second": 25.628765093509895,
+  "query_encoding_seconds": [
+    0.13367809999999736,
+    0.020421900000201276,
+    0.020903399999951944,
+    0.022217999999611493,
+    0.019958100000167178,
+    0.02666799999997238,
+    0.02410490000011123,
+    0.02027860000043802
+  ],
+  "determinism_max_abs_delta": 0.0,
+  "hardware": {
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "torch": "2.8.0+cu128",
+    "cuda_runtime": "12.8",
+    "dtype": "float32",
+    "batch_size": 4,
+    "oom_count": 0,
+    "backoffs": [],
+    "model_calls": 11,
+    "seconds": 24.4167223999998,
+    "peak_allocated_bytes": 867504640,
+    "peak_reserved_bytes": 1017118720
+  },
+  "chunk_order_sha256": "e0b235e1cf59851fe058374d2578d46ba7ff5d558fe1df1c6a1da306b0446bc4",
+  "files": {
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy": "1cb8f48325f8f0f8025ed4477a04cf9b1955e587a72d82f39f43b6651556be01",
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/smoke_queries.npy": "4b7dff6ef45a0212fb03dfc1749fffa2e51b9455e106d7a15ac20ed9b3571a07",
+    "data/knowledge/phase14-retrieval-v1-2026-09-06/chunk_order.json": "82c84986ee190a54723d4fa2987e85a7ca913824359630fcc0c3bfd438dd0b5a"
+  }
+}

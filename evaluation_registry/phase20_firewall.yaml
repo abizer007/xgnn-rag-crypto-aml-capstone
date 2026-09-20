@@ -1,0 +1,27 @@
+schema_version: 1.0.0
+scope: PHASE20_DASHBOARD_RUNTIME_AND_TESTS
+prohibited_actions:
+  phase16_human_labels_accessed: false
+  phase16_qrels_accessed: false
+  predictive_training: false
+  predictive_inference: false
+  SHAP_recomputation: false
+  calibration_refit: false
+  retrieval_inference: false
+  LLM_generation: false
+  external_network_calls: false
+  raw_dataset_fallback: false
+  ground_truth_labels_displayed: false
+  feedback_used_as_ground_truth: false
+  Phase21_tasks_executed: false
+evidence: AppTest remote connect/DNS guards, loopback server audit guard and bounded
+  smoke receipts; package installation is the explicit 2026-09-16 network exception.
+  No browser-network audit claimed.
+ui_rendering_verified: true
+runtime_closure:
+  authorized_on: '2026-09-16'
+  package_install_network_only: true
+  scientific_external_network_calls: false
+  environment: .venv-dashboard
+  telemetry_disabled: true
+  server_address: 127.0.0.1

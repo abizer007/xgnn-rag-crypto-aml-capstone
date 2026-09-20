@@ -1,0 +1,30 @@
+schema_version: 1.0.0
+sprint_id: MDA_E
+allowed_statuses:
+- SUPPORTED_SINGLE_SEED
+- SUPPORTED_MULTI_SEED
+- NOT_SUPPORTED
+- INCONCLUSIVE
+- BLOCKED_DATA
+- BLOCKED_COMPUTE
+- NOT_APPLICABLE
+hypotheses:
+  HME.1:
+    statement: Native source attributes improve Elliptic2 discrimination over the topology-limited baseline.
+    status: SUPPORTED_SINGLE_SEED
+  HME.2:
+    statement: Real graph topology adds material utility beyond attributes alone.
+    status: NOT_SUPPORTED
+  HME.3:
+    statement: Real graph topology adds material utility beyond the no-edge control.
+    status: NOT_SUPPORTED
+  HME.4:
+    statement: Real graph topology adds material utility beyond shuffled topology.
+    status: NOT_SUPPORTED
+  HME.5:
+    statement: Native edge attributes provide incremental utility beyond node-only graph evidence.
+    status: SUPPORTED_SINGLE_SEED
+  HME.6:
+    statement: Disk-backed bounded one-hop context is computationally feasible at the registered scale.
+    status: SUPPORTED_MULTI_SEED
+evidence_scope: MDA_E_VALIDATION_ONLY_TEST_NOT_ACCESSED

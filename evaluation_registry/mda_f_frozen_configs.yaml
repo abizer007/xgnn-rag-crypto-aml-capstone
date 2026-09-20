@@ -1,0 +1,163 @@
+schema_version: 1.0.0
+sprint_id: MDA_F
+status: FROZEN
+freeze_timestamp: '2026-09-05T04:34:47.527686+00:00'
+selection_partition: DEVELOPMENT_VALIDATION_ONLY
+test_influence: false
+candidate_selection_rule: F1_NODE_EDGE_IF_EDGE_ATTRIBUTE_RULE_PASSES_ELSE_F1_NODE_ONLY
+candidates:
+- candidate_id: F0
+  implementation_model_class: HistGradientBoostingClassifier
+  scientific_display_name: Feature HGB
+  development_evidence_ids:
+  - MDA_E_FEATURE_ONLY_SEED_42
+  configuration:
+    role: feature_only
+    model: histogram_gradient_boosting
+    feature_view: bounded_context_native_node_edge_mean_std_min_max
+    seed: 42
+    threshold: 0.5
+    model_parameters:
+      learning_rate: 0.08
+      max_iter: 200
+      max_leaf_nodes: 31
+      l2_regularization: 1.0
+  artifact:
+    path: artifacts/mda_e/checkpoints/feature_only-hgb.joblib
+    sha256: cca9d73e26ef044cd08e5092d3c0c94feb24f7ac1cdc716c38029ee1146fb5fc
+    bytes: 585833
+  configuration_fingerprint: 17f992acf18c7a5cad07090cc37c6f27c2bb831144eccec84f65a8bb38614a5a
+  configuration_id: mda-f-17f992acf18c7a5c
+- candidate_id: F1
+  implementation_model_class: SparseSubgraphClassifier
+  scientific_display_name: Topology-Free Node Context Encoder
+  development_evidence_ids:
+  - MDA_F_NODE_ONLY_NONE_THREE_SEEDS
+  - MDA_F_EDGE_ISOLATION
+  configuration:
+    role: node_only
+    model: graphsage_implementation_no_cross_node_propagation
+    topology_control: none
+    scientific_topology_state: NO_CROSS_NODE_MESSAGE_PASSING
+    feature_view: node_native_bounded_context
+    seed: 42
+    threshold: 0.5
+    model_parameters:
+      hidden_dim: 48
+      layers: 2
+      epochs: 3
+      batch_size: 1024
+      learning_rate: 0.001
+      dropout: 0.1
+  artifact:
+    path: artifacts/mda_f/checkpoints/node_only-none-s42.pt
+    sha256: e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7
+    bytes: 76117
+  configuration_fingerprint: ec2083846bd1b088b07b282ae0342133d26b65d33623a00ca0d20404f7c7822f
+  configuration_id: mda-f-ec2083846bd1b088
+validation_prediction_artifacts:
+- path: artifacts/mda_f/predictions/f0-validation.npz
+  sha256: c9f203818c8e46f13b686baeba01eecaa613c300d390ece6dfa802cfc48d9a20
+  bytes: 1156251
+  candidate_id: F0
+  partition: validation
+  partition_provenance: elliptic2_subgraph_random_v1:validation
+  split_fingerprint: f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c
+  rows: 18271
+  hashed_identifiers: true
+  raw_identifiers_exported: false
+  labels_binary: true
+  scores_finite: true
+  prediction_origin: validation
+  model_fit_partition: train
+  in_sample: false
+  appropriate_for_calibration_fitting: true
+  model_fingerprint: cca9d73e26ef044cd08e5092d3c0c94feb24f7ac1cdc716c38029ee1146fb5fc
+- path: artifacts/mda_f/predictions/f1-validation.npz
+  sha256: 773760afe2daeb97b8a006f14913e27099d8aef8de2ab2a146ae82e93a9089c7
+  bytes: 1030900
+  candidate_id: F1
+  partition: validation
+  partition_provenance: elliptic2_subgraph_random_v1:validation
+  split_fingerprint: f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c
+  rows: 18271
+  hashed_identifiers: true
+  raw_identifiers_exported: false
+  labels_binary: true
+  scores_finite: true
+  prediction_origin: validation
+  model_fit_partition: train
+  in_sample: false
+  appropriate_for_calibration_fitting: true
+  model_fingerprint: e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7
+train_prediction_artifacts:
+- path: artifacts/mda_f/predictions/f0-train.npz
+  sha256: b2dfd51a48ea06ea2e14b09118ac8e10c838b8967b86344c0ae242409768cc6c
+  bytes: 5390864
+  candidate_id: F0
+  partition: train
+  partition_provenance: elliptic2_subgraph_random_v1:train
+  split_fingerprint: f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c
+  rows: 85266
+  hashed_identifiers: true
+  raw_identifiers_exported: false
+  labels_binary: true
+  scores_finite: true
+  prediction_origin: train
+  model_fit_partition: train
+  in_sample: true
+  appropriate_for_calibration_fitting: false
+  model_fingerprint: cca9d73e26ef044cd08e5092d3c0c94feb24f7ac1cdc716c38029ee1146fb5fc
+- path: artifacts/mda_f/predictions/f1-train.npz
+  sha256: a8ca796e4852cb55abbb8bd349784dd3112a224a8abcb1fe3fcfebc25709651a
+  bytes: 4804796
+  candidate_id: F1
+  partition: train
+  partition_provenance: elliptic2_subgraph_random_v1:train
+  split_fingerprint: f558075bbacfe9c3f8360cc3bdf26d020569cf5ab72ebfcf9c3cb4492a94da6c
+  rows: 85266
+  hashed_identifiers: true
+  raw_identifiers_exported: false
+  labels_binary: true
+  scores_finite: true
+  prediction_origin: train
+  model_fit_partition: train
+  in_sample: true
+  appropriate_for_calibration_fitting: false
+  model_fingerprint: e7252875ce605cbe1ee4b3e4149692a691605048821632089f5f2e9689f6a2b7
+train_oof_predictions:
+  status: UNAVAILABLE_NOT_RETROFIT_IN_MDA_F
+  reason: Existing models were not trained under a cross-fitting protocol.
+configuration_file: configs/models/mda_f/canonical.yaml
+configuration_file_sha256: 26df25539afc20b5053b02fa834b4806b466bb3a9c3b24b3f065f07ca6f08de5
+preprocessing_fingerprint: 560039c5ded86c96283a0f0512cf1dc7c0a21cd03df951c4996698c0e2ee35c5
+packed_cache_fingerprint: b56cde01b316dd2b395654430fd1e402946ea5d5ae1ed30c3da0f8ed0af78920
+context_fingerprint: 7fa950fa7f9293288ea15318f0d9fd29210c1fb8861af856e3a62009185ae616
+index_fingerprint: e21081c98ae2e33f03e5d4754f411ce846bd3b87c51d96c770107fb43fce3419
+representation_audit_fingerprint: 76bdb5c03a5ac111bc0b05570f23156fe76ffd60494a9a70fbc942a94bdd77df
+provenance_audit_fingerprint: 04e1a14a375f62aca3eeefa390f2cd61f8819c0e2e65c9d94694cfc1728cf6c9
+edge_isolation_fingerprint: 4a601ab2b5cd90d04ce15f2d62d43f7f9d036cb39eced3783920ca8b1fe2eb0c
+test_exposure_fingerprint: 25849f7d52b617657826f8c865238e567bf703d6c02b5ec1cfc140efb31cb595
+historical_file_checksums:
+  evaluation_registry/mda_e_artifact_registry.yaml: fb9be0a8c9e8d25092b52bb2c879d9a4d225955bfd5d576b5308979a14b93202
+  evaluation_registry/mda_e_component_incidence_manifest.json: 6f137dc5a0ad7be6a5ce09bb233ade81aa04a87f547a0865866f556e7e8b3ffc
+  evaluation_registry/mda_e_compute_completion.json: 9e49b59709fa10c3ab53ba07e681467afb7cee6ccdcad45d245bc8e3bae5c461
+  evaluation_registry/mda_e_context_manifest.json: 461863355d505f6b0cc9b728a052706417e4c04668c2e2fd5264915d60a9514b
+  evaluation_registry/mda_e_development_progress.yaml: 3d172b3142650c418e789c75e92e942a3c63d8d23922413ecccdefeeb2ef8586
+  evaluation_registry/mda_e_elliptic2_feature_registry.yaml: a4028063d24b445b851245cc6e009a4708fafa5681f00e032db04096c52cd60e
+  evaluation_registry/mda_e_evidence.json: 50ec59982490db7757b7c8f3c47a53d8d55eed3b81d4ccedf62cb8c94306212c
+  evaluation_registry/mda_e_fast_path_parity.json: 202ff7f78dd5a9841f3ab6953f58d323343fdba476fdc95d32d046183d9f5283
+  evaluation_registry/mda_e_firewall.yaml: 738f1e3c861348020ca158441776890ba381d656a381bfc23207537b6439339e
+  evaluation_registry/mda_e_graph_utility.json: 792d1887eb22590eb921cfb90bb4a37f813702692d2e9c691a4e42634a4a095e
+  evaluation_registry/mda_e_hypotheses.yaml: 62a7fb8ea457d6511fe7458dc808837d51891a7b3f458273248cf1accf8459a5
+  evaluation_registry/mda_e_index_manifest.json: b207f687b7fee6f3c21e0202f0fcbf130398e48edea20814b043c43b28f25846
+  evaluation_registry/mda_e_packed_cache_manifest.json: a1f14aab84f0ee3683d94c331d5d2ff1553c914ef2c8ef261236ec8150a2886c
+  evaluation_registry/mda_e_performance_profile.json: a3d4a3dd8cd12476256b8bd38e399b538a0e03e95fe64eb8d32dee7cb9278bcb
+  evaluation_registry/mda_e_preprocessing.json: 69f18abb668fd8f34a9ab28dc7638748966ae92874ce9ddc5208ca0153e0db57
+  evaluation_registry/research_claims_mda_e.yaml: c3328701846f535f3972642ee7ed919739911f5bdb833fd85cabf926aa69a981
+  docs/mda_e_compute_optimization.md: f4bb5d587cf751ee1a87004ebb8464a35c715a76bf5ac67def740c95f6d41849
+  docs/mda_e_elliptic2_contract.md: d7f025f0b17087f8ee501a96967e17855a1bdf6fc7674331d8e4307a685ca974
+  docs/mda_e_graph_utility_protocol.md: 3564d54cc14d84d4e81315f0502726ab4a2c09034a1072e51ded0aef46257ddf
+  docs/mda_e_report.md: 06d96abcbda57563e8fea2f34b8097ed2dd1ddcd2d5e8bd7b94d215ac00a6b13
+  configs/models/mda_e/canonical.yaml: b846ff025372a9e4066dd174de67ee706f86ff379041e7a1e309f56d94ae542f
+fingerprint: a910c29e4ae50599c252aa15c7ac50f3ccbd37367c8188e1ac85123d28f29370

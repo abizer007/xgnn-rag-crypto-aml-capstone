@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase18_claim.schema.json",
+  "title": "Phase18 ClaimRecord",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_section": {
+      "type": "string",
+      "minLength": 1
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claim_type": {
+      "enum": [
+        "MODEL_FACT",
+        "MODEL_ATTRIBUTION",
+        "STRUCTURAL_OBSERVATION",
+        "MOTIF_OBSERVATION",
+        "EXTERNAL_EVIDENCE_SUMMARY",
+        "REGULATORY_STATEMENT",
+        "HISTORICAL_CASE_STATEMENT",
+        "THREAT_INTELLIGENCE_STATEMENT",
+        "INVESTIGATIVE_SUGGESTION",
+        "UNCERTAINTY_STATEMENT",
+        "LEGAL_CONCLUSION",
+        "CRIMINALITY_ASSERTION"
+      ]
+    },
+    "reference_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "model_reference_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "requires_external_support": {
+      "type": "boolean"
+    },
+    "legal_risk_class": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk_proof_class": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    }
+  },
+  "required": [
+    "claim_id",
+    "report_section",
+    "statement",
+    "claim_type",
+    "reference_ids",
+    "evidence_ids",
+    "model_reference_ids",
+    "requires_external_support",
+    "legal_risk_class",
+    "risk_proof_class",
+    "source_scope",
+    "verification_status",
+    "schema_version"
+  ]
+}

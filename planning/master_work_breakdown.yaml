@@ -3087,9 +3087,11 @@ tasks:
   - artifact outputs from P059
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P060: Prediction Probability Calibration.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3105,11 +3107,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3134,9 +3137,11 @@ tasks:
   - artifact outputs from P060
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P061: Platt Scaling Integration.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3152,11 +3157,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3182,9 +3188,11 @@ tasks:
   - artifact outputs from P061
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P062: Isotonic Regression Integration.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3200,11 +3208,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3230,9 +3239,11 @@ tasks:
   - artifact outputs from P062
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P063: Reliability and Calibration Analysis.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3248,11 +3259,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3278,9 +3290,11 @@ tasks:
   - artifact outputs from P063
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P064: Confidence-Interval Estimation.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3296,11 +3310,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3326,9 +3341,11 @@ tasks:
   - artifact outputs from P064
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P065: Low-Confidence Abstention Mechanism.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3344,11 +3361,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3374,9 +3392,11 @@ tasks:
   - artifact outputs from P065
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P066: Selective GNN-to-LLM Escalation.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3392,11 +3412,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
   blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  - Actual grounded LLM execution deferred to Phases 17-19
   risks:
   - scope drift
   - leakage
@@ -3422,9 +3444,11 @@ tasks:
   - artifact outputs from P066
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P067: Fixed Alert-Budget Thresholding.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3440,11 +3464,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3470,9 +3495,11 @@ tasks:
   - artifact outputs from P067
   expected_outputs:
   - 'Versioned, reviewable artifact(s) for P068: Investigator Review-Capacity Evaluation.'
-  datasets: []
+  datasets:
+  - ethereum_fraud
+  - elliptic2
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - FROZEN_SCORE_POSTHOC_CPU_GOVERNANCE
   evaluation_metrics:
   - brier_score
   - expected_calibration_error
@@ -3488,11 +3515,12 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_11_report.md
+  - docs/risk_governance_contract.md
+  - evaluation_registry/phase11_evidence.json
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -3532,8 +3560,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3575,8 +3612,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3619,8 +3665,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3663,8 +3718,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3707,8 +3771,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3751,8 +3824,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3795,8 +3877,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3839,8 +3930,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3883,8 +3983,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3927,8 +4036,17 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_12_recovery_report.md
+  - knowledge_registry/phase12_v2_sources.json
+  - knowledge_registry/phase12_v2_snapshot.json
+  - evaluation_registry/phase12_recovery_evidence.json
+  - docs/knowledge_corpus_contract.md
+  - docs/phase_12_report.md
+  - knowledge_registry/phase12_sources.json
+  - knowledge_registry/phase12_snapshot.json
+  - evaluation_registry/phase12_corpus_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -3959,7 +4077,9 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P079: PDF, HTML and Structured-Document Parsing.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - pypdf 6.10.0
+  - stdlib HTMLParser/XML
+  - deterministic SHA-256 manifests
   evaluation_metrics: []
   acceptance_criteria:
   - The deliverable for 'PDF, HTML and Structured-Document Parsing' is versioned, reproducible, reviewed
@@ -3971,11 +4091,25 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_13_report.md
+  - docs/knowledge_preparation_contract.md
+  - knowledge_registry/phase13_normalized_snapshot.json
+  - knowledge_registry/phase13_documents.json
+  - knowledge_registry/phase13_chunks.json
+  - knowledge_registry/phase13_anchors.json
+  - knowledge_registry/phase13_structured_authority.json
+  - knowledge_registry/phase13_chunking_policy.yaml
+  - knowledge_registry/phase13_page_assessment.json
+  - src/cetra_aml/schemas/phase13.schema.json
+  - src/cetra_aml/schemas/phase13_acceptance.schema.json
+  - evaluation_registry/phase13_evidence.json
+  - evaluation_registry/research_claims_phase13.yaml
+  - scripts/build_phase13_corpus.py
+  - scripts/validate_phase13.py
+  - tests/test_phase13.py
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -4003,7 +4137,9 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P080: Document Cleaning and Deduplication.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - pypdf 6.10.0
+  - stdlib HTMLParser/XML
+  - deterministic SHA-256 manifests
   evaluation_metrics: []
   acceptance_criteria:
   - The deliverable for 'Document Cleaning and Deduplication' is versioned, reproducible, reviewed and
@@ -4015,11 +4151,25 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_13_report.md
+  - docs/knowledge_preparation_contract.md
+  - knowledge_registry/phase13_normalized_snapshot.json
+  - knowledge_registry/phase13_documents.json
+  - knowledge_registry/phase13_chunks.json
+  - knowledge_registry/phase13_anchors.json
+  - knowledge_registry/phase13_structured_authority.json
+  - knowledge_registry/phase13_chunking_policy.yaml
+  - knowledge_registry/phase13_page_assessment.json
+  - src/cetra_aml/schemas/phase13.schema.json
+  - src/cetra_aml/schemas/phase13_acceptance.schema.json
+  - evaluation_registry/phase13_evidence.json
+  - evaluation_registry/research_claims_phase13.yaml
+  - scripts/build_phase13_corpus.py
+  - scripts/validate_phase13.py
+  - tests/test_phase13.py
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -4047,7 +4197,9 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P081: AML-Specific Chunking Strategy.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - pypdf 6.10.0
+  - stdlib HTMLParser/XML
+  - deterministic SHA-256 manifests
   evaluation_metrics: []
   acceptance_criteria:
   - The deliverable for 'AML-Specific Chunking Strategy' is versioned, reproducible, reviewed and linked
@@ -4059,11 +4211,25 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_13_report.md
+  - docs/knowledge_preparation_contract.md
+  - knowledge_registry/phase13_normalized_snapshot.json
+  - knowledge_registry/phase13_documents.json
+  - knowledge_registry/phase13_chunks.json
+  - knowledge_registry/phase13_anchors.json
+  - knowledge_registry/phase13_structured_authority.json
+  - knowledge_registry/phase13_chunking_policy.yaml
+  - knowledge_registry/phase13_page_assessment.json
+  - src/cetra_aml/schemas/phase13.schema.json
+  - src/cetra_aml/schemas/phase13_acceptance.schema.json
+  - evaluation_registry/phase13_evidence.json
+  - evaluation_registry/research_claims_phase13.yaml
+  - scripts/build_phase13_corpus.py
+  - scripts/validate_phase13.py
+  - tests/test_phase13.py
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -4091,7 +4257,9 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P082: Page, Section, Jurisdiction and Date Metadata Extraction.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - pypdf 6.10.0
+  - stdlib HTMLParser/XML
+  - deterministic SHA-256 manifests
   evaluation_metrics: []
   acceptance_criteria:
   - The deliverable for 'Page, Section, Jurisdiction and Date Metadata Extraction' is versioned, reproducible,
@@ -4103,11 +4271,25 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_13_report.md
+  - docs/knowledge_preparation_contract.md
+  - knowledge_registry/phase13_normalized_snapshot.json
+  - knowledge_registry/phase13_documents.json
+  - knowledge_registry/phase13_chunks.json
+  - knowledge_registry/phase13_anchors.json
+  - knowledge_registry/phase13_structured_authority.json
+  - knowledge_registry/phase13_chunking_policy.yaml
+  - knowledge_registry/phase13_page_assessment.json
+  - src/cetra_aml/schemas/phase13.schema.json
+  - src/cetra_aml/schemas/phase13_acceptance.schema.json
+  - evaluation_registry/phase13_evidence.json
+  - evaluation_registry/research_claims_phase13.yaml
+  - scripts/build_phase13_corpus.py
+  - scripts/validate_phase13.py
+  - tests/test_phase13.py
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -4135,7 +4317,9 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P083: Knowledge-Corpus Quality Validation.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - pypdf 6.10.0
+  - stdlib HTMLParser/XML
+  - deterministic SHA-256 manifests
   evaluation_metrics: []
   acceptance_criteria:
   - The deliverable for 'Knowledge-Corpus Quality Validation' is versioned, reproducible, reviewed and
@@ -4147,11 +4331,25 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
-  blocking_conditions:
-  - All dependencies complete with artifact evidence
-  - Required access/licence/compute verified where applicable
+  status: complete
+  artifacts:
+  - docs/phase_13_report.md
+  - docs/knowledge_preparation_contract.md
+  - knowledge_registry/phase13_normalized_snapshot.json
+  - knowledge_registry/phase13_documents.json
+  - knowledge_registry/phase13_chunks.json
+  - knowledge_registry/phase13_anchors.json
+  - knowledge_registry/phase13_structured_authority.json
+  - knowledge_registry/phase13_chunking_policy.yaml
+  - knowledge_registry/phase13_page_assessment.json
+  - src/cetra_aml/schemas/phase13.schema.json
+  - src/cetra_aml/schemas/phase13_acceptance.schema.json
+  - evaluation_registry/phase13_evidence.json
+  - evaluation_registry/research_claims_phase13.yaml
+  - scripts/build_phase13_corpus.py
+  - scripts/validate_phase13.py
+  - tests/test_phase13.py
+  blocking_conditions: []
   risks:
   - scope drift
   - leakage
@@ -4179,12 +4377,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P084: Sentence-Transformer Embedding Pipeline.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Sentence-Transformer Embedding Pipeline' is versioned, reproducible, reviewed
     and linked to artifact evidence.
@@ -4195,8 +4397,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4227,12 +4434,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P085: FAISS Vector Index Development.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'FAISS Vector Index Development' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4243,8 +4454,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4275,12 +4491,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P086: ChromaDB Vector Index Alternative.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'ChromaDB Vector Index Alternative' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4291,8 +4511,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4323,12 +4548,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P087: BM25 Lexical Retrieval Baseline.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'BM25 Lexical Retrieval Baseline' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4339,8 +4568,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4371,12 +4605,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P088: Dense Semantic Retrieval Baseline.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Dense Semantic Retrieval Baseline' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4387,8 +4625,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4419,12 +4662,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P089: Hybrid Lexical-Semantic Retrieval.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Hybrid Lexical-Semantic Retrieval' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4435,8 +4682,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4467,12 +4719,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P090: Metadata-Filtered Retrieval.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Metadata-Filtered Retrieval' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4483,8 +4739,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4515,12 +4776,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P091: Jurisdiction-Aware Retrieval.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Jurisdiction-Aware Retrieval' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4531,8 +4796,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4563,12 +4833,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P092: Date- and Version-Aware Retrieval.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Date- and Version-Aware Retrieval' is versioned, reproducible, reviewed and linked
     to artifact evidence.
@@ -4579,8 +4853,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4610,12 +4889,16 @@ tasks:
   - 'Versioned, reviewable artifact(s) for P093: Cross-Encoder Reranking.'
   datasets: []
   models_or_tools:
-  - PENDING_PHASE_IMPLEMENTATION
+  - sentence-transformers
+  - FAISS IndexFlatIP
+  - ChromaDB
+  - BM25Okapi
+  - pretrained cross-encoder
   evaluation_metrics:
-  - recall_at_k
-  - precision_at_k
-  - mrr
-  - ndcg
+  - index_integrity
+  - citation_lineage
+  - backend_parity
+  - engineering_latency
   acceptance_criteria:
   - The deliverable for 'Cross-Encoder Reranking' is versioned, reproducible, reviewed and linked to artifact
     evidence.
@@ -4626,8 +4909,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_14_report.md
+  - docs/retrieval_contract.md
+  - evaluation_registry/phase14_evidence.json
+  - knowledge_registry/phase14_retrieval_snapshot.json
+  - scripts/validate_phase14.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4674,8 +4962,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4722,8 +5015,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4770,8 +5068,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4818,8 +5121,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4866,8 +5174,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4914,8 +5227,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -4962,8 +5280,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5010,8 +5333,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5058,8 +5386,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/retrieval_query_contract.md
+  - docs/phase_15_report.md
+  - knowledge_registry/phase15_query_snapshot.json
+  - evaluation_registry/phase15_retrieval_results.json
+  - scripts/validate_phase15.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5394,9 +5727,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5442,9 +5781,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5490,9 +5835,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5538,9 +5889,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5586,9 +5943,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5634,9 +5997,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5682,9 +6051,15 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_17_report.md
+  - docs/grounded_report_contract.md
+  - evaluation_registry/phase17_evidence.json
+  - knowledge_registry/phase17_plan.json
   blocking_conditions:
+  - PHASE17_PARALLEL_ENGINEERING_ONLY; final Phase16 retriever replay pending
+  - Quality metrics in this canonical ledger are deferred to Phase18; not measured here
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
   risks:
@@ -5730,8 +6105,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5777,8 +6158,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5825,8 +6212,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5872,8 +6265,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5920,8 +6319,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -5968,8 +6373,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6016,8 +6427,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6064,8 +6481,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6112,8 +6535,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6160,8 +6589,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6208,8 +6643,14 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_18_report.md
+  - docs/report_safety_contract.md
+  - docs/report_assessment_contract.md
+  - knowledge_registry/phase18_policy_registry.yaml
+  - evaluation_registry/phase18_fixture_results.json
+  - evaluation_registry/phase18_evidence.json
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6256,8 +6697,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6304,8 +6750,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6352,8 +6803,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6400,8 +6856,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6448,8 +6909,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6496,8 +6962,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6544,8 +7015,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6592,8 +7068,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6640,8 +7121,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6688,8 +7174,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6736,8 +7227,13 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - docs/phase_19_report.md
+  - docs/cetra_aml_integration_contract.md
+  - evaluation_registry/phase19_evidence.json
+  - evaluation_registry/phase19_batch_manifest.json
+  - tests/test_phase19.py
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6784,8 +7280,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6832,8 +7331,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6880,8 +7382,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6928,8 +7433,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -6976,8 +7484,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7024,8 +7535,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7071,8 +7585,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7119,8 +7636,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7167,8 +7687,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7215,8 +7738,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7262,8 +7788,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7310,8 +7839,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7358,8 +7890,11 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase20_evidence.json
+  - evaluation_registry/phase20_requirements.json
+  - docs/phase_20_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7405,8 +7940,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7452,8 +7989,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7499,8 +8038,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7545,8 +8086,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7592,8 +8135,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7639,8 +8184,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7686,8 +8233,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7735,8 +8284,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7784,8 +8335,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7832,8 +8385,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7880,8 +8435,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7928,8 +8485,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -7976,8 +8535,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -8024,8 +8585,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -8072,8 +8635,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: partial
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -8120,8 +8685,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -8168,8 +8735,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable
@@ -8216,8 +8785,10 @@ tasks:
   owner_role: PENDING_ASSIGNMENT
   estimated_effort: PENDING_ESTIMATION
   compute_tier: PENDING_ESTIMATION
-  status: planned
-  artifacts: []
+  status: complete
+  artifacts:
+  - evaluation_registry/phase21_evidence.json
+  - docs/phase_21_report.md
   blocking_conditions:
   - All dependencies complete with artifact evidence
   - Required access/licence/compute verified where applicable

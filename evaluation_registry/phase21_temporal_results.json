@@ -1,0 +1,259 @@
+{
+  "protocol_fingerprint": "03139268052be5859235f51081a1832404fe2d6e6863256b658e22c62bca8d80",
+  "results": [
+    {
+      "absolute_delta": -0.4374298606887215,
+      "dataset": "elliptic",
+      "model": "feature_baseline",
+      "random_ap": 0.9743694550531827,
+      "relative_delta": -0.44893634382745073,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_stratified_random_v1-e731e17aaa96-ed4f991d",
+        "mda-b-test-mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969-3311971f"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.5369395943644613
+    },
+    {
+      "absolute_delta": -0.046547357154619835,
+      "dataset": "elliptic",
+      "model": "gcn",
+      "random_ap": 0.09360556993027014,
+      "relative_delta": -0.49727123278341756,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-gcn-elliptic_stratified_random_v1-8546678dc2b8-6af9d69e",
+        "mda-b-test-mda-b-elliptic-gcn-elliptic_temporal_v1-eea7507cf63d-31165e55"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.0470582127756503
+    },
+    {
+      "absolute_delta": -0.33366019318479323,
+      "dataset": "elliptic",
+      "model": "graphsage",
+      "random_ap": 0.36814281387037295,
+      "relative_delta": -0.9063335765730268,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-graphsage-elliptic_stratified_random_v1-83ebc4fa7d5e-0b63c4c5",
+        "mda-b-test-mda-b-elliptic-graphsage-elliptic_temporal_v1-cd2c909231dc-9c6a2ae4"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.0344826206855797
+    },
+    {
+      "absolute_delta": -0.0928627689452213,
+      "dataset": "elliptic",
+      "model": "gat",
+      "random_ap": 0.1481941316828059,
+      "relative_delta": -0.6266291916604659,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-gat-elliptic_stratified_random_v1-0f18001fa40e-00a52cd4",
+        "mda-b-test-mda-b-elliptic-gat-elliptic_temporal_v1-6a843d78a287-fc3a179f"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.05533136273758459
+    },
+    {
+      "absolute_delta": -0.2381687061385585,
+      "dataset": "elliptic",
+      "model": "temporal_gnn",
+      "random_ap": 0.6294874193285516,
+      "relative_delta": -0.3783534012365224,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_stratified_random_v1-f4b472263923-77e0d9f5",
+        "mda-b-test-mda-b-elliptic-temporal_gnn-elliptic_temporal_v1-e5a660d2d9aa-0f147dc7"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.39131871318999306
+    },
+    {
+      "absolute_delta": -0.31804958847613474,
+      "dataset": "elliptic",
+      "model": "cetra_motif_elliptic",
+      "random_ap": 0.672958640235371,
+      "relative_delta": -0.47261387173050506,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_stratified_random_v1-8c429ff4a57b-c24e41e4",
+        "mda-b-test-mda-b-elliptic-cetra_motif_elliptic-elliptic_temporal_v1-61c2f1f5af31-75c298d6"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.35490905175923626
+    },
+    {
+      "absolute_delta": -0.45060742234420975,
+      "dataset": "elliptic",
+      "model": "cetra_rare_frozen",
+      "random_ap": 0.6586100676921955,
+      "relative_delta": -0.6841793717535506,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_stratified_random_v1-7208c534f6f5-b6558fce",
+        "mda-b-test-mda-b-elliptic-cetra_rare_frozen-elliptic_temporal_v1-1f0953223587-f1d402ee"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.2080026453479858
+    },
+    {
+      "absolute_delta": -0.422457422410374,
+      "dataset": "elliptic",
+      "model": "cetra_rare_adapted",
+      "random_ap": 0.6451117796109992,
+      "relative_delta": -0.6548592596853754,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_stratified_random_v1-dadc82dc86e8-4b231d42",
+        "mda-b-test-mda-b-elliptic-cetra_rare_adapted-elliptic_temporal_v1-67f5f8b26161-290a3caf"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.22265435720062524
+    },
+    {
+      "absolute_delta": -0.4489781019941459,
+      "dataset": "elliptic_plus_plus",
+      "model": "feature_baseline",
+      "random_ap": 0.980933995386744,
+      "relative_delta": -0.45770470195309254,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_stratified_random_v1-06743aff2bbd-785265d4",
+        "mda-b-test-mda-b-elliptic_plus_plus-feature_baseline-elliptic_plus_plus_temporal_v1-6890048e7c19-93e1ad84"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.5319558933925981
+    },
+    {
+      "absolute_delta": 0.003964666901574777,
+      "dataset": "amlsim",
+      "model": "phase5_gat",
+      "random_ap": 0.0034256945485464894,
+      "relative_delta": 1.157332285581904,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase5-full-gat-amlsim_stratified_random_v1-s42-14b3f72af8",
+        "phase5-full-gat-amlsim_temporal_v1-s42-ac5ba80e69"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.0073903614501212665
+    },
+    {
+      "absolute_delta": 0.00010149121384152846,
+      "dataset": "amlsim",
+      "model": "phase5_gcn",
+      "random_ap": 0.0010063084296903146,
+      "relative_delta": 0.10085497730826103,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase5-full-gcn-amlsim_stratified_random_v1-s42-85a53a9fe6",
+        "phase5-full-gcn-amlsim_temporal_v1-s42-5e80688d37"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.001107799643531843
+    },
+    {
+      "absolute_delta": 0.0005629275928502441,
+      "dataset": "amlsim",
+      "model": "phase5_gin",
+      "random_ap": 0.005941277725395244,
+      "relative_delta": 0.09474857410621977,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase5-full-gin-amlsim_stratified_random_v1-s42-9aa955cae8",
+        "phase5-full-gin-amlsim_temporal_v1-s42-e27c0e63f0"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.006504205318245488
+    },
+    {
+      "absolute_delta": 5.3120057841739244e-05,
+      "dataset": "amlsim",
+      "model": "phase5_graphsage",
+      "random_ap": 0.0011322842254970465,
+      "relative_delta": 0.046914066844321506,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase5-full-graphsage-amlsim_stratified_random_v1-s42-efc7e4887b",
+        "phase5-full-graphsage-amlsim_temporal_v1-s42-455449a6c4"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.0011854042833387857
+    },
+    {
+      "absolute_delta": -0.00023864122214315125,
+      "dataset": "amlsim",
+      "model": "phase5_skip_gcn",
+      "random_ap": 0.001514766650294629,
+      "relative_delta": -0.15754322429579135,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase5-full-skip_gcn-amlsim_stratified_random_v1-s42-388a8101d6",
+        "phase5-full-skip_gcn-amlsim_temporal_v1-s42-014c055447"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.0012761254281514777
+    },
+    {
+      "absolute_delta": 0.004658693402148303,
+      "dataset": "amlsim",
+      "model": "phase6_contrastive_temporal",
+      "random_ap": 0.007584874667564995,
+      "relative_delta": 0.6142083562791293,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase6-full-contrastive_temporal-amlsim_stratified_random_v1-s42-8157a8f681",
+        "phase6-full-contrastive_temporal-amlsim_temporal_v1-s42-bc09a33bd1"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.012243568069713297
+    },
+    {
+      "absolute_delta": 0.028967320929596786,
+      "dataset": "amlsim",
+      "model": "phase6_temporal_gnn",
+      "random_ap": 0.010383044115780643,
+      "relative_delta": 2.789867846710858,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase6-full-temporal_gnn-amlsim_stratified_random_v1-s42-d4a39391df",
+        "phase6-full-temporal_gnn-amlsim_temporal_v1-s42-0f790e78d8"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.03935036504537743
+    },
+    {
+      "absolute_delta": 0.02594732951650309,
+      "dataset": "amlsim",
+      "model": "phase6_temporal_transformer",
+      "random_ap": 0.010273447483889765,
+      "relative_delta": 2.5256691638510063,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase6-full-temporal_transformer-amlsim_stratified_random_v1-s42-1bd79384bb",
+        "phase6-full-temporal_transformer-amlsim_temporal_v1-s42-34bfedea4b"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.036220777000392855
+    },
+    {
+      "absolute_delta": 0.006232596967385843,
+      "dataset": "amlsim",
+      "model": "phase6_wavelet_temporal",
+      "random_ap": 0.004503460072621524,
+      "relative_delta": 1.3839574164932622,
+      "scope": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS",
+      "source_ids": [
+        "phase6-full-wavelet_temporal-amlsim_stratified_random_v1-s42-bb29ec1c7f",
+        "phase6-full-wavelet_temporal-amlsim_temporal_v1-s42-af12816329"
+      ],
+      "status": "VALID",
+      "temporal_ap": 0.010736057040007367
+    }
+  ],
+  "schema_version": "1.0.0",
+  "warning": "random and temporal test populations differ; differences are descriptive, not paired causal effects"
+}

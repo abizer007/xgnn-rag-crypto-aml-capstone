@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "evidence",
+  "payload": {
+    "run_id": "phase17-provisional-v1-runtime-ready",
+    "decision": "GEN-PATH-3",
+    "phase16_state": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+    "phase18_readiness": "NOT_READY_FINAL_RETRIEVER_PENDING",
+    "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+    "parent_bindings_checked": 37,
+    "context_count": 6,
+    "compute": {
+      "training": 0,
+      "predictive_inference": 0,
+      "SHAP": 0,
+      "retrieval_inference": 0,
+      "source_reparse": 0,
+      "index_rebuild": 0,
+      "local_llm_calls": 8,
+      "api_calls": 0,
+      "model_downloads": 1,
+      "canonical_local_llm_calls": 7,
+      "diagnostic_local_llm_calls": 1
+    },
+    "canonical_reports_successful": 0,
+    "phase17_status": "PARTIAL_PARALLEL_ENGINEERING",
+    "task_statuses": {
+      "P109": "partial",
+      "P110": "partial",
+      "P111": "partial",
+      "P112": "partial",
+      "P113": "partial",
+      "P114": "partial",
+      "P115": "partial"
+    },
+    "decision_name": "PROVIDER_RESOURCE_BLOCKED",
+    "diagnostic_evidence": "evaluation_registry/phase17_diagnostic.json",
+    "local_execution_status": "LOCAL_RESOURCE_BLOCKED",
+    "report_quality_evaluation": "NOT_RUN_PHASE18"
+  }
+}

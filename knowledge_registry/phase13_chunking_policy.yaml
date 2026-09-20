@@ -1,0 +1,27 @@
+schema_version: 1.0.0
+policy_version: phase13-v1
+soft_target: 450
+preferred_range: [250, 650]
+hard_max: 900
+minimum: 80
+overlap_words: 0
+overlap_rule: No overlap; preserve complete block lineage without duplicated context.
+section_boundary_rule: Never combine different section paths or FAQ identities.
+atomic_block_policy: Keep tables, FAQs and numbered clauses intact; explicitly flag oversize atomic blocks.
+document_type_exceptions: [FAQ_QA, TABLE, NUMBERED_PARAGRAPH, SHORT_SECTION, FINAL_SECTION]
+normalization:
+  unicode: NFC
+  whitespace: Normalize line endings and whitespace; retain genuine hyphens.
+  hyphenation: Remove soft hyphen only; retain visible line-terminal hyphen and join its following newline.
+  repeated_elements: Only repeated edge-position copyright lines and numeric page labels; retain raw text and removal audit.
+  pdf_structure: Native layout text; conservative explicit headings; uncertain tables retain flattened text and LIMITED flag.
+anchor_policy: Snapshot, source hash, physical page and ordered block plus normalized text hash.
+acceptance:
+  narrative_sources: 16
+  structured_sources: 2
+  orphan_chunks: 0
+  orphan_anchors: 0
+  duplicate_ids: 0
+  lineage_failures: 0
+  procedural_failures: 0
+  substantive_block_coverage: 1.0

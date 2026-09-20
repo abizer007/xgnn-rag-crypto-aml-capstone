@@ -1,0 +1,19 @@
+schema_version: 1.0.0
+scope: PHASE20_DASHBOARD_RUNTIME_AND_TESTS
+prohibited_actions:
+  phase16_human_labels_accessed: false
+  phase16_qrels_accessed: false
+  predictive_training: false
+  predictive_inference: false
+  SHAP_recomputation: false
+  calibration_refit: false
+  retrieval_inference: false
+  LLM_generation: false
+  external_network_calls: false
+  raw_dataset_fallback: false
+  ground_truth_labels_displayed: false
+  feedback_used_as_ground_truth: false
+  Phase21_tasks_executed: false
+evidence: tests/test_phase20.py; literal display, constrained loader and no network/model
+  clients
+ui_rendering_verified: false

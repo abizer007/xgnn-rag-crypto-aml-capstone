@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase20_export/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "notice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "legal_notice": {
+      "type": "string",
+      "minLength": 1
+    },
+    "export_type": {
+      "const": "APPROVED_PACKAGE_PROJECTION_NOT_ORIGINAL_PACKAGE"
+    },
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_hash": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "hash_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_unit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pipeline_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fixture_only": {
+      "type": "boolean"
+    },
+    "export_timestamp": {
+      "type": "string",
+      "minLength": 1
+    },
+    "report_availability": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "object",
+      "required": [
+        "risk",
+        "graph",
+        "transactions",
+        "timeline",
+        "explanation",
+        "evidence",
+        "report",
+        "provenance"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "notice",
+    "legal_notice",
+    "export_type",
+    "package_id",
+    "package_hash",
+    "hash_scope",
+    "case_id",
+    "dataset",
+    "target_unit",
+    "pipeline_status",
+    "fixture_only",
+    "export_timestamp",
+    "report_availability",
+    "content"
+  ]
+}

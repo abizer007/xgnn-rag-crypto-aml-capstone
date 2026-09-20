@@ -1,0 +1,456 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "evidence",
+  "scope": "PHASE20_ENGINEERING_ONLY",
+  "payload": {
+    "config_fingerprint": "cea7a494f03ddc4e9752dae852dcfdf57da9c86ad9f41d56e16b9ee9005e671b",
+    "phase19_parent": "evaluation_registry/phase19_resume_manifest.json",
+    "task_statuses": {
+      "P138": "complete",
+      "P139": "partial",
+      "P140": "partial",
+      "P141": "partial",
+      "P142": "partial",
+      "P143": "complete",
+      "P144": "complete",
+      "P145": "complete",
+      "P146": "complete",
+      "P147": "partial",
+      "P148": "complete",
+      "P149": "complete",
+      "P150": "partial"
+    },
+    "implementation_bindings": {
+      ".streamlit/config.toml": "cdafbf724b5e88e46e17e110dccd7e8bfabc4134cc7581d38835c087762976c7",
+      "configs/dashboard/phase20_provisional_v1.yaml": "c73d795dfc537dc0f52a0379cd962a348c3f2e3f43e2acb8340c6565c97cf2f0",
+      "dashboard/streamlit_app.py": "ba305f04c82612a15d56c73a7f40a08de927fea41b87d73ff7d446476f97c399",
+      "docs/investigator_dashboard_contract.md": "6b6b20781409e46f24a476021d10d95dabbd75b0c328e67f3e4209b28539bb99",
+      "docs/investigator_dashboard_requirements.md": "0c1bbfccd3a3056b1558aa1103cc1d3ff01d442d773214ddb06718639468cd1f",
+      "docs/phase20_usability_protocol.md": "a4ae6ef06eef89995bcb748ccbae0ec44a6408936db3171a6aa7cd0e73083ecd",
+      "scripts/report_phase20.py": "41ef50cded54046661471cb1f0a0a668155c210c3d60850413aa2f2d34ac3ebc",
+      "scripts/run_phase20_dashboard.py": "ffeffcda07698a71034dc16a6d9e5bac0c58b09e5d382e4d745add7eb8844cdc",
+      "scripts/validate_phase20.py": "3a192789711dc31ab5d764cb0c143c43c7a9c578e33dabe36f429c75ee038a3f",
+      "src/cetra_aml/dashboard/__init__.py": "c89677140daf89f32ec83b766a02c67c8008406900c3245a3571e65c4f09cb40",
+      "src/cetra_aml/dashboard/app.py": "ec2349952241b2c6f022cb500c648b18d09351db62f524ece1361a7084cd5532",
+      "src/cetra_aml/dashboard/contracts.py": "853d4f8cc8bd3d12d941a229b9ceb7fbcad1deed7a062a501a6018fba6fd77cb",
+      "src/cetra_aml/dashboard/export.py": "7515516636d305b8c7f03e6fc8b3f43261343c6853ee61f6891e7fb9f5b399b4",
+      "src/cetra_aml/dashboard/feedback.py": "963e3169eea7ff784493f201b5e306ce2980a22121275bb01ebbd121ca9095bb",
+      "src/cetra_aml/dashboard/fixtures.py": "ab85e946742189055ce521a9d01913a36cbfaffdc05739f66efef29d28249ba6",
+      "src/cetra_aml/dashboard/loader.py": "78cf82b93b8866032c2e21ce8a11ecd5d4f4399d61f872296fc42abef78e25d6",
+      "src/cetra_aml/dashboard/panels.py": "96243dff8a099f8e4be45499238470ea3434bebf690207b061eec40700228104",
+      "src/cetra_aml/dashboard/validation.py": "72ad103437dd59f7c8cc306a4b251a89d21216a8483f7ca7687e54415df33289",
+      "src/cetra_aml/dashboard/view_models.py": "c4e18d21e9a0fa9461f5b169926ea8e01ef119e3d7d374f833ccc52974ebed69",
+      "src/cetra_aml/dashboard/visuals.py": "2b01ce3038b5e96db6b482c782bebc3992e45d6004cf18a42c3c2f447d082757",
+      "src/cetra_aml/schemas/phase20_config.schema.json": "3a9ad5637a85a248eaf2bb6a67f8a7adc1f5a53bdde7538d35e4a171d6d0f733",
+      "src/cetra_aml/schemas/phase20_dashboard_artifact.schema.json": "45ef070c0ddfaf008fef00be2b609b4e44f88716c1e810748811b1e0a1ccbb24",
+      "src/cetra_aml/schemas/phase20_display.schema.json": "189a2097303cd2d678db9327e9a3ccf691a49073c7c207cb21abc9e7b4579031",
+      "src/cetra_aml/schemas/phase20_export.schema.json": "ed9fa632c04f770a3c70a666198094a3f2149728dcd7293ee95cf6d5dad6dd35",
+      "src/cetra_aml/schemas/phase20_feedback.schema.json": "1e5d364588f845abac9de67c59cb72bea55bc2c7da5c15c326eebc2bc606753b",
+      "src/cetra_aml/schemas/phase20_firewall.schema.json": "d03a136c8346dbdf05fe142b874b8dbfe54a2c2e33dd5de46aecd4f5e403be50",
+      "tests/fixtures/phase20/README.md": "9ef8ba5de9d56dd039066236331a4beb960ae6067f7e71c13faf3503c7665583",
+      "tests/fixtures/phase20/amlsim.json": "4677f4a34160eae30e4d6a2a0381d0fcf1b5db479ce4b3f988a7450ce9b6f2b6",
+      "tests/fixtures/phase20/elliptic2.json": "4ae80769a041f1e4821d9fc6be6126fcf9ca9d9b06e0ff439b0dc9c1ce0aeea1",
+      "tests/fixtures/phase20/ethereum.json": "ab158125550a41707acfddb6637c9d9a907cbe0193b0fd4d5bb4a0c31833d167",
+      "tests/test_phase20.py": "6c35ab4ea5c747593ff03f50d1e283174bbc970448ed752462da7f191f4eb08c",
+      "tests/test_phase20_app.py": "f07b91b4b67221130f18a74a5dc32b520d76a89a0c2b3d2caca8689b29ce4a9c",
+      "src/cetra_aml/dashboard/runtime.py": "0a12fa1bec70d6031105074a82ad0c07387825f08ff42e1eb106fd956bc744e8",
+      "src/cetra_aml/schemas/phase20_environment.schema.json": "7e3c0d4d5551b8cdb3d38684cf7bc1de349b8df111ed00ef345ece4c7278d18f"
+    },
+    "real_package_outcomes": [
+      {
+        "case_id": "p15-169f6aa4a74eb652c66cfa18",
+        "dataset": "elliptic2",
+        "package_id": "p19-d0a0b0fe87e37e9ede8bad74",
+        "package_hash": "d0a0b0fe87e37e9ede8bad74a05f2c2b5be18db8d805e7a186c929c3bf5e7345",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-23d296c31bd78627efd1cf48",
+        "dataset": "ethereum",
+        "package_id": "p19-300fe2e8c63ce10bf1eae1f6",
+        "package_hash": "300fe2e8c63ce10bf1eae1f63f87419f4357f7b824492c8ce3abd8b6c17e0d72",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-25ed4ea719306baf4162d7a3",
+        "dataset": "elliptic2",
+        "package_id": "p19-f5b5da746433bc8e083a7fb9",
+        "package_hash": "f5b5da746433bc8e083a7fb909690e3166a20366347495627ebdc7d558e5b700",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-2c2968e36fda3a690839f8ab",
+        "dataset": "ethereum",
+        "package_id": "p19-2500e630fe9a55c7be497b55",
+        "package_hash": "2500e630fe9a55c7be497b55ba0abbc4a558faa70bb14be07ffc52d3861d852e",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-3368337da0f8f6eb3ab11668",
+        "dataset": "ethereum",
+        "package_id": "p19-a3e6695dbea85f9c346428f2",
+        "package_hash": "a3e6695dbea85f9c346428f2088f0703ceb4ebd9bd572735cb131f57330ae4c1",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-48b60a4bce37d7c027914883",
+        "dataset": "ethereum",
+        "package_id": "p19-3f61206cda01379428357303",
+        "package_hash": "3f61206cda0137942835730346bb702f85ec833b15f00e0bfcfa7494685e11f2",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-53dc16809749d6c2c17619cc",
+        "dataset": "ethereum",
+        "package_id": "p19-069b9bdcd74448dcc5d3e93e",
+        "package_hash": "069b9bdcd74448dcc5d3e93e3ad6e7c6b28e63869f4d577b4212671169bcce3d",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-5628e81ce1276f3da6d200f1",
+        "dataset": "amlsim",
+        "package_id": "p19-8a4dfac263a080909c56fa70",
+        "package_hash": "8a4dfac263a080909c56fa70392bfc7e255835d333169ffbe0cf00054b26b67c",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-58e9bae77946665f85e341d3",
+        "dataset": "elliptic2",
+        "package_id": "p19-8c5d65a6d7b2ddb5b9ea3773",
+        "package_hash": "8c5d65a6d7b2ddb5b9ea377361a4b98e53bac7ca580436be40c440ef442387e2",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-603089fff10c836ac3097a6b",
+        "dataset": "amlsim",
+        "package_id": "p19-f2d8e22e3a07b303f5d30ef1",
+        "package_hash": "f2d8e22e3a07b303f5d30ef1477570c596665abd53c751926dd00a0b6890f57f",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-622416b04c925d086cb70785",
+        "dataset": "elliptic2",
+        "package_id": "p19-87b12c0239738cc6442e6747",
+        "package_hash": "87b12c0239738cc6442e6747cb921d11c023c981a30e18df8870d2f73c3b9724",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-772f2f693a81583f38fe9e5a",
+        "dataset": "amlsim",
+        "package_id": "p19-0bd22e9b6a58abfa155f2695",
+        "package_hash": "0bd22e9b6a58abfa155f26956059adf25e1736052c81f7f1aa4c7f58060de6e3",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+        "dataset": "elliptic2",
+        "package_id": "p19-51c312260821e85a71de3a43",
+        "package_hash": "51c312260821e85a71de3a4379f3a7e19a52b2ddb45edf5f759d796196aaf921",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-8c88a2da2c1ba5b7a87e636d",
+        "dataset": "amlsim",
+        "package_id": "p19-7cabe65fec689ed4b57c24d2",
+        "package_hash": "7cabe65fec689ed4b57c24d247e2910fb9b17c2b150b021e581c652c053397b3",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-8f912024723fdab729b60415",
+        "dataset": "ethereum",
+        "package_id": "p19-bc4d5a377f53318606bfc608",
+        "package_hash": "bc4d5a377f53318606bfc60806b02263da405583bbcfbcdd8d26e55e01a799a0",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "UNAVAILABLE_EVIDENCE_GATED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-bfe50473abf52819ebc96beb",
+        "dataset": "amlsim",
+        "package_id": "p19-003f4b3940208e0d67b24afb",
+        "package_hash": "003f4b3940208e0d67b24afb31e6b93eb0fa5eb671461ec3c1c2c292ab3deb5e",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-d33ba5c661f3a21165f549f8",
+        "dataset": "amlsim",
+        "package_id": "p19-65de019bdf0d6e715ff7c860",
+        "package_hash": "65de019bdf0d6e715ff7c860ea72bc15089e1afbe5cbc906ad902fa751286def",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "structure": "SUPPORTED",
+          "motifs": "SUPPORTED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      },
+      {
+        "case_id": "p15-fdd52edd924573624b74dd98",
+        "dataset": "elliptic2",
+        "package_id": "p19-0712936a8ebdf10d6f3140bc",
+        "package_hash": "0712936a8ebdf10d6f3140bc4eb5524f1abb9b54026cf7d5a16ffc9afbb2f632",
+        "valid": true,
+        "pipeline_status": "PARTIAL_PROVIDER_BLOCKED",
+        "report_available": false,
+        "capabilities": {
+          "risk": "SUPPORTED",
+          "structure": "SUPPORTED",
+          "motifs": "UNAVAILABLE_EVIDENCE_GATED",
+          "graph": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "transactions": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "timeline": "UNAVAILABLE_ARTIFACT_NOT_PERSISTED",
+          "report": "UNAVAILABLE_PROVIDER_RESOURCE_BLOCKED"
+        }
+      }
+    ],
+    "fixture_cases": 3,
+    "automated_ui_status": "PASSED",
+    "unit_test_status": "PASSED",
+    "scientific_ready": false,
+    "engineering_ready": true,
+    "missing_dependencies": [],
+    "decision": "DASHBOARD-PATH-1 — PROVISIONAL_INVESTIGATOR_DASHBOARD_READY",
+    "scientific_blockers": [
+      "Phase16 human judgments pending",
+      "No canonical retriever",
+      "Zero real Phase17 reports",
+      "No real Phase18 quality evaluation",
+      "Human usability not assessed"
+    ],
+    "runtime_closure": {
+      "recorded_at": "2026-09-20T04:42:51.816008+00:00",
+      "authorization_date": "2026-09-16",
+      "environment_manifest": "evaluation_registry/phase20_dashboard_environment.json",
+      "historical_state": "evaluation_registry/phase20_history/phase20_evidence.json",
+      "smokes": {
+        "--fixture": {
+          "status": "LOCAL_SERVER_SMOKE_PASSED",
+          "fixture_only": true,
+          "startup_seconds": 8.630030500004068,
+          "health_probe": true,
+          "server_address": "127.0.0.1",
+          "port": 8501,
+          "shutdown": "TERMINATED_AND_REAPED",
+          "process_running": false,
+          "remote_network_attempt_detected": false,
+          "server_output": "2026-09-16 08:56:48.994 Uvicorn server started on 127.0.0.1:8501\n\n  You can now view your Streamlit app in your browser.\n\n  URL: http://127.0.0.1:8501\n\n"
+        },
+        "--real-local": {
+          "status": "LOCAL_SERVER_SMOKE_PASSED",
+          "fixture_only": false,
+          "startup_seconds": 1.1497453000047244,
+          "health_probe": true,
+          "server_address": "127.0.0.1",
+          "port": 8501,
+          "shutdown": "TERMINATED_AND_REAPED",
+          "process_running": false,
+          "remote_network_attempt_detected": false,
+          "server_output": "2026-09-16 08:56:52.794 Uvicorn server started on 127.0.0.1:8501\n\n  You can now view your Streamlit app in your browser.\n\n  URL: http://127.0.0.1:8501\n\n"
+        }
+      },
+      "real_report_count": 0,
+      "real_graph_count": 0,
+      "real_timeline_count": 0,
+      "human_participants": 0,
+      "fixture_graph": "FIXTURE_ONLY_GRAPH_RUNTIME",
+      "fixture_timeline": "FIXTURE_ONLY_TIMELINE_RUNTIME",
+      "fixture_report": "SYNTHETIC_UI_FIXTURE",
+      "phase21_tasks_executed": false,
+      "task_rationale": {
+        "P138": "Versioned requirements and runtime amendment linked to evidence; retained complete.",
+        "P139": "UI_RUNTIME_VERIFIED_FIXTURE; REAL_CASE_GRAPH_EVIDENCE_UNAVAILABLE (0 real graphs).",
+        "P140": "Fixture transaction UI works; zero real transaction-detail cases; retained partial.",
+        "P141": "Fixture saved edge and motif highlighting works; no real path payload; retained partial.",
+        "P142": "FIXTURE_ONLY_TIMELINE_RUNTIME; zero real event-level timelines; retained partial.",
+        "P143": "Real Ethereum/Elliptic2 risk and governance rendered; AMLSim unavailable handled explicitly; engineering acceptance met.",
+        "P144": "Real saved TreeSHAP, anonymous structure and synthetic motifs rendered; unavailable intrinsic/graph masks explicit; capability-aware engineering acceptance met.",
+        "P145": "Saved real evidence and source provenance rendered; semantic support still unassessed; display engineering acceptance met.",
+        "P146": "Real saved historical candidates rendered as candidate context, never validated similarity; display engineering acceptance met.",
+        "P147": "Real reports remain 0; exports and fictional report runtime pass; retained partial.",
+        "P148": "Schema-valid append-only atomic workflow feedback and runtime persistence tested; retained complete.",
+        "P149": "Isolated dependencies, AppTest in three lanes, fixture and real-local HTTP smoke passed; engineering acceptance met.",
+        "P150": "AUTOMATED_WORKFLOW_RUNTIME_VALIDATED; HUMAN_USABILITY_NOT_ASSESSED; participants 0; retained partial."
+      },
+      "acceptance_interpretation": "Engineering deliverables only under explicit Phase20R amendment; canonical dependency chains and scientific blockers remain unchanged."
+    }
+  }
+}

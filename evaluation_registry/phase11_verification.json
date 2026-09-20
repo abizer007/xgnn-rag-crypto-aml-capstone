@@ -1,0 +1,155 @@
+{
+  "checks": [
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "seconds": 0.6074640000006184
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "Generated master documentation matches the YAML ledger.\n",
+      "seconds": 0.6372214999864809
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "seconds": 0.16756319999694824
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "seconds": 0.3459158000187017
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_multi_dataset_activation_d.py"
+      ],
+      "exit_code": 0,
+      "output": "{\n  \"contracts\": {\n    \"canonical_evidence_results\": 8,\n    \"compute_runs\": 11,\n    \"firewall_methods\": 8,\n    \"graph_controls\": 3,\n    \"required_artifacts\": 15\n  },\n  \"mode\": \"fixture/default\",\n  \"sprint_id\": \"MULTI_DATASET_ACTIVATION_D\",\n  \"status\": \"PASS\"\n}\n",
+      "seconds": 0.741269399994053
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase9a.py"
+      ],
+      "exit_code": 0,
+      "output": "Phase 9A valid: P046/P050 complete; 703 privacy-safe explanations; Phase 9 partial.\n",
+      "seconds": 0.7156388000003062
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_mda_e.py"
+      ],
+      "exit_code": 0,
+      "output": "MDA-E validation passed\n",
+      "seconds": 1.113136800006032
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_mda_f.py"
+      ],
+      "exit_code": 0,
+      "output": "MDA-F complete validation passed\n",
+      "seconds": 17.19994880000013
+    },
+    {
+      "command": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase11.py"
+      ],
+      "exit_code": 0,
+      "output": "Phase 11 validation PASS (tracked evidence/offline)\n",
+      "seconds": 10.555792200000724
+    },
+    {
+      "command": [
+        "scripts/validate_phase11.py"
+      ],
+      "exit_code": 0,
+      "output": "Phase 11 validation PASS (tracked evidence/offline)\n",
+      "seconds": 2.2992918000090867
+    },
+    {
+      "command": [
+        "scripts/validate_phase11.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "output": "Phase 11 validation PASS (real-local)\n",
+      "seconds": 4.344315900001675
+    },
+    {
+      "command": [
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "Generated master documentation matches the YAML ledger.\n",
+      "seconds": 0.44330640000407584
+    },
+    {
+      "command": [
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "seconds": 0.5137278000183869
+    }
+  ],
+  "full_suite_invocations": 2,
+  "full_suite_wall_seconds": 127.49336180000682,
+  "not_run": [
+    "clean-clone installation",
+    "expensive scientific pipelines",
+    "new base-model test inference",
+    "LLM/RAG execution",
+    "final Phase 21 bootstrap protocol"
+  ],
+  "prior_full_suite_output": "UNAVAILABLE_AFTER_CONTINUATION_NOT_COUNTED_AS_PASS",
+  "quality_checks": [
+    {
+      "command": "python -m ruff format --check src tests scripts",
+      "result": "151 files already formatted"
+    },
+    {
+      "command": "python -m ruff check src tests scripts",
+      "result": "All checks passed!"
+    },
+    {
+      "command": "python -m mypy src",
+      "result": "Success: no issues found in 81 source files"
+    },
+    {
+      "command": "python -m pytest tests/test_phase11.py tests/test_smoke_graph.py -q",
+      "result": "19 passed in 1.80s"
+    },
+    {
+      "command": "git diff --check",
+      "result": "exit 0; LF/CRLF warnings only"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "verified_full_suite_results": "296 passed, 4 warnings in 112.86s"
+}

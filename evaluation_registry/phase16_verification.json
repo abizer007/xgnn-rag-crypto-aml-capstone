@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "timestamp": "2026-09-08T11:52:27.046937+00:00",
+  "results": [
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff format --check src\\cetra_aml\\knowledge\\human_protocol.py src\\cetra_aml\\knowledge\\human_retrieval.py src\\cetra_aml\\knowledge\\human_metrics.py src\\cetra_aml\\knowledge\\human_annotation.py src\\cetra_aml\\knowledge\\human_evaluation.py src\\cetra_aml\\knowledge\\human_validation.py src\\cetra_aml\\knowledge\\human_reporting.py scripts\\annotate_phase16.py scripts\\run_phase16_evaluation.py scripts\\validate_phase16.py tests/test_phase16.py",
+      "exit_code": 0,
+      "output": "11 files already formatted\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff check src\\cetra_aml\\knowledge\\human_protocol.py src\\cetra_aml\\knowledge\\human_retrieval.py src\\cetra_aml\\knowledge\\human_metrics.py src\\cetra_aml\\knowledge\\human_annotation.py src\\cetra_aml\\knowledge\\human_evaluation.py src\\cetra_aml\\knowledge\\human_validation.py src\\cetra_aml\\knowledge\\human_reporting.py scripts\\annotate_phase16.py scripts\\run_phase16_evaluation.py scripts\\validate_phase16.py tests/test_phase16.py",
+      "exit_code": 0,
+      "output": "All checks passed!\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m mypy src\\cetra_aml\\knowledge\\human_protocol.py src\\cetra_aml\\knowledge\\human_retrieval.py src\\cetra_aml\\knowledge\\human_metrics.py src\\cetra_aml\\knowledge\\human_annotation.py src\\cetra_aml\\knowledge\\human_evaluation.py src\\cetra_aml\\knowledge\\human_validation.py src\\cetra_aml\\knowledge\\human_reporting.py",
+      "exit_code": 0,
+      "output": "Success: no issues found in 7 source files\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_phase16.py tests/test_phase15.py tests/test_phase15_preflight.py -q",
+      "exit_code": 0,
+      "output": "............................................                             [100%]\n44 passed in 2.10s\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase15.py",
+      "exit_code": 0,
+      "output": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase15.py --real-local --require-ready",
+      "exit_code": 0,
+      "output": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 25, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase16.py",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n  \"stage\": \"ANNOTATION_REQUIRED\",\n  \"protocol_fingerprint\": \"7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab\",\n  \"counts\": {\n    \"PRIMARY\": 734,\n    \"DEPTH_AUDIT\": 150,\n    \"SENSITIVITY\": 362,\n    \"CORPUS_VERSION\": 119\n  },\n  \"total_items\": 1365,\n  \"annotations_observed\": \"NOT_INSPECTED_OFFLINE\",\n  \"P103_P108\": {\n    \"P103\": \"planned\",\n    \"P104\": \"planned\",\n    \"P105\": \"planned\",\n    \"P106\": \"planned\",\n    \"P107\": \"planned\",\n    \"P108\": \"planned\"\n  },\n  \"legacy\": \"LEGACY_PROGRESSION_GUARD_EXPECTED_FAILURE; historical Phase13/14 semantics preserved\"\n}\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase16.py --real-local",
+      "exit_code": 0,
+      "output": "{\n  \"status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n  \"stage\": \"ANNOTATION_REQUIRED\",\n  \"protocol_fingerprint\": \"7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab\",\n  \"counts\": {\n    \"PRIMARY\": 734,\n    \"DEPTH_AUDIT\": 150,\n    \"SENSITIVITY\": 362,\n    \"CORPUS_VERSION\": 119\n  },\n  \"total_items\": 1365,\n  \"annotations_observed\": {\n    \"ANN_A\": 0,\n    \"ANN_B\": 0\n  },\n  \"P103_P108\": {\n    \"P103\": \"planned\",\n    \"P104\": \"planned\",\n    \"P105\": \"planned\",\n    \"P106\": \"planned\",\n    \"P107\": \"planned\",\n    \"P108\": \"planned\"\n  },\n  \"legacy\": \"LEGACY_PROGRESSION_GUARD_EXPECTED_FAILURE; historical Phase13/14 semantics preserved\"\n}\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase16.py --real-local --require-ready",
+      "exit_code": 1,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase16.py\", line 15, in <module>\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\knowledge\\human_validation.py\", line 132, in validate\n    validate_annotations(root)\n  File \"D:\\Capstone\\src\\cetra_aml\\knowledge\\human_annotation.py\", line 128, in validate_annotations\n    rows = {a: raw_records(a, items, protocol, root, complete=True) for a in (\"ANN_A\", \"ANN_B\")}\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Capstone\\src\\cetra_aml\\knowledge\\human_annotation.py\", line 75, in raw_records\n    require(not complete, GATE)\n  File \"D:\\Capstone\\src\\cetra_aml\\knowledge\\provenance.py\", line 32, in require\n    raise ValueError(message)\nValueError: PHASE16_HUMAN_JUDGMENTS_REQUIRED\n",
+      "expected_gate_failure": true
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "output": "Generated master documentation matches the YAML ledger.\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "output": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'Makefile', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\n",
+      "expected_gate_failure": false
+    },
+    {
+      "command": "git diff --cached --stat",
+      "exit_code": 0,
+      "output": "warning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\n",
+      "expected_gate_failure": false
+    }
+  ]
+}

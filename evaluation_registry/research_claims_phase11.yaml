@@ -1,0 +1,77 @@
+{
+  "claims": {
+    "C11-1": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Validation-selected identity; both alternatives worsen validation Brier.",
+      "statement": "Post-hoc calibration improves Ethereum probability quality.",
+      "status": "NOT_SUPPORTED"
+    },
+    "C11-2": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Crossfit selection and single canonical saved-score assessment.",
+      "statement": "Platt improves Elliptic2 topology-free probability quality.",
+      "status": "SUPPORTED"
+    },
+    "C11-3": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Platt preserves order; isotonic creates ties and reduces AP, including selected HGB isotonic.",
+      "statement": "Calibration preserves ranking for all methods.",
+      "status": "NOT_SUPPORTED"
+    },
+    "C11-4": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Elliptic2 abstentions contain most positives; manual-review burden must remain visible.",
+      "statement": "Confidence abstention provides uniformly useful automatic resolution.",
+      "status": "NOT_SUPPORTED"
+    },
+    "C11-5": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Experimental per-task scenarios; threshold drift and ties can exceed nominal capacity.",
+      "statement": "Frozen capacity thresholds expose positive-capture/review-burden tradeoffs.",
+      "status": "SUPPORTED"
+    },
+    "C11-6": {
+      "causal_claim": false,
+      "deployment_claim": false,
+      "evidence": [
+        "phase11_calibration_results.json",
+        "phase11_abstention.json",
+        "phase11_alert_capacity.json"
+      ],
+      "scope": "Local decision contract only; no grounded LLM execution.",
+      "statement": "Deterministic escalation separates risk from future review.",
+      "status": "SUPPORTED"
+    }
+  },
+  "schema_version": "1.0.0"
+}

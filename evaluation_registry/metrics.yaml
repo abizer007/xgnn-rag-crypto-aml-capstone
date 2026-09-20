@@ -571,3 +571,38 @@ metrics:
   primary_eligible: true
   definition_status: CONTRACT_DEFINED
   implementation_status: NOT_IMPLEMENTED_PHASE_1
+- id: index_integrity
+  name: Narrative index integrity checks
+  family: retrieval_engineering
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_14
+  definition: Counts, dimensions, finite unit vectors, truncation and artifact checksums.
+- id: citation_lineage
+  name: Retrieval source and anchor integrity
+  family: retrieval_engineering
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_14
+  definition: Counts of orphan IDs and changed source checksums or citation anchors;
+    required zero.
+- id: backend_parity
+  name: Exact retrieval backend consistency
+  family: retrieval_engineering
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_14
+  definition: FAISS versus NumPy ordered ID mismatches and Chroma ID overlap; no relevance
+    labels.
+- id: engineering_latency
+  name: Small-corpus retrieval latency
+  family: retrieval_engineering
+  direction: diagnostic
+  primary_eligible: false
+  definition_status: CONTRACT_DEFINED
+  implementation_status: IMPLEMENTED_PHASE_14
+  definition: Median and P95 elapsed seconds over fixed generic engineering queries;
+    no production claim.

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "snapshot_id": "phase13-normalized-corpus-v1-2026-09-06",
+  "records": [
+    {
+      "schema_version": "1.0.0",
+      "source_id": "OFAC_SDN",
+      "source_sha256": "a6fe1073e4cc3a9ea9b827f63f5ab56b80933603a8af791b21d7cacbf99da598",
+      "source_snapshot": "phase12-corpus-v2-2026-09-06",
+      "format": "application/xml",
+      "record_count": 19329,
+      "declared_record_count": 19329,
+      "snapshot_timestamp": "09/04/2026",
+      "records_missing_timestamp": 0,
+      "field_coverage": {
+        "entity_type": 19329,
+        "primary_name": 19329,
+        "aliases": 9935,
+        "programs": 19329,
+        "addresses": 16119,
+        "identifiers": 18367,
+        "digital_currency_addresses": 98,
+        "remarks": 8816
+      },
+      "normalized_sha256": "14ed75b87f0ee53875677ca2281b6f09a97661594a02619eee8e9f372f75bb14",
+      "local_path": "data/knowledge/phase13-normalized-corpus-v1-2026-09-06/OFAC_SDN.json",
+      "local_sha256": "904849f01cbd2f2ee85e7ac18009abd881f140bc6f8430b9e9f328df5e958ff9",
+      "status": "STRUCTURED_SOURCE"
+    },
+    {
+      "schema_version": "1.0.0",
+      "source_id": "OFAC_NON_SDN",
+      "source_sha256": "eb7707fde936d3c1660dea589948763cef25faf5e96d24d54a91fe8d3b591955",
+      "source_snapshot": "phase12-corpus-v2-2026-09-06",
+      "format": "application/xml",
+      "record_count": 481,
+      "declared_record_count": 481,
+      "snapshot_timestamp": "07/27/2026",
+      "records_missing_timestamp": 0,
+      "field_coverage": {
+        "entity_type": 481,
+        "primary_name": 481,
+        "aliases": 421,
+        "programs": 481,
+        "addresses": 429,
+        "identifiers": 406,
+        "digital_currency_addresses": 0,
+        "remarks": 346
+      },
+      "normalized_sha256": "ffef3aed17e0f018445133a168473fccf261cefea51b3241a1f8b84cc7d8ced5",
+      "local_path": "data/knowledge/phase13-normalized-corpus-v1-2026-09-06/OFAC_NON_SDN.json",
+      "local_sha256": "58f3fcd189bc8c7caaa268405f7e3ac299f7381ee5c3d4f5afac72bc20b65ef8",
+      "status": "STRUCTURED_SOURCE"
+    }
+  ]
+}

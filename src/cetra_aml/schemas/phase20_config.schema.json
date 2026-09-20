@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase20_config/1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "dashboard_id": {
+      "const": "phase20-provisional-v1"
+    },
+    "phase19_manifest": {
+      "const": "evaluation_registry/phase19_resume_manifest.json"
+    },
+    "integration_config": {
+      "const": "configs/integration/phase19_provisional_v1.yaml"
+    },
+    "allowed_package_statuses": {
+      "const": [
+        "PARTIAL_PROVIDER_BLOCKED",
+        "COMPLETE_WITH_UNAVAILABLE_OPTIONAL_CAPABILITIES"
+      ]
+    },
+    "data_root": {
+      "const": "data/investigations/phase19-provisional-v1-locked"
+    },
+    "fixture_root": {
+      "const": "tests/fixtures/phase20"
+    },
+    "expected_case_count": {
+      "const": 18
+    },
+    "dataset_counts": {
+      "const": {
+        "ethereum": 6,
+        "elliptic2": 6,
+        "amlsim": 6
+      }
+    },
+    "graph_limits": {
+      "const": {
+        "max_nodes": 100,
+        "max_edges": 200,
+        "layout": "SORTED_CIRCULAR_DETERMINISTIC",
+        "layout_seed": 0,
+        "overflow": "REJECT_VISUALIZATION_ONLY"
+      }
+    },
+    "timeline_limits": {
+      "const": {
+        "max_events": 200
+      }
+    },
+    "export_policy": {
+      "const": "APPROVED_REDACTED_PROJECTION_JSON_AND_MARKDOWN"
+    },
+    "feedback_policy": {
+      "const": "LOCAL_APPEND_ONLY_NOT_SCIENTIFIC_LABEL"
+    },
+    "review_policy": {
+      "const": "LOCAL_WORKFLOW_ONLY"
+    },
+    "prototype_banner": {
+      "const": true
+    },
+    "offline_only": {
+      "const": true
+    },
+    "telemetry_disabled": {
+      "const": true
+    },
+    "source_registry": {
+      "const": "knowledge_registry/phase12_v2_sources.json"
+    },
+    "fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "phase19_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "source_registry_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "integration_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    }
+  },
+  "required": [
+    "schema_version",
+    "dashboard_id",
+    "phase19_manifest",
+    "integration_config",
+    "allowed_package_statuses",
+    "data_root",
+    "fixture_root",
+    "expected_case_count",
+    "dataset_counts",
+    "graph_limits",
+    "timeline_limits",
+    "export_policy",
+    "feedback_policy",
+    "review_policy",
+    "prototype_banner",
+    "offline_only",
+    "telemetry_disabled",
+    "source_registry",
+    "fingerprint",
+    "phase19_manifest_sha256",
+    "source_registry_sha256",
+    "integration_fingerprint"
+  ]
+}

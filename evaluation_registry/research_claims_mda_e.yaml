@@ -1,0 +1,48 @@
+schema_version: 1.0.0
+sprint_id: MDA_E
+claims:
+  MDE-C1:
+    statement: Native node/edge information and bounded context produced much stronger Elliptic2 validation ranking
+      than the earlier topology-limited representation.
+    status: SUPPORTED_DEVELOPMENT_ONLY
+    evidence:
+    - mda_e_development_progress.yaml
+    - mda_e_graph_utility.json
+    scope: Different MDA-D and MDA-E development protocols; not a canonical test improvement.
+    limitations: The change combines native attributes, context, and representation changes.
+  MDE-C2:
+    statement: Native edge attributes add predictive value over the node-only graph representation.
+    status: SUPPORTED_SINGLE_SEED_DEVELOPMENT_ONLY
+    evidence: seed 42 PR-AUC delta +0.13086091667141742
+    scope: Matched seed-42 validation comparison.
+    limitations: This is edge-attribute utility, not topology utility.
+  MDE-C3:
+    statement: Real topology provides added value over no-edge propagation.
+    status: NOT_SUPPORTED
+    evidence:
+      mean: -0.04747829338314313
+      median: -0.048615569084681676
+      minimum: -0.054523579628104946
+      maximum: -0.03929573143664278
+      all_positive: false
+      direction_consistency: ALL_NEGATIVE
+    scope: Three preregistered validation seeds.
+    limitations: Real topology scored below no-edge in every seed.
+  MDE-C4:
+    statement: Real topology provides material value over shuffled topology.
+    status: NOT_SUPPORTED_REGISTERED_RULE
+    evidence:
+      mean: 0.038442853325363936
+      median: 0.03737181969383352
+      minimum: 0.01833619566180089
+      maximum: 0.059620544620457405
+      all_positive: true
+      direction_consistency: ALL_POSITIVE
+    scope: Three preregistered validation seeds.
+    limitations: Absolute deltas were positive, but every relative delta missed the frozen 10% floor.
+  MDE-C5:
+    statement: The MDA-E graph model is suitable for primary graph explainability.
+    status: NOT_SUPPORTED
+    evidence: E-PATH-2 graph-value gate failure
+    scope: Phase 9B eligibility.
+    limitations: High raw PR-AUC does not establish real-topology utility.

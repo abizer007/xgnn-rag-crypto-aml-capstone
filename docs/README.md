@@ -1,9 +1,11 @@
+> Current checkpoint: **Phase 21 — `EVAL-PATH-2 — PARTIAL_PREDICTIVE_EVALUATION_COMPUTE_OR_DATA_BLOCKED`**. 46 saved prediction/checkpoint pairs replayed, seven five-seed studies completed, and full scientific readiness remains false. [Authoritative handoff](phase_21_report.md). [Verification record](../evaluation_registry/phase21_verification.json).
+
 # CETRA-AML Documentation Hub
 
-**Current checkpoint:** Phase 9A — Feature-Level Explainability / Partial, Evidence-Gated.<br>
+**Current checkpoint:** [Phase 21](phase_21_report.md) / Partial predictive evaluation.<br>
 The validated machine-readable authority is
 [`planning/master_work_breakdown.yaml`](../planning/master_work_breakdown.yaml); this repository
-currently records 40 complete, 4 partial, and 156 planned tasks across P001–P200.
+currently records 99 complete, 4 `PARTIAL`, 44 `partial`, and 53 planned tasks across P001–P200.
 
 ## Project
 
@@ -20,6 +22,11 @@ currently records 40 complete, 4 partial, and 156 planned tasks across P001–P2
 `master_execution_plan.md` is generated from the YAML ledger and must not be edited manually.
 Historical reports remain immutable handoffs; later readiness changes are documented in current
 status and MDA reports rather than backdated into old phases.
+
+Phase 21 is the current evidence gate. It records predictive replay, five-seed studies, bootstrap
+intervals, paired significance tests, robustness, resource receipts, and explicit unavailable lanes.
+P160 and P161 remain dependency-blocked; no Phase 22 execution is authorized. MDA-E's graph-value
+decision remains unchanged and graph explainers remain evidence-gated.
 
 ## Data
 
@@ -63,6 +70,10 @@ from benign labels, and source conflicts remain explicit.
 - [MDA-B — Elliptic portability](multi_dataset_activation_b_report.md)
 - [MDA-C — forward graph-utility study](multi_dataset_activation_c_report.md)
 - [MDA-D — Ethereum/Elliptic2 granularity study](multi_dataset_activation_d_report.md)
+- [MDA-E — Elliptic2 native-feature graph-utility report](mda_e_report.md)
+- [MDA-E prediction contract](mda_e_elliptic2_contract.md)
+- [MDA-E frozen graph-utility protocol](mda_e_graph_utility_protocol.md)
+- [MDA-E compute optimization](mda_e_compute_optimization.md)
 
 ## Explainability
 
@@ -114,3 +125,5 @@ are intervening bounded research sprints and are linked in the Modeling section 
 Outputs are research risk scores, model classifications, and explanations of model behavior. They
 are not proof of criminal conduct, legal or sanctions determinations, beneficial-ownership
 evidence, or substitutes for investigator judgment.
+
+Phase 21: [unified evaluation report](phase_21_report.md), [verification](../evaluation_registry/phase21_verification.json), and [research claims](../evaluation_registry/research_claims_phase21.yaml). Historical Phase 11–20 handoffs remain linked above and are not backdated.

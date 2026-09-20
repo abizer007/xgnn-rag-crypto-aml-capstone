@@ -1,0 +1,28 @@
+{
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cuda": "12.8",
+  "cuda_available": true,
+  "driver": "592.82",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "plan": {
+    "cpu_fallback": "ON_OOM_ONLY_SAME_CONFIG_RECORDED",
+    "estimated_disk_gib": 0.5,
+    "estimated_training_seconds": 3600,
+    "maximum_training_runs": 28,
+    "maximum_vram_gib": 5.5,
+    "maximum_wall_seconds": 7200,
+    "neural_device": "cuda",
+    "order": [
+      "TIER_A_REPLAY",
+      "TIER_B_FROZEN_REPLAY",
+      "TIER_C_FIVE_SEEDS",
+      "TIER_D_NOT_SCHEDULED"
+    ],
+    "seed42": "REUSE_IDENTICAL_FROZEN_ARTIFACTS"
+  },
+  "python": "3.12.14",
+  "ram_bytes": 16858472448,
+  "schema_version": "1.0.0",
+  "torch": "2.8.0+cu128",
+  "vram_bytes": 6438780928
+}

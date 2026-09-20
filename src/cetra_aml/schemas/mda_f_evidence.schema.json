@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/mda_f_evidence.schema.json",
+  "title": "MDA-F evidence",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "sprint_id",
+    "status",
+    "decision",
+    "graph_utility_conclusion",
+    "test_exposure_classification",
+    "candidates",
+    "canonical_results",
+    "compute",
+    "evidence_fingerprint"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MDA_F"},
+    "status": {"enum": ["COMPLETE", "PROVENANCE_BLOCKED"]},
+    "decision": {
+      "enum": [
+        "F-PATH-1_TOPOLOGY_FREE_CONFIRMED",
+        "F-PATH-2_SIMPLE_FEATURE_MODEL_ONLY",
+        "F-PATH-3_ELLIPTIC2_GENERALIZATION_FAILURE",
+        "F-PATH-4_PROVENANCE_BLOCKED"
+      ]
+    },
+    "graph_utility_conclusion": {"const": "GRAPH_VALUE_NOT_SUPPORTED"},
+    "test_exposure_classification": {"const": "MODEL_PROTOCOL_HELD_OUT"},
+    "candidates": {"type": "array", "minItems": 1, "maxItems": 2},
+    "canonical_results": {"type": "array", "minItems": 0, "maxItems": 2},
+    "compute": {"type": "object"},
+    "evidence_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": true
+}

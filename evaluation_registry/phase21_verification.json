@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0.0",
+  "commands": [
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 0.5405369999998584,
+      "stdout": "268 files already formatted\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 0.48087020000002667,
+      "stdout": "All checks passed!\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m mypy src",
+      "exit_code": 0,
+      "elapsed_seconds": 7.74312080000027,
+      "stdout": "Success: no issues found in 153 source files\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest -q",
+      "exit_code": 1,
+      "elapsed_seconds": 135.4633342000002,
+      "stdout": "........................................................................ [ 11%]\n........................................................................ [ 22%]\n........................................................................ [ 33%]\n........................................................................ [ 44%]\n........................................................................ [ 55%]\n........................................................................ [ 67%]\n.................................sss..................F................. [ 78%]\n........................................................................ [ 89%]\n.........................................................F.........      [100%]\n================================== FAILURES ===================================\n___ test_dataset_roles_cover_every_local_folder_and_nested_care_benchmarks ____\n\n    def test_dataset_roles_cover_every_local_folder_and_nested_care_benchmarks() -> None:\n        report = discover_local_datasets(ROOT / \"data\")\n>       assert report[\"valid\"] is True\nE       assert False is True\n\ntests\\test_phase3.py:52: AssertionError\n____________ test_no_raw_or_proprietary_dataset_files_are_present _____________\n\n    def test_no_raw_or_proprietary_dataset_files_are_present() -> None:\n        forbidden_suffixes = {\n            \".csv\",\n            \".tsv\",\n            \".parquet\",\n            \".feather\",\n            \".arrow\",\n            \".npy\",\n            \".npz\",\n            \".pkl\",\n            \".joblib\",\n        }\n        for directory in (ROOT / \"data_registry/raw\", ROOT / \"data_registry/processed\"):\n            if directory.exists():\n                assert not [\n                    path for path in directory.rglob(\"*\") if path.is_file() and path.name != \".gitkeep\"\n                ]\n        searchable = [\n            path\n            for child in ROOT.iterdir()\n            if child.name not in {\".venv\", \".git\", \"data\", \"artifacts\"}\n            for path in ([child] if child.is_file() else child.rglob(\"*\"))\n        ]\n>       assert not [\n            path\n            for path in searchable\n            if path.is_file()\n            and \"split_indices\" not in path.relative_to(ROOT).parts\n            and path.suffix.lower() in forbidden_suffixes\n        ]\nE       AssertionError: assert not [WindowsPath('D:/Capstone/.venv-dashboard/Lib/site-packages/pyarrow/tests/data/feather/v0.17.0.version.2-compression.l...dex.parquet'), WindowsPath('D:/Capstone/.venv-dashboard/Lib/site-packages/numpy/core/tests/data/astype_copy.pkl'), ...]\n\ntests\\test_registries_and_hygiene.py:52: AssertionError\n============================== warnings summary ===============================\ntests/test_mda_e.py::test_feature_only_control_trains_without_topology\n  D:\\Capstone\\.venv\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py:131: UserWarning: Could not find the number of physical cores for the following reason:\n  [WinError 2] The system cannot find the file specified\n  Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n    warnings.warn(\n\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[temporal_transformer]\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[wavelet_temporal]\ntests/test_phase6.py::test_event_batches_are_causally_isolated\n  D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nSKIPPED [2] tests\\test_phase20_app.py:51: could not import 'plotly': No module named 'plotly'\nSKIPPED [1] tests\\test_phase20_app.py:160: could not import 'plotly': No module named 'plotly'\nFAILED tests/test_phase3.py::test_dataset_roles_cover_every_local_folder_and_nested_care_benchmarks\nFAILED tests/test_registries_and_hygiene.py::test_no_raw_or_proprietary_dataset_files_are_present\n2 failed, 638 passed, 3 skipped, 4 warnings in 128.94s (0:02:08)\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0509714999998323,
+      "stdout": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4684770000003482,
+      "stdout": "Generated master documentation matches the YAML ledger.\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.15297569999984262,
+      "stdout": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.23301420000007056,
+      "stdout": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase3.py",
+      "exit_code": 1,
+      "elapsed_seconds": 2.9159896999999546,
+      "stdout": "",
+      "stderr": "Phase 3 validation failed: unaccounted local folders: ['investigations']\n",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase5.py",
+      "exit_code": 0,
+      "elapsed_seconds": 11.724434100000053,
+      "stdout": "Phase 5 validation passed: 5 sparse architectures, 10 full AMLSim runs, strict train-edge topology, P022-P025 complete.\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase6.py",
+      "exit_code": 0,
+      "elapsed_seconds": 6.344201499999599,
+      "stdout": "Phase 6 validation passed: 4 causal temporal models, 8 full AMLSim runs, wavelet and contrastive leakage policies, P026-P028 complete.\n",
+      "stderr": "D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n  warnings.warn(\nD:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n  warnings.warn(\n",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_multi_dataset_activation_b.py",
+      "exit_code": 0,
+      "elapsed_seconds": 15.11830349999991,
+      "stdout": "{\n  \"canonical_results\": 18,\n  \"canonical_test_evaluations\": 18,\n  \"development_trials\": 34,\n  \"frozen_configurations\": 18,\n  \"invalidated_tests\": 0,\n  \"mode\": \"fixture/default\",\n  \"secondary_adapters\": 4,\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_multi_dataset_activation_d.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4716857999997046,
+      "stdout": "{\n  \"contracts\": {\n    \"canonical_evidence_results\": 8,\n    \"compute_runs\": 11,\n    \"firewall_methods\": 8,\n    \"graph_controls\": 3,\n    \"required_artifacts\": 15\n  },\n  \"mode\": \"fixture/default\",\n  \"sprint_id\": \"MULTI_DATASET_ACTIVATION_D\",\n  \"status\": \"PASS\"\n}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase11.py",
+      "exit_code": 0,
+      "elapsed_seconds": 2.487272600000324,
+      "stdout": "Phase 11 validation PASS (tracked evidence/offline)\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase15.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.9026671999999962,
+      "stdout": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase19.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.2562945999998192,
+      "stdout": "{\n  \"status\": \"ENGINEERING_READY_PROVISIONAL\",\n  \"real_local\": false,\n  \"packages\": 18,\n  \"scientific_status\": \"SCIENTIFIC_INTEGRATION_PENDING\"\n}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase20.py",
+      "exit_code": 1,
+      "elapsed_seconds": 1.0371451999999408,
+      "stdout": "{\"status\": \"FAILED\", \"reason\": \"OUT_OF_SCOPE_LEDGER_MUTATION\"}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase21.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.9195064000000457,
+      "stdout": "{\"status\": \"PASS\", \"real_local\": false, \"prediction_sets\": 46, \"five_seed_studies\": 7, \"comparisons\": 5, \"scientific_ready\": false}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase21.py --real-local --require-predictive-ready --require-statistical-ready",
+      "exit_code": 0,
+      "elapsed_seconds": 10.88123560000031,
+      "stdout": "{\"status\": \"PASS\", \"real_local\": true, \"prediction_sets\": 46, \"five_seed_studies\": 7, \"comparisons\": 5, \"scientific_ready\": false}\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase21.py --require-scientific-ready",
+      "exit_code": 1,
+      "elapsed_seconds": 2.1697229999999763,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 30, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 19, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase21\\validation.py\", line 121, in validate\n    raise ValueError(\nValueError: FULL_PHASE21_SCIENTIFIC_READY=false: P160/P161 and partial lanes remain blocked\n",
+      "expected_failure": true
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_smoke_graph.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 1.9139794999996411,
+      "stdout": "...                                                                      [100%]\n3 passed in 0.16s\n",
+      "stderr": "",
+      "expected_failure": false
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.0902712000001884,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/cetra_aml/dashboard/__init__.py', LF will be replaced by CRLF the next time Git touches it\n",
+      "expected_failure": false
+    }
+  ]
+}

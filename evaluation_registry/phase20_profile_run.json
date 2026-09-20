@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase20-display-profile-20260916T030654832495",
+  "hypothesis": "CPU display projection preserves saved evidence",
+  "changed_variable": "Dashboard display implementation",
+  "expected_observation": "Deterministic capability-aware projection",
+  "stopping_rule": "One local measurement per operation; no scientific experiment",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "cea7a494f03ddc4e9752dae852dcfdf57da9c86ad9f41d56e16b9ee9005e671b",
+  "dataset_checksum": "b92b9213e668e1eee8ec1f61d8d99e5d7cff536f4072acb123fd1a9aaa24fe83",
+  "split_identifier": "NOT_APPLICABLE_READ_ONLY_SAVED_PACKAGES",
+  "feature_manifest_identifier": "NOT_APPLICABLE_NO_FEATURE_COMPUTATION",
+  "seed": 0,
+  "model": "NONE_EXECUTED",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "NONE_REFIT",
+  "hardware": "AMD64 CPU only",
+  "software_environment": "Windows-11-10.0.26200-SP0 Python 3.12.14",
+  "start_time": "2026-09-16T03:06:53.648073+00:00",
+  "elapsed_time": 1.1851404000190087,
+  "peak_ram": 79400960,
+  "peak_vram": 0,
+  "checkpoint_path": "NOT_CREATED",
+  "predictions_path": "NOT_CREATED",
+  "explanations_path": "NOT_CREATED",
+  "retrieval_outputs_path": "NOT_CREATED",
+  "metrics": {
+    "dashboard_operation_seconds": {
+      "all_18_package_loading_and_validation": 0.16830929997377098,
+      "all_18_view_models": 0.21470379998208955,
+      "single_case_view_data_only": 0.010602599999401718,
+      "one_case_json_and_markdown_export": 0.006043999979738146,
+      "fixture_graph_figure_setup": null,
+      "streamlit_browser_startup": null,
+      "case_switch_browser_render": null
+    },
+    "resource_peak_scope": "PROCESS_LIFETIME_BYTES",
+    "artifact": "evaluation_registry/phase20_performance.json"
+  },
+  "failure_status": "SUCCEEDED"
+}

@@ -1,0 +1,1852 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase14_artifacts/1.0.0",
+  "$defs": {
+    "phase14_retrieval_snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "parent_snapshot_id",
+        "parent_fingerprint",
+        "config_fingerprint",
+        "binding",
+        "chunk_count",
+        "manifests",
+        "freeze_timestamp",
+        "fingerprint"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "snapshot_id": {
+          "type": "string"
+        },
+        "parent_snapshot_id": {
+          "type": "string"
+        },
+        "parent_fingerprint": {
+          "type": "string"
+        },
+        "config_fingerprint": {
+          "type": "string"
+        },
+        "binding": {
+          "type": "string"
+        },
+        "chunk_count": {
+          "type": "integer"
+        },
+        "manifests": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "configs/retrieval/phase14.json",
+            "knowledge_registry/phase14_models.yaml",
+            "knowledge_registry/phase14_embeddings.json",
+            "knowledge_registry/phase14_indices.json"
+          ],
+          "properties": {
+            "configs/retrieval/phase14.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase14_models.yaml": {
+              "type": "string"
+            },
+            "knowledge_registry/phase14_embeddings.json": {
+              "type": "string"
+            },
+            "knowledge_registry/phase14_indices.json": {
+              "type": "string"
+            }
+          }
+        },
+        "freeze_timestamp": {
+          "type": "string"
+        },
+        "fingerprint": {
+          "type": "string"
+        }
+      }
+    },
+    "phase14_embeddings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "binding",
+        "token_audit",
+        "norms",
+        "embedding_seconds",
+        "chunks_per_second",
+        "query_encoding_seconds",
+        "determinism_max_abs_delta",
+        "hardware",
+        "chunk_order_sha256",
+        "files"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "binding": {
+          "type": "string"
+        },
+        "token_audit": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "count",
+            "min",
+            "mean",
+            "median",
+            "p95",
+            "max",
+            "maximum_allowed",
+            "truncation_count"
+          ],
+          "properties": {
+            "count": {
+              "type": "integer"
+            },
+            "min": {
+              "type": "integer"
+            },
+            "mean": {
+              "type": "number"
+            },
+            "median": {
+              "type": "number"
+            },
+            "p95": {
+              "type": "number"
+            },
+            "max": {
+              "type": "integer"
+            },
+            "maximum_allowed": {
+              "type": "integer"
+            },
+            "truncation_count": {
+              "type": "integer"
+            }
+          }
+        },
+        "norms": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rows",
+            "dimension",
+            "nan_count",
+            "inf_count",
+            "zero_vectors",
+            "mean_pre_norm",
+            "min_pre_norm",
+            "max_pre_norm",
+            "post_norm_max_error"
+          ],
+          "properties": {
+            "rows": {
+              "type": "integer"
+            },
+            "dimension": {
+              "type": "integer"
+            },
+            "nan_count": {
+              "type": "integer"
+            },
+            "inf_count": {
+              "type": "integer"
+            },
+            "zero_vectors": {
+              "type": "integer"
+            },
+            "mean_pre_norm": {
+              "type": "number"
+            },
+            "min_pre_norm": {
+              "type": "number"
+            },
+            "max_pre_norm": {
+              "type": "number"
+            },
+            "post_norm_max_error": {
+              "type": "number"
+            }
+          }
+        },
+        "embedding_seconds": {
+          "type": "number"
+        },
+        "chunks_per_second": {
+          "type": "number"
+        },
+        "query_encoding_seconds": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        },
+        "determinism_max_abs_delta": {
+          "type": "number"
+        },
+        "hardware": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "device",
+            "gpu",
+            "torch",
+            "cuda_runtime",
+            "dtype",
+            "batch_size",
+            "oom_count",
+            "backoffs",
+            "model_calls",
+            "seconds",
+            "peak_allocated_bytes",
+            "peak_reserved_bytes"
+          ],
+          "properties": {
+            "device": {
+              "type": "string"
+            },
+            "gpu": {
+              "type": "string"
+            },
+            "torch": {
+              "type": "string"
+            },
+            "cuda_runtime": {
+              "type": "string"
+            },
+            "dtype": {
+              "type": "string"
+            },
+            "batch_size": {
+              "type": "integer"
+            },
+            "oom_count": {
+              "type": "integer"
+            },
+            "backoffs": {
+              "type": "array",
+              "items": {}
+            },
+            "model_calls": {
+              "type": "integer"
+            },
+            "seconds": {
+              "type": "number"
+            },
+            "peak_allocated_bytes": {
+              "type": "integer"
+            },
+            "peak_reserved_bytes": {
+              "type": "integer"
+            }
+          }
+        },
+        "chunk_order_sha256": {
+          "type": "string"
+        },
+        "files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy",
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/smoke_queries.npy",
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/chunk_order.json"
+          ],
+          "properties": {
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy": {
+              "type": "string"
+            },
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/smoke_queries.npy": {
+              "type": "string"
+            },
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/chunk_order.json": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "phase14_indices": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "binding",
+        "faiss",
+        "chroma",
+        "bm25",
+        "local_files"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "binding": {
+          "type": "string"
+        },
+        "faiss": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "metric",
+            "vector_count",
+            "dimension",
+            "sha256",
+            "bytes",
+            "build_seconds",
+            "oracle_mismatches"
+          ],
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "metric": {
+              "type": "string"
+            },
+            "vector_count": {
+              "type": "integer"
+            },
+            "dimension": {
+              "type": "integer"
+            },
+            "sha256": {
+              "type": "string"
+            },
+            "bytes": {
+              "type": "integer"
+            },
+            "build_seconds": {
+              "type": "number"
+            },
+            "oracle_mismatches": {
+              "type": "integer"
+            }
+          }
+        },
+        "chroma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "count",
+            "embedding_function",
+            "documents_stored",
+            "metric",
+            "metadata_fields",
+            "fingerprint",
+            "bytes"
+          ],
+          "properties": {
+            "count": {
+              "type": "integer"
+            },
+            "embedding_function": {
+              "type": "null"
+            },
+            "documents_stored": {
+              "type": "boolean"
+            },
+            "metric": {
+              "type": "string"
+            },
+            "metadata_fields": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "fingerprint": {
+              "type": "string"
+            },
+            "bytes": {
+              "type": "integer"
+            }
+          }
+        },
+        "bm25": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "document_count",
+            "token_count",
+            "vocabulary_size",
+            "mean_document_length",
+            "parameters",
+            "tokenizer",
+            "fingerprint"
+          ],
+          "properties": {
+            "document_count": {
+              "type": "integer"
+            },
+            "token_count": {
+              "type": "integer"
+            },
+            "vocabulary_size": {
+              "type": "integer"
+            },
+            "mean_document_length": {
+              "type": "number"
+            },
+            "parameters": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "k1",
+                "b",
+                "epsilon"
+              ],
+              "properties": {
+                "k1": {
+                  "type": "number"
+                },
+                "b": {
+                  "type": "number"
+                },
+                "epsilon": {
+                  "type": "number"
+                }
+              }
+            },
+            "tokenizer": {
+              "type": "string"
+            },
+            "fingerprint": {
+              "type": "string"
+            }
+          }
+        },
+        "local_files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy",
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/exact.faiss",
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/bm25.json"
+          ],
+          "properties": {
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/embeddings.npy": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sha256",
+                "bytes"
+              ],
+              "properties": {
+                "sha256": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "integer"
+                }
+              }
+            },
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/exact.faiss": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sha256",
+                "bytes"
+              ],
+              "properties": {
+                "sha256": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "integer"
+                }
+              }
+            },
+            "data/knowledge/phase14-retrieval-v1-2026-09-06/bm25.json": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "sha256",
+                "bytes"
+              ],
+              "properties": {
+                "sha256": {
+                  "type": "string"
+                },
+                "bytes": {
+                  "type": "integer"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "phase14_models": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "models"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "models": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "embedding",
+            "reranker"
+          ],
+          "properties": {
+            "embedding": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "model_id",
+                "resolved_revision",
+                "task",
+                "license",
+                "library",
+                "model_max_length",
+                "configured_max_length",
+                "dimension",
+                "document_prefix",
+                "query_prefix",
+                "dtype",
+                "device",
+                "batch_size",
+                "local_path",
+                "local_cache_state",
+                "acquired_at",
+                "files",
+                "official_model_card",
+                "architecture",
+                "model_fingerprint"
+              ],
+              "properties": {
+                "model_id": {
+                  "type": "string"
+                },
+                "resolved_revision": {
+                  "type": "string"
+                },
+                "task": {
+                  "type": "string"
+                },
+                "license": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "model_max_length": {
+                  "type": "integer"
+                },
+                "configured_max_length": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "integer"
+                },
+                "document_prefix": {
+                  "type": "string"
+                },
+                "query_prefix": {
+                  "type": "string"
+                },
+                "dtype": {
+                  "type": "string"
+                },
+                "device": {
+                  "type": "string"
+                },
+                "batch_size": {
+                  "type": "integer"
+                },
+                "local_path": {
+                  "type": "string"
+                },
+                "local_cache_state": {
+                  "type": "string"
+                },
+                "acquired_at": {
+                  "type": "string"
+                },
+                "files": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "README.md",
+                    "config_sentence_transformers.json",
+                    "config.json",
+                    "modules.json",
+                    "sentence_bert_config.json",
+                    "special_tokens_map.json",
+                    "tokenizer.json",
+                    "tokenizer_config.json",
+                    "model.safetensors",
+                    "1_Pooling/config.json"
+                  ],
+                  "properties": {
+                    "README.md": {
+                      "type": "string"
+                    },
+                    "config_sentence_transformers.json": {
+                      "type": "string"
+                    },
+                    "config.json": {
+                      "type": "string"
+                    },
+                    "modules.json": {
+                      "type": "string"
+                    },
+                    "sentence_bert_config.json": {
+                      "type": "string"
+                    },
+                    "special_tokens_map.json": {
+                      "type": "string"
+                    },
+                    "tokenizer.json": {
+                      "type": "string"
+                    },
+                    "tokenizer_config.json": {
+                      "type": "string"
+                    },
+                    "model.safetensors": {
+                      "type": "string"
+                    },
+                    "1_Pooling/config.json": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "official_model_card": {
+                  "type": "string"
+                },
+                "architecture": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "model_fingerprint": {
+                  "type": "string"
+                }
+              }
+            },
+            "reranker": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "model_id",
+                "resolved_revision",
+                "task",
+                "license",
+                "library",
+                "model_max_length",
+                "configured_max_length",
+                "dimension",
+                "document_prefix",
+                "query_prefix",
+                "dtype",
+                "device",
+                "batch_size",
+                "local_path",
+                "local_cache_state",
+                "acquired_at",
+                "files",
+                "official_model_card",
+                "architecture",
+                "model_fingerprint"
+              ],
+              "properties": {
+                "model_id": {
+                  "type": "string"
+                },
+                "resolved_revision": {
+                  "type": "string"
+                },
+                "task": {
+                  "type": "string"
+                },
+                "license": {
+                  "type": "string"
+                },
+                "library": {
+                  "type": "string"
+                },
+                "model_max_length": {
+                  "type": "integer"
+                },
+                "configured_max_length": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "null"
+                },
+                "document_prefix": {
+                  "type": "string"
+                },
+                "query_prefix": {
+                  "type": "string"
+                },
+                "dtype": {
+                  "type": "string"
+                },
+                "device": {
+                  "type": "string"
+                },
+                "batch_size": {
+                  "type": "integer"
+                },
+                "local_path": {
+                  "type": "string"
+                },
+                "local_cache_state": {
+                  "type": "string"
+                },
+                "acquired_at": {
+                  "type": "string"
+                },
+                "files": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "README.md",
+                    "config.json",
+                    "sentencepiece.bpe.model",
+                    "special_tokens_map.json",
+                    "tokenizer.json",
+                    "tokenizer_config.json",
+                    "model.safetensors"
+                  ],
+                  "properties": {
+                    "README.md": {
+                      "type": "string"
+                    },
+                    "config.json": {
+                      "type": "string"
+                    },
+                    "sentencepiece.bpe.model": {
+                      "type": "string"
+                    },
+                    "special_tokens_map.json": {
+                      "type": "string"
+                    },
+                    "tokenizer.json": {
+                      "type": "string"
+                    },
+                    "tokenizer_config.json": {
+                      "type": "string"
+                    },
+                    "model.safetensors": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "official_model_card": {
+                  "type": "string"
+                },
+                "architecture": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "model_fingerprint": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "phase14_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_fingerprint",
+        "decision",
+        "task_statuses",
+        "results",
+        "backend_parity",
+        "reranker",
+        "pair_audits",
+        "orphan_ids",
+        "anchor_resolution_failures",
+        "latency",
+        "environment",
+        "python",
+        "source_reparse_count",
+        "predictive_model_runs",
+        "llm_calls",
+        "model_downloads",
+        "future_queries_accessed",
+        "future_judgments_accessed"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "snapshot_fingerprint": {
+          "type": "string"
+        },
+        "decision": {
+          "type": "string"
+        },
+        "task_statuses": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "P084",
+            "P085",
+            "P086",
+            "P087",
+            "P088",
+            "P089",
+            "P090",
+            "P091",
+            "P092",
+            "P093"
+          ],
+          "properties": {
+            "P084": {
+              "type": "string"
+            },
+            "P085": {
+              "type": "string"
+            },
+            "P086": {
+              "type": "string"
+            },
+            "P087": {
+              "type": "string"
+            },
+            "P088": {
+              "type": "string"
+            },
+            "P089": {
+              "type": "string"
+            },
+            "P090": {
+              "type": "string"
+            },
+            "P091": {
+              "type": "string"
+            },
+            "P092": {
+              "type": "string"
+            },
+            "P093": {
+              "type": "string"
+            }
+          }
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "as_of",
+              "candidate_union_count",
+              "filter_trace",
+              "filters",
+              "final_candidate_count",
+              "hits",
+              "jurisdiction_policy",
+              "query_id",
+              "query_text_hash",
+              "requested_jurisdiction",
+              "result_count",
+              "retrieval_config_fingerprint",
+              "retrieval_method",
+              "schema_version",
+              "status",
+              "version_policy"
+            ],
+            "properties": {
+              "as_of": {
+                "type": "null"
+              },
+              "candidate_union_count": {
+                "type": "integer"
+              },
+              "filter_trace": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "eligible",
+                    "policy"
+                  ],
+                  "properties": {
+                    "eligible": {
+                      "type": "integer"
+                    },
+                    "excluded_unknown_dates": {
+                      "type": "integer"
+                    },
+                    "policy": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "filters": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [],
+                "properties": {}
+              },
+              "final_candidate_count": {
+                "type": "integer"
+              },
+              "hits": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "anchor_ids",
+                    "chunk_id",
+                    "fusion",
+                    "metadata",
+                    "pdf_pages",
+                    "rank",
+                    "score",
+                    "score_type",
+                    "section_path",
+                    "source_id",
+                    "source_sha256",
+                    "structure_status"
+                  ],
+                  "properties": {
+                    "anchor_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "chunk_id": {
+                      "type": "string"
+                    },
+                    "fusion": {
+                      "anyOf": [
+                        {
+                          "type": "null"
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "score",
+                            "ranks",
+                            "contributions"
+                          ],
+                          "properties": {
+                            "score": {
+                              "type": "number"
+                            },
+                            "ranks": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "0",
+                                "1"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "integer"
+                                },
+                                "1": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "contributions": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "0",
+                                "1"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "number"
+                                },
+                                "1": {
+                                  "type": "number"
+                                }
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "contributions",
+                            "ranks",
+                            "score"
+                          ],
+                          "properties": {
+                            "contributions": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "1"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "number"
+                                },
+                                "1": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "ranks": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "1"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "integer"
+                                },
+                                "1": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "score": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "contributions",
+                            "ranks",
+                            "score"
+                          ],
+                          "properties": {
+                            "contributions": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "0"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "number"
+                                },
+                                "1": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "ranks": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [
+                                "0"
+                              ],
+                              "properties": {
+                                "0": {
+                                  "type": "integer"
+                                },
+                                "1": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "score": {
+                              "type": "number"
+                            }
+                          }
+                        },
+                        {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": [
+                            "contributions",
+                            "ranks",
+                            "score"
+                          ],
+                          "properties": {
+                            "contributions": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [],
+                              "properties": {
+                                "0": {
+                                  "type": "number"
+                                },
+                                "1": {
+                                  "type": "number"
+                                }
+                              }
+                            },
+                            "ranks": {
+                              "type": "object",
+                              "additionalProperties": false,
+                              "required": [],
+                              "properties": {
+                                "0": {
+                                  "type": "integer"
+                                },
+                                "1": {
+                                  "type": "integer"
+                                }
+                              }
+                            },
+                            "score": {
+                              "type": "number"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "metadata": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "authority",
+                        "authority_type",
+                        "canonical_title",
+                        "currentness",
+                        "document_version",
+                        "freshness_class",
+                        "jurisdiction",
+                        "normalized_text_commit_allowed",
+                        "official_url",
+                        "procedural_status",
+                        "publication_date",
+                        "raw_file_commit_allowed",
+                        "requires_companion_source",
+                        "retrieved_at",
+                        "snapshot_date",
+                        "source_kind",
+                        "superseded_by",
+                        "supersedes",
+                        "topic_tags"
+                      ],
+                      "properties": {
+                        "authority": {
+                          "type": "string"
+                        },
+                        "authority_type": {
+                          "type": "string"
+                        },
+                        "canonical_title": {
+                          "type": "string"
+                        },
+                        "currentness": {
+                          "type": "string"
+                        },
+                        "document_version": {
+                          "type": "string"
+                        },
+                        "freshness_class": {
+                          "type": "string"
+                        },
+                        "jurisdiction": {
+                          "type": "string"
+                        },
+                        "normalized_text_commit_allowed": {
+                          "type": "boolean"
+                        },
+                        "official_url": {
+                          "type": "string"
+                        },
+                        "procedural_status": {
+                          "type": "string"
+                        },
+                        "publication_date": {
+                          "type": "string"
+                        },
+                        "raw_file_commit_allowed": {
+                          "type": "boolean"
+                        },
+                        "requires_companion_source": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "retrieved_at": {
+                          "type": "string"
+                        },
+                        "snapshot_date": {
+                          "type": "string"
+                        },
+                        "source_kind": {
+                          "type": "string"
+                        },
+                        "superseded_by": {
+                          "type": "array",
+                          "items": {}
+                        },
+                        "supersedes": {
+                          "type": "array",
+                          "items": {}
+                        },
+                        "topic_tags": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "pdf_pages": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      }
+                    },
+                    "rank": {
+                      "type": "integer"
+                    },
+                    "score": {
+                      "type": "number"
+                    },
+                    "score_type": {
+                      "type": "string"
+                    },
+                    "section_path": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "source_id": {
+                      "type": "string"
+                    },
+                    "source_sha256": {
+                      "type": "string"
+                    },
+                    "structure_status": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "jurisdiction_policy": {
+                "type": "string"
+              },
+              "query_id": {
+                "type": "string"
+              },
+              "query_text_hash": {
+                "type": "string"
+              },
+              "requested_jurisdiction": {
+                "type": "null"
+              },
+              "result_count": {
+                "type": "integer"
+              },
+              "retrieval_config_fingerprint": {
+                "type": "string"
+              },
+              "retrieval_method": {
+                "type": "string"
+              },
+              "schema_version": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "version_policy": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "backend_parity": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "query_hash",
+              "faiss_count",
+              "oracle_mismatches",
+              "chroma_count",
+              "top10_overlap",
+              "metadata_parity"
+            ],
+            "properties": {
+              "query_hash": {
+                "type": "string"
+              },
+              "faiss_count": {
+                "type": "integer"
+              },
+              "oracle_mismatches": {
+                "type": "integer"
+              },
+              "chroma_count": {
+                "type": "integer"
+              },
+              "top10_overlap": {
+                "type": "number"
+              },
+              "metadata_parity": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "reranker": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "device",
+            "gpu",
+            "torch",
+            "cuda_runtime",
+            "dtype",
+            "batch_size",
+            "oom_count",
+            "backoffs",
+            "model_calls",
+            "seconds",
+            "peak_allocated_bytes",
+            "peak_reserved_bytes"
+          ],
+          "properties": {
+            "device": {
+              "type": "string"
+            },
+            "gpu": {
+              "type": "string"
+            },
+            "torch": {
+              "type": "string"
+            },
+            "cuda_runtime": {
+              "type": "string"
+            },
+            "dtype": {
+              "type": "string"
+            },
+            "batch_size": {
+              "type": "integer"
+            },
+            "oom_count": {
+              "type": "integer"
+            },
+            "backoffs": {
+              "type": "array",
+              "items": {}
+            },
+            "model_calls": {
+              "type": "integer"
+            },
+            "seconds": {
+              "type": "number"
+            },
+            "peak_allocated_bytes": {
+              "type": "integer"
+            },
+            "peak_reserved_bytes": {
+              "type": "integer"
+            }
+          }
+        },
+        "pair_audits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "count",
+              "min",
+              "mean",
+              "median",
+              "p95",
+              "max",
+              "maximum_allowed",
+              "truncation_count"
+            ],
+            "properties": {
+              "count": {
+                "type": "integer"
+              },
+              "min": {
+                "type": "integer"
+              },
+              "mean": {
+                "type": "number"
+              },
+              "median": {
+                "type": "number"
+              },
+              "p95": {
+                "type": "number"
+              },
+              "max": {
+                "type": "integer"
+              },
+              "maximum_allowed": {
+                "type": "integer"
+              },
+              "truncation_count": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "orphan_ids": {
+          "type": "integer"
+        },
+        "anchor_resolution_failures": {
+          "type": "integer"
+        },
+        "latency": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "bm25",
+            "dense",
+            "hybrid",
+            "hybrid_reranked"
+          ],
+          "properties": {
+            "bm25": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "median_seconds",
+                "p95_seconds"
+              ],
+              "properties": {
+                "median_seconds": {
+                  "type": "number"
+                },
+                "p95_seconds": {
+                  "type": "number"
+                }
+              }
+            },
+            "dense": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "median_seconds",
+                "p95_seconds"
+              ],
+              "properties": {
+                "median_seconds": {
+                  "type": "number"
+                },
+                "p95_seconds": {
+                  "type": "number"
+                }
+              }
+            },
+            "hybrid": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "median_seconds",
+                "p95_seconds"
+              ],
+              "properties": {
+                "median_seconds": {
+                  "type": "number"
+                },
+                "p95_seconds": {
+                  "type": "number"
+                }
+              }
+            },
+            "hybrid_reranked": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "median_seconds",
+                "p95_seconds"
+              ],
+              "properties": {
+                "median_seconds": {
+                  "type": "number"
+                },
+                "p95_seconds": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "environment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "sentence-transformers",
+            "transformers",
+            "faiss-cpu",
+            "chromadb",
+            "rank-bm25",
+            "numpy"
+          ],
+          "properties": {
+            "sentence-transformers": {
+              "type": "string"
+            },
+            "transformers": {
+              "type": "string"
+            },
+            "faiss-cpu": {
+              "type": "string"
+            },
+            "chromadb": {
+              "type": "string"
+            },
+            "rank-bm25": {
+              "type": "string"
+            },
+            "numpy": {
+              "type": "string"
+            }
+          }
+        },
+        "python": {
+          "type": "string"
+        },
+        "source_reparse_count": {
+          "type": "integer"
+        },
+        "predictive_model_runs": {
+          "type": "integer"
+        },
+        "llm_calls": {
+          "type": "integer"
+        },
+        "model_downloads": {
+          "type": "integer"
+        },
+        "future_queries_accessed": {
+          "type": "boolean"
+        },
+        "future_judgments_accessed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "phase14_retrieval_firewall": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_fingerprint",
+        "retrieval_config_frozen",
+        "future_queries_accessed",
+        "future_judgments_accessed",
+        "embedding_selected_before_judgments",
+        "bm25_selected_before_judgments",
+        "hybrid_selected_before_judgments",
+        "reranker_selected_before_judgments",
+        "freeze_timestamp",
+        "scope"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "snapshot_fingerprint": {
+          "type": "string"
+        },
+        "retrieval_config_frozen": {
+          "type": "boolean"
+        },
+        "future_queries_accessed": {
+          "type": "boolean"
+        },
+        "future_judgments_accessed": {
+          "type": "boolean"
+        },
+        "embedding_selected_before_judgments": {
+          "type": "boolean"
+        },
+        "bm25_selected_before_judgments": {
+          "type": "boolean"
+        },
+        "hybrid_selected_before_judgments": {
+          "type": "boolean"
+        },
+        "reranker_selected_before_judgments": {
+          "type": "boolean"
+        },
+        "freeze_timestamp": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        }
+      }
+    },
+    "phase14_hypotheses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_fingerprint",
+        "hypotheses"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "snapshot_fingerprint": {
+          "type": "string"
+        },
+        "hypotheses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "claim",
+              "status",
+              "evidence",
+              "scope"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "research_claims_phase14": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_fingerprint",
+        "claims"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "snapshot_fingerprint": {
+          "type": "string"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "claim",
+              "status",
+              "evidence",
+              "scope"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "claim": {
+                "type": "string"
+              },
+              "status": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "string"
+              },
+              "scope": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "phase14": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "canonical_backend",
+        "embedding_input",
+        "query_input",
+        "persist_dtype",
+        "normalization",
+        "bm25",
+        "tokenizer",
+        "rrf_k",
+        "candidate_depth",
+        "rerank_depth",
+        "tie_tolerance",
+        "tie_policy",
+        "reranker_tie_policy",
+        "metadata_policy",
+        "jurisdiction_modes",
+        "version_modes",
+        "unknown_date_policy",
+        "section_filter",
+        "chroma",
+        "reranker_max_length",
+        "truncation_policy",
+        "future_queries_accessed",
+        "future_judgments_accessed"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "canonical_backend": {
+          "type": "string"
+        },
+        "embedding_input": {
+          "type": "string"
+        },
+        "query_input": {
+          "type": "string"
+        },
+        "persist_dtype": {
+          "type": "string"
+        },
+        "normalization": {
+          "type": "string"
+        },
+        "bm25": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "k1",
+            "b",
+            "epsilon"
+          ],
+          "properties": {
+            "k1": {
+              "type": "number"
+            },
+            "b": {
+              "type": "number"
+            },
+            "epsilon": {
+              "type": "number"
+            }
+          }
+        },
+        "tokenizer": {
+          "type": "string"
+        },
+        "rrf_k": {
+          "type": "integer"
+        },
+        "candidate_depth": {
+          "type": "integer"
+        },
+        "rerank_depth": {
+          "type": "integer"
+        },
+        "tie_tolerance": {
+          "type": "number"
+        },
+        "tie_policy": {
+          "type": "string"
+        },
+        "reranker_tie_policy": {
+          "type": "string"
+        },
+        "metadata_policy": {
+          "type": "string"
+        },
+        "jurisdiction_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "version_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "unknown_date_policy": {
+          "type": "string"
+        },
+        "section_filter": {
+          "type": "boolean"
+        },
+        "chroma": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "space",
+            "embedding_function",
+            "documents",
+            "telemetry"
+          ],
+          "properties": {
+            "space": {
+              "type": "string"
+            },
+            "embedding_function": {
+              "type": "null"
+            },
+            "documents": {
+              "type": "boolean"
+            },
+            "telemetry": {
+              "type": "boolean"
+            }
+          }
+        },
+        "reranker_max_length": {
+          "type": "integer"
+        },
+        "truncation_policy": {
+          "type": "string"
+        },
+        "future_queries_accessed": {
+          "type": "boolean"
+        },
+        "future_judgments_accessed": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

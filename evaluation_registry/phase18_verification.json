@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_18P",
+  "timestamp": "2026-09-14T05:50:03.375694+00:00",
+  "status": "EXPECTED_OUTCOMES_VERIFIED",
+  "test_totals": {
+    "phase18": 43,
+    "affected_phase11_phase15_phase17": 67,
+    "cpu_smoke": 3
+  },
+  "full_suite": "FULL_SUITE_NOT_RERUN_PARALLEL_ENGINEERING",
+  "commands": [
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff format --check src\\cetra_aml\\knowledge\\report_blinding.py src\\cetra_aml\\knowledge\\report_claims.py src\\cetra_aml\\knowledge\\report_comparison.py src\\cetra_aml\\knowledge\\report_contradiction.py src\\cetra_aml\\knowledge\\report_evaluation_fixtures.py src\\cetra_aml\\knowledge\\report_fixtures.py src\\cetra_aml\\knowledge\\report_metrics.py src\\cetra_aml\\knowledge\\report_regeneration.py src\\cetra_aml\\knowledge\\report_run.py src\\cetra_aml\\knowledge\\report_safety.py src\\cetra_aml\\knowledge\\report_support.py src\\cetra_aml\\knowledge\\report_validation.py tests\\test_phase18.py tests\\test_phase18_evaluation.py tests\\test_phase18_integration.py tests\\test_phase18_safety.py scripts/run_phase18.py scripts/validate_phase18.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.082595299987588,
+      "stdout": "18 files already formatted\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff check src\\cetra_aml\\knowledge\\report_blinding.py src\\cetra_aml\\knowledge\\report_claims.py src\\cetra_aml\\knowledge\\report_comparison.py src\\cetra_aml\\knowledge\\report_contradiction.py src\\cetra_aml\\knowledge\\report_evaluation_fixtures.py src\\cetra_aml\\knowledge\\report_fixtures.py src\\cetra_aml\\knowledge\\report_metrics.py src\\cetra_aml\\knowledge\\report_regeneration.py src\\cetra_aml\\knowledge\\report_run.py src\\cetra_aml\\knowledge\\report_safety.py src\\cetra_aml\\knowledge\\report_support.py src\\cetra_aml\\knowledge\\report_validation.py tests\\test_phase18.py tests\\test_phase18_evaluation.py tests\\test_phase18_integration.py tests\\test_phase18_safety.py scripts/run_phase18.py scripts/validate_phase18.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4101541999843903,
+      "stdout": "All checks passed!\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m mypy src\\cetra_aml\\knowledge\\report_blinding.py src\\cetra_aml\\knowledge\\report_claims.py src\\cetra_aml\\knowledge\\report_comparison.py src\\cetra_aml\\knowledge\\report_contradiction.py src\\cetra_aml\\knowledge\\report_evaluation_fixtures.py src\\cetra_aml\\knowledge\\report_fixtures.py src\\cetra_aml\\knowledge\\report_metrics.py src\\cetra_aml\\knowledge\\report_regeneration.py src\\cetra_aml\\knowledge\\report_run.py src\\cetra_aml\\knowledge\\report_safety.py src\\cetra_aml\\knowledge\\report_support.py src\\cetra_aml\\knowledge\\report_validation.py",
+      "exit_code": 0,
+      "elapsed_seconds": 3.978731899987906,
+      "stdout": "Success: no issues found in 12 source files\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_phase18.py tests/test_phase18_safety.py tests/test_phase18_evaluation.py tests/test_phase18_integration.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 5.967282500001602,
+      "stdout": "...........................................                              [100%]\n43 passed in 2.49s\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_phase17.py tests/test_phase15.py tests/test_phase11.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 24.174189399986062,
+      "stdout": "...................................................................      [100%]\n67 passed in 23.00s\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6393598000286147,
+      "stdout": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4805151000036858,
+      "stdout": "Generated master documentation matches the YAML ledger.\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.15799759997753426,
+      "stdout": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.20635580003727227,
+      "stdout": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase15.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.054828499967698,
+      "stdout": "{\"status\": \"READY\", \"queries\": 48, \"method_runs\": 228, \"parent_bindings_checked\": 22, \"orphan_ids\": 0, \"anchor_failures\": 0, \"source_checksum_mismatches\": 0, \"leakage_violations\": 0}\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase17.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4993659000028856,
+      "stdout": "{\n  \"status\": \"VALID_PARTIAL_PARALLEL_ENGINEERING\",\n  \"artifacts_checked\": 15,\n  \"real_local_reports_verified\": 0,\n  \"phase18\": \"NOT_READY_FINAL_RETRIEVER_PENDING\"\n}\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase18.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.7547782000037841,
+      "stdout": "{\n  \"status\": \"ENGINEERING_READY\",\n  \"decision\": \"SAFETY-PATH-1\",\n  \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\",\n  \"real_local\": false,\n  \"real_local_scope\": \"Fixture replay and parent hashes only; no judgments or real generation\",\n  \"engineering_required\": false,\n  \"policy\": \"knowledge_registry/phase18_policy_registry.yaml\",\n  \"state\": {\n    \"phase\": \"PHASE_18P\",\n    \"phase16_status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n    \"phase17_decision\": \"GEN-PATH-3\",\n    \"real_reports\": 0,\n    \"status_counts_case_sensitive\": {\n      \"complete\": 81,\n      \"PARTIAL\": 4,\n      \"planned\": 95,\n      \"partial\": 20\n    },\n    \"tasks\": [\n      {\n        \"id\": \"P116\",\n        \"title\": \"Unsupported-Claim Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P117\",\n        \"title\": \"Contradiction Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P118\",\n        \"title\": \"Evidence Sufficiency Classification\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P119\",\n        \"title\": \"Hallucination Guardrails\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P120\",\n        \"title\": \"Legal-Conclusion Prevention Rules\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P121\",\n        \"title\": \"Risk-versus-Proof Language Controls\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P122\",\n        \"title\": \"Report Regeneration After Evidence Changes\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P123\",\n        \"title\": \"Citation Precision and Citation Coverage Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P124\",\n        \"title\": \"Unsupported-Claim Rate Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P125\",\n        \"title\": \"Blinded Investigation-Report Assessment\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P126\",\n        \"title\": \"GNN-Only, LLM-Only and GNN\\u2013RAG Comparison\",\n        \"status\": \"partial\"\n      }\n    ],\n    \"policy_fingerprint\": \"814c4d7d2c73ded0f9e9d348923f9d0f4d7ba11bb88ff9a7e6137f50734bfdca\",\n    \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\"\n  }\n}\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase18.py --real-local",
+      "exit_code": 0,
+      "elapsed_seconds": 0.795816499972716,
+      "stdout": "{\n  \"status\": \"ENGINEERING_READY\",\n  \"decision\": \"SAFETY-PATH-1\",\n  \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\",\n  \"real_local\": true,\n  \"real_local_scope\": \"Fixture replay and parent hashes only; no judgments or real generation\",\n  \"engineering_required\": false,\n  \"policy\": \"knowledge_registry/phase18_policy_registry.yaml\",\n  \"state\": {\n    \"phase\": \"PHASE_18P\",\n    \"phase16_status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n    \"phase17_decision\": \"GEN-PATH-3\",\n    \"real_reports\": 0,\n    \"status_counts_case_sensitive\": {\n      \"complete\": 81,\n      \"PARTIAL\": 4,\n      \"planned\": 95,\n      \"partial\": 20\n    },\n    \"tasks\": [\n      {\n        \"id\": \"P116\",\n        \"title\": \"Unsupported-Claim Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P117\",\n        \"title\": \"Contradiction Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P118\",\n        \"title\": \"Evidence Sufficiency Classification\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P119\",\n        \"title\": \"Hallucination Guardrails\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P120\",\n        \"title\": \"Legal-Conclusion Prevention Rules\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P121\",\n        \"title\": \"Risk-versus-Proof Language Controls\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P122\",\n        \"title\": \"Report Regeneration After Evidence Changes\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P123\",\n        \"title\": \"Citation Precision and Citation Coverage Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P124\",\n        \"title\": \"Unsupported-Claim Rate Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P125\",\n        \"title\": \"Blinded Investigation-Report Assessment\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P126\",\n        \"title\": \"GNN-Only, LLM-Only and GNN\\u2013RAG Comparison\",\n        \"status\": \"partial\"\n      }\n    ],\n    \"policy_fingerprint\": \"814c4d7d2c73ded0f9e9d348923f9d0f4d7ba11bb88ff9a7e6137f50734bfdca\",\n    \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\"\n  }\n}\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase18.py --require-engineering-ready",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6691927000065334,
+      "stdout": "{\n  \"status\": \"ENGINEERING_READY\",\n  \"decision\": \"SAFETY-PATH-1\",\n  \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\",\n  \"real_local\": false,\n  \"real_local_scope\": \"Fixture replay and parent hashes only; no judgments or real generation\",\n  \"engineering_required\": true,\n  \"policy\": \"knowledge_registry/phase18_policy_registry.yaml\",\n  \"state\": {\n    \"phase\": \"PHASE_18P\",\n    \"phase16_status\": \"PHASE16_HUMAN_JUDGMENTS_REQUIRED\",\n    \"phase17_decision\": \"GEN-PATH-3\",\n    \"real_reports\": 0,\n    \"status_counts_case_sensitive\": {\n      \"complete\": 81,\n      \"PARTIAL\": 4,\n      \"planned\": 95,\n      \"partial\": 20\n    },\n    \"tasks\": [\n      {\n        \"id\": \"P116\",\n        \"title\": \"Unsupported-Claim Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P117\",\n        \"title\": \"Contradiction Detection\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P118\",\n        \"title\": \"Evidence Sufficiency Classification\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P119\",\n        \"title\": \"Hallucination Guardrails\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P120\",\n        \"title\": \"Legal-Conclusion Prevention Rules\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P121\",\n        \"title\": \"Risk-versus-Proof Language Controls\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P122\",\n        \"title\": \"Report Regeneration After Evidence Changes\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P123\",\n        \"title\": \"Citation Precision and Citation Coverage Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P124\",\n        \"title\": \"Unsupported-Claim Rate Evaluation\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P125\",\n        \"title\": \"Blinded Investigation-Report Assessment\",\n        \"status\": \"partial\"\n      },\n      {\n        \"id\": \"P126\",\n        \"title\": \"GNN-Only, LLM-Only and GNN\\u2013RAG Comparison\",\n        \"status\": \"partial\"\n      }\n    ],\n    \"policy_fingerprint\": \"814c4d7d2c73ded0f9e9d348923f9d0f4d7ba11bb88ff9a7e6137f50734bfdca\",\n    \"scientific_status\": \"SCIENTIFIC_EVALUATION_PENDING\"\n  }\n}\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase18.py --require-scientific-ready",
+      "exit_code": 1,
+      "elapsed_seconds": 0.6673604000243358,
+      "stdout": "{\"status\": \"FAILED\", \"reason\": \"SCIENTIFIC_EVALUATION_PENDING: Phase16 human judgments, selected retriever, successful Phase17 reports, semantic support labels and blinded human assessment required\"}\n",
+      "stderr": "",
+      "expected_exit_code": 1
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_smoke_graph.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 0.8349526000092737,
+      "stdout": "...                                                                      [100%]\n3 passed in 0.23s\n",
+      "stderr": "",
+      "expected_exit_code": 0
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.15449139999691397,
+      "stdout": "",
+      "stderr": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'Makefile', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/PROJECT_STATUS.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'pyproject.toml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\n",
+      "expected_exit_code": 0
+    }
+  ],
+  "development_issues": [
+    "Initial run log validation rejected null peak_ram under existing experiment-result conditional schema; corrected to -1 unavailable sentinel.",
+    "Initial root strict mypy found inferred object type in experiment-record dictionary; fixed with explicit dict[str, Any]."
+  ],
+  "not_run": [
+    "full repository pytest (no material shared/core implementation changes)",
+    "legacy Phase13/14 progression validators",
+    "real-local canonical generation or Qwen retry",
+    "real human assessment",
+    "real scientific metric evaluation",
+    "Python 3.11 runtime verification (current .venv Python 3.12.14)"
+  ]
+}

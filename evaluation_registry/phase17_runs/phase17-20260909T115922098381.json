@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase17-20260909T115922098381",
+  "hypothesis": "Provenance-preserving grounded-generation engineering",
+  "changed_variable": "one_bounded_cuda_diagnostic_repeat",
+  "expected_observation": "Schema-valid bounded generation",
+  "stopping_rule": "Fail closed on provenance/provider error; no retry batch",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "4c9346934b1148ae3adc5762f781dbfa59b078772986060a79618153a6a78846",
+  "dataset_checksum": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+  "split_identifier": "PHASE17_ENGINEERING_GENERATION_SET_V1",
+  "feature_manifest_identifier": "knowledge_registry/phase17_plan.json",
+  "seed": 42,
+  "model": "Qwen/Qwen3-1.7B",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "SAVED_PHASE11_ONLY",
+  "hardware": "See provider runtime; CPU/GPU local",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-09T11:59:22.098381+00:00",
+  "elapsed_time": 176.2998773000436,
+  "peak_ram": -1,
+  "peak_vram": -1,
+  "checkpoint_path": "data/knowledge/phase17-models/Qwen3-1.7B",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "NOT_APPLICABLE",
+  "retrieval_outputs_path": "evaluation_registry/phase15_retrieval_results.json",
+  "metrics": {
+    "outcome": {
+      "diagnostic_repeat_limit": 1,
+      "calls": 1,
+      "configuration_changed": false,
+      "cuda_launch_blocking": true,
+      "case_id_hash": "p15-8f912024723fdab729b60415",
+      "context_fingerprint": "ae49f8428efa07039e8e8e5e458387be22b06c9c641eb6bd008e2113157b5993",
+      "recorded_at": "2026-09-09T11:59:22.168562+00:00",
+      "config_fingerprint": "4c9346934b1148ae3adc5762f781dbfa59b078772986060a79618153a6a78846",
+      "successful": false,
+      "failure": {
+        "type": "AcceleratorError",
+        "message": "CUDA error: out of memory\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n"
+      },
+      "runtime": {
+        "dtype": "torch.bfloat16",
+        "device_map": {
+          "": 0
+        },
+        "device": "cuda:0",
+        "transformers": "4.57.1",
+        "torch": "2.8.0+cu128",
+        "load_seconds": 82.76600509998389
+      },
+      "input_tokens": 7899,
+      "elapsed_seconds": 175.14640930003952
+    }
+  },
+  "failure_status": "SUCCEEDED",
+  "artifacts": {
+    "failure_type": null,
+    "resource_note": "Per-generation VRAM in provider evidence; process RSS unavailable"
+  }
+}

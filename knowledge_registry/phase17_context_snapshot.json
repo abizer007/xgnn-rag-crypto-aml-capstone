@@ -1,0 +1,1237 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "contexts",
+  "payload": {
+    "case_set_id": "PHASE17_ENGINEERING_GENERATION_SET_V1",
+    "run_id": "phase17-provisional-v1-runtime-ready",
+    "records": [
+      {
+        "case_id_hash": "p15-8f912024723fdab729b60415",
+        "dataset": "ethereum",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-8f912024723fdab729b60415.context.json",
+        "context_file_sha256": "58b2a5b47342ca9bed73f3033458db1a3f08219d83fc379fb72ed665e8d8d70b",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 7899,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00147:59f05c69ba952964",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00052:009cec3785909212",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00149:30b39f6668dea518",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_REC_2026:3c2553430fdff2c1:chunk:00119:80ab6acbf81081f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00118:2aa4d88c639aa0e7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00145:8af48881bf909c9b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00141:2884ecf5c0b82e05",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00125:25ef3d4e6a08f7af",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00112:c4b5a635305af1a7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00025:d0a2b70fbb084910",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00013:afa945bbeec542bf",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00001:4879511fa8106842",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00003:74df2be74c499cb4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00026:3c8f0c78c2bf459d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00002:d16b1d1d5edbc5b6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00000:908c76955bc1ba2e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00003:2bde38386c800b17",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00034:486f6c929082bd43",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00013:f34d195be83d2df6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00009:f4bbe91ae288354c",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00005:c9779b1f36e4a247",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00004:0bde7d6dad08c7f2",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00025:1a8e031c974a427a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "ae49f8428efa07039e8e8e5e458387be22b06c9c641eb6bd008e2113157b5993"
+      },
+      {
+        "case_id_hash": "p15-23d296c31bd78627efd1cf48",
+        "dataset": "ethereum",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-23d296c31bd78627efd1cf48.context.json",
+        "context_file_sha256": "e22c3270784f6ae388ee0b848bad02093ffa584fe1d6dd65fbb43006fda052bd",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 7861,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00147:59f05c69ba952964",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00114:b831670dcb5f1237",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00052:009cec3785909212",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00149:30b39f6668dea518",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00118:2aa4d88c639aa0e7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00145:8af48881bf909c9b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00011:7b2211a92368fe35",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00125:25ef3d4e6a08f7af",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00141:2884ecf5c0b82e05",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00025:d0a2b70fbb084910",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00112:c4b5a635305af1a7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00013:afa945bbeec542bf",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00001:4879511fa8106842",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00003:74df2be74c499cb4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00026:3c8f0c78c2bf459d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00002:d16b1d1d5edbc5b6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00000:908c76955bc1ba2e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00003:2bde38386c800b17",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00034:486f6c929082bd43",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00013:f34d195be83d2df6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00005:c9779b1f36e4a247",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00009:f4bbe91ae288354c",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00004:0bde7d6dad08c7f2",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00025:1a8e031c974a427a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "506f42d40c814c115028dfba9067eac5ceb9af8e222bf21df8091589018fb947"
+      },
+      {
+        "case_id_hash": "p15-25ed4ea719306baf4162d7a3",
+        "dataset": "elliptic2",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-25ed4ea719306baf4162d7a3.context.json",
+        "context_file_sha256": "3ac2ccd6d4f80637ac938a580d781e24bf7c2311926f019ccbac5ab69e29496f",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 8059,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00062:1298c39698f389ec",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00009:4072ada0872fd49d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00117:72ad49d55294d74b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00052:009cec3785909212",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00025:d0a2b70fbb084910",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00118:2aa4d88c639aa0e7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00114:b831670dcb5f1237",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00151:df12973ea97cdb75",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00125:25ef3d4e6a08f7af",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00008:9f4a7b2fcb3ab849",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00000:180c9abd7392671b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00003:74df2be74c499cb4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00002:d16b1d1d5edbc5b6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00003:2bde38386c800b17",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00008:9f4a7b2fcb3ab849",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00000:e8f1da449e30d30a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00005:c9779b1f36e4a247",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00011:844bae46c2336f5b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00034:486f6c929082bd43",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00017:66e824d731c29fc3",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00033:ad77236d76363f97",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00018:a62ba1af58c512b6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "680e2482b326d31c5ce7d72c411a40d29bca21f709eacfa76c068bd4583d3a02"
+      },
+      {
+        "case_id_hash": "p15-169f6aa4a74eb652c66cfa18",
+        "dataset": "elliptic2",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-169f6aa4a74eb652c66cfa18.context.json",
+        "context_file_sha256": "ca7e98ca8184655dab3634d0f06a36dac178080764dbfa8b5aeeafe445995d14",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 8065,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00147:59f05c69ba952964",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00062:1298c39698f389ec",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00009:4072ada0872fd49d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00052:009cec3785909212",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00025:d0a2b70fbb084910",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_REC_2026:3c2553430fdff2c1:chunk:00119:80ab6acbf81081f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00118:2aa4d88c639aa0e7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00151:df12973ea97cdb75",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00132:9c19eec723452d7d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00008:9f4a7b2fcb3ab849",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00000:180c9abd7392671b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00035:5d2671b67fab623e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00002:d16b1d1d5edbc5b6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00008:9f4a7b2fcb3ab849",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00016:480b5f8e9a0e8d1a",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00003:2bde38386c800b17",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00000:e8f1da449e30d30a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00017:66e824d731c29fc3",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00005:c9779b1f36e4a247",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00011:844bae46c2336f5b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00034:486f6c929082bd43",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00033:ad77236d76363f97",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_KIOSK_2025:c5d0876efb58ba90:chunk:00010:8b02ea0862b8c517",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "f110068ad49f207380e0cb7b3efa00a7ca3f363e1565d7635c3392261873deea"
+      },
+      {
+        "case_id_hash": "p15-603089fff10c836ac3097a6b",
+        "dataset": "amlsim",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-603089fff10c836ac3097a6b.context.json",
+        "context_file_sha256": "677270f433692d769d1243c981939be619d8018b4c800da948ee415d19f33a0c",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 7623,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00117:72ad49d55294d74b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00145:8af48881bf909c9b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00059:b6e668b4b42b3b61",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00026:e009f8397ab74a11",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00030:f38e3e02564a9e33",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00136:df20379fb71e321b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00114:b831670dcb5f1237",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00125:25ef3d4e6a08f7af",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00128:e1143297d21445d9",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00071:3df78d0d601b350d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00081:445988bc8517b978",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00112:c4b5a635305af1a7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00142:f9d010fcdd7375ad",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00110:09fe675b8a47c286",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00138:2e622e020dfc0996",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00001:4879511fa8106842",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00024:753b142d9421b1ae",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00003:74df2be74c499cb4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00000:908c76955bc1ba2e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00000:dc8591fe2d9e23ac",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00026:3c8f0c78c2bf459d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00015:923349ad56616ddd",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00004:0bde7d6dad08c7f2",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00028:84df3a14ca23b647",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00032:41bf91a7368b204e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00033:4e5e0c79e8724b13",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00019:916488f5e0fbaa70",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00025:1a8e031c974a427a",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00017:66e824d731c29fc3",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "6f3769df189eeadbcd104978d84f4243b651d4d82e42804f77b7b9ee511df27f"
+      },
+      {
+        "case_id_hash": "p15-5628e81ce1276f3da6d200f1",
+        "dataset": "amlsim",
+        "context_path": "data/knowledge/phase17-provisional-v1-runtime-ready/p15-5628e81ce1276f3da6d200f1.context.json",
+        "context_file_sha256": "a55440e39971d91c1f3257a9c1aa8e98fc5e4bc1e0bd5da6333c585b3f277e6a",
+        "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+        "input_tokens": 8192,
+        "maximum_context": 8192,
+        "included_evidence_count": 4,
+        "omitted_evidence_count": 47,
+        "omissions": [
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00158:ae4554a188742170",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00061:e0e0c681183ee4a4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00030:f38e3e02564a9e33",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00026:e009f8397ab74a11",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00145:8af48881bf909c9b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00149:30b39f6668dea518",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00114:b831670dcb5f1237",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00125:25ef3d4e6a08f7af",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00128:e1143297d21445d9",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00071:3df78d0d601b350d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00081:445988bc8517b978",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00112:c4b5a635305af1a7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00142:f9d010fcdd7375ad",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00110:09fe675b8a47c286",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_VASP_2021:85240528438654b9:chunk:00138:2e622e020dfc0996",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00001:69441b703aea3b4f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_SCAM_FORFEITURE_2026:354b51e4b2cbde86:chunk:00000:558e5a9af2b62327",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00000:180c9abd7392671b",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00000:3efcf4f69c29d975",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00002:47f4b824b3678ce4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00002:4e1c10a5304b49b1",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00001:b0e6baa6019df0f6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00001:abd7a2e9944adec4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_FORCE_2015:7af164c50f16a44c:chunk:00000:f2026caf241835f7",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_HUIONE_2026:5e9dca342f238733:chunk:00003:d61eca2b979c7295",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:DOJ_AUDIA6_2026:c44521266b70cfb0:chunk:00001:4879511fa8106842",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00024:753b142d9421b1ae",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00026:c5becbad152b2574",
+            "reason": "DUPLICATE_CHUNK"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00036:4360e5516cb3ae8f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00003:74df2be74c499cb4",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00027:77d5382b8badbb66",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00000:908c76955bc1ba2e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00029:999c4a037af1a76f",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00001:1eb7ec978ebcab3d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00005:4691edc619813458",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00026:3c8f0c78c2bf459d",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00000:dc8591fe2d9e23ac",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00004:0bde7d6dad08c7f2",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00032:41bf91a7368b204e",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00005:9db48cfa5846b215",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00028:84df3a14ca23b647",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00033:4e5e0c79e8724b13",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00005:c9779b1f36e4a247",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_UPDATE_2026:fbe6ed7c80df0c80:chunk:00019:916488f5e0fbaa70",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FATF_DEFI_2026:d3f22954e130c8ea:chunk:00003:2bde38386c800b17",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          },
+          {
+            "chunk_id": "phase13-normalized-corpus-v1-2026-09-06:FINCEN_CVC_ADVISORY_2019:228e69fc0219ac25:chunk:00008:1ee36343a62131d6",
+            "reason": "WHOLE_PASSAGE_BUDGET"
+          }
+        ],
+        "truncation_count": 0,
+        "context_fingerprint": "f031bd910fed544114e859adfd6f86e9cffee748acda48630602ab2f85941dd2"
+      }
+    ],
+    "retriever_selection_status": "PROVISIONAL_PENDING_PHASE16",
+    "parent_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+    "packing_policy": {
+      "REGULATION_TYPOLOGY": 5,
+      "HISTORICAL_CASE": 2,
+      "THREAT_INTELLIGENCE": 2
+    },
+    "config_fingerprint": "4c9346934b1148ae3adc5762f781dbfa59b078772986060a79618153a6a78846",
+    "token_counter": "Qwen/Qwen3-1.7B@70d244cc86ccca08cf5af4e1e306ecf908b1ad5e"
+  }
+}

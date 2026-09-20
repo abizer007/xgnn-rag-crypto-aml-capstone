@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/mda_e_evidence.schema.json",
+  "title": "MDA-E evidence",
+  "type": "object",
+  "required": ["schema_version", "sprint_id", "status", "results", "test_accessed"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "sprint_id": {"const": "MDA_E"},
+    "status": {"enum": ["PENDING_EXECUTION", "COMPLETE", "BLOCKED_DATA", "BLOCKED_COMPUTE"]},
+    "test_accessed": {"type": "boolean"},
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["configuration_id", "role", "partition", "metrics"],
+        "properties": {
+          "configuration_id": {"type": "string"},
+          "role": {"enum": ["prevalence", "feature_only", "real", "no_edge", "shuffled", "node_only", "node_edge"]},
+          "partition": {"enum": ["validation", "test"]},
+          "metrics": {"type": "object"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_id": "phase16-human-protocol-v1",
+  "freeze_timestamp": "2026-09-08T11:45:25.371413+00:00",
+  "plan_fingerprint": "ed5ade6829dfa210dd453e614feb1b4e3dfff0b9a7a3447fbf70445a9ed491ea",
+  "secondary_fingerprint": "0a39c6e43ef1c9386c5cb397e3ff20bcfb9386adfa7254d16390d9803ca9e5f5",
+  "scale": {
+    "0": "NOT_RELEVANT",
+    "1": "RELATED_CONTEXT",
+    "2": "RELEVANT",
+    "3": "HIGHLY_RELEVANT",
+    "X": "CANNOT_JUDGE_RENDERING_OR_CONTEXT_FAILURE_ONLY"
+  },
+  "binary_threshold": 2,
+  "gains": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "K": [
+    1,
+    3,
+    5
+  ],
+  "primary_metric": "nDCG@5",
+  "secondary_metrics": [
+    "POOLED_RECALL@5",
+    "Precision@5",
+    "MRR@5"
+  ],
+  "metric_formulas": {
+    "Precision@K": "count(grade>=2 in top K)/K, including short lists",
+    "POOLED_RECALL@K": "count(grade>=2 in top K)/count(grade>=2 in judged query pool); null and excluded from macro if denominator=0",
+    "DCG@K": "sum((2**grade-1)/log2(position+1))",
+    "IDCG@K": "DCG of descending judged query-pool grades",
+    "nDCG@K": "DCG/IDCG; zero if IDCG=0, count such queries",
+    "MRR@5": "1/first position with grade>=2 through 5; zero if none"
+  },
+  "pool_denominator": "primary union plus judged depth/version additions for that canonical query; variants have separate pools; never exhaustive corpus recall",
+  "annotators": [
+    "ANN_A",
+    "ANN_B"
+  ],
+  "independence": "two distinct humans, both complete all items independently; pseudonymous session attestations, no automated proof of identity",
+  "adjudication": "human adjudication of ALL differing grades and ANY X, including X/X; preserve originals; freeze agreement first",
+  "agreement": [
+    "ordinal Krippendorff alpha using pooled marginal ordinal distances",
+    "quadratic weighted Cohen kappa",
+    "binary",
+    "exact",
+    "confusion matrix",
+    "dataset and family strata"
+  ],
+  "bootstrap": {
+    "seed": 1600,
+    "replicates": 1000,
+    "confidence": 0.95,
+    "unit": "query clusters",
+    "claims": "descriptive only; formal significance Phase21"
+  },
+  "depth_gate": {
+    "binary_rate_strictly_greater_than": 0.1,
+    "grade3_query_count_at_least": 4,
+    "action": "request full top10 union judgments for all 48 before P105 completion"
+  },
+  "P108": "six same-case Ethereum P094 versus P097, all four methods; LIMITED_COUNT_ONLY_EXPLANATION_BENCHMARK",
+  "secondary_pairs": {
+    "ethereum": [
+      [
+        "P094",
+        "P099"
+      ]
+    ],
+    "elliptic2": [
+      [
+        "P094",
+        "P095"
+      ],
+      [
+        "P094",
+        "P099"
+      ]
+    ],
+    "amlsim": [
+      [
+        "P095",
+        "P098"
+      ]
+    ]
+  },
+  "selection": {
+    "hierarchy": [
+      "macro nDCG@5",
+      "macro POOLED_RECALL@5",
+      "macro MRR@5",
+      "complexity"
+    ],
+    "effectiveness_tolerance_absolute": 0.01,
+    "complexity_order": [
+      "bm25",
+      "dense",
+      "hybrid",
+      "hybrid_reranked"
+    ]
+  },
+  "rights": "all corpus text, notes and mappings local ignored; no cloud or LLM",
+  "package_sha256": "d3c09391b34d9da44c6ce76c0430e176ab00352dc3a63e8abeeb6b5608cf31ac",
+  "mapping_sha256": "5503bcc89588fded6659e2420f626422c9170c03c1986dc9ed50014fde653c4c",
+  "fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "ANNOTATION_REQUIRED",
+  "decision": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+  "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+  "counts": {
+    "PRIMARY": 734,
+    "DEPTH_AUDIT": 150,
+    "SENSITIVITY": 362,
+    "CORPUS_VERSION": 119
+  },
+  "per_annotator": 1365,
+  "two_annotator_total": 2730,
+  "judgments_observed": {
+    "ANN_A": 0,
+    "ANN_B": 0
+  },
+  "ledger": {
+    "complete": 81,
+    "PARTIAL": 4,
+    "planned": 113,
+    "partial": 2
+  },
+  "task_statuses": {
+    "P103": "planned",
+    "P104": "planned",
+    "P105": "planned",
+    "P106": "planned",
+    "P107": "planned",
+    "P108": "planned"
+  },
+  "phase17_ready": false,
+  "compute": {
+    "query_encodes": 30,
+    "embedding": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "torch": "2.8.0+cu128",
+      "cuda_runtime": "12.8",
+      "dtype": "float32",
+      "batch_size": 4,
+      "oom_count": 0,
+      "backoffs": [],
+      "model_calls": 1,
+      "seconds": 4.862073900003452,
+      "peak_allocated_bytes": 634603520,
+      "peak_reserved_bytes": 645922816
+    },
+    "reranker_pairs_this_execution": 1500,
+    "reranker": {
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "torch": "2.8.0+cu128",
+      "cuda_runtime": "12.8",
+      "dtype": "float32",
+      "batch_size": 1,
+      "oom_count": 0,
+      "backoffs": [],
+      "model_calls": 1500,
+      "seconds": 321.2352501999994,
+      "peak_allocated_bytes": 2342817280,
+      "peak_reserved_bytes": 2499805184
+    },
+    "canonical_reruns": 0,
+    "training": 0,
+    "predictive_inference": 0,
+    "SHAP": 0,
+    "calibration": 0,
+    "LLM": 0,
+    "downloads": 0,
+    "source_reparse": 0,
+    "embedding_rebuild": 0,
+    "canonical_index_rebuild": 0,
+    "analysis_subset_BM25_build": 1,
+    "analysis_subset_FAISS_build": 1
+  },
+  "quality_claims": "NOT_EVALUATED_HUMAN_REQUIRED"
+}

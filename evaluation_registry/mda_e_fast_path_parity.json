@@ -1,0 +1,79 @@
+{
+  "batch_parity": {
+    "none": {
+      "batches_compared": 3,
+      "exact_equality": true,
+      "keys": [
+        "component_ids",
+        "labels",
+        "nodes",
+        "edges",
+        "edge_features",
+        "batch",
+        "core_mask"
+      ],
+      "subgraphs": 2073
+    },
+    "real": {
+      "batches_compared": 3,
+      "exact_equality": true,
+      "keys": [
+        "component_ids",
+        "labels",
+        "nodes",
+        "edges",
+        "edge_features",
+        "batch",
+        "core_mask"
+      ],
+      "subgraphs": 2073
+    },
+    "shuffled": {
+      "batches_compared": 3,
+      "exact_equality": true,
+      "keys": [
+        "component_ids",
+        "labels",
+        "nodes",
+        "edges",
+        "edge_features",
+        "batch",
+        "core_mask"
+      ],
+      "subgraphs": 2073
+    }
+  },
+  "cuda_assertions": {
+    "edge_features_cuda": true,
+    "edge_index_cuda": true,
+    "gradients_cuda": true,
+    "loss_cuda": true,
+    "model_parameters_cuda": true,
+    "node_tensors_cuda": true
+  },
+  "environment": {
+    "cuda_runtime": "12.8",
+    "driver_version": "592.82",
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "power_w_before": 4.19,
+    "requested_device": "cuda",
+    "resolved_device": "cuda:0",
+    "silent_cpu_fallback": false,
+    "temperature_c_before": 39.0,
+    "torch_version": "2.8.0+cu128"
+  },
+  "model_parity": {
+    "fp32": true,
+    "loss_delta": 0.0,
+    "maximum_gradient_delta": 0.0,
+    "maximum_logit_delta": 0.0,
+    "same_initial_weights": true,
+    "tolerance": 1e-07
+  },
+  "packed_cache_fingerprint": "b56cde01b316dd2b395654430fd1e402946ea5d5ae1ed30c3da0f8ed0af78920",
+  "schema_version": "1.0.0",
+  "seed": 42,
+  "source_context_fingerprint": "7fa950fa7f9293288ea15318f0d9fd29210c1fb8861af856e3a62009185ae616",
+  "sprint_id": "MDA_E_COMPLETE",
+  "status": "PASS"
+}

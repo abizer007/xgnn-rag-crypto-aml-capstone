@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "performance",
+  "scope": "PHASE20_ENGINEERING_ONLY",
+  "payload": {
+    "measurement_scope": "CPU_LOCAL_DISPLAY_OPERATIONS_NOT_AML_REAL_TIME",
+    "measurements_seconds": {
+      "all_18_package_loading_and_validation": 0.16830929997377098,
+      "all_18_view_models": 0.21470379998208955,
+      "single_case_view_data_only": 0.010602599999401718,
+      "one_case_json_and_markdown_export": 0.006043999979738146,
+      "fixture_graph_figure_setup": null,
+      "streamlit_browser_startup": null,
+      "case_switch_browser_render": null
+    },
+    "environment": "Windows-11-10.0.26200-SP0; Python 3.12.14",
+    "generated_at": "2026-09-16T03:06:53.648073+00:00",
+    "sample_count": 1,
+    "null_reason": "NOT_MEASURED_OR_DEPENDENCY_UNAVAILABLE; never zero latency",
+    "parent_integration_latencies_reused": false
+  }
+}

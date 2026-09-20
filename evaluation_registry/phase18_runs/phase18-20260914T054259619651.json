@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "phase18-20260914T054259619651",
+  "hypothesis": "Fixture-only report safety engineering",
+  "changed_variable": "run_fixtures",
+  "expected_observation": "Preregistered synthetic checks pass; scientific readiness remains pending",
+  "stopping_rule": "Fail closed on schema, provenance or policy mismatch; no model retry",
+  "git_commit": "49ede624a883b54a072af9eb7e10a2e2f63ae9a9",
+  "configuration_checksum": "c063668c0e83a9fcaada8e31d48b501c54d2c5445f6dc883fc0726ad143c5d57",
+  "dataset_checksum": "SYNTHETIC_TEST_ONLY",
+  "split_identifier": "PHASE18_FIXTURES_NO_TRAIN_TEST_SPLIT",
+  "feature_manifest_identifier": "knowledge_registry/phase18_policy_registry.yaml",
+  "seed": 42,
+  "model": "NONE_DETERMINISTIC_CPU",
+  "loss": "NOT_APPLICABLE",
+  "imbalance_strategy": "NOT_APPLICABLE",
+  "calibration_method": "NOT_APPLICABLE",
+  "hardware": "AMD64 CPU; no accelerator called",
+  "software_environment": "Python 3.12.14",
+  "start_time": "2026-09-14T05:42:59.619651+00:00",
+  "elapsed_time": 0.6394796000095084,
+  "peak_ram": -1,
+  "peak_vram": 0,
+  "checkpoint_path": "NOT_APPLICABLE",
+  "predictions_path": "NOT_APPLICABLE",
+  "explanations_path": "NOT_APPLICABLE",
+  "retrieval_outputs_path": "NOT_APPLICABLE",
+  "metrics": {
+    "outcome_fingerprint": "aa9813d5259a57101b621af85df76784f203632b799a33e29a2e7ec6523aa381"
+  },
+  "failure_status": "SUCCEEDED",
+  "artifacts": {
+    "failure": null,
+    "resource_note": "Process peak RAM unavailable (-1 sentinel); no GPU used",
+    "output_registry": "evaluation_registry/phase18_fixture_results.json"
+  }
+}

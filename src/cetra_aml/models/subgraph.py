@@ -157,6 +157,77 @@ class SparseSubgraphClassifier(nn.Module):
         return self.head(representation).squeeze(1), representation
 
 
+class EdgeAwareSubgraphClassifier(nn.Module):
+    """Small edge-aware GraphSAGE-style classifier for native Elliptic2 attributes.
+
+    For each directed edge ``u -> v`` the message is
+    ``ReLU(W_m [h_u || W_e e_uv])``. Messages are mean-aggregated at ``v`` and
+    combined with its current state. Consequently changing edge attributes can
+    change logits even when node attributes and topology remain fixed.
+    """
+
+    def __init__(
+        self,
+        node_input_dim: int,
+        edge_input_dim: int,
+        hidden_dim: int,
+        *,
+        layers: int = 2,
+        dropout: float = 0.1,
+    ) -> None:
+        super().__init__()
+        if layers < 1:
+            raise ValueError("an edge-aware encoder needs at least one message-passing layer")
+        self.node_input = nn.Linear(node_input_dim, hidden_dim)
+        self.edge_input = nn.Linear(edge_input_dim, hidden_dim)
+        self.message_layers = nn.ModuleList(
+            nn.Linear(hidden_dim * 2, hidden_dim) for _ in range(layers)
+        )
+        self.update_layers = nn.ModuleList(
+            nn.Linear(hidden_dim * 2, hidden_dim) for _ in range(layers)
+        )
+        self.dropout = nn.Dropout(dropout)
+        self.head = nn.Sequential(
+            nn.Linear(hidden_dim * 2, hidden_dim),
+            nn.ReLU(),
+            nn.Dropout(dropout),
+            nn.Linear(hidden_dim, 1),
+        )
+
+    def forward(
+        self,
+        node_features: torch.Tensor,
+        edge_index: torch.Tensor,
+        edge_features: torch.Tensor,
+        batch: torch.Tensor,
+        graph_count: int,
+    ) -> tuple[torch.Tensor, torch.Tensor]:
+        """Return graph logits and pooled representations using edge attributes."""
+        values = torch.relu(self.node_input(node_features))
+        encoded_edges = torch.relu(self.edge_input(edge_features))
+        for message_layer, update_layer in zip(
+            self.message_layers, self.update_layers, strict=True
+        ):
+            aggregate = values.new_zeros(values.shape)
+            degree = values.new_zeros((values.shape[0], 1))
+            if edge_index.numel():
+                source, target = edge_index[0], edge_index[1]
+                messages = torch.relu(
+                    message_layer(torch.cat((values[source], encoded_edges), dim=1))
+                )
+                aggregate.index_add_(0, target, messages)
+                degree.index_add_(0, target, values.new_ones((target.numel(), 1)))
+            mean = aggregate / degree.clamp_min(1.0)
+            values = self.dropout(torch.relu(update_layer(torch.cat((values, mean), dim=1))))
+        pooled_mean = _mean_pool(values, batch, graph_count)
+        pooled_squared = _mean_pool(values.square(), batch, graph_count)
+        representation = torch.cat(
+            (pooled_mean, (pooled_squared - pooled_mean.square()).clamp_min(1e-12).sqrt()),
+            dim=1,
+        )
+        return self.head(representation).squeeze(1), representation
+
+
 def subgraph_parameter_counts(model: nn.Module) -> dict[str, int]:
     """Return transparent parameter counts for encoder, pooling, head, and total."""
     input_parameters = sum(

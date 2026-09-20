@@ -147,5 +147,11 @@ logs/
 *.sqlite3
 
 # Third-party literature copies remain local unless redistribution is established.
+data/knowledge/**
+data/investigations/**
 research_sources/papers/**/*.pdf
 research_sources/papers/*.pdf
+
+# Phase20 local workflow state and isolated optional dashboard environment
+data/dashboard/
+.venv-dashboard/

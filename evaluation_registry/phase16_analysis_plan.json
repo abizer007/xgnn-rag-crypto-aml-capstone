@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0.0",
+  "frozen_at": "2026-09-08T11:37:15.789843+00:00",
+  "query_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+  "bindings": {
+    "knowledge_registry/phase12_snapshot.json": "fe136356500f5350e2934b9c2d3d103777f22f200952901a12c4edeab0958d0d",
+    "knowledge_registry/phase12_v2_snapshot.json": "843188f27a921f527dc23ad18074cf941b8519c1bdd3c803370c3c6a55042bea",
+    "knowledge_registry/phase15_query_snapshot.json": "2997121f1deba455796e6be8f22d5f52f1ca67bbb54d45ba2eee6953cabc010f",
+    "evaluation_registry/phase15_retrieval_results.json": "e1e583cd7864ee7ea4b203ce5d178760ddfe83db669281297f214fe41b1b22e0",
+    "evaluation_registry/phase16_candidate_pool_manifest.json": "77716ed7eee0e21cb58afe675604368c805baa95b659dc67b7bab08208d52a2b",
+    "knowledge_registry/phase15_cases.json": "c372a33b8f87262ce37fa200c5ccd6942c658d205c704b4dc5cdfc5a013009ec",
+    "knowledge_registry/phase15_queries.json": "381fc9f96535a25cb4678a4888dbca0c9bf1b3efe39386089c921935b29bb5fd",
+    "knowledge_registry/phase15_retrieval_routes.json": "837d07adb7338dab9f50f82677fe268599a87cdd1404d178c8b3a179717f9973",
+    "evaluation_registry/phase15_capability_matrix.yaml": "67e4df5ef9e787211b77ecf0c17c97559a95974c3ba384926ba7bd7101b03737",
+    "knowledge_registry/phase15_templates.json": "13b795438532c840a5438882efdd8701bb333214e78db8121b0e39228388390c"
+  },
+  "subset": [
+    "p15-53dc16809749d6c2c17619cc-P094",
+    "p15-8f912024723fdab729b60415-P097",
+    "p15-8f912024723fdab729b60415-P099",
+    "p15-2c2968e36fda3a690839f8ab-P094",
+    "p15-58e9bae77946665f85e341d3-P094",
+    "p15-622416b04c925d086cb70785-P095",
+    "p15-25ed4ea719306baf4162d7a3-P099",
+    "p15-7c3394e0389b5f8a26c8adc3-P094",
+    "p15-d33ba5c661f3a21165f549f8-P095",
+    "p15-603089fff10c836ac3097a6b-P098",
+    "p15-5628e81ce1276f3da6d200f1-P098",
+    "p15-d33ba5c661f3a21165f549f8-P098"
+  ],
+  "selection": "four per dataset; one per available family then salted stable-hash fill",
+  "depth_subset": [
+    "p15-53dc16809749d6c2c17619cc-P094",
+    "p15-8f912024723fdab729b60415-P097",
+    "p15-8f912024723fdab729b60415-P099",
+    "p15-2c2968e36fda3a690839f8ab-P094",
+    "p15-58e9bae77946665f85e341d3-P094",
+    "p15-622416b04c925d086cb70785-P095",
+    "p15-25ed4ea719306baf4162d7a3-P099",
+    "p15-7c3394e0389b5f8a26c8adc3-P094",
+    "p15-d33ba5c661f3a21165f549f8-P095",
+    "p15-603089fff10c836ac3097a6b-P098",
+    "p15-5628e81ce1276f3da6d200f1-P098",
+    "p15-d33ba5c661f3a21165f549f8-P098"
+  ],
+  "variants": [
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P097-COMPACT",
+      "canonical_query_id": "p15-8f912024723fdab729b60415-P097",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P097",
+      "variant": "COMPACT",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Unverified feature meanings are withheld. Attribution describes model behavior, not criminal causality.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P097-ORDER_PERTURBED",
+      "canonical_query_id": "p15-8f912024723fdab729b60415-P097",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P097",
+      "variant": "ORDER_PERTURBED",
+      "text": "Attribution describes model behavior, not criminal causality. Unverified feature meanings are withheld. Saved TreeSHAP: 5 selected model features increased the account-risk prediction. Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: below alert threshold. Ethereum account.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P099-COMPACT",
+      "canonical_query_id": "p15-8f912024723fdab729b60415-P099",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P099",
+      "variant": "COMPACT",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold. Frozen governance: high confidence, deprioritized review.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-8f912024723fdab729b60415-P099-ORDER_PERTURBED",
+      "canonical_query_id": "p15-8f912024723fdab729b60415-P099",
+      "case_id": "p15-8f912024723fdab729b60415",
+      "dataset": "ethereum",
+      "family": "P099",
+      "variant": "ORDER_PERTURBED",
+      "text": "Frozen governance: high confidence, deprioritized review. Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: below alert threshold. Ethereum account.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-2c2968e36fda3a690839f8ab-P094-COMPACT",
+      "canonical_query_id": "p15-2c2968e36fda3a690839f8ab-P094",
+      "case_id": "p15-2c2968e36fda3a690839f8ab",
+      "dataset": "ethereum",
+      "family": "P094",
+      "variant": "COMPACT",
+      "text": "Ethereum account. Frozen governance risk category: above alert threshold.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-2c2968e36fda3a690839f8ab-P094-ORDER_PERTURBED",
+      "canonical_query_id": "p15-2c2968e36fda3a690839f8ab-P094",
+      "case_id": "p15-2c2968e36fda3a690839f8ab",
+      "dataset": "ethereum",
+      "family": "P094",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: above alert threshold. Ethereum account.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-53dc16809749d6c2c17619cc-P094-COMPACT",
+      "canonical_query_id": "p15-53dc16809749d6c2c17619cc-P094",
+      "case_id": "p15-53dc16809749d6c2c17619cc",
+      "dataset": "ethereum",
+      "family": "P094",
+      "variant": "COMPACT",
+      "text": "Ethereum account. Frozen governance risk category: below alert threshold.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-53dc16809749d6c2c17619cc-P094-ORDER_PERTURBED",
+      "canonical_query_id": "p15-53dc16809749d6c2c17619cc-P094",
+      "case_id": "p15-53dc16809749d6c2c17619cc",
+      "dataset": "ethereum",
+      "family": "P094",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: below alert threshold. Ethereum account.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P094-COMPACT",
+      "canonical_query_id": "p15-7c3394e0389b5f8a26c8adc3-P094",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "variant": "COMPACT",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-7c3394e0389b5f8a26c8adc3-P094-ORDER_PERTURBED",
+      "canonical_query_id": "p15-7c3394e0389b5f8a26c8adc3-P094",
+      "case_id": "p15-7c3394e0389b5f8a26c8adc3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: above alert threshold. Bitcoin Elliptic2 connected-component subgraph.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P094-COMPACT",
+      "canonical_query_id": "p15-58e9bae77946665f85e341d3-P094",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "variant": "COMPACT",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-58e9bae77946665f85e341d3-P094-ORDER_PERTURBED",
+      "canonical_query_id": "p15-58e9bae77946665f85e341d3-P094",
+      "case_id": "p15-58e9bae77946665f85e341d3",
+      "dataset": "elliptic2",
+      "family": "P094",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: above alert threshold. Bitcoin Elliptic2 connected-component subgraph.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-622416b04c925d086cb70785-P095-COMPACT",
+      "canonical_query_id": "p15-622416b04c925d086cb70785-P095",
+      "case_id": "p15-622416b04c925d086cb70785",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "variant": "COMPACT",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. component edge count=5; component node count=6.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-622416b04c925d086cb70785-P095-ORDER_PERTURBED",
+      "canonical_query_id": "p15-622416b04c925d086cb70785-P095",
+      "case_id": "p15-622416b04c925d086cb70785",
+      "dataset": "elliptic2",
+      "family": "P095",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. component edge count=5; component node count=6. Bitcoin Elliptic2 connected-component subgraph.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-25ed4ea719306baf4162d7a3-P099-COMPACT",
+      "canonical_query_id": "p15-25ed4ea719306baf4162d7a3-P099",
+      "case_id": "p15-25ed4ea719306baf4162d7a3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "variant": "COMPACT",
+      "text": "Bitcoin Elliptic2 connected-component subgraph. Frozen governance risk category: above alert threshold. Frozen governance: manual review, low confidence, abstention.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-25ed4ea719306baf4162d7a3-P099-ORDER_PERTURBED",
+      "canonical_query_id": "p15-25ed4ea719306baf4162d7a3-P099",
+      "case_id": "p15-25ed4ea719306baf4162d7a3",
+      "dataset": "elliptic2",
+      "family": "P099",
+      "variant": "ORDER_PERTURBED",
+      "text": "Frozen governance: manual review, low confidence, abstention. Retrieve AML investigation guidance and risk indicators. Frozen governance risk category: above alert threshold. Bitcoin Elliptic2 connected-component subgraph.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-603089fff10c836ac3097a6b-P098-COMPACT",
+      "canonical_query_id": "p15-603089fff10c836ac3097a6b-P098",
+      "case_id": "p15-603089fff10c836ac3097a6b",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "COMPACT",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=8; transaction count=5. Synthetic STRUCTURAL PATTERN: directed cycle, rapid pass through, transfer chain. These indicators are not proof of criminal activity.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-603089fff10c836ac3097a6b-P098-ORDER_PERTURBED",
+      "canonical_query_id": "p15-603089fff10c836ac3097a6b-P098",
+      "case_id": "p15-603089fff10c836ac3097a6b",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "ORDER_PERTURBED",
+      "text": "These indicators are not proof of criminal activity. Synthetic STRUCTURAL PATTERN: directed cycle, rapid pass through, transfer chain. Retrieve AML investigation guidance and risk indicators. node count=5; time span source units=8; transaction count=5. AMLSim synthetic source subgraph registered structural footprint.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-5628e81ce1276f3da6d200f1-P098-COMPACT",
+      "canonical_query_id": "p15-5628e81ce1276f3da6d200f1-P098",
+      "case_id": "p15-5628e81ce1276f3da6d200f1",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "COMPACT",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. These indicators are not proof of criminal activity.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-5628e81ce1276f3da6d200f1-P098-ORDER_PERTURBED",
+      "canonical_query_id": "p15-5628e81ce1276f3da6d200f1-P098",
+      "case_id": "p15-5628e81ce1276f3da6d200f1",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "ORDER_PERTURBED",
+      "text": "These indicators are not proof of criminal activity. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. Retrieve AML investigation guidance and risk indicators. node count=5; time span source units=6; transaction count=4. AMLSim synthetic source subgraph registered structural footprint.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P095-COMPACT",
+      "canonical_query_id": "p15-d33ba5c661f3a21165f549f8-P095",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P095",
+      "variant": "COMPACT",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P095-ORDER_PERTURBED",
+      "canonical_query_id": "p15-d33ba5c661f3a21165f549f8-P095",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P095",
+      "variant": "ORDER_PERTURBED",
+      "text": "Retrieve AML investigation guidance and risk indicators. node count=5; time span source units=6; transaction count=4. AMLSim synthetic source subgraph registered structural footprint.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P098-COMPACT",
+      "canonical_query_id": "p15-d33ba5c661f3a21165f549f8-P098",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "COMPACT",
+      "text": "AMLSim synthetic source subgraph registered structural footprint. node count=5; time span source units=6; transaction count=4. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. These indicators are not proof of criminal activity.",
+      "route": "REGULATION_TYPOLOGY"
+    },
+    {
+      "query_id": "p15-d33ba5c661f3a21165f549f8-P098-ORDER_PERTURBED",
+      "canonical_query_id": "p15-d33ba5c661f3a21165f549f8-P098",
+      "case_id": "p15-d33ba5c661f3a21165f549f8",
+      "dataset": "amlsim",
+      "family": "P098",
+      "variant": "ORDER_PERTURBED",
+      "text": "These indicators are not proof of criminal activity. Synthetic STRUCTURAL PATTERN: fan in, hub and spoke. Retrieve AML investigation guidance and risk indicators. node count=5; time span source units=6; transaction count=4. AMLSim synthetic source subgraph registered structural footprint.",
+      "route": "REGULATION_TYPOLOGY"
+    }
+  ],
+  "v1_acquired_source_checksums": {
+    "OFAC_VC_GUIDANCE_2021": "ad028f6af192b7c87cf48bab16a8229b963090218bd72c7e291bb57d4ca8baa2",
+    "OFAC_VC_FAQS": "e4da34d6ad355a631351556bba9af0fa9042ea0f09d3d9a0fa8c7f267c199937",
+    "FINCEN_CVC_GUIDANCE_2019": "3f96bf947503c529de44cee9856939100a7d313dad75463b69064d5882bf1db7",
+    "FINCEN_CVC_ADVISORY_2019": "228e69fc0219ac2504fa5029e8bac88611e7832f4d2872ef013f0f49da61ba7b",
+    "FINCEN_SCAM_ALERT_2026": "f4f28995f714476a454bc8e1235cc304b462ab830cc730aeff7dc75590e89e92",
+    "FINCEN_KIOSK_2025": "c5d0876efb58ba90f6658f824a3411c58f58e707541b2d70945d65e732ed8852",
+    "FINCEN_SCAM_TRENDS_2026": "65d2f3f9d48a50345ac3954c507561f1ccbc310adacff81a295469a2e2670533",
+    "FINCEN_PAXFUL_2025": "4d0ce234c50b2cea13d087264e29c36512b16374edd0408745b286331a5f3c44",
+    "DOJ_HUIONE_2026": "5e9dca342f23873365aed88dcea759ade2e8bfad96ec9c15dcc0d011e0500de8",
+    "OFAC_SDN": "a6fe1073e4cc3a9ea9b827f63f5ab56b80933603a8af791b21d7cacbf99da598",
+    "OFAC_NON_SDN": "eb7707fde936d3c1660dea589948763cef25faf5e96d24d54a91fe8d3b591955"
+  },
+  "version_design": "PHASE16_CORPUS_VERSION_SENSITIVITY_ONLY; subset canonical embeddings; analysis-only exact FAISS; recomputed subset BM25; unchanged RRF and reranker; not historical legal backtesting",
+  "qrel_transfer": "No transfer across variant query IDs; judge every distinct query-chunk pair",
+  "primary_pool": "phase16-primary-judgment-pool-v1",
+  "fingerprint": "ed5ade6829dfa210dd453e614feb1b4e3dfff0b9a7a3447fbf70445a9ed491ea"
+}

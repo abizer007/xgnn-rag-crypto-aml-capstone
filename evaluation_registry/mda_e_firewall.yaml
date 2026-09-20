@@ -1,0 +1,19 @@
+schema_version: 1.0.0
+sprint_id: MDA_E
+status: DEVELOPMENT_COMPLETE_NO_FREEZE
+policy: EXACTLY_ONCE_PER_FROZEN_CONFIGURATION
+test_accessed_before_freeze: false
+primary_metric: illicit_pr_auc
+decision_rule_path: configs/models/mda_e/canonical.yaml#decision_rule
+frozen_contracts:
+  prediction_unit: connected_component_subgraph
+  split_id: elliptic2_subgraph_random_v1
+  test_labels_read_policy: ONLY_DURING_RESERVED_CANONICAL_TEST
+  threshold: 0.5
+methods: []
+canonical_test_evaluations: []
+invalidated_test_runs: []
+graph_utility_gate: FAIL
+decision: E-PATH-2_FEATURE_VALUE_SUPPORTED_GRAPH_VALUE_NOT_SUPPORTED
+freeze_permitted: false
+test_accessed: false

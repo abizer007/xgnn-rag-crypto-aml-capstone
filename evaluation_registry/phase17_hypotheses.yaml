@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "hypotheses",
+  "payload": {
+    "records": [
+      {
+        "id": "H17.1",
+        "status": "SUPPORTED_ENGINEERING_EXECUTION",
+        "scope": "Six deterministic saved-case contexts constructed with explicit provenance."
+      },
+      {
+        "id": "H17.2",
+        "status": "BLOCKED",
+        "scope": "Local synthetic fixture was schema valid; six canonical real-context calls failed with AcceleratorError."
+      },
+      {
+        "id": "H17.3",
+        "status": "SUPPORTED_IMPLEMENTATION",
+        "scope": "Responses adapter passes mocked synthetic transport tests; no actual API execution."
+      },
+      {
+        "id": "H17.4",
+        "status": "SUPPORTED_IMPLEMENTATION",
+        "scope": "Mechanical verification passes synthetic fixtures; zero canonical real reports available."
+      },
+      {
+        "id": "H17.5",
+        "status": "PARTIAL",
+        "scope": "Local fixture timing and memory measured; real-provider comparison unavailable."
+      }
+    ]
+  }
+}

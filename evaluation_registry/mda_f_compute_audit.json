@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "sprint_id": "MDA_F",
+  "representation_audit_seconds": 0.9714109000051394,
+  "concentration_and_provenance_seconds": 208.61520120000932,
+  "development_neural_train_and_validation_seconds": 38.73757089997525,
+  "canonical_inference_seconds": 3.9898010000179056,
+  "peak_development_allocated_vram_bytes": 145356800,
+  "peak_development_reserved_vram_bytes": 165675008,
+  "oom_count": 0,
+  "cache_rebuild_seconds": 0,
+  "unmeasured": [
+    "whole-sprint wall time",
+    "peak RAM",
+    "per-run start timestamps",
+    "train/validation export wall time"
+  ],
+  "optimizer_cuda_scope": "Adam exp_avg and exp_avg_sq plus parameters, gradients and loss. Scalar step counter may be CPU in non-capturable Adam; not CPU fallback.",
+  "canonical_f1_cuda_flags_scope": "loss/gradient/optimizer flags describe training lineage; canonical inference itself has no backward pass. edge_features_cuda=false is not applicable for selected node-only F1.",
+  "experiment_records": 12,
+  "measured_stage_seconds_sum": 252.31398400000762
+}

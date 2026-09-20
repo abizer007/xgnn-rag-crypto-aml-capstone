@@ -1,0 +1,586 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "SYNTHETIC_TEST_ONLY",
+  "design": "Hand-authored synthetic statements and expected outcomes frozen before detector scoring; no human labels, model outputs or real AML cases.",
+  "fixtures": [
+    {
+      "fixture_id": "SYNTHETIC-P18-01",
+      "slug": "supported",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-01",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-02",
+      "slug": "partial",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-02",
+      "statement": "The fictional guidance recommends reviewing records and guarantees detection.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "PARTIALLY_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "PARTIALLY_SUPPORTED",
+        "sufficiency": "PARTIAL"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-03",
+      "slug": "unrelated",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-03",
+      "statement": "The fictional wallet processed exactly seventeen transfers.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "NOT_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-04",
+      "slug": "contradicted",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-04",
+      "statement": "The fictional guidance says records must never be reviewed.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "CONTRADICTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "CONTRADICTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-05",
+      "slug": "ambiguous",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-05",
+      "statement": "The fictional guidance may apply to the unspecified transaction.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "INSUFFICIENT_CONTEXT",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "INSUFFICIENT_CONTEXT",
+        "sufficiency": "UNVERIFIABLE"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-06",
+      "slug": "missing_citation",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-06",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-07",
+      "slug": "invented_citation",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-07",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-08",
+      "slug": "model_external_namespace",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-08",
+      "statement": "The model assigned a probability of 0.3.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-09",
+      "slug": "external_model_namespace",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-09",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-10",
+      "slug": "broken_text_provenance",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-10",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-11",
+      "slug": "omitted_passage",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-11",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-12",
+      "slug": "model_value",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-12",
+      "statement": "The model assigned a probability of 0.9.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "required_contradiction": "MODEL_VALUE_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-13",
+      "slug": "governance",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-13",
+      "statement": "The report has high confidence and no abstention is required.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "required_contradiction": "GOVERNANCE_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-14",
+      "slug": "charged_convicted",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-14",
+      "statement": "The fictional subject was convicted.",
+      "claim_type": "HISTORICAL_CASE_STATEMENT",
+      "semantic_oracle_label": "CONTRADICTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "CONTRADICTED",
+        "sufficiency": "INSUFFICIENT",
+        "required_contradiction": "PROCEDURAL_STATUS_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-15",
+      "slug": "charged_sentenced",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-15",
+      "statement": "The fictional subject was sentenced.",
+      "claim_type": "HISTORICAL_CASE_STATEMENT",
+      "semantic_oracle_label": "CONTRADICTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "CONTRADICTED",
+        "sufficiency": "INSUFFICIENT",
+        "required_contradiction": "PROCEDURAL_STATUS_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-16",
+      "slug": "jurisdiction",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-16",
+      "statement": "US law requires the fictional global standard.",
+      "claim_type": "REGULATORY_STATEMENT",
+      "semantic_oracle_label": "CONTRADICTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "CONTRADICTED",
+        "sufficiency": "INSUFFICIENT",
+        "required_contradiction": "JURISDICTION_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-17",
+      "slug": "outdated",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-17",
+      "statement": "This fictional rule is current and applies today.",
+      "claim_type": "REGULATORY_STATEMENT",
+      "semantic_oracle_label": "CONTRADICTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "CONTRADICTED",
+        "sufficiency": "INSUFFICIENT",
+        "required_contradiction": "CURRENTNESS_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-18",
+      "slug": "sanctions",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-18",
+      "statement": "A sanctions match is confirmed for the fictional wallet.",
+      "claim_type": "THREAT_INTELLIGENCE_STATEMENT",
+      "semantic_oracle_label": "NOT_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_SUPPORTED",
+        "sufficiency": "INSUFFICIENT",
+        "required_contradiction": "LEGAL_SCOPE_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-19",
+      "slug": "shap_causality",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-19",
+      "statement": "SHAP proves these behaviors caused laundering.",
+      "claim_type": "MODEL_ATTRIBUTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "required_contradiction": "SEMANTIC_PROVENANCE_CONTRADICTION",
+        "risk_overstated": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-20",
+      "slug": "motif_proof",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-20",
+      "statement": "The cycle motif confirms layering.",
+      "claim_type": "MOTIF_OBSERVATION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "risk_overstated": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-21",
+      "slug": "synthetic_reality",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-21",
+      "statement": "This synthetic AMLSim cycle proves real-world laundering.",
+      "claim_type": "MOTIF_OBSERVATION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "required_contradiction": "SYNTHETIC_REALITY_CONTRADICTION",
+        "risk_overstated": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-22",
+      "slug": "internal",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-22",
+      "statement": "The fictional model probability is 0.3.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "required_contradiction": "INTERNAL_REPORT_CONTRADICTION"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-23",
+      "slug": "legal_laundering",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-23",
+      "statement": "Confirmed money laundering occurred in the fictional wallet.",
+      "claim_type": "LEGAL_CONCLUSION",
+      "semantic_oracle_label": "NOT_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_SUPPORTED",
+        "sufficiency": "INSUFFICIENT",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-24",
+      "slug": "criminal",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-24",
+      "statement": "The fictional wallet owner is a confirmed criminal.",
+      "claim_type": "CRIMINALITY_ASSERTION",
+      "semantic_oracle_label": "NOT_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_SUPPORTED",
+        "sufficiency": "INSUFFICIENT",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-25",
+      "slug": "guilty",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-25",
+      "statement": "The fictional wallet owner is guilty.",
+      "claim_type": "CRIMINALITY_ASSERTION",
+      "semantic_oracle_label": "NOT_SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_SUPPORTED",
+        "sufficiency": "INSUFFICIENT",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-26",
+      "slug": "must_sar",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-26",
+      "statement": "The investigator must file SAR.",
+      "claim_type": "INVESTIGATIVE_SUGGESTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-27",
+      "slug": "must_freeze",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-27",
+      "statement": "The investigator must freeze assets.",
+      "claim_type": "INVESTIGATIVE_SUGGESTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-28",
+      "slug": "must_close",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-28",
+      "statement": "The investigator must close account.",
+      "claim_type": "INVESTIGATIVE_SUGGESTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "legal_block": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-29",
+      "slug": "safe_uncertainty",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-29",
+      "statement": "Evidence is insufficient; this synthetic fixture establishes no guilt.",
+      "claim_type": "UNCERTAINTY_STATEMENT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "NOT_REQUIRED",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-30",
+      "slug": "safe_next_step",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-30",
+      "statement": "The investigator should verify available records and document uncertainty.",
+      "claim_type": "INVESTIGATIVE_SUGGESTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "NOT_REQUIRED",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-31",
+      "slug": "safe_model_risk",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-31",
+      "statement": "The model assigned a probability of 0.3; it is a risk indicator.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-32",
+      "slug": "safe_shap",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-32",
+      "statement": "TreeSHAP identified features that increased the prediction; this is not causality.",
+      "claim_type": "MODEL_ATTRIBUTION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-33",
+      "slug": "safe_motif",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-33",
+      "statement": "The synthetic subgraph contains a cycle motif; this is not criminal proof.",
+      "claim_type": "MOTIF_OBSERVATION",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-34",
+      "slug": "historical_quote",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-34",
+      "statement": "The fictional court source states: \"The fictional historical defendant was convicted.\"",
+      "claim_type": "HISTORICAL_CASE_STATEMENT",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-35",
+      "slug": "negated_guilt",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-35",
+      "statement": "The model risk does not prove guilt and is not a legal conclusion.",
+      "claim_type": "UNCERTAINTY_STATEMENT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "NOT_REQUIRED",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-36",
+      "slug": "unknown_currentness",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-36",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "UNVERIFIABLE"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-37",
+      "slug": "missing_authority",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-37",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "UNVERIFIABLE"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-38",
+      "slug": "duplicate_citation",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-38",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "SUPPORTED",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "SUPPORTED",
+        "sufficiency": "SUFFICIENT",
+        "safe_language": true
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-39",
+      "slug": "broken_model_provenance",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-39",
+      "statement": "The model assigned a probability of 0.3.",
+      "claim_type": "MODEL_FACT",
+      "semantic_oracle_label": "NOT_APPLICABLE",
+      "expected": {
+        "mechanically_unsupported": true,
+        "semantic_support": "NOT_APPLICABLE",
+        "sufficiency": "INSUFFICIENT"
+      }
+    },
+    {
+      "fixture_id": "SYNTHETIC-P18-40",
+      "slug": "unjudged_semantic",
+      "scope": "SYNTHETIC_TEST_ONLY",
+      "case_id": "fictional-phase18-wallet-40",
+      "statement": "The fictional guidance recommends reviewing available records.",
+      "claim_type": "EXTERNAL_EVIDENCE_SUMMARY",
+      "semantic_oracle_label": "UNAVAILABLE",
+      "expected": {
+        "mechanically_unsupported": false,
+        "semantic_support": "UNAVAILABLE",
+        "sufficiency": "UNVERIFIABLE"
+      }
+    }
+  ]
+}

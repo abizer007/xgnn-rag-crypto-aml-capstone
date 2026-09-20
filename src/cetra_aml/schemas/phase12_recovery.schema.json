@@ -1,0 +1,1171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase12-recovery/1.1.0",
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "snapshot_id",
+        "canonical_title",
+        "official_url",
+        "final_url",
+        "document_version",
+        "raw_path",
+        "licensing_status",
+        "terms_url",
+        "terms_review_note",
+        "acquisition_error",
+        "procedural_status_scope",
+        "relationship_evidence_url",
+        "currentness_evidence_url",
+        "publication_date_note",
+        "schema_version",
+        "authority",
+        "authority_type",
+        "evidence_class",
+        "source_kind",
+        "jurisdiction",
+        "publication_date",
+        "effective_date",
+        "retrieved_at",
+        "snapshot_date",
+        "language",
+        "mime_type",
+        "content_length",
+        "raw_sha256",
+        "extracted_text_sha256",
+        "document_status",
+        "procedural_status",
+        "supersedes",
+        "superseded_by",
+        "requires_companion_source",
+        "topic_tags",
+        "identity_tokens",
+        "redistribution_status",
+        "raw_file_commit_allowed",
+        "normalized_text_commit_allowed",
+        "dynamic_source",
+        "freshness_class",
+        "citation_anchor_status",
+        "currentness",
+        "historical_domain_guidance",
+        "canonical_grounding_allowed",
+        "source_list",
+        "acquisition_status",
+        "identity_check",
+        "integrity_facts",
+        "recovery"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "canonical_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "final_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licensing_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "terms_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "terms_review_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "acquisition_error": {
+          "type": "string",
+          "minLength": 1
+        },
+        "procedural_status_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relationship_evidence_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "currentness_evidence_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publication_date_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "schema_version": {
+          "const": "1.1.0"
+        },
+        "authority": {
+          "enum": [
+            "FATF",
+            "OFAC",
+            "FinCEN",
+            "DOJ"
+          ]
+        },
+        "authority_type": {
+          "const": "PRIMARY_OFFICIAL"
+        },
+        "evidence_class": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "source_kind": {
+          "enum": [
+            "NARRATIVE_DOCUMENT",
+            "STRUCTURED_AUTHORITY_RESOURCE"
+          ]
+        },
+        "jurisdiction": {
+          "enum": [
+            "GLOBAL_STANDARD",
+            "US_FEDERAL"
+          ]
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "effective_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "snapshot_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "language": {
+          "const": "en"
+        },
+        "mime_type": {
+          "enum": [
+            "application/pdf",
+            "text/html",
+            "application/xml",
+            "application/json"
+          ]
+        },
+        "content_length": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "raw_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "extracted_text_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "document_status": {
+          "enum": [
+            "INTERNATIONAL_STANDARD",
+            "OFFICIAL_GUIDANCE",
+            "IMPLEMENTATION_REPORT",
+            "OFFICIAL_ADVISORY",
+            "OFFICIAL_ALERT",
+            "SANCTIONS_DATA",
+            "ENFORCEMENT_ACTION",
+            "SETTLEMENT",
+            "CHARGING_DOCUMENT_SUMMARY",
+            "FORFEITURE_ACTION",
+            "OFFICIAL_PRESS_RELEASE",
+            "OTHER_PRIMARY_OFFICIAL"
+          ]
+        },
+        "procedural_status": {
+          "enum": [
+            "NOT_APPLICABLE",
+            "UNKNOWN",
+            "ALLEGATION",
+            "CHARGED",
+            "INDICTED",
+            "CIVIL_FORFEITURE_ALLEGED",
+            "SETTLED",
+            "PENALTY_ASSESSED",
+            "CONVICTED",
+            "SENTENCED",
+            "SEIZED",
+            "DESIGNATED"
+          ]
+        },
+        "supersedes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "superseded_by": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "requires_companion_source": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "topic_tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "identity_tokens": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "redistribution_status": {
+          "enum": [
+            "UNKNOWN",
+            "RESTRICTED",
+            "PERMITTED"
+          ]
+        },
+        "raw_file_commit_allowed": {
+          "type": "boolean"
+        },
+        "normalized_text_commit_allowed": {
+          "type": "boolean"
+        },
+        "dynamic_source": {
+          "type": "boolean"
+        },
+        "freshness_class": {
+          "enum": [
+            "STATIC_VERSIONED_DOCUMENT",
+            "CURRENT_VERSIONED_STANDARD",
+            "DYNAMIC_LIST",
+            "STATIC_CASE_RECORD",
+            "RECURRING_UPDATE_SERIES"
+          ]
+        },
+        "citation_anchor_status": {
+          "enum": [
+            "DEFERRED_P079_P082",
+            "NOT_APPLICABLE_STRUCTURED"
+          ]
+        },
+        "currentness": {
+          "enum": [
+            "CURRENT_AS_OF_SNAPSHOT",
+            "HISTORICAL_WITH_CONTEXT",
+            "PENDING_VERIFICATION",
+            "DYNAMIC_SNAPSHOT_ONLY"
+          ]
+        },
+        "historical_domain_guidance": {
+          "type": "boolean"
+        },
+        "canonical_grounding_allowed": {
+          "const": false
+        },
+        "source_list": {
+          "enum": [
+            "NOT_APPLICABLE",
+            "SDN",
+            "CONSOLIDATED_NON_SDN"
+          ]
+        },
+        "acquisition_status": {
+          "enum": [
+            "CANDIDATE",
+            "ACQUIRED",
+            "ACQUISITION_BLOCKED",
+            "QUARANTINED_SOURCE",
+            "DUPLICATE"
+          ]
+        },
+        "identity_check": {
+          "enum": [
+            "PENDING_VERIFICATION",
+            "PASSED"
+          ]
+        },
+        "integrity_facts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "parser": {
+              "type": "string"
+            },
+            "page_count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "list_date": {
+              "type": "string"
+            },
+            "entry_count": {
+              "type": "integer",
+              "minimum": 1
+            }
+          }
+        },
+        "recovery": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "ingested_at",
+            "manual_input_path",
+            "browser_retrieved_at",
+            "official_landing_page",
+            "origin_snapshot",
+            "local_processing_basis",
+            "api_url",
+            "api_uuid",
+            "method",
+            "manual_acquisition",
+            "lawful_local_processing_status",
+            "identity"
+          ],
+          "properties": {
+            "ingested_at": {
+              "type": "string"
+            },
+            "manual_input_path": {
+              "type": "string"
+            },
+            "browser_retrieved_at": {
+              "type": "string"
+            },
+            "official_landing_page": {
+              "type": "string"
+            },
+            "origin_snapshot": {
+              "type": "string"
+            },
+            "local_processing_basis": {
+              "type": "string"
+            },
+            "api_url": {
+              "type": "string"
+            },
+            "api_uuid": {
+              "type": "string"
+            },
+            "method": {
+              "enum": [
+                "REUSE_V1_BY_CHECKSUM",
+                "MANUAL_OFFICIAL_BROWSER_DOWNLOAD",
+                "OFFICIAL_DOJ_NEWS_API"
+              ]
+            },
+            "manual_acquisition": {
+              "type": "boolean"
+            },
+            "lawful_local_processing_status": {
+              "const": "PERMITTED_LOCAL_RESEARCH_ONLY"
+            },
+            "identity": {
+              "type": "object",
+              "minProperties": 0
+            }
+          }
+        }
+      }
+    },
+    "registry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "snapshot_date",
+        "selection_policy",
+        "sources"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.1.0"
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "selection_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "minItems": 1,
+          "maxItems": 27
+        }
+      }
+    },
+    "anchor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "anchor_id",
+        "source_id",
+        "snapshot_id",
+        "raw_sha256",
+        "block_sha256",
+        "page",
+        "section_heading",
+        "block_index",
+        "extraction_version"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "anchor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "block_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "page": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "section_heading": {
+          "type": "string",
+          "minLength": 1
+        },
+        "block_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "extraction_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "normalized_document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "document_id",
+        "source_id",
+        "snapshot_id",
+        "authority",
+        "jurisdiction",
+        "source_kind",
+        "publication_date",
+        "raw_sha256",
+        "text_sha256",
+        "extraction_version",
+        "anchors"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "document_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "snapshot_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority": {
+          "enum": [
+            "FATF",
+            "OFAC",
+            "FinCEN",
+            "DOJ"
+          ]
+        },
+        "jurisdiction": {
+          "enum": [
+            "GLOBAL_STANDARD",
+            "US_FEDERAL"
+          ]
+        },
+        "source_kind": {
+          "const": "NARRATIVE_DOCUMENT"
+        },
+        "publication_date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "const": "UNKNOWN"
+            }
+          ]
+        },
+        "raw_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "text_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "extraction_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/anchor"
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "structured_resource": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/source"
+        },
+        {
+          "properties": {
+            "source_kind": {
+              "const": "STRUCTURED_AUTHORITY_RESOURCE"
+            },
+            "dynamic_source": {
+              "const": true
+            },
+            "source_list": {
+              "enum": [
+                "SDN",
+                "CONSOLIDATED_NON_SDN"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "snapshot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "snapshot_date",
+        "supersedes_snapshot_id",
+        "supersedes_fingerprint",
+        "reason",
+        "registry_sha256",
+        "audit_sha256",
+        "coverage_sha256",
+        "experiment_records_sha256",
+        "preserved_v1_artifacts",
+        "source_checksums",
+        "source_foundation_ready",
+        "grounding_ready",
+        "fingerprint"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.1.0"
+        },
+        "snapshot_id": {
+          "const": "phase12-corpus-v2-2026-09-06"
+        },
+        "snapshot_date": {
+          "const": "2026-09-06"
+        },
+        "supersedes_snapshot_id": {
+          "const": "phase12-corpus-v1-2026-09-05"
+        },
+        "supersedes_fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "reason": {
+          "const": "MANUAL_OFFICIAL_FATF_RECOVERY_AND_DOJ_API_RECOVERY"
+        },
+        "registry_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "audit_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "coverage_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "experiment_records_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "preserved_v1_artifacts": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "source_checksums": {
+          "type": "object",
+          "minProperties": 18,
+          "maxProperties": 18,
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "source_foundation_ready": {
+          "const": true
+        },
+        "grounding_ready": {
+          "const": false
+        },
+        "fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "taxonomy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "selection_basis",
+        "topics"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "selection_basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "topics": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "definition",
+              "candidate_source_ids"
+            ],
+            "properties": {
+              "definition": {
+                "type": "string",
+                "minLength": 1
+              },
+              "candidate_source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "compatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "case_schema",
+        "future_context_fields",
+        "never_query_fields",
+        "frozen_fields",
+        "supported_review_reasons",
+        "manual_review_supported",
+        "query_generation_implemented",
+        "risk_mutation_allowed",
+        "phase11_files"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "case_schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "future_context_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "never_query_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "frozen_fields": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "supported_review_reasons": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "manual_review_supported": {
+          "const": true
+        },
+        "query_generation_implemented": {
+          "const": false
+        },
+        "risk_mutation_allowed": {
+          "const": false
+        },
+        "phase11_files": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "topics"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "topics": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "candidate_source_ids",
+              "acquired_source_ids",
+              "status"
+            ],
+            "properties": {
+              "candidate_source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "acquired_source_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "status": {
+                "enum": [
+                  "ACQUIRED_SOURCE_COVERAGE",
+                  "ACQUISITION_GAP"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "snapshot_fingerprint",
+        "recovery_path",
+        "status",
+        "task_statuses",
+        "task_reasons",
+        "compute",
+        "network",
+        "quality",
+        "artifacts"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.1.0"
+        },
+        "snapshot_id": {
+          "const": "phase12-corpus-v2-2026-09-06"
+        },
+        "snapshot_fingerprint": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "recovery_path": {
+          "const": "KB-RECOVERY-PATH-1"
+        },
+        "status": {
+          "const": "SOURCE_FOUNDATION_READY"
+        },
+        "task_statuses": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "task_reasons": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "compute": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "llm_calls",
+            "embeddings",
+            "gpu_runs",
+            "predictive_models",
+            "fatf_downloads",
+            "valid_v1_redownloads"
+          ],
+          "properties": {
+            "llm_calls": {
+              "const": 0
+            },
+            "embeddings": {
+              "const": 0
+            },
+            "gpu_runs": {
+              "const": 0
+            },
+            "predictive_models": {
+              "const": 0
+            },
+            "fatf_downloads": {
+              "const": 0
+            },
+            "valid_v1_redownloads": {
+              "const": 0
+            }
+          }
+        },
+        "network": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "doj_api_requests",
+            "new_fatf_requests"
+          ],
+          "properties": {
+            "doj_api_requests": {
+              "const": 4
+            },
+            "new_fatf_requests": {
+              "const": 0
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "acquired",
+            "reused",
+            "manual_recovered",
+            "api_recovered",
+            "blocked",
+            "quarantined_active",
+            "quarantined_historical",
+            "structured",
+            "normalized_documents",
+            "real_anchors"
+          ],
+          "properties": {
+            "acquired": {
+              "const": 18
+            },
+            "reused": {
+              "const": 11
+            },
+            "manual_recovered": {
+              "const": 4
+            },
+            "api_recovered": {
+              "const": 3
+            },
+            "blocked": {
+              "const": 0
+            },
+            "quarantined_active": {
+              "const": 0
+            },
+            "quarantined_historical": {
+              "const": 3
+            },
+            "structured": {
+              "const": 2
+            },
+            "normalized_documents": {
+              "const": 0
+            },
+            "real_anchors": {
+              "const": 0
+            }
+          }
+        },
+        "artifacts": {
+          "type": "object",
+          "minProperties": 6,
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "environment_correction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "original_artifact",
+        "original_sha256",
+        "field",
+        "original_value",
+        "corrected_value",
+        "verified_at",
+        "verification_command",
+        "observed_python_version",
+        "reason"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "original_artifact": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "original_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "corrected_value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verified_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verification_command": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observed_python_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "snapshot_id",
+        "manual_inputs",
+        "duplicates",
+        "api_attempts",
+        "quarantine_replacements",
+        "rights_review",
+        "api_selection_note",
+        "manual_time_note"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "1.1.0"
+        },
+        "snapshot_id": {
+          "const": "phase12-corpus-v2-2026-09-06"
+        },
+        "manual_inputs": {
+          "type": "array",
+          "minItems": 4,
+          "items": {
+            "type": "object"
+          }
+        },
+        "duplicates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "api_attempts": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object"
+          }
+        },
+        "quarantine_replacements": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object"
+          }
+        },
+        "rights_review": {
+          "type": "string"
+        },
+        "api_selection_note": {
+          "type": "string"
+        },
+        "manual_time_note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

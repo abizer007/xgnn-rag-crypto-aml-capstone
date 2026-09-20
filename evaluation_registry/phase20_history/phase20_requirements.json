@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_type": "requirements",
+  "scope": "PHASE20_ENGINEERING_ONLY",
+  "payload": {
+    "rows": [
+      {
+        "task_id": "P138",
+        "canonical_title": "Investigator Dashboard Requirements",
+        "component": "contracts.py, app.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_persistent_banner_contract",
+        "status": "complete"
+      },
+      {
+        "task_id": "P139",
+        "canonical_title": "Interactive Transaction-Graph Viewer",
+        "component": "visuals.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_fixture_display_capabilities_and_limits",
+        "status": "partial"
+      },
+      {
+        "task_id": "P140",
+        "canonical_title": "Wallet and Transaction Explorer",
+        "component": "panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_absence_abstention_and_evidence_presentation",
+        "status": "partial"
+      },
+      {
+        "task_id": "P141",
+        "canonical_title": "Suspicious Path and Subgraph Highlighting",
+        "component": "visuals.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_fixture_display_capabilities_and_limits",
+        "status": "partial"
+      },
+      {
+        "task_id": "P142",
+        "canonical_title": "Temporal Fund-Flow Visualization",
+        "component": "visuals.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_absence_abstention_and_evidence_presentation",
+        "status": "partial"
+      },
+      {
+        "task_id": "P143",
+        "canonical_title": "Model Risk and Confidence Panel",
+        "component": "view_models.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_absence_abstention_and_evidence_presentation",
+        "status": "partial"
+      },
+      {
+        "task_id": "P144",
+        "canonical_title": "Explanation Panel",
+        "component": "view_models.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_real_packages_no_raw_or_phase16_access",
+        "status": "partial"
+      },
+      {
+        "task_id": "P145",
+        "canonical_title": "Retrieved Evidence and Citation Panel",
+        "component": "loader.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_registered_evidence_metadata_and_context_references",
+        "status": "partial"
+      },
+      {
+        "task_id": "P146",
+        "canonical_title": "Similar Historical-Case Panel",
+        "component": "panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_absence_abstention_and_evidence_presentation",
+        "status": "partial"
+      },
+      {
+        "task_id": "P147",
+        "canonical_title": "Investigation Report Review and Export",
+        "component": "export.py, panels.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_exports_redact_and_preserve_blocked_report",
+        "status": "partial"
+      },
+      {
+        "task_id": "P148",
+        "canonical_title": "Analyst Feedback Capture",
+        "component": "feedback.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_feedback_append_resume_and_isolation",
+        "status": "complete"
+      },
+      {
+        "task_id": "P149",
+        "canonical_title": "Streamlit Dashboard Integration",
+        "component": "app.py, scripts/run_phase20_dashboard.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_streamlit_workflow",
+        "status": "partial"
+      },
+      {
+        "task_id": "P150",
+        "canonical_title": "Dashboard Usability and Workflow Testing",
+        "component": "tests/test_phase20_app.py",
+        "source_artifact": "Phase19 checksum-bound packages; separate hand-authored fixtures",
+        "capability_condition": "Saved evidence only; missing topology/events/reports stay unavailable; UI execution requires optional dependencies",
+        "test": "test_streamlit_workflow",
+        "status": "partial"
+      }
+    ],
+    "human_research_performed": false
+  }
+}
