@@ -1,0 +1,952 @@
+{
+  "artifact_id": "dataset_matrix",
+  "claim_bindings": [],
+  "data": "publication/data/dataset_matrix.json",
+  "fingerprint": "8996bed527c25c910227984935617f6225ef49d960fd40a7c8837fdc57e147d7",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "table",
+  "outputs": {
+    "publication/data/dataset_matrix.csv": "bfc44782e830743303b1aa05e40d4828dd493b6c07e4a8888041f0bf1b187187",
+    "publication/data/dataset_matrix.json": "8996bed527c25c910227984935617f6225ef49d960fd40a7c8837fdc57e147d7",
+    "publication/tables/dataset_matrix.md": "ea0e81a5aeaa1282a63078a97c98ae15de0d8271c47b3f68cb2f50593dda0e7a",
+    "publication/tables/dataset_matrix.tex": "8b1080a2cc93b7378e7f88aeb3c94f94900dd464830f9838c3411b21f0800eb3"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/0/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "elliptic"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/0/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/0/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "94 local features including time step",
+          "72 aggregated neighbor features"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/0/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed transaction-flow graph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/0/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Source classes licit, illicit, and unknown are preserved independently."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/0/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Unknown labels dominate",
+          "source aggregated-neighbour temporal safety is unverified",
+          "dataset terms remain pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/0/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction node"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/0/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/0/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "primary benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/0/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "49 native discrete time steps"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/1/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "elliptic_plus_plus"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/1/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/1/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction features",
+          "address behavioural features"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/1/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction, address, and heterogeneous address-transaction views"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/1/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Source transaction and address classes; exact release domains remain pending local verification."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/1/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Address and bipartite views remain blocked on exact view-level duplicate/missingness audits",
+          "data terms remain pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/1/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/1/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction or wallet address by selected view"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/1/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/1/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "secondary and transfer benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/1/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "native time step and block-derived wallet fields"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/2/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "amlsim"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/2/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic financial AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/2/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "account attributes",
+          "transaction attributes",
+          "scenario provenance"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/2/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed account transaction multigraph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/2/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/2/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Synthetic realism",
+          "simulator commit not pinned locally",
+          "generated-data terms pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT_DOWNLOADED_EXAMPLE"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/2/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction edge"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/2/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/2/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "motif-validation and scenario benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/2/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "integer simulator timestamp"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/3/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "ibm_aml_synthetic"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/3/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic financial AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/3/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "bank and account identifiers",
+          "paid/received amounts and currencies",
+          "payment format"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/3/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed bank-account transaction multigraph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/3/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Is Laundering is preserved; typologies are exposed only when source-supplied."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/3/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Synthetic virtual world",
+          "pattern fields vary by release",
+          "Kaggle credentials required."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT_SIX_VARIANTS"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/3/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction edge"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/3/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CDLA-Sharing-1.0 for the data"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/3/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "laundering-pattern and motif benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/3/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "wall-clock timestamp without explicit timezone"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/4/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "elliptic2"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/4/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/4/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "background nodes",
+          "background edges",
+          "subgraph membership",
+          "subgraph labels"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/4/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "labelled subgraphs in a background directed graph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/4/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Suspicious and licit labels apply to subgraphs, not inferred node labels."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/4/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Approximately 88.25 GB raw storage",
+          "shared background graph is disclosed rather than claimed entity-disjoint",
+          "temporal support is unverified",
+          "data terms remain pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "FULL_FIVE_TABLE_ACQUISITION_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/4/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "subgraph"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/4/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/4/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "large-scale subgraph benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/4/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unverified for the prepared labeled-subgraph view"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/5/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "ethereum_fraud"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/5/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/5/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "account transaction-history aggregates",
+          "Ether and ERC20 aggregates"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/5/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "no native edges in this release"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/5/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Community-flagged illicit versus selected normal accounts; label provenance must remain attached."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/5/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "One contradictory-label address and four same-label feature-conflict duplicate addresses remain unresolved and quarantined",
+          "no native transaction edges",
+          "licence pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/5/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/5/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "account row"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/5/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/5/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "account-classification robustness benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/5/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "aggregate durations only; no event timeline"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/6/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "amlworld"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/6/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic financial AML"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/6/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_VERIFICATION"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/6/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/6/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "HI/LI dataset descriptions and illegal activity labels remain source-derived expectations."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/6/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "No authoritative dataset download",
+          "schema",
+          "or licence was verified."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/6/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_LOCALLY"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/6/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/6/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/6/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "conditional external benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/6/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/7/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "ieee_cis"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/7/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "card-not-present financial fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/7/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction",
+          "card/address",
+          "anonymized C/D/M/V",
+          "identity/device"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/7/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "no native graph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/7/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "isFraud applies to transaction rows."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/7/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Kaggle rules and credentials",
+          "identity rows are missing for many transactions",
+          "no native graph."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PARTIAL_SUBMISSION_TEMPLATE_ONLY"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/7/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction row"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/7/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Kaggle competition rules; acceptance required"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/7/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "tabular transfer benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/7/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local template"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/8/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "paysim"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/8/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic mobile-money fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/8/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction type and amount",
+          "origin/destination identifiers",
+          "before/after balances"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/8/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "derivable directed account transaction multigraph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/8/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "isFraud and isFlaggedFraud remain separate source fields."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/8/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Synthetic mobile-money domain",
+          "dataset terms pending",
+          "prepared artifact and immutable split pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/8/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/8/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction edge"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/8/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "GPL-3.0 simulator; dataset terms PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/8/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction and graph robustness benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/8/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "integer simulator step"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/9/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "yelpchi"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/9/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review spam"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/9/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "review features",
+          "separate relation matrices"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/9/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review-node multi-relational graph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/9/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Yelp filter-derived review labels; not AML labels."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/9/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Cross-domain labels are not AML evidence",
+          "no temporal support",
+          "dataset-file terms pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/9/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review node"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/9/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/9/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cross-domain robustness benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/9/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local MAT variables"
+      }
+    },
+    {
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/datasets/10/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "amazon_fraud_graph"
+      },
+      "domain": {
+        "operation": "identity",
+        "pointer": "/roles/10/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "feature_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/10/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "user/review features",
+          "separate relation matrices"
+        ]
+      },
+      "graph": {
+        "operation": "identity",
+        "pointer": "/roles/10/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "user-node multi-relational graph"
+      },
+      "labels": {
+        "operation": "identity",
+        "pointer": "/datasets/10/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Benchmark fraud labels; not AML labels."
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/10/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Generic fraud benchmark rather than AML evidence",
+          "no temporal support",
+          "dataset-file terms pending."
+        ]
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "prediction_unit": {
+        "operation": "identity",
+        "pointer": "/roles/10/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "user node"
+      },
+      "prevalence": {
+        "operation": "label",
+        "value": "N/A: split-specific prevalence in primary results"
+      },
+      "rights": {
+        "operation": "identity",
+        "pointer": "/datasets/10/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role": {
+        "operation": "identity",
+        "pointer": "/roles/10/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cross-domain robustness benchmark"
+      },
+      "temporal": {
+        "operation": "identity",
+        "pointer": "/roles/10/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local MAT variables"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Pending terms do not permit redistribution. Auxiliary fraud/spam benchmarks are not cryptocurrency AML ground truth.",
+  "sources": {
+    "data_registry/dataset_roles.yaml": "b96acdd1fb9dff43d4869e7caa3eead8a9f1cfbc4e400504a1f6b43c5db3482f",
+    "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P186",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Dataset and task matrix"
+}

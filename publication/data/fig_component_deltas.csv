@@ -1,0 +1,122 @@
+task,component,parent,variant,kind,dataset,AP_delta,SD,minimum,maximum,classification,evidence_class,limitations,status,cost
+P169,registered GNN architecture,gcn,graphsage,COMPARATIVE_STUDY,amlsim,0.0003518022624583167,0.0016802794900559765,-0.0010943458705128298,0.0032425904203521715,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim""
+]",READY_CANONICAL_ABLATION,"[
+  -7.551900799997384,
+  -0.34208569998736493,
+  null,
+  -0.2748472999955993,
+  -0.33961330002057366
+]"
+P169,registered GNN architecture,gcn,gat,COMPARATIVE_STUDY,amlsim,0.0019051457713989525,0.0025928705716380734,5.252135713192715e-06,0.006282561806589424,NO_MATERIAL_EFFECT,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim""
+]",READY_CANONICAL_ABLATION,"[
+  -4.254333100019721,
+  2.0933255999698304,
+  null,
+  2.3096273000119254,
+  2.63539129999117
+]"
+P169,registered GNN architecture,gcn,gin,COMPARATIVE_STUDY,amlsim,0.0017237709170870794,0.002970161910244886,-0.0012309914192271112,0.005396405674713645,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim""
+]",READY_CANONICAL_ABLATION,"[
+  -7.539174400008051,
+  -0.3762857000110671,
+  null,
+  -0.26148439999087714,
+  -0.2973529000300914
+]"
+P169,registered GNN architecture,gcn,skip_gcn,COMPARATIVE_STUDY,amlsim,0.00031182964681520444,0.000666869086409757,-0.0005798584841445137,0.0012550659923662164,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim""
+]",READY_CANONICAL_ABLATION,"[
+  -7.302724400011357,
+  -0.03048850002232939,
+  null,
+  0.040405600011581555,
+  -0.02895939999143593
+]"
+P170,temporal fusion channel; causal contexts remain mandatory,motif_full,no_temporal_channel,COMPONENT_ABLATION,amlsim,-0.06947224726194078,0.13996546342379268,-0.3152985972196785,0.01832246282156018,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim"",
+  ""active_channels removes direct temporal fusion weight only; gate network and relation encoder still consume histories; not removal of all temporal information""
+]",READY_CANONICAL_ABLATION,"[
+  -3.359993799997028,
+  1.0361312000313774,
+  null,
+  -1.473931900021853,
+  -0.22186180000426248
+]"
+P171,NT-Xent encoder initialization,scratch,pretrained,COMPONENT_ABLATION,amlsim,-0.01719939142846231,0.019336498088935908,-0.04158881108701716,0.010270929551297547,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim""
+]",READY_CANONICAL_ABLATION,"[
+  -2.3015817999839783,
+  -0.108605700021144,
+  null,
+  -0.7348610000335611,
+  -0.06739120002021082
+]"
+P173,positive-multiplier weighted BCE,weighted_bce_off,weighted_bce,COMPONENT_ABLATION,amlsim,0.11153543674930644,0.0007813231065210082,0.11028577360979985,0.11227626070450758,MATERIAL_POSITIVE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim"",
+  ""all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones""
+]",READY_CANONICAL_ABLATION,"[
+  -12.268254499969771,
+  -3.8618791999761015,
+  null,
+  -4.331886400002986,
+  -2.804448999988381
+]"
+P174,train-only relation masking,causal_augmentation_off,causal_augmentation,COMPONENT_ABLATION,amlsim,0.0006340435806529654,0.0005429524858731329,-0.00013071256705093903,0.0012777584513484208,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim"",
+  ""all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones""
+]",READY_CANONICAL_ABLATION,"[
+  3.274250199989183,
+  5.925266000005649,
+  null,
+  4.303121899982216,
+  5.296433099982096
+]"
+P175,subgraph BCE coefficient only; typology and cross-scale supervision retained,motif_full,no_subgraph_bce,COMPONENT_ABLATION,amlsim,0.004060674852736222,0.005821517541896242,-0.0002977314993044696,0.012575363922454015,UNSTABLE,CONTROLLED_SYNTHETIC,"[
+  ""historical test exposure"",
+  ""single synthetic dataset and temporal split"",
+  ""CPU historical seed42 versus CUDA new fits; seed variability not device invariant"",
+  ""five-seed dispersion is descriptive, not grouped population inference"",
+  ""CuBLAS determinism warnings occurred; no bitwise reproducibility claim"",
+  ""only subgraph BCE ablated; typology/cross-scale remain; not full transaction-only versus dual-task matrix""
+]",PARTIAL_COMPONENT_COVERAGE,"[
+  -2.838618999987375,
+  0.4669156000309158,
+  null,
+  -0.2957208000298124,
+  0.9052526999730617
+]"

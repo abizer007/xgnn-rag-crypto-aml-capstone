@@ -1,0 +1,9 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{lllllllll}
+comparison & dataset & evidence\_class & all\_positive & direction\_consistency & maximum & mean & median & minimum \\
+\hline
+\endhead
+real\_minus\_no\_edge & elliptic2 & HISTORICAL\_DEVELOPMENT & false & ALL\_NEGATIVE & -0.0393 & -0.0475 & -0.0486 & -0.0545 \\
+real\_minus\_shuffled & elliptic2 & HISTORICAL\_DEVELOPMENT & true & ALL\_POSITIVE & 0.0596 & 0.0384 & 0.0374 & 0.0183 \\
+\end{longtable}
+% Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.

@@ -2236,222 +2236,222 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 169
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P168
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P169: GNN Architecture Benchmark.
 - Acceptance: The deliverable for 'GNN Architecture Benchmark' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p169.json, docs/phase_22_report.md
 
 ### P170 — Temporal Component Ablation
 
 - Canonical number: 170
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P169
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P170: Temporal Component Ablation.
 - Acceptance: The deliverable for 'Temporal Component Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p170.json, docs/phase_22_report.md
 
 ### P171 — Contrastive Pretraining Ablation
 
 - Canonical number: 171
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P170
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P171: Contrastive Pretraining Ablation.
 - Acceptance: The deliverable for 'Contrastive Pretraining Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p171.json, docs/phase_22_report.md
 
 ### P172 — KNN Semantic-View Ablation
 
 - Canonical number: 172
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P171
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P172: KNN Semantic-View Ablation.
 - Acceptance: The deliverable for 'KNN Semantic-View Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p172.json, docs/phase_22_report.md
 
 ### P173 — Imbalance-Handling Ablation
 
 - Canonical number: 173
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P172
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P173: Imbalance-Handling Ablation.
 - Acceptance: The deliverable for 'Imbalance-Handling Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p173.json, docs/phase_22_report.md
 
 ### P174 — Graph-Augmentation Ablation
 
 - Canonical number: 174
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P173
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P174: Graph-Augmentation Ablation.
 - Acceptance: The deliverable for 'Graph-Augmentation Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p174.json, docs/phase_22_report.md
 
 ### P175 — Node-versus-Subgraph Prediction Ablation
 
 - Canonical number: 175
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P174
 - Datasets: none declared
 - Metrics: illicit_pr_auc, illicit_f1, recall_fixed_alert_budget
 - Expected output: Versioned, reviewable artifact(s) for P175: Node-versus-Subgraph Prediction Ablation.
 - Acceptance: The deliverable for 'Node-versus-Subgraph Prediction Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p175.json, docs/phase_22_report.md
 
 ### P176 — Post-Hoc-versus-Intrinsic Explanation Ablation
 
 - Canonical number: 176
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P175
 - Datasets: none declared
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P176: Post-Hoc-versus-Intrinsic Explanation Ablation.
 - Acceptance: The deliverable for 'Post-Hoc-versus-Intrinsic Explanation Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p176.json, docs/phase_22_report.md
 
 ### P177 — Explanation-Stability-Loss Ablation
 
 - Canonical number: 177
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P176
 - Datasets: none declared
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P177: Explanation-Stability-Loss Ablation.
 - Acceptance: The deliverable for 'Explanation-Stability-Loss Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p177.json, docs/phase_22_report.md
 
 ### P178 — Motif-Consistency-Loss Ablation
 
 - Canonical number: 178
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P177
 - Datasets: none declared
 - Metrics: fidelity, sufficiency, sparsity, jaccard_stability, motif_agreement
 - Expected output: Versioned, reviewable artifact(s) for P178: Motif-Consistency-Loss Ablation.
 - Acceptance: The deliverable for 'Motif-Consistency-Loss Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p178.json, docs/phase_22_report.md
 
 ### P179 — Calibration and Abstention Ablation
 
 - Canonical number: 179
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P178
 - Datasets: none declared
 - Metrics: brier_score, expected_calibration_error, abstention_rate, review_load
 - Expected output: Versioned, reviewable artifact(s) for P179: Calibration and Abstention Ablation.
 - Acceptance: The deliverable for 'Calibration and Abstention Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p179.json, docs/phase_22_report.md
 
 ### P180 — Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation
 
 - Canonical number: 180
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P179
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P180: Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation.
 - Acceptance: The deliverable for 'Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p180.json, docs/phase_22_report.md
 
 ### P181 — Dense-versus-Lexical-versus-Hybrid Retrieval Ablation
 
 - Canonical number: 181
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P180
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P181: Dense-versus-Lexical-versus-Hybrid Retrieval Ablation.
 - Acceptance: The deliverable for 'Dense-versus-Lexical-versus-Hybrid Retrieval Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p181.json, docs/phase_22_report.md
 
 ### P182 — Reranker Ablation
 
 - Canonical number: 182
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P181
 - Datasets: none declared
 - Metrics: recall_at_k, precision_at_k, mrr, ndcg
 - Expected output: Versioned, reviewable artifact(s) for P182: Reranker Ablation.
 - Acceptance: The deliverable for 'Reranker Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p182.json, docs/phase_22_report.md
 
 ### P183 — RAG-versus-No-RAG Report Ablation
 
 - Canonical number: 183
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P182
 - Datasets: none declared
 - Metrics: citation_precision, citation_coverage, unsupported_claim_rate, contradiction_rate
 - Expected output: Versioned, reviewable artifact(s) for P183: RAG-versus-No-RAG Report Ablation.
 - Acceptance: The deliverable for 'RAG-versus-No-RAG Report Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p183.json, docs/phase_22_report.md
 
 ### P184 — Knowledge-Corpus Source Ablation
 
 - Canonical number: 184
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P183
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P184: Knowledge-Corpus Source Ablation.
 - Acceptance: The deliverable for 'Knowledge-Corpus Source Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p184.json, docs/phase_22_report.md
 
 ### P185 — Dashboard-Free Core-System Evaluation
 
 - Canonical number: 185
 - Category: Ablation and Comparative Studies
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P184
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P185: Dashboard-Free Core-System Evaluation.
 - Acceptance: The deliverable for 'Dashboard-Free Core-System Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase22_p185.json, docs/phase_22_report.md
 
 ## Phase 23
 
@@ -2459,105 +2459,105 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 186
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P185
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P186: Automatic Research Table Generation.
 - Acceptance: The deliverable for 'Automatic Research Table Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: publication_registry/tables.yaml, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P187 — Automatic Figure and Graph Generation
 
 - Canonical number: 187
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P186
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P187: Automatic Figure and Graph Generation.
 - Acceptance: The deliverable for 'Automatic Figure and Graph Generation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: publication_registry/figures.yaml, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P188 — Failure-Case Catalogue
 
 - Canonical number: 188
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P187
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P188: Failure-Case Catalogue.
 - Acceptance: The deliverable for 'Failure-Case Catalogue' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase23_failure_catalogue.json, docs/failure_case_catalogue.md, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P189 — Model Card Creation
 
 - Canonical number: 189
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P188
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P189: Model Card Creation.
 - Acceptance: The deliverable for 'Model Card Creation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: publication_registry/phase23_publication_manifest.yaml, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P190 — Dataset Card Finalization
 
 - Canonical number: 190
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P189
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P190: Dataset Card Finalization.
 - Acceptance: The deliverable for 'Dataset Card Finalization' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: publication/cards/dataset_elliptic.md, publication/cards/dataset_elliptic_plus_plus.md, publication/cards/dataset_amlsim.md, publication/cards/dataset_ibm_aml_synthetic.md, publication/cards/dataset_elliptic2.md, publication/cards/dataset_ethereum_fraud.md, publication/cards/dataset_amlworld.md, publication/cards/dataset_ieee_cis.md, publication/cards/dataset_paysim.md, publication/cards/dataset_yelpchi.md, publication/cards/dataset_amazon_fraud_graph.md, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P191 — Knowledge-Corpus Card Creation
 
 - Canonical number: 191
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P190
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P191: Knowledge-Corpus Card Creation.
 - Acceptance: The deliverable for 'Knowledge-Corpus Card Creation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/cards/knowledge_corpus_card.md, publication/data/knowledge_corpus_card.json, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P192 — Responsible-Use Documentation
 
 - Canonical number: 192
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P191
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P192: Responsible-Use Documentation.
 - Acceptance: The deliverable for 'Responsible-Use Documentation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: docs/RESPONSIBLE_USE.md, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ### P193 — Reproducibility Package
 
 - Canonical number: 193
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P192
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P193: Reproducibility Package.
 - Acceptance: The deliverable for 'Reproducibility Package' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: reproducibility/MANIFEST.json, scripts/validate_reproducibility.py, evaluation_registry/phase23_evidence.json, docs/phase_23_report.md
 
 ## Phase 24
 
@@ -2565,89 +2565,89 @@ This ledger covers all 200 canonical tasks across 24 phases. Status and artifact
 
 - Canonical number: 194
 - Category: Publication and Delivery
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P193
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P194: Data-Leakage Audit.
 - Acceptance: The deliverable for 'Data-Leakage Audit' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase24_p194_leakage_audit.json, docs/phase_24_leakage_audit.md
 
 ### P195 — RAG Grounding and Citation Audit
 
 - Canonical number: 195
 - Category: Publication and Delivery
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P194
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P195: RAG Grounding and Citation Audit.
 - Acceptance: The deliverable for 'RAG Grounding and Citation Audit' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase24_p195_grounding_audit.json, docs/phase_24_grounding_audit.md
 
 ### P196 — Research-Claim Audit
 
 - Canonical number: 196
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P195
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P196: Research-Claim Audit.
 - Acceptance: The deliverable for 'Research-Claim Audit' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase24_p196_claim_audit.json, publication_registry/phase24_audited_claims.yaml, docs/phase_24_claim_audit.md
 
 ### P197 — Clean-Environment Reproduction Audit
 
 - Canonical number: 197
 - Category: Publication and Delivery
-- Status: planned
+- Status: partial
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P196
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P197: Clean-Environment Reproduction Audit.
 - Acceptance: The deliverable for 'Clean-Environment Reproduction Audit' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: evaluation_registry/phase24_p197_reproduction_audit.json, docs/phase_24_reproduction_audit.md
 
 ### P198 — Conference-Paper Writing
 
 - Canonical number: 198
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P197
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P198: Conference-Paper Writing.
 - Acceptance: The deliverable for 'Conference-Paper Writing' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: paper/manuscript.md, paper/manuscript.tex, paper/references.bib, paper/audited_claim_ledger.json
 
 ### P199 — Capstone Report Writing
 
 - Canonical number: 199
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P198
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P199: Capstone Report Writing.
 - Acceptance: The deliverable for 'Capstone Report Writing' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: capstone_report/report.md, capstone_report/report.tex, capstone_report/claim_ledger.json, capstone_report/asset_map.yaml
 
 ### P200 — Final Presentation and Demonstration Preparation
 
 - Canonical number: 200
 - Category: Publication and Delivery
-- Status: planned
+- Status: complete
 - Owner role: PENDING_ASSIGNMENT
 - Dependencies: P199
 - Datasets: none declared
 - Metrics: none declared
 - Expected output: Versioned, reviewable artifact(s) for P200: Final Presentation and Demonstration Preparation.
 - Acceptance: The deliverable for 'Final Presentation and Demonstration Preparation' is versioned, reproducible, reviewed and linked to artifact evidence.; No dataset, model, result, corpus, index, report or dashboard is falsely represented.
-- Artifact evidence: not yet applicable
+- Artifact evidence: presentation/final_presentation.pptx, presentation/final_presentation.md, presentation/speaker_notes.md, presentation/demo_runbook.md, presentation/demo_checklist.md

@@ -26,6 +26,7 @@ INFRASTRUCTURE_FOLDERS = frozenset(
         "generated",
         "interim",
         "knowledge",
+        "investigations",
         "manifests",
         "prepared",
         "processed",

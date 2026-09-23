@@ -1,0 +1,235 @@
+{
+  "models": [
+    {
+      "dataset": "amlsim",
+      "historical_seed42_training_seconds": 7.615055600064807,
+      "metrics": {
+        "illicit_f1": {
+          "maximum": 0.002728512960436562,
+          "mean": 0.0007028889561702282,
+          "median": 0.0,
+          "minimum": 0.0,
+          "std": 0.0011823924240792587
+        },
+        "illicit_pr_auc": {
+          "maximum": 0.002187346658850527,
+          "mean": 0.0013764967873352459,
+          "median": 0.001107799643531843,
+          "minimum": 0.0008385262060832596,
+          "std": 0.0006093930966120584
+        },
+        "mcc": {
+          "maximum": 0.00042577385016927944,
+          "mean": -0.0018990717381199569,
+          "median": -0.00016554687371182005,
+          "minimum": -0.00595744219081733,
+          "std": 0.003527065791577771
+        },
+        "roc_auc": {
+          "maximum": 0.6805315171381123,
+          "mean": 0.4604225693851423,
+          "median": 0.4283981742985806,
+          "minimum": 0.2670565340235457,
+          "std": 0.18169310543335637
+        }
+      },
+      "model": "gcn",
+      "new_training_seconds": 10.796483600017382,
+      "parameter_count": 1521,
+      "runtime_comparability": "CPU historical seed42 and CUDA new runs; not controlled architecture timing benchmark",
+      "seeds": [
+        101,
+        29,
+        42,
+        71,
+        13
+      ],
+      "split": "amlsim_temporal_v1"
+    },
+    {
+      "dataset": "amlsim",
+      "historical_seed42_training_seconds": 4.846855500014499,
+      "metrics": {
+        "illicit_f1": {
+          "maximum": 0.012056262558606833,
+          "mean": 0.0037492968070926627,
+          "median": 0.0024764735017335313,
+          "minimum": 0.0,
+          "std": 0.004776467724275847
+        },
+        "illicit_pr_auc": {
+          "maximum": 0.004081116626435431,
+          "mean": 0.001728299049793563,
+          "median": 0.0011854042833387857,
+          "minimum": 0.0007629382051402694,
+          "std": 0.0013701191877057823
+        },
+        "mcc": {
+          "maximum": 0.02001507739112531,
+          "mean": -0.00048739438627332435,
+          "median": -0.000152835098336818,
+          "minimum": -0.0240396312999425,
+          "std": 0.016524449792690785
+        },
+        "roc_auc": {
+          "maximum": 0.7209599034692316,
+          "mean": 0.4355937795714234,
+          "median": 0.39252201571240164,
+          "minimum": 0.1762713511429426,
+          "std": 0.22281586694368208
+        }
+      },
+      "model": "graphsage",
+      "new_training_seconds": 2.28803650001646,
+      "parameter_count": 1841,
+      "runtime_comparability": "CPU historical seed42 and CUDA new runs; not controlled architecture timing benchmark",
+      "seeds": [
+        71,
+        13,
+        29,
+        101,
+        42
+      ],
+      "split": "amlsim_temporal_v1"
+    },
+    {
+      "dataset": "amlsim",
+      "historical_seed42_training_seconds": 35.648841799935326,
+      "metrics": {
+        "illicit_f1": {
+          "maximum": 0.01049317943336831,
+          "mean": 0.002789647822224136,
+          "median": 0.0007204195723589418,
+          "minimum": 0.0,
+          "std": 0.00444953370104465
+        },
+        "illicit_pr_auc": {
+          "maximum": 0.0073903614501212665,
+          "mean": 0.003281642558734198,
+          "median": 0.0030369993934945406,
+          "minimum": 0.0008528891429208636,
+          "std": 0.0027124464917105823
+        },
+        "mcc": {
+          "maximum": 0.013715890695279039,
+          "mean": -0.0016257481475631316,
+          "median": -0.00021203376275364237,
+          "minimum": -0.01979481576002428,
+          "std": 0.01377814082521682
+        },
+        "roc_auc": {
+          "maximum": 0.8326245566432329,
+          "mean": 0.5727463132922512,
+          "median": 0.673911161654996,
+          "minimum": 0.2796857278604319,
+          "std": 0.25729232631679005
+        }
+      },
+      "model": "gat",
+      "new_training_seconds": 13.580494699970586,
+      "parameter_count": 1585,
+      "runtime_comparability": "CPU historical seed42 and CUDA new runs; not controlled architecture timing benchmark",
+      "seeds": [
+        29,
+        101,
+        42,
+        13,
+        71
+      ],
+      "split": "amlsim_temporal_v1"
+    },
+    {
+      "dataset": "amlsim",
+      "historical_seed42_training_seconds": 5.348546999972314,
+      "metrics": {
+        "illicit_f1": {
+          "maximum": 0.002820511500790052,
+          "mean": 0.0012143046086797015,
+          "median": 0.0005162622612287042,
+          "minimum": 0.0,
+          "std": 0.0014429125984585119
+        },
+        "illicit_pr_auc": {
+          "maximum": 0.006504205318245488,
+          "mean": 0.0031002677044223255,
+          "median": 0.002451955612661344,
+          "minimum": 0.0007652720279241639,
+          "std": 0.0025012680933311575
+        },
+        "mcc": {
+          "maximum": 0.006566143117711095,
+          "mean": 0.00031076778987635897,
+          "median": 0.0002341209738994244,
+          "minimum": -0.005867960721981443,
+          "std": 0.00621740626184776
+        },
+        "roc_auc": {
+          "maximum": 0.842221403497648,
+          "mean": 0.5630640238802325,
+          "median": 0.6648281827708824,
+          "minimum": 0.1689793403818482,
+          "std": 0.28910979902938433
+        }
+      },
+      "model": "gin",
+      "new_training_seconds": 2.3221861999772955,
+      "parameter_count": 2067,
+      "runtime_comparability": "CPU historical seed42 and CUDA new runs; not controlled architecture timing benchmark",
+      "seeds": [
+        71,
+        101,
+        29,
+        13,
+        42
+      ],
+      "split": "amlsim_temporal_v1"
+    },
+    {
+      "dataset": "amlsim",
+      "historical_seed42_training_seconds": 7.646424299920909,
+      "metrics": {
+        "illicit_f1": {
+          "maximum": 0.007352941176470588,
+          "mean": 0.003201514287125494,
+          "median": 0.002739096098287565,
+          "minimum": 0.0,
+          "std": 0.0026653513619440488
+        },
+        "illicit_pr_auc": {
+          "maximum": 0.0031123500680193157,
+          "mean": 0.0016883264341504504,
+          "median": 0.0014353908740639054,
+          "minimum": 0.0010102776258115406,
+          "std": 0.0008258350905900901
+        },
+        "mcc": {
+          "maximum": 0.00960251106848975,
+          "mean": 0.0034115348368113966,
+          "median": 0.0014957171638736609,
+          "minimum": -0.0021589293909064227,
+          "std": 0.005586432532125542
+        },
+        "roc_auc": {
+          "maximum": 0.5973531252186924,
+          "mean": 0.5208852193031732,
+          "median": 0.5241346553231229,
+          "minimum": 0.39257178080654737,
+          "std": 0.0849124208285851
+        }
+      },
+      "model": "skip_gcn",
+      "new_training_seconds": 3.474716900003841,
+      "parameter_count": 1841,
+      "runtime_comparability": "CPU historical seed42 and CUDA new runs; not controlled architecture timing benchmark",
+      "seeds": [
+        42,
+        29,
+        101,
+        13,
+        71
+      ],
+      "split": "amlsim_temporal_v1"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

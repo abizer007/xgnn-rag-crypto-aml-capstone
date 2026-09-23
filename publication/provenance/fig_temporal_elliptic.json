@@ -1,0 +1,464 @@
+{
+  "artifact_id": "fig_temporal_elliptic",
+  "claim_bindings": [],
+  "data": "publication/data/fig_temporal_elliptic.json",
+  "fingerprint": "d1989c1e5a99048581eb98059ab5dd5d4c70ddaa3510ac35903efca20d0132ec",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_temporal_elliptic.csv": "7b5fdb2db296fdda0138c5c4ba16a1f6017f0ba0a1fcc939d941aef68362c8a9",
+    "publication/data/fig_temporal_elliptic.json": "d1989c1e5a99048581eb98059ab5dd5d4c70ddaa3510ac35903efca20d0132ec",
+    "publication/figures/fig_temporal_elliptic.png": "53f93d5c26c872ee9ab99668a69e6bf2b1d6f433198442bac842b669ec877f54",
+    "publication/figures/fig_temporal_elliptic.svg": "eb1e7f0b7abc78f782d8af19cf36e936df57607773ba5121540e9fa559bb1a03"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.4374298606887215
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "feature_baseline"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.9743694550531827
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.44893634382745073
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/0/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/0/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.5369395943644613
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/1/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.046547357154619835
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "gcn"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/1/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.09360556993027014
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/1/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.49727123278341756
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/1/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/1/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/1/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0470582127756503
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/2/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.33366019318479323
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "graphsage"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/2/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.36814281387037295
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/2/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.9063335765730268
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/2/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/2/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/2/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0344826206855797
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/3/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.0928627689452213
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/3/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/3/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "gat"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/3/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.1481941316828059
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/3/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.6266291916604659
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/3/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/3/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/3/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.05533136273758459
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/4/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.2381687061385585
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/4/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/4/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "temporal_gnn"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/4/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.6294874193285516
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/4/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.3783534012365224
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/4/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/4/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/4/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.39131871318999306
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/5/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.31804958847613474
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/5/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/5/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/5/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.672958640235371
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/5/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.47261387173050506
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/5/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/5/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/5/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.35490905175923626
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/6/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.45060742234420975
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/6/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/6/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "cetra_rare_frozen"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/6/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.6586100676921955
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/6/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.6841793717535506
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/6/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/6/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/6/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.2080026453479858
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/7/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.422457422410374
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/7/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/7/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "cetra_rare_adapted"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/7/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.6451117796109992
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/7/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.6548592596853754
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/7/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/7/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/7/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.22265435720062524
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Open squares: random split; filled circles: temporal split. Different evaluation populations; descriptive comparison, not causal. REAL_BITCOIN",
+  "sources": {
+    "evaluation_registry/phase21_temporal_results.json": "e6963fea067f404ba22bcab9f11f680921542e2846592fe83da61702ede90b6b"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Random / temporal AP: elliptic"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/publication-provenance/1.0.0",
+  "type": "object",
+  "required": ["schema_version", "artifact_id", "kind", "task", "sources", "outputs", "fingerprint", "protocol_fingerprint", "generator_version", "generator_config", "claim_bindings", "generation_timestamp", "row_series_bindings"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "artifact_id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["table", "figure", "failure", "card"]},
+    "task": {"enum": ["P186", "P187", "P188", "P189", "P190", "P191"]},
+    "sources": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "outputs": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+    "fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "protocol_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "generator_version": {"const": "1.0.0"},
+    "generation_timestamp": {"type": "string", "format": "date-time"},
+    "generator_config": {"type": "object"},
+    "claim_bindings": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "row_series_bindings": {"type": "array", "minItems": 1, "items": {"type": "object"}}
+  }
+}

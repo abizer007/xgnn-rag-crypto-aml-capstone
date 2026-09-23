@@ -1,0 +1,474 @@
+schema_version: 1.0.0
+generated_from:
+  - data_registry/datasets.yaml
+  - data/*/Source.txt
+  - local file headers and MATLAB variable metadata inspected 2026-08-02
+infrastructure_folders: [manifests, interim, prepared, knowledge]
+roles:
+  - canonical_identifier: elliptic
+    display_name: Elliptic Data Set
+    local_folder: Elliptic
+    aliases: [Elliptic, Elliptic Bitcoin Dataset]
+    source_urls: ["https://www.kaggle.com/datasets/ellipticco/elliptic-data-set?resource=download"]
+    source_txt_path: data/Elliptic/Source.txt
+    domain: cryptocurrency AML
+    network: Bitcoin
+    currency_or_asset: BTC
+    ledger_model: UTXO-based
+    origin: real
+    research_role: primary benchmark
+    raw_format: three CSV tables without a feature header
+    graph_format: directed transaction-flow graph
+    natural_observation_unit: transaction node
+    node_meaning: Bitcoin transaction
+    edge_meaning: directed payment flow between transactions
+    label_target: transaction
+    label_granularity: node
+    label_status: partially labelled multiclass
+    timestamp_availability: 49 native discrete time steps
+    amount_availability: encoded in anonymized features, not a named raw amount field
+    entity_identifiers: [txId]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [transaction-node classification, temporal generalization, label-scarcity evaluation]
+    supported_split_strategies: [stratified_random, temporal, rolling_temporal, dataset_native]
+    supported_graph_strategies: [transaction_as_node, temporal_snapshot]
+    supported_temporal_features: [native_time_step, relative_time]
+    supported_motif_analysis: limited; transaction-flow topology only
+    adapter_identifier: elliptic
+    schema_identifier: elliptic_csv_2019
+    licence_status: PENDING_VERIFICATION
+    integration_status: complete
+    limitations: [unknown labels dominate, raw amount is unavailable, source aggregate temporal safety and licence terms remain pending]
+
+  - canonical_identifier: elliptic_plus_plus
+    display_name: Elliptic++
+    local_folder: Elliptic++
+    aliases: [Elliptic Plus Plus]
+    source_urls: [https://github.com/git-disl/EllipticPlusPlus]
+    source_txt_path: data/Elliptic++/Source.txt
+    domain: cryptocurrency AML
+    network: Bitcoin
+    currency_or_asset: BTC
+    ledger_model: UTXO-based
+    origin: real
+    research_role: secondary and transfer benchmark
+    raw_format: nine CSV transaction, wallet, and relation tables
+    graph_format: transaction, address, and heterogeneous address-transaction views
+    natural_observation_unit: transaction or wallet address by selected view
+    node_meaning: Bitcoin transaction and address
+    edge_meaning: transaction flow, address interaction, address-to-transaction input, transaction-to-address output
+    label_target: transaction and address
+    label_granularity: node
+    label_status: partially labelled multiclass
+    timestamp_availability: native time step and block-derived wallet fields
+    amount_availability: named BTC aggregate fields in transaction and wallet feature tables
+    entity_identifiers: [txId, address]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [transaction-node classification, address-node classification, cross-view validation]
+    supported_split_strategies: [stratified_random, temporal, rolling_temporal, inductive_entity]
+    supported_graph_strategies: [transaction_as_node, address_as_node, address_transaction_bipartite, heterogeneous]
+    supported_temporal_features: [native_time_step, block_lifetime, causal_snapshot_features]
+    supported_motif_analysis: address and transaction topology
+    adapter_identifier: elliptic_plus_plus
+    schema_identifier: elliptic_plus_plus_repository_csv
+    licence_status: PENDING_VERIFICATION
+    integration_status: PARTIAL
+    limitations: [not feature-compatible with Elliptic, address and bipartite view audits plus licence verification remain pending]
+
+  - canonical_identifier: amlsim
+    display_name: AMLSim Example Dataset
+    local_folder: AMLSim
+    aliases: [AML Sim, IBM AMLSim]
+    source_urls: [https://www.kaggle.com/datasets/anshankul/ibm-amlsim-example-dataset, https://github.com/IBM/AMLSim]
+    source_txt_path: data/AMLSim/Source.txt
+    domain: synthetic financial AML
+    network: simulated conventional financial network
+    currency_or_asset: unspecified simulated currency
+    ledger_model: conventional financial system
+    origin: simulated
+    research_role: motif-validation and scenario benchmark
+    raw_format: accounts, transactions, and alerts CSV tables
+    graph_format: directed account transaction multigraph
+    natural_observation_unit: transaction edge
+    node_meaning: account
+    edge_meaning: directed simulated transfer
+    label_target: transaction and alert
+    label_granularity: edge and scenario
+    label_status: binary with source alert typologies
+    timestamp_availability: integer simulator timestamp
+    amount_availability: TX_AMOUNT
+    entity_identifiers: [ACCOUNT_ID, CUSTOMER_ID, TX_ID]
+    subgraph_identifiers: [ALERT_ID]
+    typology_or_scenario_labels: [ALERT_TYPE]
+    intended_tasks: [edge classification, scenario holdout, typology holdout, motif validation]
+    supported_split_strategies: [stratified_random, temporal, inductive_entity, group_aware, typology_held_out, scenario_held_out]
+    supported_graph_strategies: [account_transaction_edge, temporal_snapshot]
+    supported_temporal_features: [simulator_time, causal_windows, inter_arrival, velocity]
+    supported_motif_analysis: full account-transfer motif library
+    adapter_identifier: amlsim
+    schema_identifier: amlsim_example_csv
+    licence_status: Apache-2.0 software; downloaded example-data terms PENDING_VERIFICATION
+    integration_status: PARTIAL
+    limitations: [local data is a Kaggle example rather than a reproducibly pinned simulator run, synthetic realism]
+
+  - canonical_identifier: ibm_aml_synthetic
+    display_name: IBM Transactions for Anti Money Laundering (AML)
+    local_folder: IBM AML
+    aliases: [IBM AML, IBM AML-Data]
+    source_urls: [https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml]
+    source_txt_path: data/IBM AML/Source.txt
+    domain: synthetic financial AML
+    network: simulated bank network
+    currency_or_asset: multicurrency fiat
+    ledger_model: conventional financial system
+    origin: synthetic
+    research_role: laundering-pattern and motif benchmark
+    raw_format: six transaction variants, six account tables, and six pattern files
+    graph_format: directed bank-account transaction multigraph
+    natural_observation_unit: transaction edge
+    node_meaning: bank account or source entity
+    edge_meaning: directed payment
+    label_target: transaction
+    label_granularity: edge with pattern-file scenario grouping
+    label_status: binary with source-supplied pattern descriptors
+    timestamp_availability: wall-clock timestamp without explicit timezone
+    amount_availability: paid and received amounts with currencies
+    entity_identifiers: [bank and account composite, Entity ID]
+    subgraph_identifiers: [laundering attempt block in pattern file]
+    typology_or_scenario_labels: [pattern heading]
+    intended_tasks: [edge classification, temporal generalization, typology holdout, motif validation]
+    supported_split_strategies: [stratified_random, temporal, inductive_entity, group_aware, typology_held_out, generator_configuration_held_out]
+    supported_graph_strategies: [account_transaction_edge, entity_transaction_edge, multi_relational]
+    supported_temporal_features: [causal_windows, inter_arrival, velocity, calendar_features]
+    supported_motif_analysis: full pattern-informed motif library
+    adapter_identifier: ibm_aml_synthetic
+    schema_identifier: ibm_aml_data_csv
+    licence_status: CDLA-Sharing-1.0
+    integration_status: PARTIAL
+    limitations: [synthetic virtual world, timezone absent, variants must remain distinct]
+
+  - canonical_identifier: elliptic2
+    display_name: Elliptic2
+    local_folder: Elliptic2
+    aliases: [Elliptic 2]
+    source_urls: [https://www.kaggle.com/datasets/ellipticco/elliptic2-data-set]
+    source_txt_path: data/Elliptic2/Source.txt
+    domain: cryptocurrency AML
+    network: Bitcoin
+    currency_or_asset: BTC
+    ledger_model: UTXO-derived cluster graph
+    origin: real
+    research_role: large-scale subgraph benchmark
+    raw_format: five locally validated CSV tables
+    graph_format: labelled subgraphs in a background directed graph
+    natural_observation_unit: subgraph
+    node_meaning: Bitcoin cluster
+    edge_meaning: aggregate transaction relation
+    label_target: subgraph
+    label_granularity: subgraph
+    label_status: binary licit/suspicious labels on 121810 connected-component subgraphs
+    timestamp_availability: unverified for the prepared labeled-subgraph view
+    amount_availability: native background-edge value fields; not materialized in the bounded prepared view
+    entity_identifiers: [clId]
+    subgraph_identifiers: [ccId]
+    typology_or_scenario_labels: []
+    intended_tasks: [subgraph classification, disjoint-subgraph evaluation]
+    supported_split_strategies: [official_subgraph, connected_component_disjoint]
+    supported_graph_strategies: [subgraph_classification, background_graph]
+    supported_temporal_features: []
+    supported_motif_analysis: derivable from source-defined subgraph structure
+    adapter_identifier: elliptic2
+    schema_identifier: elliptic2_expected_csv
+    licence_status: repository Apache-2.0; dataset terms PENDING_VERIFICATION
+    integration_status: complete
+    limitations: [approximately 88.25 GB raw scale, shared background context is not claimed entity-disjoint, temporal support and data terms pending]
+
+  - canonical_identifier: ethereum_fraud
+    display_name: Detection of illicit accounts over the Ethereum blockchain
+    local_folder: Ethereum
+    aliases: [Ethereum illicit account dataset, Ethereum fraud dataset]
+    source_urls: ["https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/GKAQYN"]
+    source_txt_path: data/Ethereum/Source.txt
+    domain: cryptocurrency fraud
+    network: Ethereum
+    currency_or_asset: ETH and ERC20 aggregates
+    ledger_model: account-based
+    origin: real
+    research_role: account-classification robustness benchmark
+    raw_format: account-level feature CSV
+    graph_format: no native edges in this release
+    natural_observation_unit: account row
+    node_meaning: Ethereum address
+    edge_meaning: UNSUPPORTED
+    label_target: account
+    label_granularity: node
+    label_status: binary community flag
+    timestamp_availability: aggregate durations only; no event timeline
+    amount_availability: aggregate Ether and ERC20 value features
+    entity_identifiers: [Address]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [account classification, class-imbalance robustness]
+    supported_split_strategies: [stratified_random, inductive_entity]
+    supported_graph_strategies: []
+    supported_temporal_features: [precomputed aggregate durations only]
+    supported_motif_analysis: UNSUPPORTED
+    adapter_identifier: ethereum_fraud
+    schema_identifier: ethereum_complete_csv
+    licence_status: PENDING_VERIFICATION
+    integration_status: complete
+    limitations: [selected account population, five duplicate addresses including one contradictory illicit/licit label are quarantined, duplicate ERC20 header names, no native transaction edges, licence pending]
+
+  - canonical_identifier: amlworld
+    display_name: AMLworld
+    local_folder: null
+    aliases: [AMLWorld, AMLworld HI-Small]
+    source_urls: []
+    source_txt_path: null
+    domain: synthetic financial AML
+    network: PENDING_VERIFICATION
+    currency_or_asset: PENDING_VERIFICATION
+    ledger_model: conventional financial system
+    origin: synthetic
+    research_role: conditional external benchmark
+    raw_format: PENDING_VERIFICATION
+    graph_format: PENDING_VERIFICATION
+    natural_observation_unit: PENDING_VERIFICATION
+    node_meaning: PENDING_VERIFICATION
+    edge_meaning: PENDING_VERIFICATION
+    label_target: PENDING_VERIFICATION
+    label_granularity: PENDING_VERIFICATION
+    label_status: unavailable
+    timestamp_availability: unavailable
+    amount_availability: unavailable
+    entity_identifiers: []
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [conditional cross-dataset validation]
+    supported_split_strategies: []
+    supported_graph_strategies: []
+    supported_temporal_features: []
+    supported_motif_analysis: BLOCKED_ACCESS
+    adapter_identifier: amlworld
+    schema_identifier: PENDING_VERIFICATION
+    licence_status: PENDING_VERIFICATION
+    integration_status: BLOCKED_ACCESS
+    limitations: [no authoritative local release, no verified lawful download, schema unavailable]
+
+  - canonical_identifier: ieee_cis
+    display_name: IEEE-CIS Fraud Detection
+    local_folder: IEEE-CIS
+    aliases: [IEEE-CIS, Vesta fraud dataset]
+    source_urls: [https://www.kaggle.com/competitions/ieee-fraud-detection/data]
+    source_txt_path: data/IEEE-CIS/Source.txt
+    domain: card-not-present financial fraud
+    network: conventional payment system
+    currency_or_asset: anonymized fiat
+    ledger_model: conventional financial system
+    origin: real benchmark
+    research_role: tabular transfer benchmark
+    raw_format: local submission-template CSV only
+    graph_format: no native graph
+    natural_observation_unit: transaction row
+    node_meaning: UNSUPPORTED
+    edge_meaning: UNSUPPORTED
+    label_target: transaction
+    label_granularity: row
+    label_status: unavailable locally
+    timestamp_availability: unavailable in local template
+    amount_availability: unavailable in local template
+    entity_identifiers: [TransactionID]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [tabular fraud transfer benchmark]
+    supported_split_strategies: [stratified_random, temporal, group_aware]
+    supported_graph_strategies: [derived_heterogeneous_entity_graph]
+    supported_temporal_features: [relative TransactionDT when training table exists]
+    supported_motif_analysis: UNSUPPORTED
+    adapter_identifier: ieee_cis
+    schema_identifier: ieee_cis_competition_csv
+    licence_status: Kaggle competition rules; acceptance required
+    integration_status: BLOCKED_SCHEMA
+    limitations: [only sample_submission.csv is local, training transaction and identity tables are absent]
+
+  - canonical_identifier: paysim
+    display_name: PaySim
+    local_folder: PaySim
+    aliases: [PaySim1, PaySim synthetic financial dataset]
+    source_urls: [https://www.kaggle.com/datasets/ealaxi/paysim1]
+    source_txt_path: data/PaySim/Source.txt
+    domain: synthetic mobile-money fraud
+    network: simulated mobile-money network
+    currency_or_asset: simulated fiat
+    ledger_model: conventional financial system
+    origin: synthetic
+    research_role: transaction and graph robustness benchmark
+    raw_format: single transaction CSV
+    graph_format: derivable directed account transaction multigraph
+    natural_observation_unit: transaction edge
+    node_meaning: customer or merchant account
+    edge_meaning: directed payment
+    label_target: transaction
+    label_granularity: edge
+    label_status: binary with a separate rule-engine flag
+    timestamp_availability: integer simulator step
+    amount_availability: amount and before/after balances
+    entity_identifiers: [nameOrig, nameDest]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: [type; not laundering typology]
+    intended_tasks: [transaction classification, temporal generalization, graph pipeline validation]
+    supported_split_strategies: [stratified_random, temporal, inductive_entity, group_aware]
+    supported_graph_strategies: [account_transaction_edge, temporal_snapshot]
+    supported_temporal_features: [simulator_step, causal_windows, velocity]
+    supported_motif_analysis: structural heuristics without laundering ground truth
+    adapter_identifier: paysim
+    schema_identifier: paysim1_csv
+    licence_status: GPL-3.0 simulator; dataset terms PENDING_VERIFICATION
+    integration_status: PARTIAL
+    limitations: [synthetic non-crypto domain, dataset-specific terms pending, no laundering typology ground truth]
+
+  - canonical_identifier: yelpchi
+    display_name: YelpChi
+    local_folder: CARE-GNN
+    aliases: [Yelp Chi]
+    source_urls: [https://github.com/YingtongDou/CARE-GNN/tree/master]
+    source_txt_path: data/CARE-GNN/Source.txt
+    domain: review spam
+    network: Yelp review relations
+    currency_or_asset: NOT_APPLICABLE
+    ledger_model: non-financial graph
+    origin: real benchmark
+    research_role: cross-domain robustness benchmark
+    raw_format: MATLAB v5 sparse matrices
+    graph_format: review-node multi-relational graph
+    natural_observation_unit: review node
+    node_meaning: Yelp review
+    edge_meaning: shared user, product, or star-rating relation
+    label_target: review
+    label_granularity: node
+    label_status: binary Yelp-filter label
+    timestamp_availability: unavailable in local MAT variables
+    amount_availability: unavailable
+    entity_identifiers: [matrix row index]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [camouflage robustness, imbalance robustness, multi-relation validation]
+    supported_split_strategies: [stratified_random, inductive_entity]
+    supported_graph_strategies: [multi_relational, homogeneous_projection]
+    supported_temporal_features: []
+    supported_motif_analysis: UNSUPPORTED for AML interpretation
+    adapter_identifier: yelpchi
+    schema_identifier: care_gnn_yelpchi_mat
+    licence_status: PENDING_VERIFICATION
+    integration_status: complete
+    limitations: [not AML evidence, no temporal fields, upstream dataset-file terms pending]
+
+  - canonical_identifier: amazon_fraud_graph
+    display_name: Amazon Fraud
+    local_folder: CARE-GNN
+    aliases: [Amazon review fraud graph, CARE-GNN Amazon]
+    source_urls: [https://github.com/YingtongDou/CARE-GNN/tree/master]
+    source_txt_path: data/CARE-GNN/Source.txt
+    domain: review fraud
+    network: Amazon user relations
+    currency_or_asset: NOT_APPLICABLE
+    ledger_model: non-financial graph
+    origin: real benchmark
+    research_role: cross-domain robustness benchmark
+    raw_format: MATLAB v5 sparse matrices
+    graph_format: user-node multi-relational graph
+    natural_observation_unit: user node
+    node_meaning: Amazon user
+    edge_meaning: shared product, star rating, or review-text relation
+    label_target: user
+    label_granularity: node
+    label_status: binary benchmark label
+    timestamp_availability: unavailable in local MAT variables
+    amount_availability: unavailable
+    entity_identifiers: [matrix row index]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [camouflage robustness, imbalance robustness, multi-relation validation]
+    supported_split_strategies: [stratified_random, inductive_entity]
+    supported_graph_strategies: [multi_relational, homogeneous_projection]
+    supported_temporal_features: []
+    supported_motif_analysis: UNSUPPORTED for AML interpretation
+    adapter_identifier: amazon_fraud_graph
+    schema_identifier: care_gnn_amazon_mat
+    licence_status: PENDING_VERIFICATION
+    integration_status: complete
+    limitations: [not AML evidence, no temporal fields, upstream dataset-file terms pending]
+
+  - canonical_identifier: elliptic_illegal_address
+    display_name: Elliptic Illegal Address Inputs
+    local_folder: Elliptic Illegal address
+    aliases: [Elliptic illegal address]
+    source_urls: [https://www.kaggle.com/datasets/hexuezhi/elliptic-illegal-address]
+    source_txt_path: data/Elliptic Illegal address/Source.txt
+    domain: cryptocurrency AML enrichment
+    network: Bitcoin
+    currency_or_asset: BTC
+    ledger_model: UTXO-based
+    origin: curated
+    research_role: auxiliary label and transaction-input enrichment source
+    raw_format: transaction-input CSV
+    graph_format: no complete graph independently
+    natural_observation_unit: spent transaction input
+    node_meaning: address embedded in an input record
+    edge_meaning: spent-output reference
+    label_target: source-provenance-dependent address enrichment
+    label_granularity: auxiliary address
+    label_status: implicit folder-level selection; not accepted as ground truth without provenance
+    timestamp_availability: UTC block timestamp
+    amount_availability: input value
+    entity_identifiers: [transaction_hash, spent_transaction_hash, addresses]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [Elliptic address enrichment after explicit linkage audit]
+    supported_split_strategies: []
+    supported_graph_strategies: [auxiliary_input_edges]
+    supported_temporal_features: [block_timestamp]
+    supported_motif_analysis: auxiliary only
+    adapter_identifier: auxiliary_elliptic_illegal_address
+    schema_identifier: elliptic_illegal_input_csv
+    licence_status: PENDING_VERIFICATION
+    integration_status: PARTIAL
+    limitations: [not an independent benchmark, implicit selection semantics, linkage to Elliptic++ not yet verified]
+
+  - canonical_identifier: labelled_ethereum_addresses
+    display_name: Labelled Ethereum Addresses
+    local_folder: Labelled Ethereum Addresses
+    aliases: [Ethereum address labels]
+    source_urls: [https://www.kaggle.com/datasets/hamishhall/labelled-ethereum-addresses]
+    source_txt_path: data/Labelled Ethereum Addresses/Source.txt
+    domain: cryptocurrency entity enrichment
+    network: Ethereum
+    currency_or_asset: ETH and token ecosystem
+    ledger_model: account-based
+    origin: curated
+    research_role: auxiliary entity-name and category enrichment source
+    raw_format: address-label CSV with trailing empty columns
+    graph_format: no graph
+    natural_observation_unit: address label row
+    node_meaning: Ethereum address
+    edge_meaning: UNSUPPORTED
+    label_target: entity category and descriptive tags
+    label_granularity: auxiliary address
+    label_status: multiclass curated annotations, not fraud ground truth
+    timestamp_availability: unavailable
+    amount_availability: unavailable
+    entity_identifiers: [Address]
+    subgraph_identifiers: []
+    typology_or_scenario_labels: []
+    intended_tasks: [Ethereum account enrichment and provenance display]
+    supported_split_strategies: []
+    supported_graph_strategies: []
+    supported_temporal_features: []
+    supported_motif_analysis: UNSUPPORTED
+    adapter_identifier: auxiliary_labelled_ethereum_addresses
+    schema_identifier: labelled_ethereum_addresses_csv
+    licence_status: PENDING_VERIFICATION
+    integration_status: PARTIAL
+    limitations: [not an independent prediction benchmark, labels are descriptive rather than fraud ground truth]

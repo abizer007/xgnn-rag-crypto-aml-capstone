@@ -1,0 +1,13 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{llllllll}
+dataset & model & severity & clean\_AP & AP & delta & status & evidence\_class \\
+\hline
+\endhead
+ethereum\_fraud & random\_forest & 0.0500 & 0.9962 & 0.9944 & -0.0018 & VALID & REAL\_ETHEREUM \\
+ethereum\_fraud & random\_forest & 0.1500 & 0.9962 & 0.9911 & -0.0051 & VALID & REAL\_ETHEREUM \\
+ethereum\_fraud & random\_forest & 0.3000 & 0.9962 & 0.9635 & -0.0328 & VALID & REAL\_ETHEREUM \\
+ethereum\_fraud & histogram\_gradient\_boosting & 0.0500 & 0.9976 & 0.9945 & -0.0031 & VALID & REAL\_ETHEREUM \\
+ethereum\_fraud & histogram\_gradient\_boosting & 0.1500 & 0.9976 & 0.9783 & -0.0193 & VALID & REAL\_ETHEREUM \\
+ethereum\_fraud & histogram\_gradient\_boosting & 0.3000 & 0.9976 & 0.9178 & -0.0798 & VALID & REAL\_ETHEREUM \\
+\end{longtable}
+% AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Single-seed missing-measurement stress; no criminal strategy interpretation.

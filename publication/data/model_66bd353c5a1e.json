@@ -1,0 +1,203 @@
+{
+  "bindings": [
+    {
+      "calibration_support": {
+        "operation": "label",
+        "value": "UNAVAILABLE_FOR_THIS_FINGERPRINT"
+      },
+      "card_version": {
+        "operation": "label",
+        "value": "phase23-card-v1"
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/results/8/configuration",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "estimator": "histogram_gradient_boosting",
+          "learning_rate": 0.08,
+          "max_iter": 100,
+          "max_leaf_nodes": 31
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/8/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "dataset_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/8/dataset_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "explanation_support": {
+        "operation": "label",
+        "value": "NOT_ESTABLISHED_FOR_THIS_CONFIGURATION"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/8/feature_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0"
+      },
+      "input_training_temporal_policy": {
+        "operation": "label",
+        "value": "Frozen configuration and split fingerprints above; preprocessing fitted on training only. No Phase23 refit. Unknown labels are never benign."
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "actual_positive_count": 408,
+          "brier": 0.03285020540651531,
+          "confusion_matrix": {
+            "fn": 216,
+            "fp": 104,
+            "tn": 8329,
+            "tp": 192
+          },
+          "ece_10_equal_width": 0.030534714073615826,
+          "illicit_f1": 0.5454545454545454,
+          "illicit_pr_auc": 0.5369395943644613,
+          "mcc": 0.5344746956358118,
+          "precision": 0.6486486486486487,
+          "predicted_positive_count": 296,
+          "prevalence": 0.04614862572107228,
+          "recall": 0.47058823529411764,
+          "roc_auc": 0.848178142358568,
+          "sample_count": 8841,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/8/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "feature_baseline"
+      },
+      "model_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/8/model_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/results/8/resources",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 156.48046875
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/8/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/8/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/8/split_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/8/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "target_unit": {
+        "operation": "identity",
+        "pointer": "/results/8/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      },
+      "task_id": {
+        "operation": "identity",
+        "pointer": "/results/8/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_source": {
+        "operation": "identity",
+        "pointer": "/results/8/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      }
+    }
+  ],
+  "id": "model_66bd353c5a1e",
+  "note": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Research detector estimating task-specific risk for evaluation/investigator review. Human review required; model score != guilt. No autonomous adverse action. Calibration/explanation support is not implied by a predictive result. See exact fingerprint-matched support below. Intrinsic explanations unavailable.",
+  "rows": [
+    {
+      "calibration_support": "UNAVAILABLE_FOR_THIS_FINGERPRINT",
+      "card_version": "phase23-card-v1",
+      "configuration": {
+        "estimator": "histogram_gradient_boosting",
+        "learning_rate": 0.08,
+        "max_iter": 100,
+        "max_leaf_nodes": 31
+      },
+      "dataset": "elliptic",
+      "dataset_fingerprint": "bb192dcb841cc4c52bbe330fc720e2b189f755586f6b1367c40fc064c3d9b02e",
+      "evidence_class": "REAL_BITCOIN",
+      "explanation_support": "NOT_ESTABLISHED_FOR_THIS_CONFIGURATION",
+      "feature_fingerprint": "55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0",
+      "input_training_temporal_policy": "Frozen configuration and split fingerprints above; preprocessing fitted on training only. No Phase23 refit. Unknown labels are never benign.",
+      "metrics": {
+        "actual_positive_count": 408,
+        "brier": 0.03285020540651531,
+        "confusion_matrix": {
+          "fn": 216,
+          "fp": 104,
+          "tn": 8329,
+          "tp": 192
+        },
+        "ece_10_equal_width": 0.030534714073615826,
+        "illicit_f1": 0.5454545454545454,
+        "illicit_pr_auc": 0.5369395943644613,
+        "mcc": 0.5344746956358118,
+        "precision": 0.6486486486486487,
+        "predicted_positive_count": 296,
+        "prevalence": 0.04614862572107228,
+        "recall": 0.47058823529411764,
+        "roc_auc": 0.848178142358568,
+        "sample_count": 8841,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "feature_baseline",
+      "model_fingerprint": "81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 156.48046875
+      },
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "status": "VALID",
+      "target_unit": "transaction_node",
+      "task_id": "elliptic_transaction_node_v1",
+      "threshold_source": "FIXED_0_5_NO_TEST_TUNING"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P189",
+  "title": "elliptic / feature_baseline / elliptic_temporal_v1"
+}

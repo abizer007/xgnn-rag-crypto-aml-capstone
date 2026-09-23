@@ -1,0 +1,200 @@
+{
+  "artifact_id": "model_8589d8480761",
+  "claim_bindings": [],
+  "data": "publication/data/model_8589d8480761.json",
+  "fingerprint": "7fdda72715fe864c9514413731a6d1ccb28c9aa220900e44892ec737ba511900",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "card",
+  "outputs": {
+    "publication/cards/model_8589d8480761.md": "3fd2044663620fdc5bc3305f7fbb074988c11236e16a09b6efbdd82a70747864",
+    "publication/data/model_8589d8480761.json": "7fdda72715fe864c9514413731a6d1ccb28c9aa220900e44892ec737ba511900"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "calibration_support": {
+        "operation": "label",
+        "value": "UNAVAILABLE_FOR_THIS_FINGERPRINT"
+      },
+      "card_version": {
+        "operation": "label",
+        "value": "phase23-card-v1"
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/results/43/configuration",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "attention_heads": 2,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 1,
+          "encoder": "paper_inspired_causal_haar_bounded_history_transformer",
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "history_strategy": "bounded_last_k_account_events",
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_epochs": 2,
+          "optimizer": "adamw",
+          "pretraining_batch_size": 4096,
+          "pretraining_epochs": 1,
+          "pretraining_event_limit": null,
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "wavelet_bands": [
+            "coarse_component",
+            "temporal_scale_detail_components"
+          ],
+          "wavelet_level": 2,
+          "wavelet_normalization": "orthonormal_sqrt2",
+          "wavelet_padding_rule": "left_zero",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/43/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "dataset_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/43/dataset_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "explanation_support": {
+        "operation": "label",
+        "value": "NOT_ESTABLISHED_FOR_THIS_CONFIGURATION"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/43/feature_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42"
+      },
+      "input_training_temporal_policy": {
+        "operation": "label",
+        "value": "Frozen configuration and split fingerprints above; preprocessing fitted on training only. No Phase23 refit. Unknown labels are never benign."
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.0013661532673151146,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.0006009322179870132,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.010736057040007367,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.8710148477856523,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/43/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_wavelet_temporal"
+      },
+      "model_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/43/model_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "9bc50ce89245a18e9957c67df434c8bdb1629245804c35cc89aaf17a9fccc244"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/results/43/resources",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 281.2421875
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/43/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/43/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/results/43/split_fingerprint",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/43/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "target_unit": {
+        "operation": "identity",
+        "pointer": "/results/43/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      },
+      "task_id": {
+        "operation": "identity",
+        "pointer": "/results/43/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_source": {
+        "operation": "identity",
+        "pointer": "/results/43/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Research detector estimating task-specific risk for evaluation/investigator review. Human review required; model score != guilt. No autonomous adverse action. Calibration/explanation support is not implied by a predictive result. See exact fingerprint-matched support below. Intrinsic explanations unavailable. CONTROLLED_SYNTHETIC_EVIDENCE: not validated as a deployable real-world AML detector.",
+  "sources": {
+    "evaluation_registry/phase21_predictive_results.json": "df5ffbe4494d6dde2285ffe5ed79bee73f9941707d1173aa94a9db0300845b0f",
+    "research_registry/source_audit.yaml": "5d66b82a9806e510c1e99378fad6349e3c842adc6cb0067d72c235b8265966f8"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P189",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "amlsim / phase6_wavelet_temporal / amlsim_temporal_v1"
+}

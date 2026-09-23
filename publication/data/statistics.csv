@@ -1,0 +1,21 @@
+dataset,A,B,AP_effect,CI_low,CI_high,raw_p,Holm_p,test,resampling_unit,limitations,interpretation,evidence_class
+ethereum_fraud,histogram_gradient_boosting,random_forest,0.0013921844200732725,4.777125095130651e-05,0.0034696709098978144,0.4007996001999001,1.0,PAIRED_GROUP_PERMUTATION,account_address,"[
+  ""Previously exposed historical benchmark; not pristine confirmatory test"",
+  ""Independent-account assumption conditional on source benchmark; hidden relations unavailable""
+]",non-significance does not establish equivalence,REAL_ETHEREUM
+elliptic,feature_baseline,gcn,0.48988138158881095,0.002527607602568153,0.7124817445972076,0.09295352323838081,0.37181409295352325,PAIRED_GROUP_PERMUTATION,native_time_step,"[
+  ""Previously exposed historical benchmark; not pristine confirmatory test"",
+  ""Few temporal blocks and cross-block dependence limit Elliptic inference""
+]",non-significance does not establish equivalence,REAL_BITCOIN
+elliptic,temporal_gnn,gcn,0.34426050041434275,-0.014434521716398424,0.5744456460618828,0.005997001499250375,0.029985007496251874,PAIRED_GROUP_PERMUTATION,native_time_step,"[
+  ""Previously exposed historical benchmark; not pristine confirmatory test"",
+  ""Few temporal blocks and cross-block dependence limit Elliptic inference""
+]",MIXED_STATISTICAL_EVIDENCE,REAL_BITCOIN
+elliptic,cetra_motif_elliptic,temporal_gnn,-0.0364096614307568,-0.0545882418109491,0.002312650796720404,0.9675162418790605,1.0,PAIRED_GROUP_PERMUTATION,native_time_step,"[
+  ""Previously exposed historical benchmark; not pristine confirmatory test"",
+  ""Few temporal blocks and cross-block dependence limit Elliptic inference""
+]",non-significance does not establish equivalence,REAL_BITCOIN
+elliptic,cetra_rare_adapted,cetra_motif_elliptic,-0.13225469455861102,-0.23360645265988464,0.05406250736526049,0.9155422288855573,1.0,PAIRED_GROUP_PERMUTATION,native_time_step,"[
+  ""Previously exposed historical benchmark; not pristine confirmatory test"",
+  ""Few temporal blocks and cross-block dependence limit Elliptic inference""
+]",non-significance does not establish equivalence,REAL_BITCOIN

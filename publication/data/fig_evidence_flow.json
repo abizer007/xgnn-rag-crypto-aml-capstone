@@ -1,0 +1,200 @@
+{
+  "bindings": [
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Blockchain / dataset contracts"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "TECHNICALLY_MODEL_READY"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Detection / frozen predictive evaluation"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/0/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Governance / frozen policies"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_governance_results.json",
+        "value": "PARTIAL"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Explanation / structural evidence"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_explanation_results.json",
+        "value": "PARTIAL"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Retrieval selection / HUMAN_QRELS_REQUIRED"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_rag_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Grounded reports"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/payload/local_execution_status",
+        "source": "evaluation_registry/phase17_evidence.json",
+        "value": "LOCAL_RESOURCE_BLOCKED"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Report safety / human evaluation"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_report_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Investigation package"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/scientific_status",
+        "source": "evaluation_registry/phase19_evidence.json",
+        "value": "SCIENTIFIC_INTEGRATION_PENDING"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Dashboard presentation / P138"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/payload/task_statuses/P138",
+        "source": "evaluation_registry/phase20_evidence.json",
+        "value": "complete"
+      }
+    }
+  ],
+  "id": "fig_evidence_flow",
+  "note": "Architecture schematic, not performance. Source-scoped status: dataset row uses Elliptic preparation; dashboard row uses P138 presentation. Retrieval and real reports remain scientifically blocked. No stage certifies downstream scientific completeness.",
+  "rows": [
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Blockchain / dataset contracts",
+      "status": "TECHNICALLY_MODEL_READY"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Detection / frozen predictive evaluation",
+      "status": "VALID"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Governance / frozen policies",
+      "status": "PARTIAL"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Explanation / structural evidence",
+      "status": "PARTIAL"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Retrieval selection / HUMAN_QRELS_REQUIRED",
+      "status": "BLOCKED_UPSTREAM"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Grounded reports",
+      "status": "LOCAL_RESOURCE_BLOCKED"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Report safety / human evaluation",
+      "status": "BLOCKED_UPSTREAM"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Investigation package",
+      "status": "SCIENTIFIC_INTEGRATION_PENDING"
+    },
+    {
+      "evidence_class": "ENGINEERING_ONLY",
+      "stage": "Dashboard presentation / P138",
+      "status": "complete"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P187",
+  "title": "System evidence flow and current gates"
+}

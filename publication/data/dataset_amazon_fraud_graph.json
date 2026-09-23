@@ -1,0 +1,612 @@
+{
+  "bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MANUAL_DOWNLOAD_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/10/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.AmazonFraudGraphAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/10/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Amazon review fraud graph",
+          "CARE-GNN Amazon"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/10/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "multi-relation user-node classifier"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/10/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "amazon_fraud_graph_inductive_node_v1"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/10/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "No technical blocker; dataset-file terms remain pending verification."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/10/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "Amazon Fraud"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/10/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/10/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "McAuley and Leskovec (2013); CARE-GNN benchmark packaging"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/10/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "No eligible Phase21 predictive result; registry remains in scope"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/10/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/amazon_fraud_graph.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/10/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/10/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "user-product-user",
+          "user-star-user",
+          "user-review-text-user"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/10/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/10/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Locally validated 11944 user nodes, 25 sparse features, and three native relations."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/10/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "user/review features",
+          "separate relation matrices"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/10/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "user-node multi-relational review graph"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/10/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "amazon_fraud_graph"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/10/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Cross-domain camouflage, imbalance, and relation-aggregation robustness only."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/10/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Generic fraud benchmark rather than AML evidence",
+          "no temporal support",
+          "dataset-file terms pending."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/10/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Benchmark fraud labels; not AML labels."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/10/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "CARE-GNN"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/10/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "user"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "TECHNICALLY_MODEL_READY"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/10/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://github.com/YingtongDou/CARE-GNN"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/10/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "MATLAB benchmark file"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_NATIVE_MAT_SCHEMA"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_MDA_A_REAL_LOCAL"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/10/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "amazon_fraud_graph"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/10/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "Amazon review fraud graph",
+          "CARE-GNN Amazon"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/10/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/10/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "amazon_fraud_graph"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/10/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "NOT_APPLICABLE"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/10/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Amazon Fraud"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/10/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review fraud"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/10/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "shared product, star rating, or review-text relation"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/10/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "matrix row index"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/10/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "user-node multi-relational graph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/10/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "complete"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/10/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "camouflage robustness",
+          "imbalance robustness",
+          "multi-relation validation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/10/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "node"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/10/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "binary benchmark label"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/10/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "user"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/10/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "non-financial graph"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/10/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/10/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "not AML evidence",
+          "no temporal fields",
+          "upstream dataset-file terms pending"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/10/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "CARE-GNN"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/10/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "user node"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/10/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Amazon user relations"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/10/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Amazon user"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/10/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "real benchmark"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/10/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "MATLAB v5 sparse matrices"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/10/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cross-domain robustness benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/10/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "care_gnn_amazon_mat"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/10/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/10/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "multi_relational",
+          "homogeneous_projection"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/10/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UNSUPPORTED for AML interpretation"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/10/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "inductive_entity"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/10/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/10/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local MAT variables"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/10/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MATLAB_METADATA_INSPECTED"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/10/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/10/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/CARE-GNN/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/10/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "fraudulent-user classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/10/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "No temporal protocol is assumed in Phase 2."
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/10/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "id": "dataset_amazon_fraud_graph",
+  "note": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Generic fraud/spam benchmark, not cryptocurrency AML ground truth. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "rows": [
+    {
+      "access_status": "MANUAL_DOWNLOAD_REQUIRED",
+      "acquisition_status": "RAW_FILES_PRESENT",
+      "adapter_class": "cetra_aml.data.adapters.AmazonFraudGraphAdapter",
+      "adapter_status": "IMPLEMENTED_FIXTURE_TESTED",
+      "aliases": [
+        "Amazon review fraud graph",
+        "CARE-GNN Amazon"
+      ],
+      "applicable_models": [
+        "multi-relation user-node classifier"
+      ],
+      "applicable_split_protocols": [
+        "amazon_fraud_graph_inductive_node_v1"
+      ],
+      "availability_blocker": "No technical blocker; dataset-file terms remain pending verification.",
+      "canonical_name": "Amazon Fraud",
+      "checksum_placeholder": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA",
+      "checksum_status": "SHA256_VERIFIED",
+      "citation": "McAuley and Leskovec (2013); CARE-GNN benchmark packaging",
+      "compute_risk": "MEDIUM",
+      "current_use": "No eligible Phase21 predictive result; registry remains in scope",
+      "dataset_card_path": "data_registry/dataset_cards/amazon_fraud_graph.md",
+      "download_method_placeholder": "Use the dataset-specific acquisition command and follow documented source terms.",
+      "edge_types": [
+        "user-product-user",
+        "user-star-user",
+        "user-review-text-user"
+      ],
+      "ethical_notes": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.",
+      "evidence_class": "NOT_EVALUABLE",
+      "expected_scale": "Locally validated 11944 user nodes, 25 sparse features, and three native relations.",
+      "feature_groups": [
+        "user/review features",
+        "separate relation matrices"
+      ],
+      "graph_unit": "user-node multi-relational review graph",
+      "id": "amazon_fraud_graph",
+      "intended_project_role": "Cross-domain camouflage, imbalance, and relation-aggregation robustness only.",
+      "known_limitations": [
+        "Generic fraud benchmark rather than AML evidence",
+        "no temporal support",
+        "dataset-file terms pending."
+      ],
+      "label_semantics": "Benchmark fraud labels; not AML labels.",
+      "licence_status": "PENDING_VERIFICATION",
+      "local_folder": "CARE-GNN",
+      "local_status": "CHECKSUM_VERIFIED",
+      "node_types": [
+        "user"
+      ],
+      "preparation_status": "TECHNICALLY_MODEL_READY",
+      "primary_source": "https://github.com/YingtongDou/CARE-GNN",
+      "raw_format": "MATLAB benchmark file",
+      "raw_validation_status": "PASS_NATIVE_MAT_SCHEMA",
+      "real_data_validation_status": "PASS_MDA_A_REAL_LOCAL",
+      "redistribution": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved",
+      "role_adapter_identifier": "amazon_fraud_graph",
+      "role_aliases": [
+        "Amazon review fraud graph",
+        "CARE-GNN Amazon"
+      ],
+      "role_amount_availability": "unavailable",
+      "role_canonical_identifier": "amazon_fraud_graph",
+      "role_currency_or_asset": "NOT_APPLICABLE",
+      "role_display_name": "Amazon Fraud",
+      "role_domain": "review fraud",
+      "role_edge_meaning": "shared product, star rating, or review-text relation",
+      "role_entity_identifiers": [
+        "matrix row index"
+      ],
+      "role_graph_format": "user-node multi-relational graph",
+      "role_integration_status": "complete",
+      "role_intended_tasks": [
+        "camouflage robustness",
+        "imbalance robustness",
+        "multi-relation validation"
+      ],
+      "role_label_granularity": "node",
+      "role_label_status": "binary benchmark label",
+      "role_label_target": "user",
+      "role_ledger_model": "non-financial graph",
+      "role_licence_status": "PENDING_VERIFICATION",
+      "role_limitations": [
+        "not AML evidence",
+        "no temporal fields",
+        "upstream dataset-file terms pending"
+      ],
+      "role_local_folder": "CARE-GNN",
+      "role_natural_observation_unit": "user node",
+      "role_network": "Amazon user relations",
+      "role_node_meaning": "Amazon user",
+      "role_origin": "real benchmark",
+      "role_raw_format": "MATLAB v5 sparse matrices",
+      "role_research_role": "cross-domain robustness benchmark",
+      "role_schema_identifier": "care_gnn_amazon_mat",
+      "role_subgraph_identifiers": [],
+      "role_supported_graph_strategies": [
+        "multi_relational",
+        "homogeneous_projection"
+      ],
+      "role_supported_motif_analysis": "UNSUPPORTED for AML interpretation",
+      "role_supported_split_strategies": [
+        "stratified_random",
+        "inductive_entity"
+      ],
+      "role_supported_temporal_features": [],
+      "role_timestamp_availability": "unavailable in local MAT variables",
+      "role_typology_or_scenario_labels": [],
+      "schema_status": "MATLAB_METADATA_INSPECTED",
+      "source_status": "SOURCE_VERIFIED",
+      "source_txt_path": "data/CARE-GNN/Source.txt",
+      "task_type": "fraudulent-user classification",
+      "timestamp_semantics": "No temporal protocol is assumed in Phase 2.",
+      "unknown_label_policy": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P190",
+  "title": "Amazon Fraud"
+}

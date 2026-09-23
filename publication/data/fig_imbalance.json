@@ -1,0 +1,161 @@
+{
+  "bindings": [
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "parent_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/0/parent_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.345509936361688
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/0/seed",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 13
+      },
+      "variant_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/0/variant_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.45778619706619555
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "parent_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/1/parent_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.345989462544552
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/1/seed",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 29
+      },
+      "variant_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/1/variant_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.4577663649358722
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "parent_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/2/parent_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.3474596209139916
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/2/seed",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 42
+      },
+      "variant_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/2/variant_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.4577453945237914
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "parent_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/3/parent_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.34566886328557705
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/3/seed",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 71
+      },
+      "variant_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/3/variant_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.45768246839513194
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "parent_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/4/parent_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.3458638543355987
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/4/seed",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 101
+      },
+      "variant_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/pairs/4/variant_metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.45718849626694835
+      }
+    }
+  ],
+  "id": "fig_imbalance",
+  "note": "CONTROLLED_SYNTHETIC; fixed historical Phase7 backbone, not independently pretrained backbones. Historical test exposure. Open squares: off; filled circles: on. Transaction task; split: amlsim_temporal_v1.",
+  "rows": [
+    {
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "parent_AP": 0.345509936361688,
+      "seed": 13,
+      "variant_AP": 0.45778619706619555
+    },
+    {
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "parent_AP": 0.345989462544552,
+      "seed": 29,
+      "variant_AP": 0.4577663649358722
+    },
+    {
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "parent_AP": 0.3474596209139916,
+      "seed": 42,
+      "variant_AP": 0.4577453945237914
+    },
+    {
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "parent_AP": 0.34566886328557705,
+      "seed": 71,
+      "variant_AP": 0.45768246839513194
+    },
+    {
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "parent_AP": 0.3458638543355987,
+      "seed": 101,
+      "variant_AP": 0.45718849626694835
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P187",
+  "title": "Weighted BCE off / on: AMLSim"
+}

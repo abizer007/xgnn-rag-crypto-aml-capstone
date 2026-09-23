@@ -1,0 +1,612 @@
+{
+  "bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MANUAL_DOWNLOAD_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "FULL_FIVE_TABLE_ACQUISITION_PRESENT"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/4/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.Elliptic2Adapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/4/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Elliptic 2"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/4/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "connected-component subgraph classifier"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/4/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "elliptic2_subgraph_random_v1"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/4/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "No acquisition blocker; full background feature engineering and dataset-terms verification remain open."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/4/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "Elliptic2"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/4/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_AND_EXACT_ROW_COUNTS_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/4/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "Bellei et al. (2024), The Shape of Money Laundering, arXiv:2404.19109"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/4/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "HIGH"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "Phase21 predictive evidence; see dataset-specific table rows"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/4/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/elliptic2.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/4/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/4/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "directed background transaction"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/4/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/4/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Locally validated 121810 labeled subgraphs, 49299864 background nodes, and 196215606 background edges."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/4/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "background nodes",
+          "background edges",
+          "subgraph membership",
+          "subgraph labels"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/4/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "labeled Bitcoin cluster subgraph in a background graph"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/4/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "elliptic2"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/4/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Disjoint-subgraph research in explicit metadata, fixture, subset, and full modes."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/4/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Approximately 88.25 GB raw storage",
+          "shared background graph is disclosed rather than claimed entity-disjoint",
+          "temporal support is unverified",
+          "data terms remain pending."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/4/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Suspicious and licit labels apply to subgraphs, not inferred node labels."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/4/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Elliptic2"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/4/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Bitcoin cluster"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SUBGRAPH_READY"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/4/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://github.com/MITIBMxGraph/Elliptic2"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/4/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "five CSV tables"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_MDA_A_SUBGRAPH_VIEW"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/4/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic2"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/4/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "Elliptic 2"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/4/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "native background-edge value fields; not materialized in the bounded prepared view"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/4/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic2"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/4/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "BTC"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/4/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Elliptic2"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/4/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency AML"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/4/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "aggregate transaction relation"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/4/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "clId"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/4/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "labelled subgraphs in a background directed graph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/4/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "complete"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/4/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "subgraph classification",
+          "disjoint-subgraph evaluation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/4/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "subgraph"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/4/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "binary licit/suspicious labels on 121810 connected-component subgraphs"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/4/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "subgraph"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/4/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UTXO-derived cluster graph"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/4/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "repository Apache-2.0; dataset terms PENDING_VERIFICATION"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/4/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "approximately 88.25 GB raw scale",
+          "shared background context is not claimed entity-disjoint",
+          "temporal support and data terms pending"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/4/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Elliptic2"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/4/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "subgraph"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/4/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Bitcoin"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/4/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Bitcoin cluster"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/4/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "real"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/4/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "five locally validated CSV tables"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/4/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "large-scale subgraph benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/4/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic2_expected_csv"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/4/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "ccId"
+        ]
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/4/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "subgraph_classification",
+          "background_graph"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/4/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "derivable from source-defined subgraph structure"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/4/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "official_subgraph",
+          "connected_component_disjoint"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/4/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/4/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unverified for the prepared labeled-subgraph view"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/4/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "FIVE_REQUIRED_TABLES_VALID"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/4/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/4/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/Elliptic2/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/4/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "suspicious-subgraph classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/4/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve only source-provided temporal fields."
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/4/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "id": "dataset_elliptic2",
+  "note": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "rows": [
+    {
+      "access_status": "MANUAL_DOWNLOAD_REQUIRED",
+      "acquisition_status": "FULL_FIVE_TABLE_ACQUISITION_PRESENT",
+      "adapter_class": "cetra_aml.data.adapters.Elliptic2Adapter",
+      "adapter_status": "IMPLEMENTED_FIXTURE_TESTED",
+      "aliases": [
+        "Elliptic 2"
+      ],
+      "applicable_models": [
+        "connected-component subgraph classifier"
+      ],
+      "applicable_split_protocols": [
+        "elliptic2_subgraph_random_v1"
+      ],
+      "availability_blocker": "No acquisition blocker; full background feature engineering and dataset-terms verification remain open.",
+      "canonical_name": "Elliptic2",
+      "checksum_placeholder": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA",
+      "checksum_status": "SHA256_AND_EXACT_ROW_COUNTS_VERIFIED",
+      "citation": "Bellei et al. (2024), The Shape of Money Laundering, arXiv:2404.19109",
+      "compute_risk": "HIGH",
+      "current_use": "Phase21 predictive evidence; see dataset-specific table rows",
+      "dataset_card_path": "data_registry/dataset_cards/elliptic2.md",
+      "download_method_placeholder": "Use the dataset-specific acquisition command and follow documented source terms.",
+      "edge_types": [
+        "directed background transaction"
+      ],
+      "ethical_notes": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.",
+      "evidence_class": "REAL_BITCOIN",
+      "expected_scale": "Locally validated 121810 labeled subgraphs, 49299864 background nodes, and 196215606 background edges.",
+      "feature_groups": [
+        "background nodes",
+        "background edges",
+        "subgraph membership",
+        "subgraph labels"
+      ],
+      "graph_unit": "labeled Bitcoin cluster subgraph in a background graph",
+      "id": "elliptic2",
+      "intended_project_role": "Disjoint-subgraph research in explicit metadata, fixture, subset, and full modes.",
+      "known_limitations": [
+        "Approximately 88.25 GB raw storage",
+        "shared background graph is disclosed rather than claimed entity-disjoint",
+        "temporal support is unverified",
+        "data terms remain pending."
+      ],
+      "label_semantics": "Suspicious and licit labels apply to subgraphs, not inferred node labels.",
+      "licence_status": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION",
+      "local_folder": "Elliptic2",
+      "local_status": "CHECKSUM_VERIFIED",
+      "node_types": [
+        "Bitcoin cluster"
+      ],
+      "preparation_status": "SUBGRAPH_READY",
+      "primary_source": "https://github.com/MITIBMxGraph/Elliptic2",
+      "raw_format": "five CSV tables",
+      "raw_validation_status": "PASS",
+      "real_data_validation_status": "PASS_MDA_A_SUBGRAPH_VIEW",
+      "redistribution": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved",
+      "role_adapter_identifier": "elliptic2",
+      "role_aliases": [
+        "Elliptic 2"
+      ],
+      "role_amount_availability": "native background-edge value fields; not materialized in the bounded prepared view",
+      "role_canonical_identifier": "elliptic2",
+      "role_currency_or_asset": "BTC",
+      "role_display_name": "Elliptic2",
+      "role_domain": "cryptocurrency AML",
+      "role_edge_meaning": "aggregate transaction relation",
+      "role_entity_identifiers": [
+        "clId"
+      ],
+      "role_graph_format": "labelled subgraphs in a background directed graph",
+      "role_integration_status": "complete",
+      "role_intended_tasks": [
+        "subgraph classification",
+        "disjoint-subgraph evaluation"
+      ],
+      "role_label_granularity": "subgraph",
+      "role_label_status": "binary licit/suspicious labels on 121810 connected-component subgraphs",
+      "role_label_target": "subgraph",
+      "role_ledger_model": "UTXO-derived cluster graph",
+      "role_licence_status": "repository Apache-2.0; dataset terms PENDING_VERIFICATION",
+      "role_limitations": [
+        "approximately 88.25 GB raw scale",
+        "shared background context is not claimed entity-disjoint",
+        "temporal support and data terms pending"
+      ],
+      "role_local_folder": "Elliptic2",
+      "role_natural_observation_unit": "subgraph",
+      "role_network": "Bitcoin",
+      "role_node_meaning": "Bitcoin cluster",
+      "role_origin": "real",
+      "role_raw_format": "five locally validated CSV tables",
+      "role_research_role": "large-scale subgraph benchmark",
+      "role_schema_identifier": "elliptic2_expected_csv",
+      "role_subgraph_identifiers": [
+        "ccId"
+      ],
+      "role_supported_graph_strategies": [
+        "subgraph_classification",
+        "background_graph"
+      ],
+      "role_supported_motif_analysis": "derivable from source-defined subgraph structure",
+      "role_supported_split_strategies": [
+        "official_subgraph",
+        "connected_component_disjoint"
+      ],
+      "role_supported_temporal_features": [],
+      "role_timestamp_availability": "unverified for the prepared labeled-subgraph view",
+      "role_typology_or_scenario_labels": [],
+      "schema_status": "FIVE_REQUIRED_TABLES_VALID",
+      "source_status": "SOURCE_VERIFIED",
+      "source_txt_path": "data/Elliptic2/Source.txt",
+      "task_type": "suspicious-subgraph classification",
+      "timestamp_semantics": "Preserve only source-provided temporal fields.",
+      "unknown_label_policy": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P190",
+  "title": "Elliptic2"
+}

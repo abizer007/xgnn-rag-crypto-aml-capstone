@@ -1,0 +1,152 @@
+{
+  "artifact_id": "fig_architecture",
+  "claim_bindings": [],
+  "data": "publication/data/fig_architecture.json",
+  "fingerprint": "d5bfb4a673c2baa4b2ebf53885ce26e1e42dffe86f78e68f2cfbc400a571b9f9",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_architecture.csv": "8135c1c6a7cf0e46710a8f0a575ee54d6fcb593f29cc0a36aaaf3a164bb20647",
+    "publication/data/fig_architecture.json": "d5bfb4a673c2baa4b2ebf53885ce26e1e42dffe86f78e68f2cfbc400a571b9f9",
+    "publication/figures/fig_architecture.png": "ca5af2fe2f3d93daeca4077ab1833ffde56fb1dd022ec5e436965e4b5dda2513",
+    "publication/figures/fig_architecture.svg": "cefdc27708ddb456e9c93b73e0fc8c739a2ea193bb996db42852fc7417231643"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/0/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0006093930966120584
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/0/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0013764967873352459
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/0/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gcn"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/1/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0013701191877057823
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/1/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.001728299049793563
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/1/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "graphsage"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/2/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0027124464917105823
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/2/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.003281642558734198
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/2/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gat"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/3/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0025012680933311575
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/3/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0031002677044223255
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/4/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0008258350905900901
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/4/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0016883264341504504
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/4/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "skip_gcn"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "CONTROLLED_SYNTHETIC. Points = mean AP; whiskers = seed SD, not CI. No universal GNN claim. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split: amlsim_temporal_v1.",
+  "sources": {
+    "evaluation_registry/phase22_seed_results.json": "0a47f2a81b7feb365f51a18234dd6c9084432db3301f8ea38c04ffb745c2a84b"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Architecture benchmark / AMLSim"
+}

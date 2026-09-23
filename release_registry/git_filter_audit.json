@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "git_forensics",
+  "commands": [
+    {
+      "command": [
+        "git",
+        "hash-object",
+        "--stdin-paths"
+      ],
+      "exit_code": 0,
+      "input_path_count": 749,
+      "paths_with_filter_changes": [
+        ".gitattributes",
+        "data_registry/dataset_roles.yaml",
+        "docs/local_dataset_discovery.md",
+        "docs/phase_21_verification.md",
+        "docs/phase_22_verification.md",
+        "evaluation_registry/phase21_verification.json",
+        "evaluation_registry/phase22_ablation_matrix.csv",
+        "evaluation_registry/phase22_blocked_ablations.csv",
+        "evaluation_registry/phase22_component_effects.csv",
+        "evaluation_registry/phase22_file_manifest.json",
+        "evaluation_registry/phase22_historical_integrity_repair.json",
+        "evaluation_registry/phase22_seed_summary.csv",
+        "evaluation_registry/phase22_verification.json",
+        "evaluation_registry/phase24_file_manifest.json",
+        "publication_registry/phase23_baseline.json",
+        "publication_registry/phase23_hygiene_extension.json",
+        "release_registry/commit_privacy_scan.json",
+        "release_registry/gitignore_audit.json",
+        "research_registry/source_audit.yaml",
+        "scripts/build_phase24_presentation.mjs",
+        "scripts/report_phase23.py",
+        "scripts/validate_phase12.py",
+        "scripts/validate_phase3.py",
+        "src/cetra_aml/audit/phase24/claims.py",
+        "src/cetra_aml/audit/phase24/deliverables.py",
+        "src/cetra_aml/audit/phase24/grounding.py",
+        "src/cetra_aml/audit/phase24/leakage.py",
+        "src/cetra_aml/audit/phase24/predictions.py",
+        "src/cetra_aml/audit/phase24/presentation.py",
+        "src/cetra_aml/audit/phase24/templates/manuscript.md.in",
+        "src/cetra_aml/audit/phase24/templates/report.md.in",
+        "src/cetra_aml/audit/phase24/validation.py",
+        "src/cetra_aml/data/local.py",
+        "src/cetra_aml/evaluation/phase21/reporting.py",
+        "src/cetra_aml/evaluation/phase22/execution.py",
+        "src/cetra_aml/evaluation/phase22/reporting.py",
+        "src/cetra_aml/publication/documents.py",
+        "src/cetra_aml/publication/figures.py",
+        "src/cetra_aml/publication/validation.py",
+        "src/cetra_aml/schemas/phase22_ablation_result.schema.json",
+        "src/cetra_aml/schemas/phase24_audit.schema.json",
+        "tests/test_phase22.py",
+        "tests/test_phase3.py",
+        "tests/test_registries_and_hygiene.py"
+      ],
+      "filter_changed_count": 44,
+      "writes_git_objects": false
+    },
+    {
+      "command": [
+        "git",
+        "-c",
+        "core.autocrlf=false",
+        "hash-object",
+        "--stdin-paths"
+      ],
+      "exit_code": 0,
+      "input_path_count": 749,
+      "paths_with_filter_changes": [],
+      "filter_changed_count": 0,
+      "writes_git_objects": false
+    }
+  ],
+  "scope": "Read-only hash-object, no -w, no index edits. Per-command core.autocrlf=false preserves proposed file bytes at staging."
+}

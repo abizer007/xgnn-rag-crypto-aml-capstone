@@ -1,0 +1,624 @@
+{
+  "figures": [
+    "fig_five_seed_elliptic",
+    "fig_imbalance"
+  ],
+  "schema_version": "1.0.0",
+  "tables": {
+    "component_summary": {
+      "bindings": [
+        {
+          "AP_delta": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/mean",
+            "source": "evaluation_registry/phase22_p170.json",
+            "value": -0.06947224726194078
+          },
+          "SD": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/std",
+            "source": "evaluation_registry/phase22_p170.json",
+            "value": 0.13996546342379268
+          },
+          "classification": {
+            "operation": "identity",
+            "pointer": "/results/0/component_value",
+            "source": "evaluation_registry/phase22_p170.json",
+            "value": "UNSTABLE"
+          },
+          "task": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/task",
+            "source": "evaluation_registry/phase22_p170.json",
+            "value": "P170"
+          },
+          "variant": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/variant",
+            "source": "evaluation_registry/phase22_p170.json",
+            "value": "no_temporal_channel"
+          }
+        },
+        {
+          "AP_delta": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/mean",
+            "source": "evaluation_registry/phase22_p171.json",
+            "value": -0.01719939142846231
+          },
+          "SD": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/std",
+            "source": "evaluation_registry/phase22_p171.json",
+            "value": 0.019336498088935908
+          },
+          "classification": {
+            "operation": "identity",
+            "pointer": "/results/0/component_value",
+            "source": "evaluation_registry/phase22_p171.json",
+            "value": "UNSTABLE"
+          },
+          "task": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/task",
+            "source": "evaluation_registry/phase22_p171.json",
+            "value": "P171"
+          },
+          "variant": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/variant",
+            "source": "evaluation_registry/phase22_p171.json",
+            "value": "pretrained"
+          }
+        },
+        {
+          "AP_delta": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/mean",
+            "source": "evaluation_registry/phase22_p173.json",
+            "value": 0.11153543674930644
+          },
+          "SD": {
+            "operation": "identity",
+            "pointer": "/results/0/delta_summary/std",
+            "source": "evaluation_registry/phase22_p173.json",
+            "value": 0.0007813231065210082
+          },
+          "classification": {
+            "operation": "identity",
+            "pointer": "/results/0/component_value",
+            "source": "evaluation_registry/phase22_p173.json",
+            "value": "MATERIAL_POSITIVE"
+          },
+          "task": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/task",
+            "source": "evaluation_registry/phase22_p173.json",
+            "value": "P173"
+          },
+          "variant": {
+            "operation": "identity",
+            "pointer": "/results/0/comparison/variant",
+            "source": "evaluation_registry/phase22_p173.json",
+            "value": "weighted_bce"
+          }
+        }
+      ],
+      "columns": [
+        "task",
+        "variant",
+        "AP_delta",
+        "SD",
+        "classification"
+      ],
+      "id": "component_summary",
+      "note": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. No subjective ranking; ordered by task ID.",
+      "rows": [
+        {
+          "AP_delta": -0.06947224726194078,
+          "SD": 0.13996546342379268,
+          "classification": "UNSTABLE",
+          "task": "P170",
+          "variant": "no_temporal_channel"
+        },
+        {
+          "AP_delta": -0.01719939142846231,
+          "SD": 0.019336498088935908,
+          "classification": "UNSTABLE",
+          "task": "P171",
+          "variant": "pretrained"
+        },
+        {
+          "AP_delta": 0.11153543674930644,
+          "SD": 0.0007813231065210082,
+          "classification": "MATERIAL_POSITIVE",
+          "task": "P173",
+          "variant": "weighted_bce"
+        }
+      ],
+      "schema_version": "1.0.0",
+      "source": "publication/data/component_value.json",
+      "source_rows": [
+        4,
+        5,
+        6
+      ],
+      "source_sha256": "6ebaa90df5caee8b01f53c75e2c487e4cde3af6c2573cf7c14f9031ac0e21c00"
+    },
+    "dataset_summary": {
+      "bindings": [
+        {
+          "dataset": {
+            "operation": "identity",
+            "pointer": "/datasets/0/id",
+            "source": "data_registry/datasets.yaml",
+            "value": "elliptic"
+          },
+          "evidence_class": {
+            "operation": "label",
+            "value": "REAL_BITCOIN"
+          },
+          "prediction_unit": {
+            "operation": "identity",
+            "pointer": "/roles/0/natural_observation_unit",
+            "source": "data_registry/dataset_roles.yaml",
+            "value": "transaction node"
+          },
+          "rights": {
+            "operation": "identity",
+            "pointer": "/datasets/0/licence_status",
+            "source": "data_registry/datasets.yaml",
+            "value": "PENDING_VERIFICATION"
+          }
+        },
+        {
+          "dataset": {
+            "operation": "identity",
+            "pointer": "/datasets/1/id",
+            "source": "data_registry/datasets.yaml",
+            "value": "elliptic_plus_plus"
+          },
+          "evidence_class": {
+            "operation": "label",
+            "value": "REAL_BITCOIN"
+          },
+          "prediction_unit": {
+            "operation": "identity",
+            "pointer": "/roles/1/natural_observation_unit",
+            "source": "data_registry/dataset_roles.yaml",
+            "value": "transaction or wallet address by selected view"
+          },
+          "rights": {
+            "operation": "identity",
+            "pointer": "/datasets/1/licence_status",
+            "source": "data_registry/datasets.yaml",
+            "value": "PENDING_VERIFICATION"
+          }
+        },
+        {
+          "dataset": {
+            "operation": "identity",
+            "pointer": "/datasets/2/id",
+            "source": "data_registry/datasets.yaml",
+            "value": "amlsim"
+          },
+          "evidence_class": {
+            "operation": "label",
+            "value": "CONTROLLED_SYNTHETIC"
+          },
+          "prediction_unit": {
+            "operation": "identity",
+            "pointer": "/roles/2/natural_observation_unit",
+            "source": "data_registry/dataset_roles.yaml",
+            "value": "transaction edge"
+          },
+          "rights": {
+            "operation": "identity",
+            "pointer": "/datasets/2/licence_status",
+            "source": "data_registry/datasets.yaml",
+            "value": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION"
+          }
+        },
+        {
+          "dataset": {
+            "operation": "identity",
+            "pointer": "/datasets/4/id",
+            "source": "data_registry/datasets.yaml",
+            "value": "elliptic2"
+          },
+          "evidence_class": {
+            "operation": "label",
+            "value": "REAL_BITCOIN"
+          },
+          "prediction_unit": {
+            "operation": "identity",
+            "pointer": "/roles/4/natural_observation_unit",
+            "source": "data_registry/dataset_roles.yaml",
+            "value": "subgraph"
+          },
+          "rights": {
+            "operation": "identity",
+            "pointer": "/datasets/4/licence_status",
+            "source": "data_registry/datasets.yaml",
+            "value": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION"
+          }
+        },
+        {
+          "dataset": {
+            "operation": "identity",
+            "pointer": "/datasets/5/id",
+            "source": "data_registry/datasets.yaml",
+            "value": "ethereum_fraud"
+          },
+          "evidence_class": {
+            "operation": "label",
+            "value": "REAL_ETHEREUM"
+          },
+          "prediction_unit": {
+            "operation": "identity",
+            "pointer": "/roles/5/natural_observation_unit",
+            "source": "data_registry/dataset_roles.yaml",
+            "value": "account row"
+          },
+          "rights": {
+            "operation": "identity",
+            "pointer": "/datasets/5/licence_status",
+            "source": "data_registry/datasets.yaml",
+            "value": "PENDING_VERIFICATION"
+          }
+        }
+      ],
+      "columns": [
+        "dataset",
+        "evidence_class",
+        "prediction_unit",
+        "rights"
+      ],
+      "id": "dataset_summary",
+      "note": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Pending terms do not permit redistribution. Auxiliary fraud/spam benchmarks are not cryptocurrency AML ground truth.",
+      "rows": [
+        {
+          "dataset": "elliptic",
+          "evidence_class": "REAL_BITCOIN",
+          "prediction_unit": "transaction node",
+          "rights": "PENDING_VERIFICATION"
+        },
+        {
+          "dataset": "elliptic_plus_plus",
+          "evidence_class": "REAL_BITCOIN",
+          "prediction_unit": "transaction or wallet address by selected view",
+          "rights": "PENDING_VERIFICATION"
+        },
+        {
+          "dataset": "amlsim",
+          "evidence_class": "CONTROLLED_SYNTHETIC",
+          "prediction_unit": "transaction edge",
+          "rights": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION"
+        },
+        {
+          "dataset": "elliptic2",
+          "evidence_class": "REAL_BITCOIN",
+          "prediction_unit": "subgraph",
+          "rights": "Apache-2.0 repository; dataset terms PENDING_VERIFICATION"
+        },
+        {
+          "dataset": "ethereum_fraud",
+          "evidence_class": "REAL_ETHEREUM",
+          "prediction_unit": "account row",
+          "rights": "PENDING_VERIFICATION"
+        }
+      ],
+      "schema_version": "1.0.0",
+      "source": "publication/data/dataset_matrix.json",
+      "source_rows": [
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "source_sha256": "8996bed527c25c910227984935617f6225ef49d960fd40a7c8837fdc57e147d7"
+    },
+    "elliptic_seed": {
+      "bindings": [
+        {
+          "SD": {
+            "operation": "identity",
+            "pointer": "/studies/0/std",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.0014935524915505405
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/studies/0/maximum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.538542196478248
+          },
+          "mean_AP": {
+            "operation": "identity",
+            "pointer": "/studies/0/mean",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.5371593119836336
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/studies/0/minimum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.5348613031196721
+          },
+          "model": {
+            "operation": "identity",
+            "pointer": "/studies/0/model",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": "feature_baseline"
+          }
+        },
+        {
+          "SD": {
+            "operation": "identity",
+            "pointer": "/studies/1/std",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.051502388391386676
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/studies/1/maximum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.15194561541113638
+          },
+          "mean_AP": {
+            "operation": "identity",
+            "pointer": "/studies/1/mean",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.0913321277485313
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/studies/1/minimum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.0470582127756503
+          },
+          "model": {
+            "operation": "identity",
+            "pointer": "/studies/1/model",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": "gcn"
+          }
+        },
+        {
+          "SD": {
+            "operation": "identity",
+            "pointer": "/studies/2/std",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.15408048754922987
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/studies/2/maximum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.39131871318999306
+          },
+          "mean_AP": {
+            "operation": "identity",
+            "pointer": "/studies/2/mean",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.22206380094290626
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/studies/2/minimum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.06792689119678062
+          },
+          "model": {
+            "operation": "identity",
+            "pointer": "/studies/2/model",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": "temporal_gnn"
+          }
+        },
+        {
+          "SD": {
+            "operation": "identity",
+            "pointer": "/studies/3/std",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.20562221899859973
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/studies/3/maximum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.4446858666021106
+          },
+          "mean_AP": {
+            "operation": "identity",
+            "pointer": "/studies/3/mean",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.2638675198955108
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/studies/3/minimum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.04130617061208389
+          },
+          "model": {
+            "operation": "identity",
+            "pointer": "/studies/3/model",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": "cetra_motif_elliptic"
+          }
+        },
+        {
+          "SD": {
+            "operation": "identity",
+            "pointer": "/studies/4/std",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.07196503641049501
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/studies/4/maximum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.3355740687597918
+          },
+          "mean_AP": {
+            "operation": "identity",
+            "pointer": "/studies/4/mean",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.23434193008449017
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/studies/4/minimum",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": 0.1330988138927242
+          },
+          "model": {
+            "operation": "identity",
+            "pointer": "/studies/4/model",
+            "source": "evaluation_registry/phase21_seed_results.json",
+            "value": "cetra_rare_adapted"
+          }
+        }
+      ],
+      "columns": [
+        "model",
+        "mean_AP",
+        "SD",
+        "minimum",
+        "maximum"
+      ],
+      "id": "elliptic_seed",
+      "note": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed.",
+      "rows": [
+        {
+          "SD": 0.0014935524915505405,
+          "maximum": 0.538542196478248,
+          "mean_AP": 0.5371593119836336,
+          "minimum": 0.5348613031196721,
+          "model": "feature_baseline"
+        },
+        {
+          "SD": 0.051502388391386676,
+          "maximum": 0.15194561541113638,
+          "mean_AP": 0.0913321277485313,
+          "minimum": 0.0470582127756503,
+          "model": "gcn"
+        },
+        {
+          "SD": 0.15408048754922987,
+          "maximum": 0.39131871318999306,
+          "mean_AP": 0.22206380094290626,
+          "minimum": 0.06792689119678062,
+          "model": "temporal_gnn"
+        },
+        {
+          "SD": 0.20562221899859973,
+          "maximum": 0.4446858666021106,
+          "mean_AP": 0.2638675198955108,
+          "minimum": 0.04130617061208389,
+          "model": "cetra_motif_elliptic"
+        },
+        {
+          "SD": 0.07196503641049501,
+          "maximum": 0.3355740687597918,
+          "mean_AP": 0.23434193008449017,
+          "minimum": 0.1330988138927242,
+          "model": "cetra_rare_adapted"
+        }
+      ],
+      "schema_version": "1.0.0",
+      "source": "publication/data/five_seed.json",
+      "source_rows": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_sha256": "0bf8f386477f4c8e1b189e7c2bc3d3203badaed8ff45e60f981803b96ed883e9"
+    },
+    "graph_controls": {
+      "bindings": [
+        {
+          "comparison": {
+            "operation": "label",
+            "value": "real_minus_no_edge"
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_no_edge/maximum",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": -0.03929573143664278
+          },
+          "mean": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_no_edge/mean",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": -0.04747829338314313
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_no_edge/minimum",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": -0.054523579628104946
+          }
+        },
+        {
+          "comparison": {
+            "operation": "label",
+            "value": "real_minus_shuffled"
+          },
+          "maximum": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_shuffled/maximum",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": 0.059620544620457405
+          },
+          "mean": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_shuffled/mean",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": 0.038442853325363936
+          },
+          "minimum": {
+            "operation": "identity",
+            "pointer": "/evidence/aggregates/real_minus_shuffled/minimum",
+            "source": "evaluation_registry/phase21_graph_utility.json",
+            "value": 0.01833619566180089
+          }
+        }
+      ],
+      "columns": [
+        "comparison",
+        "mean",
+        "minimum",
+        "maximum"
+      ],
+      "id": "graph_controls",
+      "note": "Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.",
+      "rows": [
+        {
+          "comparison": "real_minus_no_edge",
+          "maximum": -0.03929573143664278,
+          "mean": -0.04747829338314313,
+          "minimum": -0.054523579628104946
+        },
+        {
+          "comparison": "real_minus_shuffled",
+          "maximum": 0.059620544620457405,
+          "mean": 0.038442853325363936,
+          "minimum": 0.01833619566180089
+        }
+      ],
+      "schema_version": "1.0.0",
+      "source": "publication/data/graph_utility.json",
+      "source_rows": [
+        0,
+        1
+      ],
+      "source_sha256": "0c3c3a0e851c8369d1750ae2372b0c66b46cb146acc2d8fb2d14f23cdd1de307"
+    }
+  }
+}

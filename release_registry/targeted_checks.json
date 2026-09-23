@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "targeted_checks",
+  "commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_final_release.py",
+        "tests/test_registries_and_hygiene.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 24.593,
+      "stdout": "..................                                                       [100%]\n18 passed in 21.29s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5,
+      "stdout": "308 files already formatted\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.391,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.078,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/phase_21_report.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/responsible_use.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_evidence.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\n"
+    }
+  ],
+  "status": "PASS",
+  "development_findings": [
+    "Initial checksum ordering assertion failed because Windows Path sorting is case-insensitive. Corrected ordering to lexicographic relative path strings; package and archive rebuilt and verified.",
+    "Initial full filesystem PPTX search was interrupted after baseline receipt completed; bounded project presentation inventory used instead.",
+    "After first 18-test pass, snapshot tests were made explicitly pre-commit and optional ZIP behavior documented for later clones; targeted checks rerun."
+  ]
+}

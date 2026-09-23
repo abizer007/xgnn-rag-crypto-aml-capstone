@@ -1,0 +1,726 @@
+{
+  "bindings": [
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/reason",
+        "source": "evaluation_registry/phase21_inductive_results.json",
+        "value": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "required_missing_evidence": {
+        "operation": "label",
+        "value": "Verified split/feature-target mapping"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_inductive_results.json",
+        "value": "NOT_EVALUABLE"
+      },
+      "task": {
+        "operation": "label",
+        "value": "P155"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "dataset/split contracts"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/reason",
+        "source": "evaluation_registry/phase21_cross_dataset_results.json",
+        "value": "TRANSFER_NOT_EVALUABLE_FEATURE_SEMANTICS"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "required_missing_evidence": {
+        "operation": "label",
+        "value": "Verified split/feature-target mapping"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_cross_dataset_results.json",
+        "value": "NOT_EVALUABLE"
+      },
+      "task": {
+        "operation": "label",
+        "value": "P157"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "dataset/split contracts"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/reason",
+        "source": "evaluation_registry/phase21_cross_chain_results.json",
+        "value": "TRANSFER_NOT_EVALUABLE_FEATURE_SEMANTICS"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "required_missing_evidence": {
+        "operation": "label",
+        "value": "Verified split/feature-target mapping"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_cross_chain_results.json",
+        "value": "NOT_EVALUABLE"
+      },
+      "task": {
+        "operation": "label",
+        "value": "P158"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "dataset/split contracts"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/dependency",
+        "source": "evaluation_registry/phase21_rag_status.json",
+        "value": "DEPENDENCY_BLOCKED_PHASE16"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/required_inputs",
+        "source": "evaluation_registry/phase21_rag_status.json",
+        "value": [
+          "frozen_completed_human_qrels",
+          "selected_retriever",
+          "final_phase16_metrics",
+          "query_family_results",
+          "sensitivity_results"
+        ]
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_rag_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "task": {
+        "operation": "label",
+        "value": "P160"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase16"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/dependency",
+        "source": "evaluation_registry/phase21_report_status.json",
+        "value": "DEPENDENCY_BLOCKED_PHASE17_PHASE18"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "label",
+        "value": "Real reports and blinded human semantic-support evaluation"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_report_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "task": {
+        "operation": "label",
+        "value": "P161"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase17/18"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p172.json",
+        "value": "NO_REGISTERED_SEMANTIC_KNN_CHANNEL"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p172.json",
+        "value": "KNN Semantic-View Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p172.json",
+        "value": "registered train-only semantic-view model"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p172.json",
+        "value": "NOT_EVALUABLE_COMPONENT_ABSENT"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p172.json",
+        "value": "P172"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "component contract"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p176.json",
+        "value": "INTRINSIC_EXPLANATION_UNAVAILABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p176.json",
+        "value": "Post-Hoc-versus-Intrinsic Explanation Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p176.json",
+        "value": "same-model intrinsic masks and matched post-hoc explanations"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p176.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p176.json",
+        "value": "P176"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "component contract"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p177.json",
+        "value": "NO_REGISTERED_EXPLANATION_STABILITY_LOSS"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p177.json",
+        "value": "Explanation-Stability-Loss Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p177.json",
+        "value": "registered explanation stability objective"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p177.json",
+        "value": "NOT_EVALUABLE_COMPONENT_ABSENT"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p177.json",
+        "value": "P177"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "component contract"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p178.json",
+        "value": "MOTIF_CONSISTENCY_CONTRACT_UNRESOLVED"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p178.json",
+        "value": "Motif-Consistency-Loss Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p178.json",
+        "value": "explicit scientific mapping of P178 to an existing objective; cross-scale is probability consistency, not motif consistency"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p178.json",
+        "value": "READY_FRAMEWORK_ONLY"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p178.json",
+        "value": "P178"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "component contract"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p180.json",
+        "value": "PHASE16_HUMAN_JUDGMENTS_REQUIRED"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p180.json",
+        "value": "Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p180.json",
+        "value": "completed frozen human qrels and final retriever selection"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p180.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p180.json",
+        "value": "P180"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase16"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p181.json",
+        "value": "PHASE16_HUMAN_JUDGMENTS_REQUIRED"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p181.json",
+        "value": "Dense-versus-Lexical-versus-Hybrid Retrieval Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p181.json",
+        "value": "completed frozen human qrels and final retriever selection"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p181.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p181.json",
+        "value": "P181"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase16"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p182.json",
+        "value": "PHASE16_HUMAN_JUDGMENTS_REQUIRED"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p182.json",
+        "value": "Reranker Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p182.json",
+        "value": "completed frozen human qrels and final retriever selection"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p182.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p182.json",
+        "value": "P182"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase16"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p183.json",
+        "value": "PHASE17_PHASE18_REAL_REPORTS_UNAVAILABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p183.json",
+        "value": "RAG-versus-No-RAG Report Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p183.json",
+        "value": "real paired reports and blinded human assessment"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p183.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p183.json",
+        "value": "P183"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase17/18"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "blocker": {
+        "operation": "identity",
+        "pointer": "/readiness/blocker",
+        "source": "evaluation_registry/phase22_p184.json",
+        "value": "PHASE16_HUMAN_JUDGMENTS_REQUIRED"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/readiness/title",
+        "source": "evaluation_registry/phase22_p184.json",
+        "value": "Knowledge-Corpus Source Ablation"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "BLOCKED_UPSTREAM"
+      },
+      "required_missing_evidence": {
+        "operation": "identity",
+        "pointer": "/readiness/required_future_artifact",
+        "source": "evaluation_registry/phase22_p184.json",
+        "value": "completed frozen human qrels and final retriever selection"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p184.json",
+        "value": "DEPENDENCY_BLOCKED"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/readiness/task_id",
+        "source": "evaluation_registry/phase22_p184.json",
+        "value": "P184"
+      },
+      "upstream": {
+        "operation": "label",
+        "value": "Phase16"
+      }
+    }
+  ],
+  "id": "blocked_studies",
+  "note": "Missing scientific prerequisites are not zero-performance results. No retrieval/report score bars.",
+  "rows": [
+    {
+      "AP_delta": "N/A",
+      "blocker": "NOT_EVALUABLE_VALID_SPLIT_UNAVAILABLE",
+      "evidence_class": "NOT_EVALUABLE",
+      "required_missing_evidence": "Verified split/feature-target mapping",
+      "status": "NOT_EVALUABLE",
+      "task": "P155",
+      "upstream": "dataset/split contracts"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "TRANSFER_NOT_EVALUABLE_FEATURE_SEMANTICS",
+      "evidence_class": "NOT_EVALUABLE",
+      "required_missing_evidence": "Verified split/feature-target mapping",
+      "status": "NOT_EVALUABLE",
+      "task": "P157",
+      "upstream": "dataset/split contracts"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "TRANSFER_NOT_EVALUABLE_FEATURE_SEMANTICS",
+      "evidence_class": "NOT_EVALUABLE",
+      "required_missing_evidence": "Verified split/feature-target mapping",
+      "status": "NOT_EVALUABLE",
+      "task": "P158",
+      "upstream": "dataset/split contracts"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "DEPENDENCY_BLOCKED_PHASE16",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": [
+        "frozen_completed_human_qrels",
+        "selected_retriever",
+        "final_phase16_metrics",
+        "query_family_results",
+        "sensitivity_results"
+      ],
+      "status": "BLOCKED_UPSTREAM",
+      "task": "P160",
+      "upstream": "Phase16"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "DEPENDENCY_BLOCKED_PHASE17_PHASE18",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "Real reports and blinded human semantic-support evaluation",
+      "status": "BLOCKED_UPSTREAM",
+      "task": "P161",
+      "upstream": "Phase17/18"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "NO_REGISTERED_SEMANTIC_KNN_CHANNEL",
+      "component": "KNN Semantic-View Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "registered train-only semantic-view model",
+      "status": "NOT_EVALUABLE_COMPONENT_ABSENT",
+      "task": "P172",
+      "upstream": "component contract"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "INTRINSIC_EXPLANATION_UNAVAILABLE",
+      "component": "Post-Hoc-versus-Intrinsic Explanation Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "same-model intrinsic masks and matched post-hoc explanations",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P176",
+      "upstream": "component contract"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "NO_REGISTERED_EXPLANATION_STABILITY_LOSS",
+      "component": "Explanation-Stability-Loss Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "registered explanation stability objective",
+      "status": "NOT_EVALUABLE_COMPONENT_ABSENT",
+      "task": "P177",
+      "upstream": "component contract"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "MOTIF_CONSISTENCY_CONTRACT_UNRESOLVED",
+      "component": "Motif-Consistency-Loss Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "explicit scientific mapping of P178 to an existing objective; cross-scale is probability consistency, not motif consistency",
+      "status": "READY_FRAMEWORK_ONLY",
+      "task": "P178",
+      "upstream": "component contract"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "component": "Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "completed frozen human qrels and final retriever selection",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P180",
+      "upstream": "Phase16"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "component": "Dense-versus-Lexical-versus-Hybrid Retrieval Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "completed frozen human qrels and final retriever selection",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P181",
+      "upstream": "Phase16"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "component": "Reranker Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "completed frozen human qrels and final retriever selection",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P182",
+      "upstream": "Phase16"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "PHASE17_PHASE18_REAL_REPORTS_UNAVAILABLE",
+      "component": "RAG-versus-No-RAG Report Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "real paired reports and blinded human assessment",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P183",
+      "upstream": "Phase17/18"
+    },
+    {
+      "AP_delta": "N/A",
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "component": "Knowledge-Corpus Source Ablation",
+      "evidence_class": "BLOCKED_UPSTREAM",
+      "required_missing_evidence": "completed frozen human qrels and final retriever selection",
+      "status": "DEPENDENCY_BLOCKED",
+      "task": "P184",
+      "upstream": "Phase16"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P186",
+  "title": "Blocked and unevaluable studies"
+}

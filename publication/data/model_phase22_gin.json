@@ -1,0 +1,888 @@
+{
+  "bindings": [
+    {
+      "completed_seeds": {
+        "operation": "identity",
+        "pointer": "/studies/3/completed_seeds",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": [
+          71,
+          101,
+          29,
+          13,
+          42
+        ]
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/3/maximum",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.006504205318245488
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/studies/3/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0031002677044223255
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/3/median",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.002451955612661344
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/3/minimum",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0007652720279241639
+      },
+      "missing_or_failed_seeds": {
+        "operation": "identity",
+        "pointer": "/studies/3/missing_or_failed_seeds",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": []
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "std": {
+        "operation": "identity",
+        "pointer": "/studies/3/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0025012680933311575
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-0d88ea6b1a81affd813d/checkpoint.pt",
+          "sha256": "6ec512f6c29712edbf69c71e9bdba21360d81ded1820d0eaaca4341923b1d31f"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "activation": "relu",
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "edge_batch_size": 65536,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "layers": 2,
+          "learning_rate": 0.001,
+          "maximum_epochs": 3,
+          "normalization": "layer_norm",
+          "optimizer": "adamw",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.28378036831176634,
+          "confusion_matrix": {
+            "fn": 0,
+            "fp": 193743,
+            "tn": 6101,
+            "tp": 274
+          },
+          "ece_10_equal_width": 0.5313482444089398,
+          "illicit_f1": 0.002820511500790052,
+          "illicit_pr_auc": 0.004823550323657217,
+          "mcc": 0.006566143117711095,
+          "precision": 0.001412247380384193,
+          "predicted_positive_count": 194017,
+          "prevalence": 0.0013691921766157966,
+          "recall": 1.0,
+          "roc_auc": 0.7825584247683998,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 1585.21875
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 71
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/0/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-31f205858071b7182608/checkpoint.pt",
+          "sha256": "9727ee7529d1885edaa5e0df51b45309f57f4e9dbabb6b80484a98a5211d040d"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "activation": "relu",
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "edge_batch_size": 65536,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "layers": 2,
+          "learning_rate": 0.001,
+          "maximum_epochs": 3,
+          "normalization": "layer_norm",
+          "optimizer": "adamw",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.21733790100894917,
+          "confusion_matrix": {
+            "fn": 272,
+            "fp": 7472,
+            "tn": 192372,
+            "tp": 2
+          },
+          "ece_10_equal_width": 0.46442574394610137,
+          "illicit_f1": 0.0005162622612287042,
+          "illicit_pr_auc": 0.0007652720279241639,
+          "mcc": -0.005867960721981443,
+          "precision": 0.0002675943270002676,
+          "predicted_positive_count": 7474,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0072992700729927005,
+          "roc_auc": 0.1689793403818482,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 1585.21875
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 101
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/1/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-32b0b53018e55fe5ed72/checkpoint.pt",
+          "sha256": "54e2f79325fc6a0131d2035b6fb6d10a3703b2738e898062796eb9518f1f55ad"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "activation": "relu",
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "edge_batch_size": 65536,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "layers": 2,
+          "learning_rate": 0.001,
+          "maximum_epochs": 3,
+          "normalization": "layer_norm",
+          "optimizer": "adamw",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.2835313156941588,
+          "confusion_matrix": {
+            "fn": 0,
+            "fp": 199836,
+            "tn": 8,
+            "tp": 274
+          },
+          "ece_10_equal_width": 0.5310640255495179,
+          "illicit_f1": 0.002734749281379751,
+          "illicit_pr_auc": 0.0009563552396234156,
+          "mcc": 0.0002341209738994244,
+          "precision": 0.0013692469141971917,
+          "predicted_positive_count": 200110,
+          "prevalence": 0.0013691921766157966,
+          "recall": 1.0,
+          "roc_auc": 0.3567327679823839,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 1583.9609375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 29
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/2/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-e9a71c171f56cf290254/checkpoint.pt",
+          "sha256": "0934f01977ad6626140aad58e052a7626502cea1abb8f32deb2dc4688f30bfca"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "activation": "relu",
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "edge_batch_size": 65536,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "layers": 2,
+          "learning_rate": 0.001,
+          "maximum_epochs": 3,
+          "normalization": "layer_norm",
+          "optimizer": "adamw",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.1734579565711187,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.4147096658073117,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.002451955612661344,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.6648281827708824,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 1583.9609375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 13
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/3/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase5/phase5-full-gin-amlsim_temporal_v1-s42-e27c0e63f0/best.pt",
+          "sha256": "43a4d9be58222f236a8d3557106652de0f2ab59116282acf65e02ac2cbcd3dbc"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "activation": "relu",
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "edge_batch_size": 65536,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "layers": 2,
+          "learning_rate": 0.001,
+          "maximum_epochs": 3,
+          "normalization": "layer_norm",
+          "optimizer": "adamw",
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cpu"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.19532294723275595,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.4402918909829401,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.006504205318245488,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.842221403497648,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 1585.21875
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 42
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/3/per_seed/4/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    }
+  ],
+  "id": "model_phase22_gin",
+  "note": "CONTROLLED_SYNTHETIC_EVIDENCE; not validated as a deployable real-world AML detector. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Research/investigation support only; human review required. No intrinsic explanation or calibration claimed. P170 direct temporal channel only; P174 relation values only; P175 subgraph BCE only. Unknown labels remain unknown. See component-value table and failure catalogue for negative findings.",
+  "rows": [
+    {
+      "completed_seeds": [
+        71,
+        101,
+        29,
+        13,
+        42
+      ],
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "maximum": 0.006504205318245488,
+      "mean": 0.0031002677044223255,
+      "median": 0.002451955612661344,
+      "minimum": 0.0007652720279241639,
+      "missing_or_failed_seeds": [],
+      "model": "gin",
+      "std": 0.0025012680933311575
+    },
+    {
+      "checkpoint": {
+        "path": "artifacts/phase22/phase22-0d88ea6b1a81affd813d/checkpoint.pt",
+        "sha256": "6ec512f6c29712edbf69c71e9bdba21360d81ded1820d0eaaca4341923b1d31f"
+      },
+      "configuration": {
+        "activation": "relu",
+        "device": "cpu",
+        "dropout": 0.2,
+        "early_stopping_patience": 2,
+        "edge_batch_size": 65536,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "layers": 2,
+        "learning_rate": 0.001,
+        "maximum_epochs": 3,
+        "normalization": "layer_norm",
+        "optimizer": "adamw",
+        "weight_decay": 0.0001,
+        "weighted_loss": false
+      },
+      "dataset": "amlsim",
+      "device": "cuda",
+      "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+      "metrics": {
+        "actual_positive_count": 274,
+        "brier": 0.28378036831176634,
+        "confusion_matrix": {
+          "fn": 0,
+          "fp": 193743,
+          "tn": 6101,
+          "tp": 274
+        },
+        "ece_10_equal_width": 0.5313482444089398,
+        "illicit_f1": 0.002820511500790052,
+        "illicit_pr_auc": 0.004823550323657217,
+        "mcc": 0.006566143117711095,
+        "precision": 0.001412247380384193,
+        "predicted_positive_count": 194017,
+        "prevalence": 0.0013691921766157966,
+        "recall": 1.0,
+        "roc_auc": 0.7825584247683998,
+        "sample_count": 200118,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "gin",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1585.21875
+      },
+      "seed": 71,
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+    },
+    {
+      "checkpoint": {
+        "path": "artifacts/phase22/phase22-31f205858071b7182608/checkpoint.pt",
+        "sha256": "9727ee7529d1885edaa5e0df51b45309f57f4e9dbabb6b80484a98a5211d040d"
+      },
+      "configuration": {
+        "activation": "relu",
+        "device": "cpu",
+        "dropout": 0.2,
+        "early_stopping_patience": 2,
+        "edge_batch_size": 65536,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "layers": 2,
+        "learning_rate": 0.001,
+        "maximum_epochs": 3,
+        "normalization": "layer_norm",
+        "optimizer": "adamw",
+        "weight_decay": 0.0001,
+        "weighted_loss": false
+      },
+      "dataset": "amlsim",
+      "device": "cuda",
+      "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+      "metrics": {
+        "actual_positive_count": 274,
+        "brier": 0.21733790100894917,
+        "confusion_matrix": {
+          "fn": 272,
+          "fp": 7472,
+          "tn": 192372,
+          "tp": 2
+        },
+        "ece_10_equal_width": 0.46442574394610137,
+        "illicit_f1": 0.0005162622612287042,
+        "illicit_pr_auc": 0.0007652720279241639,
+        "mcc": -0.005867960721981443,
+        "precision": 0.0002675943270002676,
+        "predicted_positive_count": 7474,
+        "prevalence": 0.0013691921766157966,
+        "recall": 0.0072992700729927005,
+        "roc_auc": 0.1689793403818482,
+        "sample_count": 200118,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "gin",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1585.21875
+      },
+      "seed": 101,
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+    },
+    {
+      "checkpoint": {
+        "path": "artifacts/phase22/phase22-32b0b53018e55fe5ed72/checkpoint.pt",
+        "sha256": "54e2f79325fc6a0131d2035b6fb6d10a3703b2738e898062796eb9518f1f55ad"
+      },
+      "configuration": {
+        "activation": "relu",
+        "device": "cpu",
+        "dropout": 0.2,
+        "early_stopping_patience": 2,
+        "edge_batch_size": 65536,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "layers": 2,
+        "learning_rate": 0.001,
+        "maximum_epochs": 3,
+        "normalization": "layer_norm",
+        "optimizer": "adamw",
+        "weight_decay": 0.0001,
+        "weighted_loss": false
+      },
+      "dataset": "amlsim",
+      "device": "cuda",
+      "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+      "metrics": {
+        "actual_positive_count": 274,
+        "brier": 0.2835313156941588,
+        "confusion_matrix": {
+          "fn": 0,
+          "fp": 199836,
+          "tn": 8,
+          "tp": 274
+        },
+        "ece_10_equal_width": 0.5310640255495179,
+        "illicit_f1": 0.002734749281379751,
+        "illicit_pr_auc": 0.0009563552396234156,
+        "mcc": 0.0002341209738994244,
+        "precision": 0.0013692469141971917,
+        "predicted_positive_count": 200110,
+        "prevalence": 0.0013691921766157966,
+        "recall": 1.0,
+        "roc_auc": 0.3567327679823839,
+        "sample_count": 200118,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "gin",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1583.9609375
+      },
+      "seed": 29,
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+    },
+    {
+      "checkpoint": {
+        "path": "artifacts/phase22/phase22-e9a71c171f56cf290254/checkpoint.pt",
+        "sha256": "0934f01977ad6626140aad58e052a7626502cea1abb8f32deb2dc4688f30bfca"
+      },
+      "configuration": {
+        "activation": "relu",
+        "device": "cpu",
+        "dropout": 0.2,
+        "early_stopping_patience": 2,
+        "edge_batch_size": 65536,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "layers": 2,
+        "learning_rate": 0.001,
+        "maximum_epochs": 3,
+        "normalization": "layer_norm",
+        "optimizer": "adamw",
+        "weight_decay": 0.0001,
+        "weighted_loss": false
+      },
+      "dataset": "amlsim",
+      "device": "cuda",
+      "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+      "metrics": {
+        "actual_positive_count": 274,
+        "brier": 0.1734579565711187,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "ece_10_equal_width": 0.4147096658073117,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.002451955612661344,
+        "mcc": null,
+        "precision": null,
+        "predicted_positive_count": 0,
+        "prevalence": 0.0013691921766157966,
+        "recall": 0.0,
+        "roc_auc": 0.6648281827708824,
+        "sample_count": 200118,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "gin",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1583.9609375
+      },
+      "seed": 13,
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+    },
+    {
+      "checkpoint": {
+        "path": "artifacts/phase5/phase5-full-gin-amlsim_temporal_v1-s42-e27c0e63f0/best.pt",
+        "sha256": "43a4d9be58222f236a8d3557106652de0f2ab59116282acf65e02ac2cbcd3dbc"
+      },
+      "configuration": {
+        "activation": "relu",
+        "device": "cpu",
+        "dropout": 0.2,
+        "early_stopping_patience": 2,
+        "edge_batch_size": 65536,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "layers": 2,
+        "learning_rate": 0.001,
+        "maximum_epochs": 3,
+        "normalization": "layer_norm",
+        "optimizer": "adamw",
+        "weight_decay": 0.0001,
+        "weighted_loss": false
+      },
+      "dataset": "amlsim",
+      "device": "cpu",
+      "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+      "metrics": {
+        "actual_positive_count": 274,
+        "brier": 0.19532294723275595,
+        "confusion_matrix": {
+          "fn": 274,
+          "fp": 0,
+          "tn": 199844,
+          "tp": 0
+        },
+        "ece_10_equal_width": 0.4402918909829401,
+        "illicit_f1": 0.0,
+        "illicit_pr_auc": 0.006504205318245488,
+        "mcc": null,
+        "precision": null,
+        "predicted_positive_count": 0,
+        "prevalence": 0.0013691921766157966,
+        "recall": 0.0,
+        "roc_auc": 0.842221403497648,
+        "sample_count": 200118,
+        "threshold": 0.5,
+        "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+      },
+      "model": "gin",
+      "resources": {
+        "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+        "peak_ram_mib": 1585.21875
+      },
+      "seed": 42,
+      "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P189",
+  "title": "AMLSim / gin"
+}

@@ -1,0 +1,523 @@
+{
+  "artifact_id": "dataset_elliptic",
+  "claim_bindings": [],
+  "data": "publication/data/dataset_elliptic.json",
+  "fingerprint": "3b9d8ce0b485879d2ed6295f911edea34fcaab3f58a82b289258c19d29fcd007",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "card",
+  "outputs": {
+    "publication/cards/dataset_elliptic.md": "aeeae88b8d66a767df9d4030299cbd8ee6cb8fd6a8c87e2c2521b7dbce9c8c9a",
+    "publication/data/dataset_elliptic.json": "3b9d8ce0b485879d2ed6295f911edea34fcaab3f58a82b289258c19d29fcd007"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MANUAL_DOWNLOAD_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/0/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.EllipticAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/0/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Elliptic",
+          "Elliptic Bitcoin Dataset"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/0/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction-node tabular baseline",
+          "transaction-node static GNN",
+          "temporal transaction-node model"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/0/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "elliptic_stratified_random_v1",
+          "elliptic_temporal_v1"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/0/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "No technical blocker; publication or redistribution remains blocked on dataset-terms verification."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/0/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "Elliptic Data Set"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/0/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/0/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "Weber et al. (2019), Anti-Money Laundering in Bitcoin, arXiv:1908.02591"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/0/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "Phase21 predictive evidence; see dataset-specific table rows"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/0/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/elliptic.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/0/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/0/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "directed payment flow"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/0/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/0/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Locally validated 203769 transaction nodes, 234355 directed edges, and 49 time steps."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/0/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "94 local features including time step",
+          "72 aggregated neighbor features"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/0/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "Bitcoin transaction node"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/0/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "elliptic"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/0/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Primary transaction-node benchmark for chronological evaluation, label scarcity, and explanations."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/0/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Unknown labels dominate",
+          "source aggregated-neighbour temporal safety is unverified",
+          "dataset terms remain pending."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/0/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Source classes licit, illicit, and unknown are preserved independently."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/0/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Elliptic"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/0/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "TECHNICALLY_MODEL_READY"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/0/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/0/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "three CSV tables"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_MDA_A_REAL_LOCAL"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/0/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/0/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "Elliptic",
+          "Elliptic Bitcoin Dataset"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/0/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "encoded in anonymized features, not a named raw amount field"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/0/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/0/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "BTC"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/0/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Elliptic Data Set"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/0/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cryptocurrency AML"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/0/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed payment flow between transactions"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/0/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "txId"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/0/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed transaction-flow graph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/0/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "complete"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/0/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "transaction-node classification",
+          "temporal generalization",
+          "label-scarcity evaluation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/0/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "node"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/0/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "partially labelled multiclass"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/0/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/0/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UTXO-based"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/0/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/0/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "unknown labels dominate",
+          "raw amount is unavailable",
+          "source aggregate temporal safety and licence terms remain pending"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/0/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Elliptic"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/0/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction node"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/0/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Bitcoin"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/0/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Bitcoin transaction"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/0/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "real"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/0/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "three CSV tables without a feature header"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/0/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "primary benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/0/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "elliptic_csv_2019"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/0/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/0/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "transaction_as_node",
+          "temporal_snapshot"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/0/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "limited; transaction-flow topology only"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/0/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "temporal",
+          "rolling_temporal",
+          "dataset_native"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/0/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "native_time_step",
+          "relative_time"
+        ]
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/0/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "49 native discrete time steps"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/0/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_SCHEMA_INSPECTED"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/0/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/Elliptic/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/0/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "transaction-node illicit classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/0/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "49 discrete time steps"
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/0/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "sources": {
+    "data_registry/dataset_roles.yaml": "b96acdd1fb9dff43d4869e7caa3eead8a9f1cfbc4e400504a1f6b43c5db3482f",
+    "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc",
+    "research_registry/source_audit.yaml": "5d66b82a9806e510c1e99378fad6349e3c842adc6cb0067d72c235b8265966f8"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P190",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Elliptic Data Set"
+}

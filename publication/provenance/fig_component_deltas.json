@@ -1,0 +1,988 @@
+{
+  "artifact_id": "fig_component_deltas",
+  "claim_bindings": [
+    "C22-P169-gat",
+    "C22-P169-gin",
+    "C22-P169-graphsage",
+    "C22-P169-skip_gcn",
+    "C22-P170-no_temporal_channel",
+    "C22-P171-pretrained",
+    "C22-P173-weighted_bce",
+    "C22-P174-causal_augmentation",
+    "C22-P175-no_subgraph_bce"
+  ],
+  "data": "publication/data/fig_component_deltas.json",
+  "fingerprint": "c19c1722a955c9c4dcc755d0d576e085e5bbd972443c21c0c4d898df44f3e9dd",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_component_deltas.csv": "13ad59e7d5c1cb5f1f2f9609c7ce5a45904d8f4b3983589892fadd1935c002b1",
+    "publication/data/fig_component_deltas.json": "c19c1722a955c9c4dcc755d0d576e085e5bbd972443c21c0c4d898df44f3e9dd",
+    "publication/figures/fig_component_deltas.png": "20266489e95c46c1e2b4d673e4c87ada44becfc90bea8992011c1afac913060a",
+    "publication/figures/fig_component_deltas.svg": "58e5d8d7e0aa82190859366c73d36f21dac1b4727ee5e3ea962c329dd601f4a3"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0003518022624583167
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0016802794900559765
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "registered GNN architecture"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/0/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -7.551900799997384,
+          -0.34208569998736493,
+          null,
+          -0.2748472999955993,
+          -0.33961330002057366
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "COMPARATIVE_STUDY"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0032425904203521715
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": -0.0010943458705128298
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gcn"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "P169"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "graphsage"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/1/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0019051457713989525
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/1/delta_summary/std",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0025928705716380734
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/1/component_value",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "NO_MATERIAL_EFFECT"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/1/comparison/component",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "registered GNN architecture"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/1/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -4.254333100019721,
+          2.0933255999698304,
+          null,
+          2.3096273000119254,
+          2.63539129999117
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/1/evidence_class",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/1/comparison/kind",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "COMPARATIVE_STUDY"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/1/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.006282561806589424
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/1/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 5.252135713192715e-06
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/1/comparison/parent",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gcn"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/1/comparison/task",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "P169"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/1/comparison/variant",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gat"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/2/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0017237709170870794
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/2/delta_summary/std",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.002970161910244886
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/2/component_value",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/2/comparison/component",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "registered GNN architecture"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/2/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -7.539174400008051,
+          -0.3762857000110671,
+          null,
+          -0.26148439999087714,
+          -0.2973529000300914
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/2/evidence_class",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/2/comparison/kind",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "COMPARATIVE_STUDY"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/2/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.005396405674713645
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/2/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": -0.0012309914192271112
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/2/comparison/parent",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gcn"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/2/comparison/task",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "P169"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/2/comparison/variant",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gin"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/3/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.00031182964681520444
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/3/delta_summary/std",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.000666869086409757
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/3/component_value",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/3/comparison/component",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "registered GNN architecture"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/3/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -7.302724400011357,
+          -0.03048850002232939,
+          null,
+          0.040405600011581555,
+          -0.02895939999143593
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/3/dataset",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/3/evidence_class",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/3/comparison/kind",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "COMPARATIVE_STUDY"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/3/limitations",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/3/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": 0.0012550659923662164
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/3/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": -0.0005798584841445137
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/3/comparison/parent",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "gcn"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/3/comparison/task",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "P169"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/3/comparison/variant",
+        "source": "evaluation_registry/phase22_p169.json",
+        "value": "skip_gcn"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": -0.06947224726194078
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": 0.13996546342379268
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "temporal fusion channel; causal contexts remain mandatory"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/5/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -3.359993799997028,
+          1.0361312000313774,
+          null,
+          -1.473931900021853,
+          -0.22186180000426248
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "COMPONENT_ABLATION"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+          "active_channels removes direct temporal fusion weight only; gate network and relation encoder still consume histories; not removal of all temporal information"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": 0.01832246282156018
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": -0.3152985972196785
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "motif_full"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "P170"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p170.json",
+        "value": "no_temporal_channel"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": -0.01719939142846231
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": 0.019336498088935908
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "NT-Xent encoder initialization"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/4/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -2.3015817999839783,
+          -0.108605700021144,
+          null,
+          -0.7348610000335611,
+          -0.06739120002021082
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "COMPONENT_ABLATION"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": 0.010270929551297547
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": -0.04158881108701716
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "scratch"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "P171"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p171.json",
+        "value": "pretrained"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.11153543674930644
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.0007813231065210082
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "MATERIAL_POSITIVE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "positive-multiplier weighted BCE"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/7/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -12.268254499969771,
+          -3.8618791999761015,
+          null,
+          -4.331886400002986,
+          -2.804448999988381
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "COMPONENT_ABLATION"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+          "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.11227626070450758
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": 0.11028577360979985
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "weighted_bce_off"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "P173"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p173.json",
+        "value": "weighted_bce"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": 0.0006340435806529654
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": 0.0005429524858731329
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "train-only relation masking"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/8/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          3.274250199989183,
+          5.925266000005649,
+          null,
+          4.303121899982216,
+          5.296433099982096
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "COMPONENT_ABLATION"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+          "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": 0.0012777584513484208
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": -0.00013071256705093903
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "causal_augmentation_off"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "READY_CANONICAL_ABLATION"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "P174"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p174.json",
+        "value": "causal_augmentation"
+      }
+    },
+    {
+      "AP_delta": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/mean",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": 0.004060674852736222
+      },
+      "SD": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/std",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": 0.005821517541896242
+      },
+      "classification": {
+        "operation": "identity",
+        "pointer": "/results/0/component_value",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "UNSTABLE"
+      },
+      "component": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/component",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "subgraph BCE coefficient only; typology and cross-scale supervision retained"
+      },
+      "cost": {
+        "operation": "identity",
+        "pointer": "/claims/6/compute_cost_evidence",
+        "source": "evaluation_registry/research_claims_phase22.yaml",
+        "value": [
+          -2.838618999987375,
+          0.4669156000309158,
+          null,
+          -0.2957208000298124,
+          0.9052526999730617
+        ]
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "identity",
+        "pointer": "/results/0/evidence_class",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "kind": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/kind",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "COMPONENT_ABLATION"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": [
+          "historical test exposure",
+          "single synthetic dataset and temporal split",
+          "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+          "five-seed dispersion is descriptive, not grouped population inference",
+          "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+          "only subgraph BCE ablated; typology/cross-scale remain; not full transaction-only versus dual-task matrix"
+        ]
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/maximum",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": 0.012575363922454015
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/results/0/delta_summary/minimum",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": -0.0002977314993044696
+      },
+      "parent": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/parent",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "motif_full"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/readiness/state",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "PARTIAL_COMPONENT_COVERAGE"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/task",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "P175"
+      },
+      "variant": {
+        "operation": "identity",
+        "pointer": "/results/0/comparison/variant",
+        "source": "evaluation_registry/phase22_p175.json",
+        "value": "no_subgraph_bce"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "CONTROLLED_SYNTHETIC. Whiskers are seed SD, not CI. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split: amlsim_temporal_v1.",
+  "sources": {
+    "evaluation_registry/phase22_p169.json": "0941478a678e29442dd91ac674f102e1882feb05ad9077320c94a39493337da4",
+    "evaluation_registry/phase22_p170.json": "a16ac9d1e097bd428f6c99d503a536085b5505664a3bac2a80281a0ae2d5000e",
+    "evaluation_registry/phase22_p171.json": "2e172de2dd0a73b5c8fde381e54aa128e2520fc76b005eb87d92a6bb09123751",
+    "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0",
+    "evaluation_registry/phase22_p174.json": "c93258717e347c44e29059a34e31fc1086b735f0cdc42361f127b90a636c6689",
+    "evaluation_registry/phase22_p175.json": "02634b7b27eac23202befad8bec3adf9bd66a2ab5e474a079b51d6fe6db8b6a1",
+    "evaluation_registry/research_claims_phase22.yaml": "7bf5c399bc14aa79627a6d07d05dbc9ecb5f0ffb9d84a643d6c4e094446f570e"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Variant minus parent AP / AMLSim"
+}

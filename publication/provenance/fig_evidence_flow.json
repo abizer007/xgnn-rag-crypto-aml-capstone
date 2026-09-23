@@ -1,0 +1,186 @@
+{
+  "artifact_id": "fig_evidence_flow",
+  "claim_bindings": [
+    "C21-4"
+  ],
+  "data": "publication/data/fig_evidence_flow.json",
+  "fingerprint": "62955246bfb76503dd5f198f40502047f53230efac027660fe47541f4bfdca18",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_evidence_flow.csv": "68c3741ce9758e8ad74e67d110aeec6f023af53fa9b07b34cab564f8da2f0c42",
+    "publication/data/fig_evidence_flow.json": "62955246bfb76503dd5f198f40502047f53230efac027660fe47541f4bfdca18",
+    "publication/figures/fig_evidence_flow.png": "f5462c75b541e54a23b8b6b6d836f41461d469d02c2957510cb4b657b4d16e4e",
+    "publication/figures/fig_evidence_flow.svg": "2221e17c50ffd825120870384c32462c811c25852a5e713fe1969674dcd79d9b"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Blockchain / dataset contracts"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/datasets/0/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "TECHNICALLY_MODEL_READY"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Detection / frozen predictive evaluation"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/0/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Governance / frozen policies"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_governance_results.json",
+        "value": "PARTIAL"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Explanation / structural evidence"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_explanation_results.json",
+        "value": "PARTIAL"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Retrieval selection / HUMAN_QRELS_REQUIRED"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_rag_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Grounded reports"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/payload/local_execution_status",
+        "source": "evaluation_registry/phase17_evidence.json",
+        "value": "LOCAL_RESOURCE_BLOCKED"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Report safety / human evaluation"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase21_report_status.json",
+        "value": "BLOCKED_UPSTREAM"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Investigation package"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/scientific_status",
+        "source": "evaluation_registry/phase19_evidence.json",
+        "value": "SCIENTIFIC_INTEGRATION_PENDING"
+      }
+    },
+    {
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "stage": {
+        "operation": "label",
+        "value": "Dashboard presentation / P138"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/payload/task_statuses/P138",
+        "source": "evaluation_registry/phase20_evidence.json",
+        "value": "complete"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Architecture schematic, not performance. Source-scoped status: dataset row uses Elliptic preparation; dashboard row uses P138 presentation. Retrieval and real reports remain scientifically blocked. No stage certifies downstream scientific completeness.",
+  "sources": {
+    "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc",
+    "evaluation_registry/phase17_evidence.json": "d478d46059918e4b45d53726c0a3e94ee962a9a81c005dc45e7170f4db7b7136",
+    "evaluation_registry/phase19_evidence.json": "32f932c2806d2f1e1b09053731fa0e928aff87350e742f152f11ac1ebe9edb97",
+    "evaluation_registry/phase20_evidence.json": "dd1bc8bbd40b2a4a4e9d53c45a239c9eb76cdabe65cdb1b3af898ac449707384",
+    "evaluation_registry/phase21_explanation_results.json": "17392b86b58394d49a65bf4b78d653a277b67c15e00b6dba6b82e03d238b8e9f",
+    "evaluation_registry/phase21_governance_results.json": "4afa6d83cc0cb8d264c427078753093b8dfb33b986e1362327d7ee70d21954a1",
+    "evaluation_registry/phase21_predictive_results.json": "df5ffbe4494d6dde2285ffe5ed79bee73f9941707d1173aa94a9db0300845b0f",
+    "evaluation_registry/phase21_rag_status.json": "2b6592192a2752118ff97f3590f4665728799e2386112a30228c6b1ce3de1f85",
+    "evaluation_registry/phase21_report_status.json": "275d414db968d7af6b54336486ea7ffd7602a77765171a1f4ecb8332d586430c"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "System evidence flow and current gates"
+}

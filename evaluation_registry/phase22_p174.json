@@ -1,0 +1,466 @@
+{
+  "blocker": null,
+  "metrics": "SEE_MATCHED_PAIRS",
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "readiness": {
+    "acceptance_criteria": [
+      "The deliverable for 'Graph-Augmentation Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+      "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+    ],
+    "blocker": null,
+    "future_conditions": [],
+    "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+    "required_future_artifact": null,
+    "state": "READY_CANONICAL_ABLATION",
+    "task_id": "P174",
+    "title": "Graph-Augmentation Ablation"
+  },
+  "required_future_artifact": null,
+  "results": [
+    {
+      "ablation_id": "P174-causal_augmentation",
+      "adjusted_p": null,
+      "augmentation_audit": {
+        "added_edges": 0,
+        "added_nodes": 0,
+        "augmentation": "relation_masking",
+        "changed_relation_values": null,
+        "changed_relation_values_status": "NOT_INSTRUMENTED",
+        "mechanism": "ephemeral relation-feature masking; raw topology unchanged",
+        "removed_edges": 0,
+        "removed_nodes": 0,
+        "scope": "train_only",
+        "source": "src/cetra_aml/augmentation/rare_event.py:413",
+        "synthetic_records": 0
+      },
+      "ci": null,
+      "comparison": {
+        "changed_keys": [
+          "sampling_strategy"
+        ],
+        "component": "train-only relation masking",
+        "id": "P174-causal_augmentation",
+        "kind": "COMPONENT_ABLATION",
+        "parent": "causal_augmentation_off",
+        "priority": "PRIMARY",
+        "task": "P174",
+        "variant": "causal_augmentation"
+      },
+      "component_value": "UNSTABLE",
+      "dataset": "amlsim",
+      "delta_summary": {
+        "maximum": 0.0012777584513484208,
+        "mean": 0.0006340435806529654,
+        "median": 0.0007081818328352751,
+        "minimum": -0.00013071256705093903,
+        "std": 0.0005429524858731329
+      },
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+      ],
+      "pairs": [
+        {
+          "delta": {
+            "brier": 8.783136832895763e-08,
+            "ece_10_equal_width": -2.352837158168695e-06,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.0012777584513484208,
+            "mcc": null,
+            "predicted_positive_count": 0,
+            "roc_auc": 1.7148412257861345e-05
+          },
+          "parameter_delta": 0,
+          "parent_device": "cuda",
+          "parent_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.00135193512386623,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 4.199312453461953e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.345509936361688,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.986904603108673,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "parent_prediction": {
+            "path": "artifacts/phase22/phase22-f31057d5c392b8950565/predictions.npz",
+            "sha256": "efc81b8478917813076fe178395b5ed864329d586e91c02417986c6009ff9d48"
+          },
+          "parent_run": "phase22-f31057d5c392b8950565",
+          "seed": 13,
+          "shared_config_fingerprint": "d34b73ae235f0f3781766d351ef1313de9b4de2e762ccfecaa4364a1632b99ea",
+          "shared_evaluation_artifact": {
+            "path": "src/cetra_aml/evaluation/phase21/metrics.py",
+            "sha256": "bcd30facb5fbf8d89cf518e3b9fd91ee2dc108d989835387de49130651231971"
+          },
+          "shared_split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "subgraph_delta": null,
+          "training_seconds_delta": 3.274250199989183,
+          "variant_device": "cuda",
+          "variant_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.001352022955234559,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.9640287376450836e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.3467876948130364,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869217515209309,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "variant_prediction": {
+            "path": "artifacts/phase22/phase22-9df5b9e943abc76dc2a8/predictions.npz",
+            "sha256": "b6da69259c95f4d68080fc3dcdfdf4f51a9b0fc61f771f9d21cab014275770c4"
+          },
+          "variant_run": "phase22-9df5b9e943abc76dc2a8"
+        },
+        {
+          "delta": {
+            "brier": -1.9524064140321457e-07,
+            "ece_10_equal_width": 6.227381390484007e-07,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": -0.00013071256705093903,
+            "mcc": null,
+            "predicted_positive_count": 0,
+            "roc_auc": 9.532983172078069e-06
+          },
+          "parameter_delta": 0,
+          "parent_device": "cuda",
+          "parent_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013520820743416289,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.8854703712340845e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.345989462544552,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869012062985771,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "parent_prediction": {
+            "path": "artifacts/phase22/phase22-fb39aac0f6f333b9e12c/predictions.npz",
+            "sha256": "8bffe5bc8ec07bf5427c9b73080ed499eb7f44aabdfb78eff83735fead5974c3"
+          },
+          "parent_run": "phase22-fb39aac0f6f333b9e12c",
+          "seed": 29,
+          "shared_config_fingerprint": "d34b73ae235f0f3781766d351ef1313de9b4de2e762ccfecaa4364a1632b99ea",
+          "shared_evaluation_artifact": {
+            "path": "src/cetra_aml/evaluation/phase21/metrics.py",
+            "sha256": "bcd30facb5fbf8d89cf518e3b9fd91ee2dc108d989835387de49130651231971"
+          },
+          "shared_split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "subgraph_delta": null,
+          "training_seconds_delta": 5.925266000005649,
+          "variant_device": "cuda",
+          "variant_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013518868337002257,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.9477441851389246e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.34585874997750105,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869107392817492,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "variant_prediction": {
+            "path": "artifacts/phase22/phase22-b7ed0a62c52b64973177/predictions.npz",
+            "sha256": "21f34fe3d987008699e3ab3f7243464333287ec580e02d9683fb849dec979cab"
+          },
+          "variant_run": "phase22-b7ed0a62c52b64973177"
+        },
+        {
+          "delta": {
+            "brier": -7.342723413019184e-09,
+            "ece_10_equal_width": -5.0188429677662e-07,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.0003630699071933696,
+            "mcc": null,
+            "predicted_positive_count": 0,
+            "roc_auc": 3.486295953181173e-05
+          },
+          "parameter_delta": 0,
+          "parent_device": "cuda",
+          "parent_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013521771402137416,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.522179927046556e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.3474596209139916,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.986874387934998,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "parent_prediction": {
+            "path": "artifacts/phase22/phase22-53fab967f7decb547398/predictions.npz",
+            "sha256": "8b47c4266b345fdf59df9d8667a5194e334b82420d2077910c82762e56a7fd56"
+          },
+          "parent_run": "phase22-53fab967f7decb547398",
+          "seed": 42,
+          "shared_config_fingerprint": "d34b73ae235f0f3781766d351ef1313de9b4de2e762ccfecaa4364a1632b99ea",
+          "shared_evaluation_artifact": {
+            "path": "src/cetra_aml/evaluation/phase21/metrics.py",
+            "sha256": "bcd30facb5fbf8d89cf518e3b9fd91ee2dc108d989835387de49130651231971"
+          },
+          "shared_split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "subgraph_delta": null,
+          "training_seconds_delta": null,
+          "variant_device": "cpu",
+          "variant_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013521697974903286,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.471991497368894e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.34782269082118494,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869092508945299,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "variant_prediction": {
+            "path": "artifacts/phase22/phase22-49c01d939445741229a1/predictions.npz",
+            "sha256": "19e0e574886d98954b19774598dcf59f7107a403520380c1aef64d20fe8d80b6"
+          },
+          "variant_run": "phase22-49c01d939445741229a1"
+        },
+        {
+          "delta": {
+            "brier": -9.941301030102177e-08,
+            "ece_10_equal_width": 2.914755523090182e-06,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.0009519202789387005,
+            "mcc": null,
+            "predicted_positive_count": 0,
+            "roc_auc": -7.221873937590662e-05
+          },
+          "parameter_delta": 0,
+          "parent_device": "cuda",
+          "parent_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.001351862493164449,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.638133203582748e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.34566886328557705,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.986974548176775,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "parent_prediction": {
+            "path": "artifacts/phase22/phase22-153e671b45a9f6399a0e/predictions.npz",
+            "sha256": "ff0b007526096b11e8e038493b6da3d125ea28340087604c82b4c82dbc08012e"
+          },
+          "parent_run": "phase22-153e671b45a9f6399a0e",
+          "seed": 71,
+          "shared_config_fingerprint": "d34b73ae235f0f3781766d351ef1313de9b4de2e762ccfecaa4364a1632b99ea",
+          "shared_evaluation_artifact": {
+            "path": "src/cetra_aml/evaluation/phase21/metrics.py",
+            "sha256": "bcd30facb5fbf8d89cf518e3b9fd91ee2dc108d989835387de49130651231971"
+          },
+          "shared_split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "subgraph_delta": null,
+          "training_seconds_delta": 4.303121899982216,
+          "variant_device": "cuda",
+          "variant_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.001351763080154148,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.929608755891766e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.34662078356451576,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869023294373991,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "variant_prediction": {
+            "path": "artifacts/phase22/phase22-75088370bcb567cea152/predictions.npz",
+            "sha256": "4cdad28861002152965720e6a90fca88dfb41695647184cb7213d15b1ecf4a86"
+          },
+          "variant_run": "phase22-75088370bcb567cea152"
+        },
+        {
+          "delta": {
+            "brier": 2.1761684460973492e-07,
+            "ece_10_equal_width": -4.008579531541469e-06,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.0007081818328352751,
+            "mcc": null,
+            "predicted_positive_count": 0,
+            "roc_auc": 2.6443983971669027e-05
+          },
+          "parameter_delta": 0,
+          "parent_device": "cuda",
+          "parent_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013519115013039217,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.856004056625151e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.3458638543355987,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9868969328923276,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "parent_prediction": {
+            "path": "artifacts/phase22/phase22-90a893e64880b86570f1/predictions.npz",
+            "sha256": "773f2b61638511b194a40d9f8fd24d3d160d174dbc74b793bbb8acd5c15b7327"
+          },
+          "parent_run": "phase22-90a893e64880b86570f1",
+          "seed": 101,
+          "shared_config_fingerprint": "d34b73ae235f0f3781766d351ef1313de9b4de2e762ccfecaa4364a1632b99ea",
+          "shared_evaluation_artifact": {
+            "path": "src/cetra_aml/evaluation/phase21/metrics.py",
+            "sha256": "bcd30facb5fbf8d89cf518e3b9fd91ee2dc108d989835387de49130651231971"
+          },
+          "shared_split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "subgraph_delta": null,
+          "training_seconds_delta": 5.296433099982096,
+          "variant_device": "cuda",
+          "variant_metrics": {
+            "actual_positive_count": 274,
+            "brier": 0.0013521291181485314,
+            "confusion_matrix": {
+              "fn": 274,
+              "fp": 0,
+              "tn": 199844,
+              "tp": 0
+            },
+            "ece_10_equal_width": 3.4551461034710044e-05,
+            "illicit_f1": 0.0,
+            "illicit_pr_auc": 0.34657203616843396,
+            "mcc": null,
+            "precision": null,
+            "predicted_positive_count": 0,
+            "prevalence": 0.0013691921766157966,
+            "recall": 0.0,
+            "roc_auc": 0.9869233768762993,
+            "sample_count": 200118,
+            "threshold": 0.5,
+            "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+          },
+          "variant_prediction": {
+            "path": "artifacts/phase22/phase22-67c4e6f51696ffc31ba0/predictions.npz",
+            "sha256": "6a68702bfa8c19731c7a7e47ef199cdb1281e0cc414ce2d5879961ee0c86bee5"
+          },
+          "variant_run": "phase22-67c4e6f51696ffc31ba0"
+        }
+      ],
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "raw_p": null,
+      "schema_version": "1.0.0",
+      "statistical_status": "WITHHELD_NO_VALIDATED_AMLSIM_DEPENDENCE_GROUPS",
+      "status": "VALID",
+      "target_unit": "transaction",
+      "task_id": "P174"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "status": "VALID",
+  "task_id": "P174"
+}

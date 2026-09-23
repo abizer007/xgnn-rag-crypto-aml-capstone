@@ -1,0 +1,344 @@
+{
+  "figures": [
+    {
+      "artifact_id": "fig_five_seed_elliptic",
+      "claim_bindings": [
+        "C21-1",
+        "C21-2"
+      ],
+      "data": "publication/data/fig_five_seed_elliptic.json",
+      "fingerprint": "8354ecb1ab6e1a4e8adcd30dc8a64c154d74f8c71d639be3f0513453e537ab30",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_five_seed_elliptic.csv": "22b6d0e9d2e3b5742d13ccce9f4c027ae405a8047aff9a52b25049b57da2d908",
+        "publication/data/fig_five_seed_elliptic.json": "8354ecb1ab6e1a4e8adcd30dc8a64c154d74f8c71d639be3f0513453e537ab30",
+        "publication/figures/fig_five_seed_elliptic.png": "052a4835c135cfab83764cc79a9bcab442b3b7526f941c56018b2e8e7d41dfd6",
+        "publication/figures/fig_five_seed_elliptic.svg": "56c0aef8ef497e4c903fc7799861b8bc07cbf7fb3060a196023ba987c6bebbb6"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Split: elliptic_temporal_v1.",
+      "sources": {
+        "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Five-seed AP / elliptic"
+    },
+    {
+      "artifact_id": "fig_five_seed_ethereum_fraud",
+      "claim_bindings": [
+        "C21-1",
+        "C21-2"
+      ],
+      "data": "publication/data/fig_five_seed_ethereum_fraud.json",
+      "fingerprint": "2f6fac5b34f40217975154b497761427a8c16974db82f1747b0e0005fb247877",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_five_seed_ethereum_fraud.csv": "c6dcfdff61b7c8b82c741e7a14d54e1c85a6e327bf2a40b36be04012bc45a836",
+        "publication/data/fig_five_seed_ethereum_fraud.json": "2f6fac5b34f40217975154b497761427a8c16974db82f1747b0e0005fb247877",
+        "publication/figures/fig_five_seed_ethereum_fraud.png": "a300b824e2406612b411f1b66e4834da1016f2b7d008a87b3176c5ce02f95310",
+        "publication/figures/fig_five_seed_ethereum_fraud.svg": "ba34c5f6849c6e6dba5b8ec30de6a428114036a8d5ba80ce96937840ac2320a3"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Split: ethereum_fraud_stratified_address_v1.",
+      "sources": {
+        "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Five-seed AP / ethereum_fraud"
+    },
+    {
+      "artifact_id": "fig_temporal_elliptic",
+      "claim_bindings": [],
+      "data": "publication/data/fig_temporal_elliptic.json",
+      "fingerprint": "d1989c1e5a99048581eb98059ab5dd5d4c70ddaa3510ac35903efca20d0132ec",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_temporal_elliptic.csv": "7b5fdb2db296fdda0138c5c4ba16a1f6017f0ba0a1fcc939d941aef68362c8a9",
+        "publication/data/fig_temporal_elliptic.json": "d1989c1e5a99048581eb98059ab5dd5d4c70ddaa3510ac35903efca20d0132ec",
+        "publication/figures/fig_temporal_elliptic.png": "53f93d5c26c872ee9ab99668a69e6bf2b1d6f433198442bac842b669ec877f54",
+        "publication/figures/fig_temporal_elliptic.svg": "eb1e7f0b7abc78f782d8af19cf36e936df57607773ba5121540e9fa559bb1a03"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Open squares: random split; filled circles: temporal split. Different evaluation populations; descriptive comparison, not causal. REAL_BITCOIN",
+      "sources": {
+        "evaluation_registry/phase21_temporal_results.json": "e6963fea067f404ba22bcab9f11f680921542e2846592fe83da61702ede90b6b"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Random / temporal AP: elliptic"
+    },
+    {
+      "artifact_id": "fig_temporal_amlsim",
+      "claim_bindings": [],
+      "data": "publication/data/fig_temporal_amlsim.json",
+      "fingerprint": "87b15e0e222cf43c2ece8a10def6d02ffde0442ca1ab498113411a8a2256bbea",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_temporal_amlsim.csv": "1e50ed1852bab27804507943fb571b885f89a9108ce13061afbf475e1aa57e11",
+        "publication/data/fig_temporal_amlsim.json": "87b15e0e222cf43c2ece8a10def6d02ffde0442ca1ab498113411a8a2256bbea",
+        "publication/figures/fig_temporal_amlsim.png": "4c2440c308751e85a83ba6a2f7c61d8cff17c3770bd2102b573d2d69222dd6c4",
+        "publication/figures/fig_temporal_amlsim.svg": "bc1a3832ffaa36bc2ceafaee1a71a029c98424db26792dc545eed58c63a10dbd"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Open squares: random split; filled circles: temporal split. Different evaluation populations; descriptive comparison, not causal. CONTROLLED_SYNTHETIC",
+      "sources": {
+        "evaluation_registry/phase21_temporal_results.json": "e6963fea067f404ba22bcab9f11f680921542e2846592fe83da61702ede90b6b"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Random / temporal AP: amlsim"
+    },
+    {
+      "artifact_id": "fig_component_deltas",
+      "claim_bindings": [
+        "C22-P169-gat",
+        "C22-P169-gin",
+        "C22-P169-graphsage",
+        "C22-P169-skip_gcn",
+        "C22-P170-no_temporal_channel",
+        "C22-P171-pretrained",
+        "C22-P173-weighted_bce",
+        "C22-P174-causal_augmentation",
+        "C22-P175-no_subgraph_bce"
+      ],
+      "data": "publication/data/fig_component_deltas.json",
+      "fingerprint": "c19c1722a955c9c4dcc755d0d576e085e5bbd972443c21c0c4d898df44f3e9dd",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_component_deltas.csv": "13ad59e7d5c1cb5f1f2f9609c7ce5a45904d8f4b3983589892fadd1935c002b1",
+        "publication/data/fig_component_deltas.json": "c19c1722a955c9c4dcc755d0d576e085e5bbd972443c21c0c4d898df44f3e9dd",
+        "publication/figures/fig_component_deltas.png": "20266489e95c46c1e2b4d673e4c87ada44becfc90bea8992011c1afac913060a",
+        "publication/figures/fig_component_deltas.svg": "58e5d8d7e0aa82190859366c73d36f21dac1b4727ee5e3ea962c329dd601f4a3"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "CONTROLLED_SYNTHETIC. Whiskers are seed SD, not CI. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split: amlsim_temporal_v1.",
+      "sources": {
+        "evaluation_registry/phase22_p169.json": "0941478a678e29442dd91ac674f102e1882feb05ad9077320c94a39493337da4",
+        "evaluation_registry/phase22_p170.json": "a16ac9d1e097bd428f6c99d503a536085b5505664a3bac2a80281a0ae2d5000e",
+        "evaluation_registry/phase22_p171.json": "2e172de2dd0a73b5c8fde381e54aa128e2520fc76b005eb87d92a6bb09123751",
+        "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0",
+        "evaluation_registry/phase22_p174.json": "c93258717e347c44e29059a34e31fc1086b735f0cdc42361f127b90a636c6689",
+        "evaluation_registry/phase22_p175.json": "02634b7b27eac23202befad8bec3adf9bd66a2ab5e474a079b51d6fe6db8b6a1",
+        "evaluation_registry/research_claims_phase22.yaml": "7bf5c399bc14aa79627a6d07d05dbc9ecb5f0ffb9d84a643d6c4e094446f570e"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Variant minus parent AP / AMLSim"
+    },
+    {
+      "artifact_id": "fig_architecture",
+      "claim_bindings": [],
+      "data": "publication/data/fig_architecture.json",
+      "fingerprint": "d5bfb4a673c2baa4b2ebf53885ce26e1e42dffe86f78e68f2cfbc400a571b9f9",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_architecture.csv": "8135c1c6a7cf0e46710a8f0a575ee54d6fcb593f29cc0a36aaaf3a164bb20647",
+        "publication/data/fig_architecture.json": "d5bfb4a673c2baa4b2ebf53885ce26e1e42dffe86f78e68f2cfbc400a571b9f9",
+        "publication/figures/fig_architecture.png": "ca5af2fe2f3d93daeca4077ab1833ffde56fb1dd022ec5e436965e4b5dda2513",
+        "publication/figures/fig_architecture.svg": "cefdc27708ddb456e9c93b73e0fc8c739a2ea193bb996db42852fc7417231643"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "CONTROLLED_SYNTHETIC. Points = mean AP; whiskers = seed SD, not CI. No universal GNN claim. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split: amlsim_temporal_v1.",
+      "sources": {
+        "evaluation_registry/phase22_seed_results.json": "0a47f2a81b7feb365f51a18234dd6c9084432db3301f8ea38c04ffb745c2a84b"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Architecture benchmark / AMLSim"
+    },
+    {
+      "artifact_id": "fig_imbalance",
+      "claim_bindings": [
+        "C22-P173-weighted_bce"
+      ],
+      "data": "publication/data/fig_imbalance.json",
+      "fingerprint": "e84adf3ac40b783b68ca52c2dd25eeaa06de6b7ed54dc935d4ca5e51c7ad1321",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_imbalance.csv": "300d396d721ae59bb770f36d34c30bead3ec112f9453ad8c7c6a1d4eb33620ed",
+        "publication/data/fig_imbalance.json": "e84adf3ac40b783b68ca52c2dd25eeaa06de6b7ed54dc935d4ca5e51c7ad1321",
+        "publication/figures/fig_imbalance.png": "6a79147f35fd2c93907915c9724388fb844203f65f1dae4b3eeb74c720ba3589",
+        "publication/figures/fig_imbalance.svg": "779f2e95e719e6c5cdc714979c0bc4352ca2c3d1d76f317dcff4ec2585ab977b"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "CONTROLLED_SYNTHETIC; fixed historical Phase7 backbone, not independently pretrained backbones. Historical test exposure. Open squares: off; filled circles: on. Transaction task; split: amlsim_temporal_v1.",
+      "sources": {
+        "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Weighted BCE off / on: AMLSim"
+    },
+    {
+      "artifact_id": "fig_calibration",
+      "claim_bindings": [],
+      "data": "publication/data/fig_calibration.json",
+      "fingerprint": "daa76d35d30a8c328e93295f6033da426229dadb40012f87135b9069f67ed8f3",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_calibration.csv": "c21eb95e5c75c06b85d342f69b539f3b141b743055389f79a31392641b96959f",
+        "publication/data/fig_calibration.json": "daa76d35d30a8c328e93295f6033da426229dadb40012f87135b9069f67ed8f3",
+        "publication/figures/fig_calibration.png": "9dc48b4dd2fd6690427a5288a9c5faf034d2096a630685ca5dcec2e547db30ce",
+        "publication/figures/fig_calibration.svg": "f0502e67d6273c0b2bcb1db6a5f0c1868cac525a8c9cc060825c70cfefb54e0e"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "No calibration bins reconstructed. Open squares: raw; filled circles: calibrated. Brier and ECE are distinct metrics; lower is better.",
+      "sources": {
+        "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Aggregate Brier / ECE before and after"
+    },
+    {
+      "artifact_id": "fig_blocker_map",
+      "claim_bindings": [
+        "C21-4",
+        "C21-5",
+        "C22-P172",
+        "C22-P176",
+        "C22-P177",
+        "C22-P178",
+        "C22-P180",
+        "C22-P181",
+        "C22-P182",
+        "C22-P183",
+        "C22-P184"
+      ],
+      "data": "publication/data/fig_blocker_map.json",
+      "fingerprint": "42bdb94f2eb7aeb6728a48ec0d8d25604df96710b574a04ca451fca3a85969bd",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_blocker_map.csv": "29aaaf941c4833d3d5ec97b9aa16302808d5f2113d89b0e5edacbbed2e772efb",
+        "publication/data/fig_blocker_map.json": "42bdb94f2eb7aeb6728a48ec0d8d25604df96710b574a04ca451fca3a85969bd",
+        "publication/figures/fig_blocker_map.png": "54de94230bf85de3a18bd371f9885bbec9e6e1e9e127c409edc96e6952fc9ba5",
+        "publication/figures/fig_blocker_map.svg": "0bcf2639892549c62230510f70425f4eae07b5ee8540c46d00add8b922393c12"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Status diagram; unavailable performance is never a zero bar.",
+      "sources": {
+        "evaluation_registry/phase21_cross_chain_results.json": "215bd284c14217b16f2cebeb89dfb5efe8c56a8b0f345668a785ec623777b439",
+        "evaluation_registry/phase21_cross_dataset_results.json": "215bd284c14217b16f2cebeb89dfb5efe8c56a8b0f345668a785ec623777b439",
+        "evaluation_registry/phase21_inductive_results.json": "a8575831e349c6eafaa0616e2d993b50a8e1dd14ecd6c56a03732e2344599a81",
+        "evaluation_registry/phase21_rag_status.json": "2b6592192a2752118ff97f3590f4665728799e2386112a30228c6b1ce3de1f85",
+        "evaluation_registry/phase21_report_status.json": "275d414db968d7af6b54336486ea7ffd7602a77765171a1f4ecb8332d586430c",
+        "evaluation_registry/phase22_p172.json": "400214b90d3555e26ec2e23f012798eec913f974668d8072250ea5734e2d1ad4",
+        "evaluation_registry/phase22_p176.json": "b6c5dc3d1e08016d9c9d146ee40d96b571821d3bee7357c38a1d8cbd9a202710",
+        "evaluation_registry/phase22_p177.json": "fbaccf2b9c244cb99c3ae8937f3236a8fc904862afd53d7730e623bacae8c5d4",
+        "evaluation_registry/phase22_p178.json": "aa2a54f1c891042717f05c2ee6bdd7c9937998d1c53733868eaf4d3652bf8252",
+        "evaluation_registry/phase22_p180.json": "f78c754492b98974d52ce5a32bb09d7e4dc786dfe980dbd6277cb52ec3def996",
+        "evaluation_registry/phase22_p181.json": "05fdaa92b8e31c84ff1e9943b0ee3047828b498466972106f99d43b63f6665b8",
+        "evaluation_registry/phase22_p182.json": "81beb832736eb1d94b98956c149d8e5f75782c4b8821a70a34625af3f4309e69",
+        "evaluation_registry/phase22_p183.json": "190654ec9c63c5d4f4efdc26da0d8b17763e080e321f7e0130d87b688c9e710f",
+        "evaluation_registry/phase22_p184.json": "ac90943483a76a3472bc9989d323258a493960d1dbc00469f9833a031b8b74e9"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "Scientific prerequisites: current blockers"
+    },
+    {
+      "artifact_id": "fig_evidence_flow",
+      "claim_bindings": [
+        "C21-4"
+      ],
+      "data": "publication/data/fig_evidence_flow.json",
+      "fingerprint": "62955246bfb76503dd5f198f40502047f53230efac027660fe47541f4bfdca18",
+      "generator_config": {
+        "backend": "SVG_Pillow",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "figure",
+      "outputs": {
+        "publication/data/fig_evidence_flow.csv": "68c3741ce9758e8ad74e67d110aeec6f023af53fa9b07b34cab564f8da2f0c42",
+        "publication/data/fig_evidence_flow.json": "62955246bfb76503dd5f198f40502047f53230efac027660fe47541f4bfdca18",
+        "publication/figures/fig_evidence_flow.png": "f5462c75b541e54a23b8b6b6d836f41461d469d02c2957510cb4b657b4d16e4e",
+        "publication/figures/fig_evidence_flow.svg": "2221e17c50ffd825120870384c32462c811c25852a5e713fe1969674dcd79d9b"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Architecture schematic, not performance. Source-scoped status: dataset row uses Elliptic preparation; dashboard row uses P138 presentation. Retrieval and real reports remain scientifically blocked. No stage certifies downstream scientific completeness.",
+      "sources": {
+        "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc",
+        "evaluation_registry/phase17_evidence.json": "d478d46059918e4b45d53726c0a3e94ee962a9a81c005dc45e7170f4db7b7136",
+        "evaluation_registry/phase19_evidence.json": "32f932c2806d2f1e1b09053731fa0e928aff87350e742f152f11ac1ebe9edb97",
+        "evaluation_registry/phase20_evidence.json": "dd1bc8bbd40b2a4a4e9d53c45a239c9eb76cdabe65cdb1b3af898ac449707384",
+        "evaluation_registry/phase21_explanation_results.json": "17392b86b58394d49a65bf4b78d653a277b67c15e00b6dba6b82e03d238b8e9f",
+        "evaluation_registry/phase21_governance_results.json": "4afa6d83cc0cb8d264c427078753093b8dfb33b986e1362327d7ee70d21954a1",
+        "evaluation_registry/phase21_predictive_results.json": "df5ffbe4494d6dde2285ffe5ed79bee73f9941707d1173aa94a9db0300845b0f",
+        "evaluation_registry/phase21_rag_status.json": "2b6592192a2752118ff97f3590f4665728799e2386112a30228c6b1ce3de1f85",
+        "evaluation_registry/phase21_report_status.json": "275d414db968d7af6b54336486ea7ffd7602a77765171a1f4ecb8332d586430c"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P187",
+      "title": "System evidence flow and current gates"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

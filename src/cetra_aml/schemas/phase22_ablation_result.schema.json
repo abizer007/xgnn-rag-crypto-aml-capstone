@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase22_ablation_result/1.0.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "task_id",
+    "ablation_id",
+    "protocol_fingerprint",
+    "dataset",
+    "target_unit",
+    "comparison",
+    "status",
+    "pairs",
+    "delta_summary",
+    "statistical_status",
+    "ci",
+    "raw_p",
+    "adjusted_p",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "task_id": {
+      "pattern": "^P(16[9]|17[0-9]|18[0-5])$"
+    },
+    "protocol_fingerprint": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "status": {
+      "enum": [
+        "VALID",
+        "PARTIAL"
+      ]
+    },
+    "pairs": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": [
+          "seed",
+          "parent_run",
+          "variant_run",
+          "shared_config_fingerprint",
+          "shared_split_fingerprint",
+          "parent_prediction",
+          "variant_prediction",
+          "delta"
+        ],
+        "properties": {
+          "seed": {
+            "enum": [
+              13,
+              29,
+              42,
+              71,
+              101
+            ]
+          },
+          "delta": {
+            "type": "object"
+          },
+          "parent_prediction": {
+            "$ref": "#/$defs/binding"
+          },
+          "variant_prediction": {
+            "$ref": "#/$defs/binding"
+          }
+        }
+      }
+    },
+    "ci": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "raw_p": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "adjusted_p": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "binding": {
+      "type": "object",
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "VALID"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "pairs": {
+            "minItems": 5
+          }
+        }
+      }
+    }
+  ]
+}

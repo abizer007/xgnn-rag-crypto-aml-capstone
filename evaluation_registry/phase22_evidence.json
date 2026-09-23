@@ -1,0 +1,62 @@
+{
+  "core_ablation_ready": false,
+  "core_blockers": [
+    "P170 direct temporal fusion contribution only",
+    "P175 subgraph BCE contribution only",
+    "P178 exact motif-consistency objective unmapped"
+  ],
+  "core_publication_artifact_ready": true,
+  "cpu_runs": 10,
+  "cuda_runs": 60,
+  "decision": "ABLATION-PATH-2 \u2014 PARTIAL_CORE_ABLATIONS_COMPONENT_OR_DATA_BLOCKED",
+  "executed_matrix_ready": true,
+  "failed_runs": 0,
+  "full_project_scientific_ready": false,
+  "gpu_hours": null,
+  "inference_scope": "new measured inference only; historical score reuse inference not remeasured",
+  "inference_seconds": 16.022019099938916,
+  "ledger": {
+    "PARTIAL": 4,
+    "complete": 105,
+    "partial": 55,
+    "planned": 36
+  },
+  "new_fits": 60,
+  "new_pretraining_stages": 4,
+  "ooms": 0,
+  "phase23_executed": false,
+  "pretraining_seconds": 34.445321600011084,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "reused_fits": 10,
+  "schema_version": "1.0.0",
+  "scientific_ready": false,
+  "seeds": [
+    13,
+    29,
+    42,
+    71,
+    101
+  ],
+  "statistical_blocker": "NO_VALIDATED_AMLSIM_DEPENDENCE_GROUPS",
+  "statistical_ready": false,
+  "task_statuses": {
+    "P169": "complete",
+    "P170": "partial",
+    "P171": "complete",
+    "P172": "partial",
+    "P173": "complete",
+    "P174": "complete",
+    "P175": "partial",
+    "P176": "partial",
+    "P177": "partial",
+    "P178": "partial",
+    "P179": "complete",
+    "P180": "partial",
+    "P181": "partial",
+    "P182": "partial",
+    "P183": "partial",
+    "P184": "partial",
+    "P185": "complete"
+  },
+  "training_seconds": 747.2851686000067
+}

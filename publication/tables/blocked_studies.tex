@@ -1,0 +1,21 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{llllllll}
+task & status & blocker & AP\_delta & evidence\_class & required\_missing\_evidence & upstream & component \\
+\hline
+\endhead
+P155 & NOT\_EVALUABLE & NOT\_EVALUABLE\_VALID\_SPLIT\_UNAVAILABLE & N/A & NOT\_EVALUABLE & Verified split/feature-target mapping & dataset/split contracts & N/A \\
+P157 & NOT\_EVALUABLE & TRANSFER\_NOT\_EVALUABLE\_FEATURE\_SEMANTICS & N/A & NOT\_EVALUABLE & Verified split/feature-target mapping & dataset/split contracts & N/A \\
+P158 & NOT\_EVALUABLE & TRANSFER\_NOT\_EVALUABLE\_FEATURE\_SEMANTICS & N/A & NOT\_EVALUABLE & Verified split/feature-target mapping & dataset/split contracts & N/A \\
+P160 & BLOCKED\_UPSTREAM & DEPENDENCY\_BLOCKED\_PHASE16 & N/A & BLOCKED\_UPSTREAM & [   "frozen\_completed\_human\_qrels",   "selected\_retriever",   "final\_phase16\_metrics",   "query\_family\_results",   "sensitivity\_results" ] & Phase16 & N/A \\
+P161 & BLOCKED\_UPSTREAM & DEPENDENCY\_BLOCKED\_PHASE17\_PHASE18 & N/A & BLOCKED\_UPSTREAM & Real reports and blinded human semantic-support evaluation & Phase17/18 & N/A \\
+P172 & NOT\_EVALUABLE\_COMPONENT\_ABSENT & NO\_REGISTERED\_SEMANTIC\_KNN\_CHANNEL & N/A & BLOCKED\_UPSTREAM & registered train-only semantic-view model & component contract & KNN Semantic-View Ablation \\
+P176 & DEPENDENCY\_BLOCKED & INTRINSIC\_EXPLANATION\_UNAVAILABLE & N/A & BLOCKED\_UPSTREAM & same-model intrinsic masks and matched post-hoc explanations & component contract & Post-Hoc-versus-Intrinsic Explanation Ablation \\
+P177 & NOT\_EVALUABLE\_COMPONENT\_ABSENT & NO\_REGISTERED\_EXPLANATION\_STABILITY\_LOSS & N/A & BLOCKED\_UPSTREAM & registered explanation stability objective & component contract & Explanation-Stability-Loss Ablation \\
+P178 & READY\_FRAMEWORK\_ONLY & MOTIF\_CONSISTENCY\_CONTRACT\_UNRESOLVED & N/A & BLOCKED\_UPSTREAM & explicit scientific mapping of P178 to an existing objective; cross-scale is probability consistency, not motif consistency & component contract & Motif-Consistency-Loss Ablation \\
+P180 & DEPENDENCY\_BLOCKED & PHASE16\_HUMAN\_JUDGMENTS\_REQUIRED & N/A & BLOCKED\_UPSTREAM & completed frozen human qrels and final retriever selection & Phase16 & Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation \\
+P181 & DEPENDENCY\_BLOCKED & PHASE16\_HUMAN\_JUDGMENTS\_REQUIRED & N/A & BLOCKED\_UPSTREAM & completed frozen human qrels and final retriever selection & Phase16 & Dense-versus-Lexical-versus-Hybrid Retrieval Ablation \\
+P182 & DEPENDENCY\_BLOCKED & PHASE16\_HUMAN\_JUDGMENTS\_REQUIRED & N/A & BLOCKED\_UPSTREAM & completed frozen human qrels and final retriever selection & Phase16 & Reranker Ablation \\
+P183 & DEPENDENCY\_BLOCKED & PHASE17\_PHASE18\_REAL\_REPORTS\_UNAVAILABLE & N/A & BLOCKED\_UPSTREAM & real paired reports and blinded human assessment & Phase17/18 & RAG-versus-No-RAG Report Ablation \\
+P184 & DEPENDENCY\_BLOCKED & PHASE16\_HUMAN\_JUDGMENTS\_REQUIRED & N/A & BLOCKED\_UPSTREAM & completed frozen human qrels and final retriever selection & Phase16 & Knowledge-Corpus Source Ablation \\
+\end{longtable}
+% Missing scientific prerequisites are not zero-performance results. No retrieval/report score bars.

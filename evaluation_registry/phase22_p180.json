@@ -1,0 +1,26 @@
+{
+  "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+  "metrics": null,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "readiness": {
+    "acceptance_criteria": [
+      "The deliverable for 'Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+      "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+    ],
+    "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+    "future_conditions": [
+      "P094",
+      "P097"
+    ],
+    "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+    "required_future_artifact": "completed frozen human qrels and final retriever selection",
+    "state": "DEPENDENCY_BLOCKED",
+    "task_id": "P180",
+    "title": "Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation"
+  },
+  "required_future_artifact": "completed frozen human qrels and final retriever selection",
+  "results": [],
+  "schema_version": "1.0.0",
+  "status": "BLOCKED",
+  "task_id": "P180"
+}

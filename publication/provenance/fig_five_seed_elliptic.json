@@ -1,0 +1,395 @@
+{
+  "artifact_id": "fig_five_seed_elliptic",
+  "claim_bindings": [
+    "C21-1",
+    "C21-2"
+  ],
+  "data": "publication/data/fig_five_seed_elliptic.json",
+  "fingerprint": "8354ecb1ab6e1a4e8adcd30dc8a64c154d74f8c71d639be3f0513453e537ab30",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_five_seed_elliptic.csv": "22b6d0e9d2e3b5742d13ccce9f4c027ae405a8047aff9a52b25049b57da2d908",
+    "publication/data/fig_five_seed_elliptic.json": "8354ecb1ab6e1a4e8adcd30dc8a64c154d74f8c71d639be3f0513453e537ab30",
+    "publication/figures/fig_five_seed_elliptic.png": "052a4835c135cfab83764cc79a9bcab442b3b7526f941c56018b2e8e7d41dfd6",
+    "publication/figures/fig_five_seed_elliptic.svg": "56c0aef8ef497e4c903fc7799861b8bc07cbf7fb3060a196023ba987c6bebbb6"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/0/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.0014935524915505405
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/0/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/0/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.538542196478248
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/0/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.5371593119836336
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/0/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.537006534076843
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/0/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.5348613031196721
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/0/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "feature_baseline"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/0/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/0/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/0/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/1/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.051502388391386676
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/1/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/1/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.15194561541113638
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/1/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.0913321277485313
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/1/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.058771975233232486
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/1/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.0470582127756503
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/1/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "gcn"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/1/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/1/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/1/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/2/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.15408048754922987
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/2/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/2/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.39131871318999306
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/2/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.22206380094290626
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/2/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.2083847814490358
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/2/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.06792689119678062
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/2/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "temporal_gnn"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/2/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/2/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/2/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/3/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.20562221899859973
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/3/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/3/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.4446858666021106
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/3/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.2638675198955108
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/3/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.35490905175923626
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/3/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.04130617061208389
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/3/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/3/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/3/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/4/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.07196503641049501
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/4/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/4/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.3355740687597918
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/4/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.23434193008449017
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/4/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.237668906272802
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/4/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.1330988138927242
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/4/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "cetra_rare_adapted"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/4/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/4/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/4/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Split: elliptic_temporal_v1.",
+  "sources": {
+    "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Five-seed AP / elliptic"
+}

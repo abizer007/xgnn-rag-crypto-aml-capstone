@@ -1,0 +1,10 @@
+task,parent,variant,component,priority,kind
+P169,gcn,graphsage,registered GNN architecture,SECONDARY,COMPARATIVE_STUDY
+P169,gcn,gat,registered GNN architecture,SECONDARY,COMPARATIVE_STUDY
+P169,gcn,gin,registered GNN architecture,SECONDARY,COMPARATIVE_STUDY
+P169,gcn,skip_gcn,registered GNN architecture,SECONDARY,COMPARATIVE_STUDY
+P171,scratch,pretrained,NT-Xent encoder initialization,PRIMARY,COMPONENT_ABLATION
+P170,motif_full,no_temporal_channel,temporal fusion channel; causal contexts remain mandatory,PRIMARY,COMPONENT_ABLATION
+P175,motif_full,no_subgraph_bce,subgraph BCE coefficient only; typology and cross-scale supervision retained,SECONDARY,COMPONENT_ABLATION
+P173,weighted_bce_off,weighted_bce,positive-multiplier weighted BCE,PRIMARY,COMPONENT_ABLATION
+P174,causal_augmentation_off,causal_augmentation,train-only relation masking,PRIMARY,COMPONENT_ABLATION

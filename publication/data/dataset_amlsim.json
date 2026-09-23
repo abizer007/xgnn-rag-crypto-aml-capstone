@@ -1,0 +1,640 @@
+{
+  "bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "DOWNLOAD_AVAILABLE"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT_DOWNLOADED_EXAMPLE"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/2/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.AMLSimAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/2/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "AML Sim",
+          "IBM AMLSim"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/2/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_IMPLEMENTATION"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/2/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_3"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/2/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "Official simulator was not cloned or executed; only explicit CETRA contract fixtures are tested."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/2/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "AMLSim"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/2/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/2/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "Suzumura and Kanezashi (2021), AMLSim"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/2/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "Phase21 predictive evidence; see dataset-specific table rows"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/2/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/amlsim.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/2/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Clone IBM/AMLSim, pin a commit, verify dependencies and terms, then execute a tracked configuration."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/2/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "directed synthetic transaction"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/2/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/2/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Configurable; no official simulator scenario was generated locally."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/2/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "account attributes",
+          "transaction attributes",
+          "scenario provenance"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/2/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "synthetic account/transaction graph"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/2/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "amlsim"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/2/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Controlled synthetic typology evidence and out-of-distribution evaluation."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/2/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Synthetic realism",
+          "simulator commit not pinned locally",
+          "generated-data terms pending."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/2/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/2/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "AMLSim"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/2/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "account"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PREPARED"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/2/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://github.com/IBM/AMLSim"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/2/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "generated CSV tables"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_LOCAL_EXAMPLE"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/2/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "amlsim"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/2/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "AML Sim",
+          "IBM AMLSim"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/2/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "TX_AMOUNT"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/2/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "amlsim"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/2/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unspecified simulated currency"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/2/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "AMLSim Example Dataset"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/2/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic financial AML"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/2/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed simulated transfer"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/2/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "ACCOUNT_ID",
+          "CUSTOMER_ID",
+          "TX_ID"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/2/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed account transaction multigraph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/2/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PARTIAL"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/2/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "edge classification",
+          "scenario holdout",
+          "typology holdout",
+          "motif validation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/2/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "edge and scenario"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/2/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "binary with source alert typologies"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/2/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction and alert"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/2/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "conventional financial system"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/2/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Apache-2.0 software; downloaded example-data terms PENDING_VERIFICATION"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/2/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "local data is a Kaggle example rather than a reproducibly pinned simulator run",
+          "synthetic realism"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/2/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "AMLSim"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/2/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction edge"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/2/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "simulated conventional financial network"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/2/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "account"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/2/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "simulated"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/2/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "accounts, transactions, and alerts CSV tables"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/2/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "motif-validation and scenario benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/2/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "amlsim_example_csv"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/2/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "ALERT_ID"
+        ]
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/2/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "account_transaction_edge",
+          "temporal_snapshot"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/2/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "full account-transfer motif library"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/2/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "temporal",
+          "inductive_entity",
+          "group_aware",
+          "typology_held_out",
+          "scenario_held_out"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/2/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "simulator_time",
+          "causal_windows",
+          "inter_arrival",
+          "velocity"
+        ]
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/2/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "integer simulator timestamp"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/2/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "ALERT_TYPE"
+        ]
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_AND_PREPARED_SCHEMA_VALIDATED"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/2/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/2/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/AMLSim/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/2/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "suspicious transaction and source-defined typology analysis"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/2/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "simulator step or generated timestamp"
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/2/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "id": "dataset_amlsim",
+  "note": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Synthetic generator/scenario typologies, not real criminal truth; controlled component/mechanistic studies only. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "rows": [
+    {
+      "access_status": "DOWNLOAD_AVAILABLE",
+      "acquisition_status": "RAW_FILES_PRESENT_DOWNLOADED_EXAMPLE",
+      "adapter_class": "cetra_aml.data.adapters.AMLSimAdapter",
+      "adapter_status": "IMPLEMENTED_FIXTURE_TESTED",
+      "aliases": [
+        "AML Sim",
+        "IBM AMLSim"
+      ],
+      "applicable_models": [
+        "PENDING_PHASE_IMPLEMENTATION"
+      ],
+      "applicable_split_protocols": [
+        "PENDING_PHASE_3"
+      ],
+      "availability_blocker": "Official simulator was not cloned or executed; only explicit CETRA contract fixtures are tested.",
+      "canonical_name": "AMLSim",
+      "checksum_placeholder": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA",
+      "checksum_status": "SHA256_VERIFIED",
+      "citation": "Suzumura and Kanezashi (2021), AMLSim",
+      "compute_risk": "MEDIUM",
+      "current_use": "Phase21 predictive evidence; see dataset-specific table rows",
+      "dataset_card_path": "data_registry/dataset_cards/amlsim.md",
+      "download_method_placeholder": "Clone IBM/AMLSim, pin a commit, verify dependencies and terms, then execute a tracked configuration.",
+      "edge_types": [
+        "directed synthetic transaction"
+      ],
+      "ethical_notes": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "expected_scale": "Configurable; no official simulator scenario was generated locally.",
+      "feature_groups": [
+        "account attributes",
+        "transaction attributes",
+        "scenario provenance"
+      ],
+      "graph_unit": "synthetic account/transaction graph",
+      "id": "amlsim",
+      "intended_project_role": "Controlled synthetic typology evidence and out-of-distribution evaluation.",
+      "known_limitations": [
+        "Synthetic realism",
+        "simulator commit not pinned locally",
+        "generated-data terms pending."
+      ],
+      "label_semantics": "Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output.",
+      "licence_status": "Apache-2.0 software; generated-data terms PENDING_VERIFICATION",
+      "local_folder": "AMLSim",
+      "local_status": "CHECKSUM_VERIFIED",
+      "node_types": [
+        "account"
+      ],
+      "preparation_status": "PREPARED",
+      "primary_source": "https://github.com/IBM/AMLSim",
+      "raw_format": "generated CSV tables",
+      "raw_validation_status": "PASS",
+      "real_data_validation_status": "PASS_LOCAL_EXAMPLE",
+      "redistribution": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved",
+      "role_adapter_identifier": "amlsim",
+      "role_aliases": [
+        "AML Sim",
+        "IBM AMLSim"
+      ],
+      "role_amount_availability": "TX_AMOUNT",
+      "role_canonical_identifier": "amlsim",
+      "role_currency_or_asset": "unspecified simulated currency",
+      "role_display_name": "AMLSim Example Dataset",
+      "role_domain": "synthetic financial AML",
+      "role_edge_meaning": "directed simulated transfer",
+      "role_entity_identifiers": [
+        "ACCOUNT_ID",
+        "CUSTOMER_ID",
+        "TX_ID"
+      ],
+      "role_graph_format": "directed account transaction multigraph",
+      "role_integration_status": "PARTIAL",
+      "role_intended_tasks": [
+        "edge classification",
+        "scenario holdout",
+        "typology holdout",
+        "motif validation"
+      ],
+      "role_label_granularity": "edge and scenario",
+      "role_label_status": "binary with source alert typologies",
+      "role_label_target": "transaction and alert",
+      "role_ledger_model": "conventional financial system",
+      "role_licence_status": "Apache-2.0 software; downloaded example-data terms PENDING_VERIFICATION",
+      "role_limitations": [
+        "local data is a Kaggle example rather than a reproducibly pinned simulator run",
+        "synthetic realism"
+      ],
+      "role_local_folder": "AMLSim",
+      "role_natural_observation_unit": "transaction edge",
+      "role_network": "simulated conventional financial network",
+      "role_node_meaning": "account",
+      "role_origin": "simulated",
+      "role_raw_format": "accounts, transactions, and alerts CSV tables",
+      "role_research_role": "motif-validation and scenario benchmark",
+      "role_schema_identifier": "amlsim_example_csv",
+      "role_subgraph_identifiers": [
+        "ALERT_ID"
+      ],
+      "role_supported_graph_strategies": [
+        "account_transaction_edge",
+        "temporal_snapshot"
+      ],
+      "role_supported_motif_analysis": "full account-transfer motif library",
+      "role_supported_split_strategies": [
+        "stratified_random",
+        "temporal",
+        "inductive_entity",
+        "group_aware",
+        "typology_held_out",
+        "scenario_held_out"
+      ],
+      "role_supported_temporal_features": [
+        "simulator_time",
+        "causal_windows",
+        "inter_arrival",
+        "velocity"
+      ],
+      "role_timestamp_availability": "integer simulator timestamp",
+      "role_typology_or_scenario_labels": [
+        "ALERT_TYPE"
+      ],
+      "schema_status": "RAW_AND_PREPARED_SCHEMA_VALIDATED",
+      "source_status": "SOURCE_VERIFIED",
+      "source_txt_path": "data/AMLSim/Source.txt",
+      "task_type": "suspicious transaction and source-defined typology analysis",
+      "timestamp_semantics": "simulator step or generated timestamp",
+      "unknown_label_policy": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P190",
+  "title": "AMLSim"
+}

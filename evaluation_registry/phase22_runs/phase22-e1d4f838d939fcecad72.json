@@ -1,0 +1,82 @@
+{
+  "checkpoint": {
+    "path": "artifacts/phase5/phase5-full-graphsage-amlsim_temporal_v1-s42-455449a6c4/best.pt",
+    "sha256": "bb108cc7dd7dc252d8b6c52a454cbe0ead6f339e26757ea18dc40349417a891e"
+  },
+  "configuration": {
+    "activation": "relu",
+    "aggregation": "mean",
+    "device": "cpu",
+    "dropout": 0.2,
+    "early_stopping_patience": 2,
+    "edge_batch_size": 65536,
+    "gradient_clip": 1.0,
+    "head_hidden_dim": 16,
+    "hidden_dim": 16,
+    "layers": 2,
+    "learning_rate": 0.001,
+    "maximum_epochs": 3,
+    "normalization": "layer_norm",
+    "optimizer": "adamw",
+    "weight_decay": 0.0001,
+    "weighted_loss": false
+  },
+  "dataset": "amlsim",
+  "dataset_fingerprint": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7",
+  "device": "cpu",
+  "elapsed_seconds": 0.3837921999802347,
+  "evidence_class": "CONTROLLED_SYNTHETIC",
+  "feature_fingerprint": "86aa623f0949753e5b17da77967bc274d4f1830f9140b4d1dbedda6304bad9a6",
+  "id_checksum": "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+  "inference_seconds": null,
+  "label_checksum": "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585",
+  "metrics": {
+    "actual_positive_count": 274,
+    "brier": 0.1993464821031877,
+    "confusion_matrix": {
+      "fn": 269,
+      "fp": 3759,
+      "tn": 196085,
+      "tp": 5
+    },
+    "ece_10_equal_width": 0.4443032278283575,
+    "illicit_f1": 0.0024764735017335313,
+    "illicit_pr_auc": 0.0011854042833387857,
+    "mcc": -0.000152835098336818,
+    "precision": 0.001328374070138151,
+    "predicted_positive_count": 3764,
+    "prevalence": 0.0013691921766157966,
+    "recall": 0.01824817518248175,
+    "roc_auc": 0.39252201571240164,
+    "sample_count": 200118,
+    "threshold": 0.5,
+    "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+  },
+  "model": "graphsage",
+  "model_id": "graphsage",
+  "new_fit": false,
+  "parameter_count": 1841,
+  "peak_allocated_mib": 16.8837890625,
+  "peak_reserved_mib": 46.0,
+  "prediction": {
+    "path": "artifacts/phase5/phase5-full-graphsage-amlsim_temporal_v1-s42-455449a6c4/predictions.npz",
+    "sha256": "dd286453f9af986cd758fc1148c46300483a30dd27a1ee0bc1e6384ebb67fba0"
+  },
+  "prediction_checksum": "ed5fa645e84de313524bfeb43b7e74c5d59cecce5f09ec7be19be2186600527a",
+  "pretraining_seconds": 0.0,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "provenance": "HISTORICAL_EXACT_SCORE_REUSE",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 1559.25390625
+  },
+  "reused_run": "phase5-full-graphsage-amlsim_temporal_v1-s42-455449a6c4",
+  "run_id": "phase22-e1d4f838d939fcecad72",
+  "seed": 42,
+  "split": "amlsim_temporal_v1",
+  "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+  "start_time": "2026-09-22T05:20:04.735826+00:00",
+  "status": "VALID",
+  "target_unit": "transaction",
+  "training_seconds": 0.0
+}

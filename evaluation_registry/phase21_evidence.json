@@ -1,6 +1,14 @@
 {
   "artifacts": [
     {
+      "path": "data_registry/dataset_roles.yaml",
+      "sha256": "b96acdd1fb9dff43d4869e7caa3eead8a9f1cfbc4e400504a1f6b43c5db3482f"
+    },
+    {
+      "path": "docs/local_dataset_discovery.md",
+      "sha256": "4a808404d921a19650a5fa47882c3240c5545aed96f0d262df90270b4f95d1b8"
+    },
+    {
       "path": "evaluation_registry/phase21_bootstrap_results.json",
       "sha256": "0fb67f17b98a6e685aba87fef1ba5cfa76cb1ef00ab7ca494d783316dbf5f6ff"
     },
@@ -113,6 +121,14 @@
       "sha256": "fb8dfe4879c9ea8c54295b4d17cda56951ac30aae36516c35fe248da88ee3438"
     },
     {
+      "path": "scripts/validate_phase3.py",
+      "sha256": "2748f3c4574903269744d1de0224e0dc6f43a466e92cd0d0a589f961f5563149"
+    },
+    {
+      "path": "src/cetra_aml/data/local.py",
+      "sha256": "b4cc5efec0df6de6a8f64e25dee196b17598a1df3f0ada98370415b63b3752f8"
+    },
+    {
       "path": "src/cetra_aml/evaluation/phase21/__init__.py",
       "sha256": "a76c3f0c0d1677bea91df193684ea76f791e6bc1b65f5865c9fb6edb87b3410d"
     },
@@ -138,7 +154,7 @@
     },
     {
       "path": "src/cetra_aml/evaluation/phase21/reporting.py",
-      "sha256": "6899e6f73b79c6049160e4817945ae78d59e975deaf96b0c90d36ecb79bcc3dc"
+      "sha256": "5210134b49cc17cfa1763ca1ccae3828990df1aa0c26b9f35f856cb6266dee89"
     },
     {
       "path": "src/cetra_aml/evaluation/phase21/seeds.py",
@@ -159,6 +175,14 @@
     {
       "path": "tests/test_phase21.py",
       "sha256": "6dc995d62deb9fdfba872dff3b56e5674c6c987f556a9df480a3c6ba8fe30ff9"
+    },
+    {
+      "path": "tests/test_phase3.py",
+      "sha256": "b53286c387095cd0ee418a728fef4e1c354ae9896b528ae006cc86f229a6a846"
+    },
+    {
+      "path": "tests/test_registries_and_hygiene.py",
+      "sha256": "65117e7d07201ba225e3da1d82b5a4a665e3b6ad9e7292dd5e45d27121bf52e8"
     }
   ],
   "cpu_time": null,

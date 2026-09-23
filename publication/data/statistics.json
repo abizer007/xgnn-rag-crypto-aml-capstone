@@ -1,0 +1,496 @@
+{
+  "bindings": [
+    {
+      "A": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/comparison/a",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "AP_effect": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/effect_size_ap",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.0013921844200732725
+      },
+      "B": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/comparison/b",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "random_forest"
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/ci/high",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.0034696709098978144
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/ci/low",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 4.777125095130651e-05
+      },
+      "Holm_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/adjusted_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 1.0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/comparison/dataset",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "interpretation": {
+        "operation": "label",
+        "value": "non-significance does not establish equivalence"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/limitations",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": [
+          "Previously exposed historical benchmark; not pristine confirmatory test",
+          "Independent-account assumption conditional on source benchmark; hidden relations unavailable"
+        ]
+      },
+      "raw_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/raw_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.4007996001999001
+      },
+      "resampling_unit": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/paired_unit",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "account_address"
+      },
+      "test": {
+        "operation": "identity",
+        "pointer": "/comparisons/0/test/test",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "A": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/comparison/a",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "feature_baseline"
+      },
+      "AP_effect": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/effect_size_ap",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.48988138158881095
+      },
+      "B": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/comparison/b",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "gcn"
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/ci/high",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.7124817445972076
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/ci/low",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.002527607602568153
+      },
+      "Holm_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/adjusted_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.37181409295352325
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/comparison/dataset",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "interpretation": {
+        "operation": "label",
+        "value": "non-significance does not establish equivalence"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/limitations",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": [
+          "Previously exposed historical benchmark; not pristine confirmatory test",
+          "Few temporal blocks and cross-block dependence limit Elliptic inference"
+        ]
+      },
+      "raw_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/raw_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.09295352323838081
+      },
+      "resampling_unit": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/paired_unit",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "native_time_step"
+      },
+      "test": {
+        "operation": "identity",
+        "pointer": "/comparisons/1/test/test",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "A": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/comparison/a",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "temporal_gnn"
+      },
+      "AP_effect": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/effect_size_ap",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.34426050041434275
+      },
+      "B": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/comparison/b",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "gcn"
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/ci/high",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.5744456460618828
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/ci/low",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": -0.014434521716398424
+      },
+      "Holm_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/adjusted_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.029985007496251874
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/comparison/dataset",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "interpretation": {
+        "operation": "label",
+        "value": "MIXED_STATISTICAL_EVIDENCE"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/limitations",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": [
+          "Previously exposed historical benchmark; not pristine confirmatory test",
+          "Few temporal blocks and cross-block dependence limit Elliptic inference"
+        ]
+      },
+      "raw_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/raw_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.005997001499250375
+      },
+      "resampling_unit": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/paired_unit",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "native_time_step"
+      },
+      "test": {
+        "operation": "identity",
+        "pointer": "/comparisons/2/test/test",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "A": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/comparison/a",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "AP_effect": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/effect_size_ap",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": -0.0364096614307568
+      },
+      "B": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/comparison/b",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "temporal_gnn"
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/ci/high",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.002312650796720404
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/ci/low",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": -0.0545882418109491
+      },
+      "Holm_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/adjusted_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 1.0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/comparison/dataset",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "interpretation": {
+        "operation": "label",
+        "value": "non-significance does not establish equivalence"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/limitations",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": [
+          "Previously exposed historical benchmark; not pristine confirmatory test",
+          "Few temporal blocks and cross-block dependence limit Elliptic inference"
+        ]
+      },
+      "raw_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/raw_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.9675162418790605
+      },
+      "resampling_unit": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/paired_unit",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "native_time_step"
+      },
+      "test": {
+        "operation": "identity",
+        "pointer": "/comparisons/3/test/test",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "PAIRED_GROUP_PERMUTATION"
+      }
+    },
+    {
+      "A": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/comparison/a",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "cetra_rare_adapted"
+      },
+      "AP_effect": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/effect_size_ap",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": -0.13225469455861102
+      },
+      "B": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/comparison/b",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/ci/high",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.05406250736526049
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/ci/low",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": -0.23360645265988464
+      },
+      "Holm_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/adjusted_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 1.0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/comparison/dataset",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "interpretation": {
+        "operation": "label",
+        "value": "non-significance does not establish equivalence"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/limitations",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": [
+          "Previously exposed historical benchmark; not pristine confirmatory test",
+          "Few temporal blocks and cross-block dependence limit Elliptic inference"
+        ]
+      },
+      "raw_p": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/raw_p",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": 0.9155422288855573
+      },
+      "resampling_unit": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/paired_unit",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "native_time_step"
+      },
+      "test": {
+        "operation": "identity",
+        "pointer": "/comparisons/4/test/test",
+        "source": "evaluation_registry/phase21_statistics.json",
+        "value": "PAIRED_GROUP_PERMUTATION"
+      }
+    }
+  ],
+  "id": "statistics",
+  "note": "Non-significance != equivalence. CIs and permutation p-values answer different questions. Historical test exposure preexists; group-independence limitations apply. Mixed evidence must not be simplified to significant improvement.",
+  "rows": [
+    {
+      "A": "histogram_gradient_boosting",
+      "AP_effect": 0.0013921844200732725,
+      "B": "random_forest",
+      "CI_high": 0.0034696709098978144,
+      "CI_low": 4.777125095130651e-05,
+      "Holm_p": 1.0,
+      "dataset": "ethereum_fraud",
+      "evidence_class": "REAL_ETHEREUM",
+      "interpretation": "non-significance does not establish equivalence",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Independent-account assumption conditional on source benchmark; hidden relations unavailable"
+      ],
+      "raw_p": 0.4007996001999001,
+      "resampling_unit": "account_address",
+      "test": "PAIRED_GROUP_PERMUTATION"
+    },
+    {
+      "A": "feature_baseline",
+      "AP_effect": 0.48988138158881095,
+      "B": "gcn",
+      "CI_high": 0.7124817445972076,
+      "CI_low": 0.002527607602568153,
+      "Holm_p": 0.37181409295352325,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "interpretation": "non-significance does not establish equivalence",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "raw_p": 0.09295352323838081,
+      "resampling_unit": "native_time_step",
+      "test": "PAIRED_GROUP_PERMUTATION"
+    },
+    {
+      "A": "temporal_gnn",
+      "AP_effect": 0.34426050041434275,
+      "B": "gcn",
+      "CI_high": 0.5744456460618828,
+      "CI_low": -0.014434521716398424,
+      "Holm_p": 0.029985007496251874,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "interpretation": "MIXED_STATISTICAL_EVIDENCE",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "raw_p": 0.005997001499250375,
+      "resampling_unit": "native_time_step",
+      "test": "PAIRED_GROUP_PERMUTATION"
+    },
+    {
+      "A": "cetra_motif_elliptic",
+      "AP_effect": -0.0364096614307568,
+      "B": "temporal_gnn",
+      "CI_high": 0.002312650796720404,
+      "CI_low": -0.0545882418109491,
+      "Holm_p": 1.0,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "interpretation": "non-significance does not establish equivalence",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "raw_p": 0.9675162418790605,
+      "resampling_unit": "native_time_step",
+      "test": "PAIRED_GROUP_PERMUTATION"
+    },
+    {
+      "A": "cetra_rare_adapted",
+      "AP_effect": -0.13225469455861102,
+      "B": "cetra_motif_elliptic",
+      "CI_high": 0.05406250736526049,
+      "CI_low": -0.23360645265988464,
+      "Holm_p": 1.0,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "interpretation": "non-significance does not establish equivalence",
+      "limitations": [
+        "Previously exposed historical benchmark; not pristine confirmatory test",
+        "Few temporal blocks and cross-block dependence limit Elliptic inference"
+      ],
+      "raw_p": 0.9155422288855573,
+      "resampling_unit": "native_time_step",
+      "test": "PAIRED_GROUP_PERMUTATION"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P186",
+  "title": "Frozen paired statistical comparisons"
+}

@@ -1,0 +1,277 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/closeout-1.0.0.json",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_type"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_type": {
+      "enum": [
+        "release_manifest",
+        "worktree_manifest",
+        "closeout",
+        "frozen_inputs",
+        "git_forensics",
+        "validation_results",
+        "duplicate_powerpoint",
+        "artifact_integrity",
+        "dataset_rights",
+        "privacy_scan",
+        "targeted_checks",
+        "gitignore_audit"
+      ]
+    },
+    "files": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "size",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "size": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "full_scientific_ready": {
+      "const": false
+    },
+    "master_plan_task_count": {
+      "const": 200
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "release_manifest"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "files",
+          "checksum_policy",
+          "transformations"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "worktree_manifest"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "files",
+          "counts",
+          "self_hash_policy"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "closeout"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "status",
+          "current_HEAD",
+          "branch",
+          "master_plan_task_count",
+          "ledger",
+          "phase24_decision",
+          "audit_gate",
+          "publication_ready",
+          "full_scientific_ready",
+          "paper_path",
+          "report_path",
+          "presentation_path",
+          "release_path",
+          "release_manifest_hash",
+          "worktree_dirty",
+          "files_ready_for_commit",
+          "files_excluded_from_commit",
+          "duplicate_candidates",
+          "validation_results"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "frozen_inputs"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "files"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "git_forensics"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "commands"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "validation_results"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "commands",
+          "full_suite"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "duplicate_powerpoint"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "canonical",
+          "candidate",
+          "status",
+          "deleted"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "artifact_integrity"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "status",
+          "surface_errors"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "dataset_rights"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "datasets"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "privacy_scan"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "status",
+          "findings"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "targeted_checks"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "commands"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "gitignore_audit"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "probes",
+          "modified"
+        ]
+      }
+    }
+  ]
+}

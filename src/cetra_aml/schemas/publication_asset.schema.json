@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/publication-asset/1.0.0",
+  "title": "Evidence-bound publication projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "title", "task", "note", "rows", "bindings"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "id": {"type": "string", "minLength": 1},
+    "title": {"type": "string"},
+    "task": {"enum": ["P186", "P187", "P188", "P189", "P190", "P191"]},
+    "note": {"type": "string", "minLength": 1},
+    "rows": {"type": "array", "minItems": 1, "items": {"type": "object"}},
+    "bindings": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": {"oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["value", "source", "pointer", "operation"], "properties": {"value": {}, "source": {"type": "string"}, "pointer": {"type": "string"}, "operation": {"const": "identity"}}},
+        {"type": "object", "additionalProperties": false, "required": ["value", "operation"], "properties": {"value": {"type": "string"}, "operation": {"const": "label"}}}
+      ]}
+    }}
+  }
+}

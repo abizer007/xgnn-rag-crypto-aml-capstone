@@ -1,0 +1,179 @@
+{
+  "artifact_id": "fig_five_seed_ethereum_fraud",
+  "claim_bindings": [
+    "C21-1",
+    "C21-2"
+  ],
+  "data": "publication/data/fig_five_seed_ethereum_fraud.json",
+  "fingerprint": "2f6fac5b34f40217975154b497761427a8c16974db82f1747b0e0005fb247877",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_five_seed_ethereum_fraud.csv": "c6dcfdff61b7c8b82c741e7a14d54e1c85a6e327bf2a40b36be04012bc45a836",
+    "publication/data/fig_five_seed_ethereum_fraud.json": "2f6fac5b34f40217975154b497761427a8c16974db82f1747b0e0005fb247877",
+    "publication/figures/fig_five_seed_ethereum_fraud.png": "a300b824e2406612b411f1b66e4834da1016f2b7d008a87b3176c5ce02f95310",
+    "publication/figures/fig_five_seed_ethereum_fraud.svg": "ba34c5f6849c6e6dba5b8ec30de6a428114036a8d5ba80ce96937840ac2320a3"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/5/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.00024395628641087812
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/5/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/5/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9968462782974242
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/5/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9965671578455577
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/5/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9966401823659623
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/5/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.996220139646435
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/5/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "random_forest"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/5/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/5/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/5/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/6/std",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/6/dataset",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/6/maximum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9976123240665082
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/6/mean",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9976123240665082
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/6/median",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9976123240665082
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/6/minimum",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": 0.9976123240665082
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/6/model",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "seeds": {
+        "operation": "identity",
+        "pointer": "/studies/6/seeds",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": [
+          13,
+          29,
+          42,
+          71,
+          101
+        ]
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/studies/6/split",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/studies/6/status",
+        "source": "evaluation_registry/phase21_seed_results.json",
+        "value": "VALID"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Split: ethereum_fraud_stratified_address_v1.",
+  "sources": {
+    "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Five-seed AP / ethereum_fraud"
+}

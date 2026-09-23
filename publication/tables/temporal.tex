@@ -1,0 +1,25 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{lllllllll}
+dataset & model & random\_AP & temporal\_AP & absolute\_delta & relative\_delta & scope & status & evidence\_class \\
+\hline
+\endhead
+elliptic & feature\_baseline & 0.9744 & 0.5369 & -0.4374 & -0.4489 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & gcn & 0.0936 & 0.0471 & -0.0465 & -0.4973 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & graphsage & 0.3681 & 0.0345 & -0.3337 & -0.9063 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & gat & 0.1482 & 0.0553 & -0.0929 & -0.6266 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & temporal\_gnn & 0.6295 & 0.3913 & -0.2382 & -0.3784 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & cetra\_motif\_elliptic & 0.6730 & 0.3549 & -0.3180 & -0.4726 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & cetra\_rare\_frozen & 0.6586 & 0.2080 & -0.4506 & -0.6842 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic & cetra\_rare\_adapted & 0.6451 & 0.2227 & -0.4225 & -0.6549 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+elliptic\_plus\_plus & feature\_baseline & 0.9809 & 0.5320 & -0.4490 & -0.4577 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & REAL\_BITCOIN \\
+amlsim & phase5\_gat & 0.0034 & 0.0074 & 0.0040 & 1.1573 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase5\_gcn & 0.0010 & 0.0011 & 0.0001 & 0.1009 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase5\_gin & 0.0059 & 0.0065 & 0.0006 & 0.0947 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase5\_graphsage & 0.0011 & 0.0012 & 5.312e-05 & 0.0469 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase5\_skip\_gcn & 0.0015 & 0.0013 & -0.0002 & -0.1575 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase6\_contrastive\_temporal & 0.0076 & 0.0122 & 0.0047 & 0.6142 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase6\_temporal\_gnn & 0.0104 & 0.0394 & 0.0290 & 2.7899 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase6\_temporal\_transformer & 0.0103 & 0.0362 & 0.0259 & 2.5257 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+amlsim & phase6\_wavelet\_temporal & 0.0045 & 0.0107 & 0.0062 & 1.3840 & HISTORICAL\_SINGLE\_SEED\_RECOMPUTED\_DIFFERENT\_TEST\_DISTRIBUTIONS & VALID & CONTROLLED\_SYNTHETIC \\
+\end{longtable}
+% AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Random and temporal test populations differ. These differences are descriptive, not paired causal effects.

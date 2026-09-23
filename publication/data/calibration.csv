@@ -1,0 +1,16 @@
+model,dataset,method,limitations,evidence_class,Brier_before,Brier_after,ECE_before,ECE_after,AP_change
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.06928817102339122,0.015498296747105178,0.14333613011370278,0.0018162785783074934,-0.03349662709149259
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.03207381835496834,0.009415869539619353,0.06453809958981244,0.0018497671123628397,0.0
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.014909940386211417,0.014909940386211417,0.012996417362973923,0.012996417362973923,0.0

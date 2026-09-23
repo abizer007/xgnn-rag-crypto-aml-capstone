@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-1",
+      "limitations": [
+        "single snapshot",
+        "mixed historical CPU/new CUDA execution for neural models",
+        "not all possible graph models"
+      ],
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "SUPPORTED",
+      "support": {
+        "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-2",
+      "limitations": [
+        "five runs",
+        "device and seed are not fully separated"
+      ],
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "PARTIALLY_SUPPORTED",
+      "support": {
+        "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P171-pretrained",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+      ],
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE",
+      "support": {
+        "evaluation_registry/phase22_p171.json": "2e172de2dd0a73b5c8fde381e54aa128e2520fc76b005eb87d92a6bb09123751"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P170-no_temporal_channel",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "active_channels removes direct temporal fusion weight only; gate network and relation encoder still consume histories; not removal of all temporal information"
+      ],
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE",
+      "support": {
+        "evaluation_registry/phase22_p170.json": "a16ac9d1e097bd428f6c99d503a536085b5505664a3bac2a80281a0ae2d5000e"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas",
+        "fig_imbalance"
+      ],
+      "id": "C22-P173-weighted_bce",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+      ],
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "DESCRIPTIVE_ONLY",
+      "support": {
+        "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "graph_utility",
+        "graph_controls",
+        "failure_catalogue"
+      ],
+      "id": "C21-3",
+      "limitations": [
+        "matched controls are historical development evidence",
+        "unrelated model comparisons cannot establish graph value"
+      ],
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "INCONCLUSIVE",
+      "support": {
+        "evaluation_registry/phase21_graph_utility.json": "d45062b20941e95cb426ee7549ed1cb79872c0a2afb683972a602902ddf799e0"
+      },
+      "surface": "capstone_report/report.md"
+    },
+    {
+      "artifacts": [
+        "blocked_studies",
+        "fig_blocker_map",
+        "fig_evidence_flow",
+        "failure_catalogue"
+      ],
+      "id": "C21-4",
+      "limitations": [
+        "no final human qrels",
+        "zero real reports"
+      ],
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "BLOCKED_UPSTREAM",
+      "support": {
+        "evaluation_registry/phase21_rag_status.json": "2b6592192a2752118ff97f3590f4665728799e2386112a30228c6b1ce3de1f85",
+        "evaluation_registry/phase21_report_status.json": "275d414db968d7af6b54336486ea7ffd7602a77765171a1f4ecb8332d586430c"
+      },
+      "surface": "capstone_report/report.md"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

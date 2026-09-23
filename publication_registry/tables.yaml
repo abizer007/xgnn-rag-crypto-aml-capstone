@@ -1,0 +1,539 @@
+{
+  "schema_version": "1.0.0",
+  "tables": [
+    {
+      "artifact_id": "dataset_matrix",
+      "claim_bindings": [],
+      "data": "publication/data/dataset_matrix.json",
+      "fingerprint": "8996bed527c25c910227984935617f6225ef49d960fd40a7c8837fdc57e147d7",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/dataset_matrix.csv": "bfc44782e830743303b1aa05e40d4828dd493b6c07e4a8888041f0bf1b187187",
+        "publication/data/dataset_matrix.json": "8996bed527c25c910227984935617f6225ef49d960fd40a7c8837fdc57e147d7",
+        "publication/tables/dataset_matrix.md": "ea0e81a5aeaa1282a63078a97c98ae15de0d8271c47b3f68cb2f50593dda0e7a",
+        "publication/tables/dataset_matrix.tex": "8b1080a2cc93b7378e7f88aeb3c94f94900dd464830f9838c3411b21f0800eb3"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Pending terms do not permit redistribution. Auxiliary fraud/spam benchmarks are not cryptocurrency AML ground truth.",
+      "sources": {
+        "data_registry/dataset_roles.yaml": "b96acdd1fb9dff43d4869e7caa3eead8a9f1cfbc4e400504a1f6b43c5db3482f",
+        "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Dataset and task matrix"
+    },
+    {
+      "artifact_id": "primary_results",
+      "claim_bindings": [],
+      "data": "publication/data/primary_results.json",
+      "fingerprint": "4da3ed4c31f85293fb68effc0f7d742c88fc6f1df6144947727da4e3daf25a60",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/primary_results.csv": "ccc96330f29df7158f4d6ff0e3b44f46f48fc7beb5561f0ce1f357e88b183afd",
+        "publication/data/primary_results.json": "4da3ed4c31f85293fb68effc0f7d742c88fc6f1df6144947727da4e3daf25a60",
+        "publication/tables/primary_results.md": "ae44eb3c6302dc6e2a3f7477ee45b18a76c61dca400c561305df92a5a7d073bf",
+        "publication/tables/primary_results.tex": "c004185439509cb75823efebe03dad7f927c74a9d18ffdf5c83fe12d22d1ad13"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Each row retains its split and fixed threshold policy; no global ranking.",
+      "sources": {
+        "evaluation_registry/phase21_bootstrap_results.json": "0fb67f17b98a6e685aba87fef1ba5cfa76cb1ef00ab7ca494d783316dbf5f6ff",
+        "evaluation_registry/phase21_predictive_results.json": "df5ffbe4494d6dde2285ffe5ed79bee73f9941707d1173aa94a9db0300845b0f"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Dataset/task-specific predictive results"
+    },
+    {
+      "artifact_id": "five_seed",
+      "claim_bindings": [
+        "C21-1",
+        "C21-2"
+      ],
+      "data": "publication/data/five_seed.json",
+      "fingerprint": "0bf8f386477f4c8e1b189e7c2bc3d3203badaed8ff45e60f981803b96ed883e9",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/five_seed.csv": "abe81266b2d81d6393e29022851151f4d5bbb15c11ec61e905592a96cd94ab62",
+        "publication/data/five_seed.json": "0bf8f386477f4c8e1b189e7c2bc3d3203badaed8ff45e60f981803b96ed883e9",
+        "publication/tables/five_seed.md": "b6a07cfa6b8af7f2863fce35f197a77898bcf56a15f96960c641436858e0f25b",
+        "publication/tables/five_seed.tex": "20cd684d9ed27135867e5e2bff520d9164ddb46b8545c8c3bbf3dca74cb2567c"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed.",
+      "sources": {
+        "evaluation_registry/phase21_seed_results.json": "1aa1b3dc311db25841f8bbde1f1deaeed48b5394858fc05c1aef976618ca3004"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Five Seed"
+    },
+    {
+      "artifact_id": "temporal",
+      "claim_bindings": [],
+      "data": "publication/data/temporal.json",
+      "fingerprint": "4fbea7da11ad268c524b8b802aacf9be8aac45620278a33bd3e7a5e7e29b556b",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/temporal.csv": "2df4dbd0d543322b12cba0751b06e654ed27bd5e12f4f481cd793da2af00ea60",
+        "publication/data/temporal.json": "4fbea7da11ad268c524b8b802aacf9be8aac45620278a33bd3e7a5e7e29b556b",
+        "publication/tables/temporal.md": "ea85ab45adcfd1ae41202c1fb0f26804e7cc41b7e527c14280524ec28ee14266",
+        "publication/tables/temporal.tex": "65cceb4e933f53e17957cd138aab65417a4b19faa11e5e2011b6bb6aeea5dd9e"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Random and temporal test populations differ. These differences are descriptive, not paired causal effects.",
+      "sources": {
+        "evaluation_registry/phase21_temporal_results.json": "e6963fea067f404ba22bcab9f11f680921542e2846592fe83da61702ede90b6b"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Temporal"
+    },
+    {
+      "artifact_id": "robustness",
+      "claim_bindings": [],
+      "data": "publication/data/robustness.json",
+      "fingerprint": "2a86bf18b218c5fd36e4415bd24f10e9dda1c3f6e36bdc28b9fd6dd7c51e9025",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/robustness.csv": "4ba73121b4b54f0736778826f55e21ebd3a8c7c67ecc493ceff6970f560f919f",
+        "publication/data/robustness.json": "2a86bf18b218c5fd36e4415bd24f10e9dda1c3f6e36bdc28b9fd6dd7c51e9025",
+        "publication/tables/robustness.md": "9c36960694bb21dbba1e6ad4e886333db69c02aac76bd507d503bc1b11b1d297",
+        "publication/tables/robustness.tex": "bcf5d7c838479666316465618f96d4f4a07d006649d6a6d62aa36ae024d24b89"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Single-seed missing-measurement stress; no criminal strategy interpretation.",
+      "sources": {
+        "evaluation_registry/phase21_robustness_results.json": "1726e83aac43623dc1b794839b0f387106dbc6b9829095697b08c61733cf2086"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Robustness"
+    },
+    {
+      "artifact_id": "operational",
+      "claim_bindings": [],
+      "data": "publication/data/operational.json",
+      "fingerprint": "1824a1265534b70fad67518612d829cd1d01e2a710615920b95bf9025c44fcc8",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/operational.csv": "0a23add655351b30e40338d98f0f21f62d79b1d2b0bb054a97db6eac6741dc5b",
+        "publication/data/operational.json": "1824a1265534b70fad67518612d829cd1d01e2a710615920b95bf9025c44fcc8",
+        "publication/tables/operational.md": "b6e55371660304e4730d7b432c8ac7e60763b7e9dfa54e459a39e69a6fa48567",
+        "publication/tables/operational.tex": "bcd5b360a091790d6738081a891025f714fae35e49a6e6b308a667a658e32c57"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Historical batch measurements. Process-lifetime memory is not stage-increment memory. Full pipeline and cold-start latency unavailable.",
+      "sources": {
+        "evaluation_registry/phase21_operational_results.json": "9ecc8a4a548995c618399d6a107a5d6687ee6274e85cae530a4de47e0b8a3ea1"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Operational"
+    },
+    {
+      "artifact_id": "statistics",
+      "claim_bindings": [],
+      "data": "publication/data/statistics.json",
+      "fingerprint": "c8c02f74017923bedf261d4e5bc3154d72b62498371174a013123c821c27f859",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/statistics.csv": "c805338eb4483effa46a3557e26cc02630d3ec862f64c6c77fdc8e97aeea90a3",
+        "publication/data/statistics.json": "c8c02f74017923bedf261d4e5bc3154d72b62498371174a013123c821c27f859",
+        "publication/tables/statistics.md": "1bec6523c9517659f435dfe5de2dfa759e4607d27dc5afcc7fb2ab9b1af0d7cc",
+        "publication/tables/statistics.tex": "a21ac5509863438a6e2dc4227df0b1ca59d3d220774b8f2fd3f6298ccb9c04f9"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Non-significance != equivalence. CIs and permutation p-values answer different questions. Historical test exposure preexists; group-independence limitations apply. Mixed evidence must not be simplified to significant improvement.",
+      "sources": {
+        "evaluation_registry/phase21_statistics.json": "5b0df345f29d9909bc06693470b989a7a77b90aa5b0dff60b633482b4f595873"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Frozen paired statistical comparisons"
+    },
+    {
+      "artifact_id": "graph_utility",
+      "claim_bindings": [
+        "C21-3"
+      ],
+      "data": "publication/data/graph_utility.json",
+      "fingerprint": "0c3c3a0e851c8369d1750ae2372b0c66b46cb146acc2d8fb2d14f23cdd1de307",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/graph_utility.csv": "c6c1819b45415c43fce46b20bbd8569dd4cb42f5987553282eebea539bd76167",
+        "publication/data/graph_utility.json": "0c3c3a0e851c8369d1750ae2372b0c66b46cb146acc2d8fb2d14f23cdd1de307",
+        "publication/tables/graph_utility.md": "2efc2ed9a7eeb86f0723aa882e018daece18bef31916f270c9fd0d2dc396117e",
+        "publication/tables/graph_utility.tex": "ebbfc41d223725bd34969f311e0154c7680d10153262d25087a0ecd41512061b"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.",
+      "sources": {
+        "evaluation_registry/phase21_graph_utility.json": "d45062b20941e95cb426ee7549ed1cb79872c0a2afb683972a602902ddf799e0"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Matched topology-control effects"
+    },
+    {
+      "artifact_id": "graph_controls",
+      "claim_bindings": [
+        "C21-3"
+      ],
+      "data": "publication/data/graph_controls.json",
+      "fingerprint": "ad9ab129af82e18382723793970e8991b9a92016381c6c27e5324bddf7a5c124",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/graph_controls.csv": "c37ab717f18262ca4345bc47f7fbbc159722d690eff478d647e9740b9a182b81",
+        "publication/data/graph_controls.json": "ad9ab129af82e18382723793970e8991b9a92016381c6c27e5324bddf7a5c124",
+        "publication/tables/graph_controls.md": "065fd532920bc4064af611ca690ac274f0b4262009df6596d7e57ccfff6d0d8c",
+        "publication/tables/graph_controls.tex": "bc18eee50f635018243397ff676a971ecc18e49d89de2d6c932de649c82ae65c"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Only matched controls; feature-HGB versus GCN is never used as topology value.",
+      "sources": {
+        "evaluation_registry/phase21_graph_utility.json": "d45062b20941e95cb426ee7549ed1cb79872c0a2afb683972a602902ddf799e0"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "REAL_GRAPH / NO_EDGE / SHUFFLED_GRAPH"
+    },
+    {
+      "artifact_id": "ablation_matrix",
+      "claim_bindings": [
+        "C22-P169-gat",
+        "C22-P169-gin",
+        "C22-P169-graphsage",
+        "C22-P169-skip_gcn",
+        "C22-P170-no_temporal_channel",
+        "C22-P171-pretrained",
+        "C22-P172",
+        "C22-P173-weighted_bce",
+        "C22-P174-causal_augmentation",
+        "C22-P175-no_subgraph_bce",
+        "C22-P176",
+        "C22-P177",
+        "C22-P178",
+        "C22-P180",
+        "C22-P181",
+        "C22-P182",
+        "C22-P183",
+        "C22-P184"
+      ],
+      "data": "publication/data/ablation_matrix.json",
+      "fingerprint": "51ec8519c2c29047c3074cac2ba358790b89e785dea5866a9b58e945a0f7e346",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/ablation_matrix.csv": "e86a716338693682754ce850c535ead331282ed1670a4fe0e33e8ecae0bb61ac",
+        "publication/data/ablation_matrix.json": "51ec8519c2c29047c3074cac2ba358790b89e785dea5866a9b58e945a0f7e346",
+        "publication/tables/ablation_matrix.md": "2be5b0c0d53856c9f350b3958f8166a293b3ea4c08db75ff1d664b767fea4660",
+        "publication/tables/ablation_matrix.tex": "bb0ae1056f8ba4f7f18734c0ff6500f2fa85110fd7f53071369788d47fdbb4fb"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. P170 removes direct temporal fusion only; P174 masks relation values, not edges; P175 removes subgraph BCE only.",
+      "sources": {
+        "evaluation_registry/phase22_p169.json": "0941478a678e29442dd91ac674f102e1882feb05ad9077320c94a39493337da4",
+        "evaluation_registry/phase22_p170.json": "a16ac9d1e097bd428f6c99d503a536085b5505664a3bac2a80281a0ae2d5000e",
+        "evaluation_registry/phase22_p171.json": "2e172de2dd0a73b5c8fde381e54aa128e2520fc76b005eb87d92a6bb09123751",
+        "evaluation_registry/phase22_p172.json": "400214b90d3555e26ec2e23f012798eec913f974668d8072250ea5734e2d1ad4",
+        "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0",
+        "evaluation_registry/phase22_p174.json": "c93258717e347c44e29059a34e31fc1086b735f0cdc42361f127b90a636c6689",
+        "evaluation_registry/phase22_p175.json": "02634b7b27eac23202befad8bec3adf9bd66a2ab5e474a079b51d6fe6db8b6a1",
+        "evaluation_registry/phase22_p176.json": "b6c5dc3d1e08016d9c9d146ee40d96b571821d3bee7357c38a1d8cbd9a202710",
+        "evaluation_registry/phase22_p177.json": "fbaccf2b9c244cb99c3ae8937f3236a8fc904862afd53d7730e623bacae8c5d4",
+        "evaluation_registry/phase22_p178.json": "aa2a54f1c891042717f05c2ee6bdd7c9937998d1c53733868eaf4d3652bf8252",
+        "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a",
+        "evaluation_registry/phase22_p180.json": "f78c754492b98974d52ce5a32bb09d7e4dc786dfe980dbd6277cb52ec3def996",
+        "evaluation_registry/phase22_p181.json": "05fdaa92b8e31c84ff1e9943b0ee3047828b498466972106f99d43b63f6665b8",
+        "evaluation_registry/phase22_p182.json": "81beb832736eb1d94b98956c149d8e5f75782c4b8821a70a34625af3f4309e69",
+        "evaluation_registry/phase22_p183.json": "190654ec9c63c5d4f4efdc26da0d8b17763e080e321f7e0130d87b688c9e710f",
+        "evaluation_registry/phase22_p184.json": "ac90943483a76a3472bc9989d323258a493960d1dbc00469f9833a031b8b74e9",
+        "evaluation_registry/phase22_p185.json": "7609468c0f12fc0991ca01c687cd5dc0aaf6accb5bb5317b1c59ef3c129b66ea",
+        "evaluation_registry/research_claims_phase22.yaml": "7bf5c399bc14aa79627a6d07d05dbc9ecb5f0ffb9d84a643d6c4e094446f570e"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Component studies including blocked rows"
+    },
+    {
+      "artifact_id": "component_value",
+      "claim_bindings": [
+        "C22-P169-gat",
+        "C22-P169-gin",
+        "C22-P169-graphsage",
+        "C22-P169-skip_gcn",
+        "C22-P170-no_temporal_channel",
+        "C22-P171-pretrained",
+        "C22-P173-weighted_bce",
+        "C22-P174-causal_augmentation",
+        "C22-P175-no_subgraph_bce"
+      ],
+      "data": "publication/data/component_value.json",
+      "fingerprint": "6ebaa90df5caee8b01f53c75e2c487e4cde3af6c2573cf7c14f9031ac0e21c00",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/component_value.csv": "13ad59e7d5c1cb5f1f2f9609c7ce5a45904d8f4b3983589892fadd1935c002b1",
+        "publication/data/component_value.json": "6ebaa90df5caee8b01f53c75e2c487e4cde3af6c2573cf7c14f9031ac0e21c00",
+        "publication/tables/component_value.md": "7f5c2371a32b8568863539b0aaaa4fd456319a3e28084d272eb09d29fa6c6479",
+        "publication/tables/component_value.tex": "4223999dff2229a34a10e5ed173f0eac32b1bce6f4dc9d82c97eac14a499a8e6"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. No subjective ranking; ordered by task ID.",
+      "sources": {
+        "evaluation_registry/phase22_p169.json": "0941478a678e29442dd91ac674f102e1882feb05ad9077320c94a39493337da4",
+        "evaluation_registry/phase22_p170.json": "a16ac9d1e097bd428f6c99d503a536085b5505664a3bac2a80281a0ae2d5000e",
+        "evaluation_registry/phase22_p171.json": "2e172de2dd0a73b5c8fde381e54aa128e2520fc76b005eb87d92a6bb09123751",
+        "evaluation_registry/phase22_p173.json": "abb12527b5f5c6dda2d01f6536d746e280b36d05f4f6ffe8138f4f047224c6e0",
+        "evaluation_registry/phase22_p174.json": "c93258717e347c44e29059a34e31fc1086b735f0cdc42361f127b90a636c6689",
+        "evaluation_registry/phase22_p175.json": "02634b7b27eac23202befad8bec3adf9bd66a2ab5e474a079b51d6fe6db8b6a1",
+        "evaluation_registry/research_claims_phase22.yaml": "7bf5c399bc14aa79627a6d07d05dbc9ecb5f0ffb9d84a643d6c4e094446f570e"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Component value, variability and cost"
+    },
+    {
+      "artifact_id": "blocked_studies",
+      "claim_bindings": [
+        "C21-4",
+        "C21-5",
+        "C22-P172",
+        "C22-P176",
+        "C22-P177",
+        "C22-P178",
+        "C22-P180",
+        "C22-P181",
+        "C22-P182",
+        "C22-P183",
+        "C22-P184"
+      ],
+      "data": "publication/data/blocked_studies.json",
+      "fingerprint": "cf2e32af4cd59237c53038d5a9652b63a1bb480d262381df57b6077c660a023e",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/blocked_studies.csv": "29aaaf941c4833d3d5ec97b9aa16302808d5f2113d89b0e5edacbbed2e772efb",
+        "publication/data/blocked_studies.json": "cf2e32af4cd59237c53038d5a9652b63a1bb480d262381df57b6077c660a023e",
+        "publication/tables/blocked_studies.md": "2481d7c3e4f9212137dc5d6dcd0e20253f6d05366cb136915532a00a7ef2a4f3",
+        "publication/tables/blocked_studies.tex": "dcee6347a82f3279af71d84e640a5daa9af9c766f69444d1f651c280b1f3c7e7"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Missing scientific prerequisites are not zero-performance results. No retrieval/report score bars.",
+      "sources": {
+        "evaluation_registry/phase21_cross_chain_results.json": "215bd284c14217b16f2cebeb89dfb5efe8c56a8b0f345668a785ec623777b439",
+        "evaluation_registry/phase21_cross_dataset_results.json": "215bd284c14217b16f2cebeb89dfb5efe8c56a8b0f345668a785ec623777b439",
+        "evaluation_registry/phase21_inductive_results.json": "a8575831e349c6eafaa0616e2d993b50a8e1dd14ecd6c56a03732e2344599a81",
+        "evaluation_registry/phase21_rag_status.json": "2b6592192a2752118ff97f3590f4665728799e2386112a30228c6b1ce3de1f85",
+        "evaluation_registry/phase21_report_status.json": "275d414db968d7af6b54336486ea7ffd7602a77765171a1f4ecb8332d586430c",
+        "evaluation_registry/phase22_p172.json": "400214b90d3555e26ec2e23f012798eec913f974668d8072250ea5734e2d1ad4",
+        "evaluation_registry/phase22_p176.json": "b6c5dc3d1e08016d9c9d146ee40d96b571821d3bee7357c38a1d8cbd9a202710",
+        "evaluation_registry/phase22_p177.json": "fbaccf2b9c244cb99c3ae8937f3236a8fc904862afd53d7730e623bacae8c5d4",
+        "evaluation_registry/phase22_p178.json": "aa2a54f1c891042717f05c2ee6bdd7c9937998d1c53733868eaf4d3652bf8252",
+        "evaluation_registry/phase22_p180.json": "f78c754492b98974d52ce5a32bb09d7e4dc786dfe980dbd6277cb52ec3def996",
+        "evaluation_registry/phase22_p181.json": "05fdaa92b8e31c84ff1e9943b0ee3047828b498466972106f99d43b63f6665b8",
+        "evaluation_registry/phase22_p182.json": "81beb832736eb1d94b98956c149d8e5f75782c4b8821a70a34625af3f4309e69",
+        "evaluation_registry/phase22_p183.json": "190654ec9c63c5d4f4efdc26da0d8b17763e080e321f7e0130d87b688c9e710f",
+        "evaluation_registry/phase22_p184.json": "ac90943483a76a3472bc9989d323258a493960d1dbc00469f9833a031b8b74e9"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Blocked and unevaluable studies"
+    },
+    {
+      "artifact_id": "calibration",
+      "claim_bindings": [],
+      "data": "publication/data/calibration.json",
+      "fingerprint": "426c9a754a4ce32cbb39a5a8f709d88720276be82f837f69042b78ed7b608a66",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/calibration.csv": "c21eb95e5c75c06b85d342f69b539f3b141b743055389f79a31392641b96959f",
+        "publication/data/calibration.json": "426c9a754a4ce32cbb39a5a8f709d88720276be82f837f69042b78ed7b608a66",
+        "publication/tables/calibration.md": "f44eba7459abe70b4ef2d9bead7f108762cdaea6d64a552fda4797688f9e3a74",
+        "publication/tables/calibration.tex": "b9d161bbec5dd3bc4a13b488b27ce09887eb458d8230b1ce42457e7e7057e348"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Aggregate Brier/ECE only; no reconstructed reliability curves. Probability quality and ranking are distinct; isotonic ties may change AP.",
+      "sources": {
+        "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Frozen calibration before and after"
+    },
+    {
+      "artifact_id": "abstention",
+      "claim_bindings": [],
+      "data": "publication/data/abstention.json",
+      "fingerprint": "8f8617578014551c48da7916de75b5ed3632a5b3714c69ebefa5220c43354d53",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/abstention.csv": "4efbca1911989d657d3e7ae9e99d6bf94d61e7ba2f6b89ce160a812b86381321",
+        "publication/data/abstention.json": "8f8617578014551c48da7916de75b5ed3632a5b3714c69ebefa5220c43354d53",
+        "publication/tables/abstention.md": "476ce2338b0e6f4afe875d2811a5fbd18d880a33b804fe2141f11879d0505bca",
+        "publication/tables/abstention.tex": "ba747c4ce795de5a55e2434bb0c334f4338647e6f668d2f1100b690946de6da1"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Abstention requires manual review; abstained does not mean safe.",
+      "sources": {
+        "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Coverage and abstention"
+    },
+    {
+      "artifact_id": "review_budget",
+      "claim_bindings": [],
+      "data": "publication/data/review_budget.json",
+      "fingerprint": "2f2aeff58faa48d15e51fbb3861e70c7cf36e173a9bbfc77a3d7bac3ea0341cd",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/review_budget.csv": "49ebfd9ed3d39c571ff9e9f02f822f7506f2f4c49df076dd425ede6ffab29bb8",
+        "publication/data/review_budget.json": "2f2aeff58faa48d15e51fbb3861e70c7cf36e173a9bbfc77a3d7bac3ea0341cd",
+        "publication/tables/review_budget.md": "8e8e690c84020dfda997607cd693f4fda10f58f403798858dd22b54b4f9be5a2",
+        "publication/tables/review_budget.tex": "b2c88075ed095d01f52620e635e57de0961affe2154bedeacc12dc04af66a5cc"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Deprioritized does not mean benign; budgets frozen on validation.",
+      "sources": {
+        "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Review-budget performance"
+    },
+    {
+      "artifact_id": "dashboard_overhead",
+      "claim_bindings": [],
+      "data": "publication/data/dashboard_overhead.json",
+      "fingerprint": "5af0544a0744ad379032f0081ac9a6153d7e84a238b36c83509360f189e8b66a",
+      "generator_config": {
+        "backend": "structured_projection",
+        "preset": "double_column",
+        "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+      },
+      "generator_version": "1.0.0",
+      "kind": "table",
+      "outputs": {
+        "publication/data/dashboard_overhead.csv": "cd187ca71e52afab9525442982f9869b33c2bf874a72ad9bf380523c38c2e8ef",
+        "publication/data/dashboard_overhead.json": "5af0544a0744ad379032f0081ac9a6153d7e84a238b36c83509360f189e8b66a",
+        "publication/tables/dashboard_overhead.md": "1bd25d30c44c680096ab2f95a431ee5477c4b04b29bde089c056bbe016e4e8ff",
+        "publication/tables/dashboard_overhead.tex": "bca8f38954ce869118e4ca2892fea92c5519147993878e1474d8622876d18734"
+      },
+      "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+      "schema_version": "1.0.0",
+      "scientific_scope": "Identical scientific packages do not imply the dashboard has no value. Browser/startup measurements are unavailable or historical.",
+      "sources": {
+        "evaluation_registry/phase22_p185.json": "7609468c0f12fc0991ca01c687cd5dc0aaf6accb5bb5317b1c59ef3c129b66ea"
+      },
+      "status": "GENERATED_CURRENT_EVIDENCE",
+      "task": "P186",
+      "title": "Dashboard-free package identity and display overhead"
+    }
+  ]
+}

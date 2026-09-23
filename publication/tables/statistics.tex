@@ -1,0 +1,12 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{lllllllllllll}
+dataset & A & B & AP\_effect & CI\_low & CI\_high & raw\_p & Holm\_p & test & resampling\_unit & limitations & interpretation & evidence\_class \\
+\hline
+\endhead
+ethereum\_fraud & histogram\_gradient\_boosting & random\_forest & 0.0014 & 4.777e-05 & 0.0035 & 0.4008 & 1.0000 & PAIRED\_GROUP\_PERMUTATION & account\_address & [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Independent-account assumption conditional on source benchmark; hidden relations unavailable" ] & non-significance does not establish equivalence & REAL\_ETHEREUM \\
+elliptic & feature\_baseline & gcn & 0.4899 & 0.0025 & 0.7125 & 0.0930 & 0.3718 & PAIRED\_GROUP\_PERMUTATION & native\_time\_step & [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] & non-significance does not establish equivalence & REAL\_BITCOIN \\
+elliptic & temporal\_gnn & gcn & 0.3443 & -0.0144 & 0.5744 & 0.0060 & 0.0300 & PAIRED\_GROUP\_PERMUTATION & native\_time\_step & [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] & MIXED\_STATISTICAL\_EVIDENCE & REAL\_BITCOIN \\
+elliptic & cetra\_motif\_elliptic & temporal\_gnn & -0.0364 & -0.0546 & 0.0023 & 0.9675 & 1.0000 & PAIRED\_GROUP\_PERMUTATION & native\_time\_step & [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] & non-significance does not establish equivalence & REAL\_BITCOIN \\
+elliptic & cetra\_rare\_adapted & cetra\_motif\_elliptic & -0.1323 & -0.2336 & 0.0541 & 0.9155 & 1.0000 & PAIRED\_GROUP\_PERMUTATION & native\_time\_step & [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] & non-significance does not establish equivalence & REAL\_BITCOIN \\
+\end{longtable}
+% Non-significance != equivalence. CIs and permutation p-values answer different questions. Historical test exposure preexists; group-independence limitations apply. Mixed evidence must not be simplified to significant improvement.

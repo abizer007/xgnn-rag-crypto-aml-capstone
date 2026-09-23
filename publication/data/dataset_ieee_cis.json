@@ -1,0 +1,610 @@
+{
+  "bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CREDENTIALS_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PARTIAL_SUBMISSION_TEMPLATE_ONLY"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/7/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.IEEECISAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/7/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "IEEE-CIS",
+          "Vesta fraud dataset"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/7/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_IMPLEMENTATION"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/7/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_3"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/7/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "Kaggle credentials and rule acceptance are required; only the checksummed sample_submission.csv and provenance note are local."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/7/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "IEEE-CIS Fraud Detection"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/7/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED_PRESENT_FILES"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/7/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "IEEE Computational Intelligence Society and Vesta Corporation (2019)"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/7/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "No eligible Phase21 predictive result; registry remains in scope"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/7/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/ieee_cis.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/7/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/7/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "NOT_APPLICABLE_PHASE_2"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/7/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/7/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Competition-scale tabular dataset; no local observation."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/7/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "transaction",
+          "card/address",
+          "anonymized C/D/M/V",
+          "identity/device"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/7/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "tabular card-not-present transaction row"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/7/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "ieee_cis"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/7/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Structured financial-fraud baseline; not cryptocurrency AML."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/7/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Kaggle rules and credentials",
+          "identity rows are missing for many transactions",
+          "no native graph."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/7/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "isFraud applies to transaction rows."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "Kaggle competition rules; acceptance required"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/7/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "IEEE-CIS"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "BLOCKED_SCHEMA"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/7/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "NOT_APPLICABLE_PHASE_2"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "BLOCKED_SCHEMA"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/7/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://www.kaggle.com/competitions/ieee-fraud-detection"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/7/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "transaction and identity CSV tables"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "FAIL_REQUIRED_TRAIN_TABLES_ABSENT"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "BLOCKED_SCHEMA"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/7/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ieee_cis"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/7/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "IEEE-CIS",
+          "Vesta fraud dataset"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/7/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local template"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/7/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ieee_cis"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/7/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "anonymized fiat"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/7/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "IEEE-CIS Fraud Detection"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/7/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "card-not-present financial fraud"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/7/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UNSUPPORTED"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/7/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "TransactionID"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/7/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "no native graph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/7/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "BLOCKED_SCHEMA"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/7/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "tabular fraud transfer benchmark"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/7/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "row"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/7/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable locally"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/7/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/7/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "conventional financial system"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/7/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Kaggle competition rules; acceptance required"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/7/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "only sample_submission.csv is local",
+          "training transaction and identity tables are absent"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/7/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "IEEE-CIS"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/7/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction row"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/7/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "conventional payment system"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/7/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UNSUPPORTED"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/7/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "real benchmark"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/7/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "local submission-template CSV only"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/7/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "tabular transfer benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/7/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ieee_cis_competition_csv"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/7/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/7/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "derived_heterogeneous_entity_graph"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/7/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UNSUPPORTED"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/7/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "temporal",
+          "group_aware"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/7/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "relative TransactionDT when training table exists"
+        ]
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/7/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local template"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/7/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "FAIL_REQUIRED_TRAIN_TABLES_ABSENT"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/7/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/7/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/IEEE-CIS/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/7/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "transaction fraud classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/7/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "TransactionDT relative offset; not treated as a wall-clock timestamp without source evidence."
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/7/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "id": "dataset_ieee_cis",
+  "note": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Generic fraud/spam benchmark, not cryptocurrency AML ground truth. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "rows": [
+    {
+      "access_status": "CREDENTIALS_REQUIRED",
+      "acquisition_status": "PARTIAL_SUBMISSION_TEMPLATE_ONLY",
+      "adapter_class": "cetra_aml.data.adapters.IEEECISAdapter",
+      "adapter_status": "IMPLEMENTED_FIXTURE_TESTED",
+      "aliases": [
+        "IEEE-CIS",
+        "Vesta fraud dataset"
+      ],
+      "applicable_models": [
+        "PENDING_PHASE_IMPLEMENTATION"
+      ],
+      "applicable_split_protocols": [
+        "PENDING_PHASE_3"
+      ],
+      "availability_blocker": "Kaggle credentials and rule acceptance are required; only the checksummed sample_submission.csv and provenance note are local.",
+      "canonical_name": "IEEE-CIS Fraud Detection",
+      "checksum_placeholder": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA",
+      "checksum_status": "SHA256_VERIFIED_PRESENT_FILES",
+      "citation": "IEEE Computational Intelligence Society and Vesta Corporation (2019)",
+      "compute_risk": "MEDIUM",
+      "current_use": "No eligible Phase21 predictive result; registry remains in scope",
+      "dataset_card_path": "data_registry/dataset_cards/ieee_cis.md",
+      "download_method_placeholder": "Use the dataset-specific acquisition command and follow documented source terms.",
+      "edge_types": [
+        "NOT_APPLICABLE_PHASE_2"
+      ],
+      "ethical_notes": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.",
+      "evidence_class": "NOT_EVALUABLE",
+      "expected_scale": "Competition-scale tabular dataset; no local observation.",
+      "feature_groups": [
+        "transaction",
+        "card/address",
+        "anonymized C/D/M/V",
+        "identity/device"
+      ],
+      "graph_unit": "tabular card-not-present transaction row",
+      "id": "ieee_cis",
+      "intended_project_role": "Structured financial-fraud baseline; not cryptocurrency AML.",
+      "known_limitations": [
+        "Kaggle rules and credentials",
+        "identity rows are missing for many transactions",
+        "no native graph."
+      ],
+      "label_semantics": "isFraud applies to transaction rows.",
+      "licence_status": "Kaggle competition rules; acceptance required",
+      "local_folder": "IEEE-CIS",
+      "local_status": "BLOCKED_SCHEMA",
+      "node_types": [
+        "NOT_APPLICABLE_PHASE_2"
+      ],
+      "preparation_status": "BLOCKED_SCHEMA",
+      "primary_source": "https://www.kaggle.com/competitions/ieee-fraud-detection",
+      "raw_format": "transaction and identity CSV tables",
+      "raw_validation_status": "FAIL_REQUIRED_TRAIN_TABLES_ABSENT",
+      "real_data_validation_status": "BLOCKED_SCHEMA",
+      "redistribution": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved",
+      "role_adapter_identifier": "ieee_cis",
+      "role_aliases": [
+        "IEEE-CIS",
+        "Vesta fraud dataset"
+      ],
+      "role_amount_availability": "unavailable in local template",
+      "role_canonical_identifier": "ieee_cis",
+      "role_currency_or_asset": "anonymized fiat",
+      "role_display_name": "IEEE-CIS Fraud Detection",
+      "role_domain": "card-not-present financial fraud",
+      "role_edge_meaning": "UNSUPPORTED",
+      "role_entity_identifiers": [
+        "TransactionID"
+      ],
+      "role_graph_format": "no native graph",
+      "role_integration_status": "BLOCKED_SCHEMA",
+      "role_intended_tasks": [
+        "tabular fraud transfer benchmark"
+      ],
+      "role_label_granularity": "row",
+      "role_label_status": "unavailable locally",
+      "role_label_target": "transaction",
+      "role_ledger_model": "conventional financial system",
+      "role_licence_status": "Kaggle competition rules; acceptance required",
+      "role_limitations": [
+        "only sample_submission.csv is local",
+        "training transaction and identity tables are absent"
+      ],
+      "role_local_folder": "IEEE-CIS",
+      "role_natural_observation_unit": "transaction row",
+      "role_network": "conventional payment system",
+      "role_node_meaning": "UNSUPPORTED",
+      "role_origin": "real benchmark",
+      "role_raw_format": "local submission-template CSV only",
+      "role_research_role": "tabular transfer benchmark",
+      "role_schema_identifier": "ieee_cis_competition_csv",
+      "role_subgraph_identifiers": [],
+      "role_supported_graph_strategies": [
+        "derived_heterogeneous_entity_graph"
+      ],
+      "role_supported_motif_analysis": "UNSUPPORTED",
+      "role_supported_split_strategies": [
+        "stratified_random",
+        "temporal",
+        "group_aware"
+      ],
+      "role_supported_temporal_features": [
+        "relative TransactionDT when training table exists"
+      ],
+      "role_timestamp_availability": "unavailable in local template",
+      "role_typology_or_scenario_labels": [],
+      "schema_status": "FAIL_REQUIRED_TRAIN_TABLES_ABSENT",
+      "source_status": "SOURCE_VERIFIED",
+      "source_txt_path": "data/IEEE-CIS/Source.txt",
+      "task_type": "transaction fraud classification",
+      "timestamp_semantics": "TransactionDT relative offset; not treated as a wall-clock timestamp without source evidence.",
+      "unknown_label_policy": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P190",
+  "title": "IEEE-CIS Fraud Detection"
+}

@@ -1,0 +1,109 @@
+{
+  "checkpoint": {
+    "path": "artifacts/phase22/phase22-ca8ef5363c484226af9e/checkpoint.pt",
+    "sha256": "2cdbd93f5a57dc0f1f91d72a2aec29528cde5d4e2cb8a56cf90d3610b88ce46d"
+  },
+  "configuration": {
+    "contrastive_objective": "symmetric_nt_xent",
+    "device": "cpu",
+    "dropout": 0.2,
+    "early_stopping_patience": 1,
+    "encoder": "gated_recurrent_bounded_history",
+    "event_batch_size": 16384,
+    "event_dropout_probability": 0.1,
+    "event_order": "timestamp_then_transaction_id",
+    "feature_mask_probability": 0.1,
+    "frozen_encoder": false,
+    "gradient_clip": 1.0,
+    "head_hidden_dim": 16,
+    "hidden_dim": 16,
+    "history_signal_dim": 4,
+    "history_size": 4,
+    "history_strategy": "bounded_last_k_account_events",
+    "history_truncation_probability": 0.1,
+    "layers": 1,
+    "learning_rate": 0.001,
+    "maximum_epochs": 2,
+    "optimizer": "adamw",
+    "pretraining_batch_size": 4096,
+    "pretraining_enabled": false,
+    "pretraining_epochs": 1,
+    "pretraining_event_limit": null,
+    "projection_dim": 16,
+    "state_policy": "predict_before_update_ephemeral_per_run",
+    "temperature": 0.2,
+    "threshold": 0.5,
+    "time_encoding_dim": 4,
+    "weight_decay": 0.0001,
+    "weighted_loss": false
+  },
+  "dataset": "amlsim",
+  "dataset_fingerprint": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7",
+  "device": "cuda",
+  "elapsed_seconds": 2.972917899984168,
+  "evidence_class": "CONTROLLED_SYNTHETIC",
+  "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+  "id_checksum": "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+  "inference_seconds": 0.12213259999407455,
+  "label_checksum": "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585",
+  "metrics": {
+    "actual_positive_count": 274,
+    "brier": 0.0013666422560486282,
+    "confusion_matrix": {
+      "fn": 274,
+      "fp": 0,
+      "tn": 199844,
+      "tp": 0
+    },
+    "ece_10_equal_width": 0.000406047846647484,
+    "illicit_f1": 0.0,
+    "illicit_pr_auc": 0.016744792119629738,
+    "mcc": null,
+    "precision": null,
+    "predicted_positive_count": 0,
+    "prevalence": 0.0013691921766157966,
+    "recall": 0.0,
+    "roc_auc": 0.9418454423647525,
+    "sample_count": 200118,
+    "threshold": 0.5,
+    "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+  },
+  "model": "contrastive_temporal",
+  "model_id": "scratch",
+  "new_fit": true,
+  "parameter_count": 2961,
+  "peak_allocated_mib": 203.84814453125,
+  "peak_reserved_mib": 276.0,
+  "prediction": {
+    "path": "artifacts/phase22/phase22-ca8ef5363c484226af9e/predictions.npz",
+    "sha256": "9956bd2f432bd8d830aef1be3b36c14af293383a73b61330e5cb8043cd88a295"
+  },
+  "prediction_checksum": "7c63659fb9689e12690e86d4289d903ba7093fa0b5049a0143b42c2b5d5fdeb4",
+  "pretraining_seconds": 0.0,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "provenance": "PHASE22_CANONICAL_ABLATION",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 1941.70703125
+  },
+  "run_id": "phase22-ca8ef5363c484226af9e",
+  "seed": 101,
+  "split": "amlsim_temporal_v1",
+  "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+  "start_time": "2026-09-22T05:21:06.330200+00:00",
+  "status": "VALID",
+  "target_unit": "transaction",
+  "trace": [
+    {
+      "epoch": 1,
+      "training_loss": 0.1402646741384864,
+      "validation_loss": 0.011690320723874506
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.012768075047724859,
+      "validation_loss": 0.01025770047541976
+    }
+  ],
+  "training_seconds": 2.2786858000035863
+}

@@ -1,0 +1,161 @@
+{
+  "bindings": [
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/0/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0006093930966120584
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/0/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0013764967873352459
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/0/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gcn"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/1/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0013701191877057823
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/1/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.001728299049793563
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/1/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "graphsage"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/2/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0027124464917105823
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/2/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.003281642558734198
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/2/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gat"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/3/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0025012680933311575
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/3/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0031002677044223255
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/3/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "gin"
+      }
+    },
+    {
+      "SD": {
+        "operation": "identity",
+        "pointer": "/studies/4/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0008258350905900901
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "mean_AP": {
+        "operation": "identity",
+        "pointer": "/studies/4/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.0016883264341504504
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/4/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "skip_gcn"
+      }
+    }
+  ],
+  "id": "fig_architecture",
+  "note": "CONTROLLED_SYNTHETIC. Points = mean AP; whiskers = seed SD, not CI. No universal GNN claim. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split: amlsim_temporal_v1.",
+  "rows": [
+    {
+      "SD": 0.0006093930966120584,
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "mean_AP": 0.0013764967873352459,
+      "model": "gcn"
+    },
+    {
+      "SD": 0.0013701191877057823,
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "mean_AP": 0.001728299049793563,
+      "model": "graphsage"
+    },
+    {
+      "SD": 0.0027124464917105823,
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "mean_AP": 0.003281642558734198,
+      "model": "gat"
+    },
+    {
+      "SD": 0.0025012680933311575,
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "mean_AP": 0.0031002677044223255,
+      "model": "gin"
+    },
+    {
+      "SD": 0.0008258350905900901,
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "mean_AP": 0.0016883264341504504,
+      "model": "skip_gcn"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P187",
+  "title": "Architecture benchmark / AMLSim"
+}

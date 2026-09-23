@@ -1,0 +1,232 @@
+{
+  "maximum_pretraining_stages": 4,
+  "maximum_wall_seconds": 14400,
+  "models": [
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "gcn",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "graphsage",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "gat",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "gin",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "skip_gcn",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "scratch",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "pretrained",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "motif_full",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "no_temporal_channel",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "no_subgraph_bce",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "weighted_bce_off",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "weighted_bce",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "causal_augmentation_off",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    },
+    {
+      "dataset": "amlsim",
+      "device": "cuda",
+      "estimate_basis": "conservative bound from historical Phase5-8 CPU durations; CUDA timing unknown",
+      "expected_seconds_per_fit": 180,
+      "id": "causal_augmentation",
+      "maximum_new_fits": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "vram_requirement": "UNKNOWN_PREFLIGHT_ALLOCATION_REQUIRED"
+    }
+  ],
+  "no_cartesian_product": true,
+  "reuse_policy": "exact historical seed42 scores or checkpoint; otherwise train only missing cells"
+}

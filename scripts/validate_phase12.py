@@ -62,6 +62,10 @@ def validate(root: Path = ROOT, *, real_local: bool = False, require_ready: bool
         historical = (
             "knowledge_registry/history/phase12_v1_validator.py.txt"
             if path == "scripts/validate_phase12.py"
+            else "knowledge_registry/history/phase12_dataset_roles.yaml"
+            if path == "data_registry/dataset_roles.yaml"
+            else "knowledge_registry/history/phase12_data_local.py.txt"
+            if path == "src/cetra_aml/data/local.py"
             else path
         )
         require(file_sha256(root / historical) == checksum, "evidence artifact changed: " + path)

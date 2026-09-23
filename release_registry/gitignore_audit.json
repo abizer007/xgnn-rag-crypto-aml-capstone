@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "gitignore_audit",
+  "modified": false,
+  "probes": [
+    {
+      "path": ".venv/example",
+      "exit_code": 0,
+      "rule": ".gitignore:9:.venv/\t.venv/example"
+    },
+    {
+      "path": ".venv-dashboard/example",
+      "exit_code": 0,
+      "rule": ".gitignore:157:.venv-dashboard/\t.venv-dashboard/example"
+    },
+    {
+      "path": "__pycache__/x.pyc",
+      "exit_code": 0,
+      "rule": ".gitignore:2:__pycache__/\t__pycache__/x.pyc"
+    },
+    {
+      "path": ".pytest_cache/example",
+      "exit_code": 0,
+      "rule": ".gitignore:4:.pytest_cache/\t.pytest_cache/example"
+    },
+    {
+      "path": "data/Elliptic/x.csv",
+      "exit_code": 0,
+      "rule": ".gitignore:64:data/Elliptic/**\tdata/Elliptic/x.csv"
+    },
+    {
+      "path": "checkpoints/x.pt",
+      "exit_code": 0,
+      "rule": ".gitignore:123:checkpoints/\tcheckpoints/x.pt"
+    },
+    {
+      "path": "artifacts/predictions.npz",
+      "exit_code": 0,
+      "rule": ".gitignore:135:*.npz\tartifacts/predictions.npz"
+    },
+    {
+      "path": "data/knowledge/annotations/partial.jsonl",
+      "exit_code": 0,
+      "rule": ".gitignore:150:data/knowledge/**\tdata/knowledge/annotations/partial.jsonl"
+    },
+    {
+      "path": "data/investigations/phase16/annotations.jsonl",
+      "exit_code": 0,
+      "rule": ".gitignore:151:data/investigations/**\tdata/investigations/phase16/annotations.jsonl"
+    },
+    {
+      "path": "tmp/audit/example",
+      "exit_code": 0,
+      "rule": ".gitignore:141:tmp/\ttmp/audit/example"
+    },
+    {
+      "path": "data/prepared/elliptic/manifest.json",
+      "exit_code": 0,
+      "rule": ".gitignore:86:!data/prepared/**/manifest.json\tdata/prepared/elliptic/manifest.json"
+    },
+    {
+      "path": "evaluation_registry/phase24_evidence.json",
+      "exit_code": 1,
+      "rule": ""
+    }
+  ]
+}

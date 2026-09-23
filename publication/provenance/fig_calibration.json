@@ -1,0 +1,224 @@
+{
+  "artifact_id": "fig_calibration",
+  "claim_bindings": [],
+  "data": "publication/data/fig_calibration.json",
+  "fingerprint": "daa76d35d30a8c328e93295f6033da426229dadb40012f87135b9069f67ed8f3",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_calibration.csv": "c21eb95e5c75c06b85d342f69b539f3b141b743055389f79a31392641b96959f",
+    "publication/data/fig_calibration.json": "daa76d35d30a8c328e93295f6033da426229dadb40012f87135b9069f67ed8f3",
+    "publication/figures/fig_calibration.png": "9dc48b4dd2fd6690427a5288a9c5faf034d2096a630685ca5dcec2e547db30ce",
+    "publication/figures/fig_calibration.svg": "f0502e67d6273c0b2bcb1db6a5f0c1868cac525a8c9cc060825c70cfefb54e0e"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "AP_change": {
+        "operation": "identity",
+        "pointer": "/results/0/delta/pr_auc",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": -0.03349662709149259
+      },
+      "Brier_after": {
+        "operation": "identity",
+        "pointer": "/results/0/calibrated_no_abstention/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.015498296747105178
+      },
+      "Brier_before": {
+        "operation": "identity",
+        "pointer": "/results/0/raw_uncalibrated/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.06928817102339122
+      },
+      "ECE_after": {
+        "operation": "identity",
+        "pointer": "/results/0/calibrated_no_abstention/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.0018162785783074934
+      },
+      "ECE_before": {
+        "operation": "identity",
+        "pointer": "/results/0/raw_uncalibrated/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.14333613011370278
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      }
+    },
+    {
+      "AP_change": {
+        "operation": "identity",
+        "pointer": "/results/1/delta/pr_auc",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.0
+      },
+      "Brier_after": {
+        "operation": "identity",
+        "pointer": "/results/1/calibrated_no_abstention/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.009415869539619353
+      },
+      "Brier_before": {
+        "operation": "identity",
+        "pointer": "/results/1/raw_uncalibrated/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.03207381835496834
+      },
+      "ECE_after": {
+        "operation": "identity",
+        "pointer": "/results/1/calibrated_no_abstention/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.0018497671123628397
+      },
+      "ECE_before": {
+        "operation": "identity",
+        "pointer": "/results/1/raw_uncalibrated/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.06453809958981244
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      }
+    },
+    {
+      "AP_change": {
+        "operation": "identity",
+        "pointer": "/results/2/delta/pr_auc",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.0
+      },
+      "Brier_after": {
+        "operation": "identity",
+        "pointer": "/results/2/calibrated_no_abstention/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.014909940386211417
+      },
+      "Brier_before": {
+        "operation": "identity",
+        "pointer": "/results/2/raw_uncalibrated/brier",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.014909940386211417
+      },
+      "ECE_after": {
+        "operation": "identity",
+        "pointer": "/results/2/calibrated_no_abstention/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.012996417362973923
+      },
+      "ECE_before": {
+        "operation": "identity",
+        "pointer": "/results/2/raw_uncalibrated/ece",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.012996417362973923
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "No calibration bins reconstructed. Open squares: raw; filled circles: calibrated. Brier and ECE are distinct metrics; lower is better.",
+  "sources": {
+    "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Aggregate Brier / ECE before and after"
+}

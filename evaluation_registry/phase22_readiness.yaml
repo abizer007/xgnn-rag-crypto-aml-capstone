@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0.0",
+  "tasks": [
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'GNN Architecture Benchmark' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P169",
+      "title": "GNN Architecture Benchmark"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Temporal Component Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P170",
+      "title": "Temporal Component Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Contrastive Pretraining Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P171",
+      "title": "Contrastive Pretraining Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'KNN Semantic-View Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "NO_REGISTERED_SEMANTIC_KNN_CHANNEL",
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "registered train-only semantic-view model",
+      "state": "NOT_EVALUABLE_COMPONENT_ABSENT",
+      "task_id": "P172",
+      "title": "KNN Semantic-View Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Imbalance-Handling Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P173",
+      "title": "Imbalance-Handling Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Graph-Augmentation Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P174",
+      "title": "Graph-Augmentation Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Node-versus-Subgraph Prediction Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "PARTIAL_COMPONENT_COVERAGE",
+      "task_id": "P175",
+      "title": "Node-versus-Subgraph Prediction Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Post-Hoc-versus-Intrinsic Explanation Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "INTRINSIC_EXPLANATION_UNAVAILABLE",
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "same-model intrinsic masks and matched post-hoc explanations",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P176",
+      "title": "Post-Hoc-versus-Intrinsic Explanation Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Explanation-Stability-Loss Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "NO_REGISTERED_EXPLANATION_STABILITY_LOSS",
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "registered explanation stability objective",
+      "state": "NOT_EVALUABLE_COMPONENT_ABSENT",
+      "task_id": "P177",
+      "title": "Explanation-Stability-Loss Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Motif-Consistency-Loss Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "MOTIF_CONSISTENCY_CONTRACT_UNRESOLVED",
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "explicit scientific mapping of P178 to an existing objective; cross-scale is probability consistency, not motif consistency",
+      "state": "READY_FRAMEWORK_ONLY",
+      "task_id": "P178",
+      "title": "Motif-Consistency-Loss Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Calibration and Abstention Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P179",
+      "title": "Calibration and Abstention Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "future_conditions": [
+        "P094",
+        "P097"
+      ],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "completed frozen human qrels and final retriever selection",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P180",
+      "title": "Prediction-Only-versus-Explanation-Conditioned Retrieval Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Dense-versus-Lexical-versus-Hybrid Retrieval Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "future_conditions": [
+        "BM25",
+        "DENSE_MODERNBERT",
+        "HYBRID_RRF"
+      ],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "completed frozen human qrels and final retriever selection",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P181",
+      "title": "Dense-versus-Lexical-versus-Hybrid Retrieval Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Reranker Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "future_conditions": [
+        "HYBRID_RRF",
+        "HYBRID_RRF_CROSSENCODER"
+      ],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "completed frozen human qrels and final retriever selection",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P182",
+      "title": "Reranker Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'RAG-versus-No-RAG Report Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "PHASE17_PHASE18_REAL_REPORTS_UNAVAILABLE",
+      "future_conditions": [
+        "NO_RAG",
+        "RAG"
+      ],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "real paired reports and blinded human assessment",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P183",
+      "title": "RAG-versus-No-RAG Report Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Knowledge-Corpus Source Ablation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": "PHASE16_HUMAN_JUDGMENTS_REQUIRED",
+      "future_conditions": [
+        "FULL_CORPUS",
+        "NO_FATF",
+        "NO_US_GUIDANCE",
+        "NO_ENFORCEMENT_CASES"
+      ],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": "completed frozen human qrels and final retriever selection",
+      "state": "DEPENDENCY_BLOCKED",
+      "task_id": "P184",
+      "title": "Knowledge-Corpus Source Ablation"
+    },
+    {
+      "acceptance_criteria": [
+        "The deliverable for 'Dashboard-Free Core-System Evaluation' is versioned, reproducible, reviewed and linked to artifact evidence.",
+        "No dataset, model, result, corpus, index, report or dashboard is falsely represented."
+      ],
+      "blocker": null,
+      "future_conditions": [],
+      "future_controls": "same cases, facts, split, model, budget, prompt/schema; only declared factor changes",
+      "required_future_artifact": null,
+      "state": "READY_CANONICAL_ABLATION",
+      "task_id": "P185",
+      "title": "Dashboard-Free Core-System Evaluation"
+    }
+  ]
+}

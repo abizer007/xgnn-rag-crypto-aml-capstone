@@ -1,0 +1,608 @@
+{
+  "bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MANUAL_DOWNLOAD_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/9/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.YelpChiAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/9/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Yelp Chi"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/9/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "multi-relation review-node classifier"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/9/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "yelpchi_inductive_node_v1"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/9/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "No technical blocker; dataset-file terms remain pending verification."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/9/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "YelpChi"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/9/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/9/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "Rayana and Akoglu (2015), Collective Opinion Spam Detection"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/9/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "No eligible Phase21 predictive result; registry remains in scope"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/9/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/yelpchi.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/9/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/9/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "review-user-review",
+          "review-product-review",
+          "review-star-review"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/9/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "NOT_EVALUABLE"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/9/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Locally validated 45954 review nodes, 32 sparse features, and three native relations."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/9/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "review features",
+          "separate relation matrices"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/9/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "review-node multi-relational fraud graph"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/9/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "yelpchi"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/9/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Cross-domain camouflage, imbalance, and relation-aggregation robustness only."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/9/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Cross-domain labels are not AML evidence",
+          "no temporal support",
+          "dataset-file terms pending."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/9/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Yelp filter-derived review labels; not AML labels."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/9/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "CARE-GNN"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/9/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "review"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "TECHNICALLY_MODEL_READY"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/9/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://github.com/YingtongDou/CARE-GNN"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/9/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "MATLAB benchmark file"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_NATIVE_MAT_SCHEMA"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_MDA_A_REAL_LOCAL"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/9/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "yelpchi"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/9/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "Yelp Chi"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/9/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/9/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "yelpchi"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/9/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "NOT_APPLICABLE"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/9/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "YelpChi"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/9/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review spam"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/9/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "shared user, product, or star-rating relation"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/9/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "matrix row index"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/9/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review-node multi-relational graph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/9/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "complete"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/9/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "camouflage robustness",
+          "imbalance robustness",
+          "multi-relation validation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/9/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "node"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/9/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "binary Yelp-filter label"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/9/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/9/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "non-financial graph"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/9/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PENDING_VERIFICATION"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/9/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "not AML evidence",
+          "no temporal fields",
+          "upstream dataset-file terms pending"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/9/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "CARE-GNN"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/9/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "review node"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/9/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Yelp review relations"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/9/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "Yelp review"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/9/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "real benchmark"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/9/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "MATLAB v5 sparse matrices"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/9/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "cross-domain robustness benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/9/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "care_gnn_yelpchi_mat"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/9/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/9/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "multi_relational",
+          "homogeneous_projection"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/9/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "UNSUPPORTED for AML interpretation"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/9/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "inductive_entity"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/9/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/9/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "unavailable in local MAT variables"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/9/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": []
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "MATLAB_METADATA_INSPECTED"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/9/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/9/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/CARE-GNN/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/9/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "review spam classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/9/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "No temporal protocol is assumed in Phase 2."
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/9/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "id": "dataset_yelpchi",
+  "note": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Generic fraud/spam benchmark, not cryptocurrency AML ground truth. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "rows": [
+    {
+      "access_status": "MANUAL_DOWNLOAD_REQUIRED",
+      "acquisition_status": "RAW_FILES_PRESENT",
+      "adapter_class": "cetra_aml.data.adapters.YelpChiAdapter",
+      "adapter_status": "IMPLEMENTED_FIXTURE_TESTED",
+      "aliases": [
+        "Yelp Chi"
+      ],
+      "applicable_models": [
+        "multi-relation review-node classifier"
+      ],
+      "applicable_split_protocols": [
+        "yelpchi_inductive_node_v1"
+      ],
+      "availability_blocker": "No technical blocker; dataset-file terms remain pending verification.",
+      "canonical_name": "YelpChi",
+      "checksum_placeholder": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA",
+      "checksum_status": "SHA256_VERIFIED",
+      "citation": "Rayana and Akoglu (2015), Collective Opinion Spam Detection",
+      "compute_risk": "MEDIUM",
+      "current_use": "No eligible Phase21 predictive result; registry remains in scope",
+      "dataset_card_path": "data_registry/dataset_cards/yelpchi.md",
+      "download_method_placeholder": "Use the dataset-specific acquisition command and follow documented source terms.",
+      "edge_types": [
+        "review-user-review",
+        "review-product-review",
+        "review-star-review"
+      ],
+      "ethical_notes": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review.",
+      "evidence_class": "NOT_EVALUABLE",
+      "expected_scale": "Locally validated 45954 review nodes, 32 sparse features, and three native relations.",
+      "feature_groups": [
+        "review features",
+        "separate relation matrices"
+      ],
+      "graph_unit": "review-node multi-relational fraud graph",
+      "id": "yelpchi",
+      "intended_project_role": "Cross-domain camouflage, imbalance, and relation-aggregation robustness only.",
+      "known_limitations": [
+        "Cross-domain labels are not AML evidence",
+        "no temporal support",
+        "dataset-file terms pending."
+      ],
+      "label_semantics": "Yelp filter-derived review labels; not AML labels.",
+      "licence_status": "PENDING_VERIFICATION",
+      "local_folder": "CARE-GNN",
+      "local_status": "CHECKSUM_VERIFIED",
+      "node_types": [
+        "review"
+      ],
+      "preparation_status": "TECHNICALLY_MODEL_READY",
+      "primary_source": "https://github.com/YingtongDou/CARE-GNN",
+      "raw_format": "MATLAB benchmark file",
+      "raw_validation_status": "PASS_NATIVE_MAT_SCHEMA",
+      "real_data_validation_status": "PASS_MDA_A_REAL_LOCAL",
+      "redistribution": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved",
+      "role_adapter_identifier": "yelpchi",
+      "role_aliases": [
+        "Yelp Chi"
+      ],
+      "role_amount_availability": "unavailable",
+      "role_canonical_identifier": "yelpchi",
+      "role_currency_or_asset": "NOT_APPLICABLE",
+      "role_display_name": "YelpChi",
+      "role_domain": "review spam",
+      "role_edge_meaning": "shared user, product, or star-rating relation",
+      "role_entity_identifiers": [
+        "matrix row index"
+      ],
+      "role_graph_format": "review-node multi-relational graph",
+      "role_integration_status": "complete",
+      "role_intended_tasks": [
+        "camouflage robustness",
+        "imbalance robustness",
+        "multi-relation validation"
+      ],
+      "role_label_granularity": "node",
+      "role_label_status": "binary Yelp-filter label",
+      "role_label_target": "review",
+      "role_ledger_model": "non-financial graph",
+      "role_licence_status": "PENDING_VERIFICATION",
+      "role_limitations": [
+        "not AML evidence",
+        "no temporal fields",
+        "upstream dataset-file terms pending"
+      ],
+      "role_local_folder": "CARE-GNN",
+      "role_natural_observation_unit": "review node",
+      "role_network": "Yelp review relations",
+      "role_node_meaning": "Yelp review",
+      "role_origin": "real benchmark",
+      "role_raw_format": "MATLAB v5 sparse matrices",
+      "role_research_role": "cross-domain robustness benchmark",
+      "role_schema_identifier": "care_gnn_yelpchi_mat",
+      "role_subgraph_identifiers": [],
+      "role_supported_graph_strategies": [
+        "multi_relational",
+        "homogeneous_projection"
+      ],
+      "role_supported_motif_analysis": "UNSUPPORTED for AML interpretation",
+      "role_supported_split_strategies": [
+        "stratified_random",
+        "inductive_entity"
+      ],
+      "role_supported_temporal_features": [],
+      "role_timestamp_availability": "unavailable in local MAT variables",
+      "role_typology_or_scenario_labels": [],
+      "schema_status": "MATLAB_METADATA_INSPECTED",
+      "source_status": "SOURCE_VERIFIED",
+      "source_txt_path": "data/CARE-GNN/Source.txt",
+      "task_type": "review spam classification",
+      "timestamp_semantics": "No temporal protocol is assumed in Phase 2.",
+      "unknown_label_policy": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P190",
+  "title": "YelpChi"
+}

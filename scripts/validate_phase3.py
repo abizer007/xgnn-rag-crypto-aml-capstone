@@ -19,6 +19,14 @@ from cetra_aml.data.real_pipeline import validate_amlsim_splits
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def missing_documented_sources(source_urls: set[str], readme: str, catalog: str) -> list[str]:
+    """Require every local source URL in README or its explicitly linked dataset catalog."""
+    documentation = readme
+    if "docs/dataset_catalog.md" in readme:
+        documentation += "\n" + catalog
+    return sorted(url for url in source_urls if url not in documentation)
+
+
 def _registry_checksum_matches(path: Path, expected: str) -> bool:
     """Accept byte-exact or Git-LF tracked-text hashes without changing content checks."""
     payload = path.read_bytes()
@@ -82,9 +90,13 @@ def main() -> int:
     source_urls = {
         str(url) for record in sources["sources"] for url in cast(list[object], record["urls"])
     }
-    missing_urls = sorted(url for url in source_urls if url not in readme)
+    missing_urls = missing_documented_sources(
+        source_urls, readme, (ROOT / "docs/dataset_catalog.md").read_text(encoding="utf-8")
+    )
     if missing_urls:
-        raise ValueError(f"source URLs missing from README: {missing_urls}")
+        raise ValueError(
+            f"source URLs missing from README and linked dataset catalog: {missing_urls}"
+        )
     if "D:\\Capstone" in readme or "D:/Capstone" in readme:
         raise ValueError("README exposes an absolute local repository path")
 

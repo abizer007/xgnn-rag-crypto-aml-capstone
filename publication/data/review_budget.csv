@@ -1,0 +1,91 @@
+model,dataset,method,limitations,evidence_class,budget,threshold,precision,recall,alerts,capacity_overrun
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.005,0.7391304347826086,0.9176470588235294,0.18795180722891566,85,0
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.01,0.25396825396825395,0.7730061349693251,0.3036144578313253,163,0
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.02,0.2037037037037037,0.46078431372549017,0.4530120481927711,408,42
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.05,0.10285714285714286,0.26640926640926643,0.6650602409638554,1036,122
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.1,0.05519480519480519,0.22131754256106587,0.7204819277108434,1351,0
+elliptic2_feature_hgb,elliptic2,isotonic,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.2,0.016483516483516484,0.098256735340729,0.8963855421686747,3786,131
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.005,0.9251047417612197,0.9361702127659575,0.21204819277108433,94,2
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.01,0.753186416474747,0.8557213930348259,0.41445783132530123,201,18
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.02,0.46999109438773723,0.7186700767263428,0.6771084337349398,391,25
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.05,0.042309518122839965,0.4043433298862461,0.9421686746987952,967,53
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.1,0.006746364774202772,0.21905274488697524,0.980722891566265,1858,30
+elliptic2_topology_free_native_context,elliptic2,platt,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_BITCOIN,0.2,0.00222007153952755,0.11207834602829161,0.9927710843373494,3676,21
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.005,0.9999811518094182,1.0,0.006097560975609756,2,0
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.01,0.9999736297756245,1.0,0.018292682926829267,6,0
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.02,0.9999699447276285,1.0,0.027439024390243903,9,0
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.05,0.999959224228386,1.0,0.10365853658536585,34,0
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.1,0.9999496679398233,1.0,0.25914634146341464,85,14
+ethereum_hgb,ethereum_fraud,identity,"[
+  ""historical Phase11 test assessment, no refit or retuning"",
+  ""isotonic ties may change AP; probability quality is distinct from ranking"",
+  ""abstained/deprioritized never means benign""
+]",REAL_ETHEREUM,0.2,0.999944246411724,1.0,0.4115853658536585,135,0

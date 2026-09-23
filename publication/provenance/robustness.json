@@ -1,0 +1,320 @@
+{
+  "artifact_id": "robustness",
+  "claim_bindings": [],
+  "data": "publication/data/robustness.json",
+  "fingerprint": "2a86bf18b218c5fd36e4415bd24f10e9dda1c3f6e36bdc28b9fd6dd7c51e9025",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "table",
+  "outputs": {
+    "publication/data/robustness.csv": "4ba73121b4b54f0736778826f55e21ebd3a8c7c67ecc493ceff6970f560f919f",
+    "publication/data/robustness.json": "2a86bf18b218c5fd36e4415bd24f10e9dda1c3f6e36bdc28b9fd6dd7c51e9025",
+    "publication/tables/robustness.md": "9c36960694bb21dbba1e6ad4e886333db69c02aac76bd507d503bc1b11b1d297",
+    "publication/tables/robustness.tex": "bcf5d7c838479666316465618f96d4f4a07d006649d6a6d62aa36ae024d24b89"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9943991504336233
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/0/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.996220139646435
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/0/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.0018209892128117078
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "random_forest"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/0/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.05
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/0/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9911405893419877
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/1/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.996220139646435
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/1/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.005079550304447289
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "random_forest"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/1/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.15
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/1/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9634610096126346
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/2/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.996220139646435
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/2/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.03275913003380038
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "random_forest"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/2/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.3
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/2/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.994503540953241
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/3/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9976123240665082
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/3/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/3/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.0031087831132672328
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/3/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/3/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.05
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/3/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9783487539953729
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/4/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9976123240665082
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/4/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/4/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.019263570071135327
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/4/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/4/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.15
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/4/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9178222118989411
+      },
+      "clean_AP": {
+        "operation": "identity",
+        "pointer": "/results/5/clean_ap",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.9976123240665082
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/5/dataset",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "ethereum_fraud"
+      },
+      "delta": {
+        "operation": "identity",
+        "pointer": "/results/5/absolute_delta",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": -0.07979011216756715
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/5/model",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "severity": {
+        "operation": "identity",
+        "pointer": "/results/5/severity",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": 0.3
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/5/status",
+        "source": "evaluation_registry/phase21_robustness_results.json",
+        "value": "VALID"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Single-seed missing-measurement stress; no criminal strategy interpretation.",
+  "sources": {
+    "evaluation_registry/phase21_robustness_results.json": "1726e83aac43623dc1b794839b0f387106dbc6b9829095697b08c61733cf2086"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P186",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Robustness"
+}

@@ -1,0 +1,736 @@
+{
+  "artifact_id": "model_phase22_motif_full",
+  "claim_bindings": [],
+  "data": "publication/data/model_phase22_motif_full.json",
+  "fingerprint": "b5ad17dd229df1f85eda90af5610470bc72fa111d61ad05fe10b038c74e43d8a",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "card",
+  "outputs": {
+    "publication/cards/model_phase22_motif_full.md": "5dfdc39f1a258bc5e0b624c6159623e44578b4a1da98d37fc6fc79b685824d94",
+    "publication/data/model_phase22_motif_full.json": "b5ad17dd229df1f85eda90af5610470bc72fa111d61ad05fe10b038c74e43d8a"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "completed_seeds": {
+        "operation": "identity",
+        "pointer": "/studies/7/completed_seeds",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": [
+          13,
+          29,
+          101,
+          71,
+          42
+        ]
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/studies/7/maximum",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.333865428138755
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/studies/7/mean",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.09325242287066698
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/studies/7/median",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.06130577770327881
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/studies/7/minimum",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.002740528058968274
+      },
+      "missing_or_failed_seeds": {
+        "operation": "identity",
+        "pointer": "/studies/7/missing_or_failed_seeds",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": []
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "motif_full"
+      },
+      "std": {
+        "operation": "identity",
+        "pointer": "/studies/7/std",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 0.13772647783645808
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-139e225e1d059841a7e6/checkpoint.pt",
+          "sha256": "2a7d40ab289c01b9cb2df1e9dbfb100175bb9420b2bc1d7b100b24d7356b4cee"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "attention_heads": 1,
+          "camouflage_probability": 0.15,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "embedding_export_limit": 10000,
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "fusion_dim": 16,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "lambda_camouflage": 0.2,
+          "lambda_cross_scale": 0.1,
+          "lambda_subgraph": 0.5,
+          "lambda_typology": 0.2,
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_accounts": 10,
+          "maximum_epochs": 5,
+          "maximum_events": 8,
+          "maximum_hops": 2,
+          "optimizer": "adamw",
+          "pooling": "motif_role_gated",
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "typology_classes": 2,
+          "typology_enabled": true,
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "69398523501584dde97aa4c97f06ef34ddd8f60c34ede4bf51d4d1ec7faf28ce"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.0013706578566437314,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.002090330687465638,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.06130577770327881,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.9244044752717339,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cetra_motif"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 2411.21484375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 13
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/0/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-42ba927ac2d0174cf8fd/checkpoint.pt",
+          "sha256": "adefa85d09744512e4fa3cfe0e52560332c1f95d659b57a3e30a7f4794eb4722"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "attention_heads": 1,
+          "camouflage_probability": 0.15,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "embedding_export_limit": 10000,
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "fusion_dim": 16,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "lambda_camouflage": 0.2,
+          "lambda_cross_scale": 0.1,
+          "lambda_subgraph": 0.5,
+          "lambda_typology": 0.2,
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_accounts": 10,
+          "maximum_epochs": 5,
+          "maximum_events": 8,
+          "maximum_hops": 2,
+          "optimizer": "adamw",
+          "pooling": "motif_role_gated",
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "typology_classes": 2,
+          "typology_enabled": true,
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "69398523501584dde97aa4c97f06ef34ddd8f60c34ede4bf51d4d1ec7faf28ce"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.0013773662892147803,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.003199414989687327,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.002740528058968274,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.7142572027349217,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cetra_motif"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 2411.21484375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 29
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/1/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-6a8891bdb36783c83311/checkpoint.pt",
+          "sha256": "d22f2847348bb652785b6a340b8bc4bfe1ab6910e89d7cf3abb0c988f7135d5d"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "attention_heads": 1,
+          "camouflage_probability": 0.15,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "embedding_export_limit": 10000,
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "fusion_dim": 16,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "lambda_camouflage": 0.2,
+          "lambda_cross_scale": 0.1,
+          "lambda_subgraph": 0.5,
+          "lambda_typology": 0.2,
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_accounts": 10,
+          "maximum_epochs": 5,
+          "maximum_events": 8,
+          "maximum_hops": 2,
+          "optimizer": "adamw",
+          "pooling": "motif_role_gated",
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "typology_classes": 2,
+          "typology_enabled": true,
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "69398523501584dde97aa4c97f06ef34ddd8f60c34ede4bf51d4d1ec7faf28ce"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.0013713977772426204,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.0022556987522894703,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.06406233136650165,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.9695495880947722,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cetra_motif"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 2411.21484375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 101
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/2/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase22/phase22-e3711a8bd25802b48256/checkpoint.pt",
+          "sha256": "58a4d03dcbd02faee1b73d5483a9d7cce3d3fc06e41ba199566e2d9f8b2faf97"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "attention_heads": 1,
+          "camouflage_probability": 0.15,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "embedding_export_limit": 10000,
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "fusion_dim": 16,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "lambda_camouflage": 0.2,
+          "lambda_cross_scale": 0.1,
+          "lambda_subgraph": 0.5,
+          "lambda_typology": 0.2,
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_accounts": 10,
+          "maximum_epochs": 5,
+          "maximum_events": 8,
+          "maximum_hops": 2,
+          "optimizer": "adamw",
+          "pooling": "motif_role_gated",
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "typology_classes": 2,
+          "typology_enabled": true,
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cuda"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "69398523501584dde97aa4c97f06ef34ddd8f60c34ede4bf51d4d1ec7faf28ce"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.001374252207057599,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.002690264574188134,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.004288049085831176,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.7452667460180985,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cetra_motif"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 2411.21484375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 71
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/3/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    },
+    {
+      "checkpoint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/checkpoint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "path": "artifacts/phase7/phase7-canonical-full-cetra_motif-amlsim_temporal_v1-s42-902d221d33/checkpoint.pt",
+          "sha256": "8abdc3a8cd69d323a48f72075931d6468c18b881ee8ca5cc900d88db3e90a475"
+        }
+      },
+      "configuration": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/configuration",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "attention_heads": 1,
+          "camouflage_probability": 0.15,
+          "device": "cpu",
+          "dropout": 0.2,
+          "early_stopping_patience": 2,
+          "embedding_export_limit": 10000,
+          "event_batch_size": 16384,
+          "event_order": "timestamp_then_transaction_id",
+          "fusion_dim": 16,
+          "gradient_clip": 1.0,
+          "head_hidden_dim": 16,
+          "hidden_dim": 16,
+          "history_signal_dim": 4,
+          "history_size": 4,
+          "lambda_camouflage": 0.2,
+          "lambda_cross_scale": 0.1,
+          "lambda_subgraph": 0.5,
+          "lambda_typology": 0.2,
+          "layers": 1,
+          "learning_rate": 0.001,
+          "maximum_accounts": 10,
+          "maximum_epochs": 5,
+          "maximum_events": 8,
+          "maximum_hops": 2,
+          "optimizer": "adamw",
+          "pooling": "motif_role_gated",
+          "state_policy": "predict_before_update_ephemeral_per_run",
+          "threshold": 0.5,
+          "time_encoding_dim": 4,
+          "typology_classes": 2,
+          "typology_enabled": true,
+          "weight_decay": 0.0001,
+          "weighted_loss": false
+        }
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/dataset",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "amlsim"
+      },
+      "device": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/device",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cpu"
+      },
+      "feature_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/feature_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "69398523501584dde97aa4c97f06ef34ddd8f60c34ede4bf51d4d1ec7faf28ce"
+      },
+      "metrics": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/metrics",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "actual_positive_count": 274,
+          "brier": 0.0013747496163394185,
+          "confusion_matrix": {
+            "fn": 274,
+            "fp": 0,
+            "tn": 199844,
+            "tp": 0
+          },
+          "ece_10_equal_width": 0.0038782086865136803,
+          "illicit_f1": 0.0,
+          "illicit_pr_auc": 0.333865428138755,
+          "mcc": null,
+          "precision": null,
+          "predicted_positive_count": 0,
+          "prevalence": 0.0013691921766157966,
+          "recall": 0.0,
+          "roc_auc": 0.9742146867257191,
+          "sample_count": 200118,
+          "threshold": 0.5,
+          "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+        }
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/model",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "cetra_motif"
+      },
+      "resources": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/resources",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": {
+          "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+          "peak_ram_mib": 2411.21484375
+        }
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/seed",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": 42
+      },
+      "split_fingerprint": {
+        "operation": "identity",
+        "pointer": "/studies/7/per_seed/4/split_fingerprint",
+        "source": "evaluation_registry/phase22_seed_results.json",
+        "value": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "CONTROLLED_SYNTHETIC_EVIDENCE; not validated as a deployable real-world AML detector. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Research/investigation support only; human review required. No intrinsic explanation or calibration claimed. P170 direct temporal channel only; P174 relation values only; P175 subgraph BCE only. Unknown labels remain unknown. See component-value table and failure catalogue for negative findings.",
+  "sources": {
+    "evaluation_registry/phase22_seed_results.json": "0a47f2a81b7feb365f51a18234dd6c9084432db3301f8ea38c04ffb745c2a84b",
+    "research_registry/source_audit.yaml": "5d66b82a9806e510c1e99378fad6349e3c842adc6cb0067d72c235b8265966f8"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P189",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "AMLSim / motif_full"
+}

@@ -7,6 +7,14 @@ authority_order:
   - research_sources/capstone_scope.pdf
   - research_sources/research_context.docx
 observations:
+  - id: SRC-PHASE23-PUBLICATION-BOUNDARY
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - evaluation_registry/phase22_protocol.yaml
+      - evaluation_registry/phase22_evidence.json
+    issue: Phase23 source examples name phase22_primary_summary.json and phase22_component_deltas.csv, which do not exist in this worktree. Generic Phase1 instructions prohibit implementations that later explicitly authorized phases require. Sequential upstream dependencies remain scientifically partial.
+    resolution: Use exact phase22_p169 through phase22_p185 structured results, phase22_seed_results.json and phase22_component_effects.csv as repository equivalents; never synthesize missing scientific measurements. Explicit Phase23 authorization permits publication projections and reproducibility documentation only, with no new experiments, downloads or Phase24 audit. Only P186-P193 may change; immutable titles and acceptance criteria remain unchanged. Publication readiness does not establish full scientific readiness. Existing dirty Phase21/22 work and historical bytes remain preserved. Matplotlib/PDF vector backend are absent; installed Pillow plus deterministic SVG provides PNG and vector SVG without downloads.
   - id: SRC-027
     severity: evidence_availability
     sources:
@@ -713,3 +721,20 @@ observations:
       - evaluation_registry/phase21_protocol.yaml
     issue: Phase21 user authorization permits independent predictive lanes despite sequential canonical dependencies and blocked upstream human evidence. Historical test exposure and mixed CPU/CUDA seed execution limit inference.
     resolution: Preserve canonical numbering and upstream statuses. Update only P151-P168 with bounded evidence. P160/P161 remain partial; no pristine-test, transfer, demographic fairness or full scientific readiness claim. Dataset terms and Elliptic2 semantics remain unresolved.
+
+  - id: SRC-PHASE22-SCOPE
+    severity: scope_conflict
+    sources:
+      - planning/master_work_breakdown.yaml
+      - evaluation_registry/phase22_protocol.yaml
+      - docs/cetra_motif_architecture.md
+    issue: Phase22 authorization permits bounded component studies despite sequential dependencies. P178 motif-consistency title has no explicit mapping to the existing cross-scale probability objective. Temporal channel gating retains indirect history information.
+    resolution: Preserve immutable numbering and Phase21 evidence. Do not rename cross-scale or camouflage losses as motif or explanation stability. P170 and P175 remain partial; P178 requires an explicit upstream scientific mapping. Retrieval and report tasks remain human/provider gated. No pristine-test or full scientific readiness claim.
+
+  - id: SRC-PHASE22-HISTORICAL-ROLE-BYTES
+    severity: scope_conflict
+    sources:
+      - evaluation_registry/phase12_corpus_evidence.json
+      - evaluation_registry/phase22_historical_integrity_repair.json
+    issue: The live dataset-role registry had a pre-existing infrastructure-folder update and no longer matched the original Phase12 frozen hash.
+    resolution: Recovered exact CRLF bytes from e56f40a matching the original checksum into a byte-preserved historical snapshot. Phase12 validates that snapshot without changing its original evidence or checksum. Current registry remains unchanged and separately validated.

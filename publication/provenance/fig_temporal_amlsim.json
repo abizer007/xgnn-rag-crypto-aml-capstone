@@ -1,0 +1,518 @@
+{
+  "artifact_id": "fig_temporal_amlsim",
+  "claim_bindings": [],
+  "data": "publication/data/fig_temporal_amlsim.json",
+  "fingerprint": "87b15e0e222cf43c2ece8a10def6d02ffde0442ca1ab498113411a8a2256bbea",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "SVG_Pillow",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "figure",
+  "outputs": {
+    "publication/data/fig_temporal_amlsim.csv": "1e50ed1852bab27804507943fb571b885f89a9108ce13061afbf475e1aa57e11",
+    "publication/data/fig_temporal_amlsim.json": "87b15e0e222cf43c2ece8a10def6d02ffde0442ca1ab498113411a8a2256bbea",
+    "publication/figures/fig_temporal_amlsim.png": "4c2440c308751e85a83ba6a2f7c61d8cff17c3770bd2102b573d2d69222dd6c4",
+    "publication/figures/fig_temporal_amlsim.svg": "bc1a3832ffaa36bc2ceafaee1a71a029c98424db26792dc545eed58c63a10dbd"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/9/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.003964666901574777
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/9/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/9/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase5_gat"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/9/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0034256945485464894
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/9/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 1.157332285581904
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/9/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/9/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/9/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0073903614501212665
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/10/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.00010149121384152846
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/10/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/10/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase5_gcn"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/10/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0010063084296903146
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/10/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.10085497730826103
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/10/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/10/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/10/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.001107799643531843
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/11/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0005629275928502441
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/11/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/11/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase5_gin"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/11/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.005941277725395244
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/11/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.09474857410621977
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/11/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/11/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/11/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.006504205318245488
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/12/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 5.3120057841739244e-05
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/12/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/12/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase5_graphsage"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/12/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0011322842254970465
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/12/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.046914066844321506
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/12/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/12/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/12/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0011854042833387857
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/13/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.00023864122214315125
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/13/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/13/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase5_skip_gcn"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/13/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.001514766650294629
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/13/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": -0.15754322429579135
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/13/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/13/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/13/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.0012761254281514777
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/14/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.004658693402148303
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/14/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/14/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase6_contrastive_temporal"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/14/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.007584874667564995
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/14/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.6142083562791293
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/14/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/14/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/14/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.012243568069713297
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/15/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.028967320929596786
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/15/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/15/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase6_temporal_gnn"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/15/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.010383044115780643
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/15/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 2.789867846710858
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/15/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/15/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/15/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.03935036504537743
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/16/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.02594732951650309
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/16/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/16/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase6_temporal_transformer"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/16/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.010273447483889765
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/16/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 2.5256691638510063
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/16/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/16/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/16/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.036220777000392855
+      }
+    },
+    {
+      "absolute_delta": {
+        "operation": "identity",
+        "pointer": "/results/17/absolute_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.006232596967385843
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/17/dataset",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/17/model",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "phase6_wavelet_temporal"
+      },
+      "random_AP": {
+        "operation": "identity",
+        "pointer": "/results/17/random_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.004503460072621524
+      },
+      "relative_delta": {
+        "operation": "identity",
+        "pointer": "/results/17/relative_delta",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 1.3839574164932622
+      },
+      "scope": {
+        "operation": "identity",
+        "pointer": "/results/17/scope",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "HISTORICAL_SINGLE_SEED_RECOMPUTED_DIFFERENT_TEST_DISTRIBUTIONS"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/17/status",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": "VALID"
+      },
+      "temporal_AP": {
+        "operation": "identity",
+        "pointer": "/results/17/temporal_ap",
+        "source": "evaluation_registry/phase21_temporal_results.json",
+        "value": 0.010736057040007367
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Open squares: random split; filled circles: temporal split. Different evaluation populations; descriptive comparison, not causal. CONTROLLED_SYNTHETIC",
+  "sources": {
+    "evaluation_registry/phase21_temporal_results.json": "e6963fea067f404ba22bcab9f11f680921542e2846592fe83da61702ede90b6b"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P187",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Random / temporal AP: amlsim"
+}

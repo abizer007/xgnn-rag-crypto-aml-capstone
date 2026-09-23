@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-1",
+      "limitations": [
+        "single snapshot",
+        "mixed historical CPU/new CUDA execution for neural models",
+        "not all possible graph models"
+      ],
+      "slide": 7,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "SUPPORTED"
+    },
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-2",
+      "limitations": [
+        "five runs",
+        "device and seed are not fully separated"
+      ],
+      "slide": 7,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "PARTIALLY_SUPPORTED"
+    },
+    {
+      "artifacts": [
+        "graph_utility",
+        "graph_controls",
+        "failure_catalogue"
+      ],
+      "id": "C21-3",
+      "limitations": [
+        "matched controls are historical development evidence",
+        "unrelated model comparisons cannot establish graph value"
+      ],
+      "slide": 8,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas",
+        "fig_imbalance"
+      ],
+      "id": "C22-P173-weighted_bce",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+      ],
+      "slide": 9,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P171-pretrained",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim"
+      ],
+      "slide": 10,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P170-no_temporal_channel",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "active_channels removes direct temporal fusion weight only; gate network and relation encoder still consume histories; not removal of all temporal information"
+      ],
+      "slide": 10,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "blocked_studies",
+        "fig_blocker_map",
+        "fig_evidence_flow",
+        "failure_catalogue"
+      ],
+      "id": "C21-4",
+      "limitations": [
+        "no final human qrels",
+        "zero real reports"
+      ],
+      "slide": 12,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "BLOCKED_UPSTREAM"
+    },
+    {
+      "artifacts": [
+        "blocked_studies",
+        "fig_blocker_map",
+        "fig_evidence_flow",
+        "failure_catalogue"
+      ],
+      "id": "C21-4",
+      "limitations": [
+        "no final human qrels",
+        "zero real reports"
+      ],
+      "slide": 13,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "BLOCKED_UPSTREAM"
+    },
+    {
+      "artifacts": [
+        "blocked_studies",
+        "fig_blocker_map",
+        "failure_catalogue"
+      ],
+      "id": "C21-5",
+      "limitations": [
+        "no verified common feature and target semantics"
+      ],
+      "slide": 13,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "blocked_studies",
+        "fig_blocker_map",
+        "failure_catalogue"
+      ],
+      "id": "C22-P176",
+      "limitations": [
+        "INTRINSIC_EXPLANATION_UNAVAILABLE"
+      ],
+      "slide": 13,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "BLOCKED"
+    },
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-1",
+      "limitations": [
+        "single snapshot",
+        "mixed historical CPU/new CUDA execution for neural models",
+        "not all possible graph models"
+      ],
+      "slide": 16,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "SUPPORTED"
+    },
+    {
+      "artifacts": [
+        "graph_utility",
+        "graph_controls",
+        "failure_catalogue"
+      ],
+      "id": "C21-3",
+      "limitations": [
+        "matched controls are historical development evidence",
+        "unrelated model comparisons cannot establish graph value"
+      ],
+      "slide": 16,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas",
+        "fig_imbalance"
+      ],
+      "id": "C22-P173-weighted_bce",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+      ],
+      "slide": 16,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "DESCRIPTIVE_ONLY"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P170-no_temporal_channel",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "active_channels removes direct temporal fusion weight only; gate network and relation encoder still consume histories; not removal of all temporal information"
+      ],
+      "slide": 17,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P174-causal_augmentation",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "all five fine-tuning seeds start from the same frozen Phase7 seed42 backbone; not five independently pretrained backbones"
+      ],
+      "slide": 17,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "ablation_matrix",
+        "component_value",
+        "fig_component_deltas"
+      ],
+      "id": "C22-P175-no_subgraph_bce",
+      "limitations": [
+        "historical test exposure",
+        "single synthetic dataset and temporal split",
+        "CPU historical seed42 versus CUDA new fits; seed variability not device invariant",
+        "five-seed dispersion is descriptive, not grouped population inference",
+        "CuBLAS determinism warnings occurred; no bitwise reproducibility claim",
+        "only subgraph BCE ablated; typology/cross-scale remain; not full transaction-only versus dual-task matrix"
+      ],
+      "slide": 17,
+      "source": "evaluation_registry/research_claims_phase22.yaml",
+      "status": "INCONCLUSIVE"
+    },
+    {
+      "artifacts": [
+        "five_seed",
+        "fig_five_seed_elliptic",
+        "fig_five_seed_ethereum_fraud",
+        "failure_catalogue"
+      ],
+      "id": "C21-1",
+      "limitations": [
+        "single snapshot",
+        "mixed historical CPU/new CUDA execution for neural models",
+        "not all possible graph models"
+      ],
+      "slide": 18,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "SUPPORTED"
+    },
+    {
+      "artifacts": [
+        "blocked_studies",
+        "fig_blocker_map",
+        "fig_evidence_flow",
+        "failure_catalogue"
+      ],
+      "id": "C21-4",
+      "limitations": [
+        "no final human qrels",
+        "zero real reports"
+      ],
+      "slide": 18,
+      "source": "evaluation_registry/research_claims_phase21.yaml",
+      "status": "BLOCKED_UPSTREAM"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

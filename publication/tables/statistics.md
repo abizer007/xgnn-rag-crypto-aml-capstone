@@ -1,0 +1,11 @@
+# Frozen paired statistical comparisons
+
+Non-significance != equivalence. CIs and permutation p-values answer different questions. Historical test exposure preexists; group-independence limitations apply. Mixed evidence must not be simplified to significant improvement.
+
+| dataset | A | B | AP_effect | CI_low | CI_high | raw_p | Holm_p | test | resampling_unit | limitations | interpretation | evidence_class |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ethereum_fraud | histogram_gradient_boosting | random_forest | 0.0014 | 4.777e-05 | 0.0035 | 0.4008 | 1.0000 | PAIRED_GROUP_PERMUTATION | account_address | [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Independent-account assumption conditional on source benchmark; hidden relations unavailable" ] | non-significance does not establish equivalence | REAL_ETHEREUM |
+| elliptic | feature_baseline | gcn | 0.4899 | 0.0025 | 0.7125 | 0.0930 | 0.3718 | PAIRED_GROUP_PERMUTATION | native_time_step | [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] | non-significance does not establish equivalence | REAL_BITCOIN |
+| elliptic | temporal_gnn | gcn | 0.3443 | -0.0144 | 0.5744 | 0.0060 | 0.0300 | PAIRED_GROUP_PERMUTATION | native_time_step | [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] | MIXED_STATISTICAL_EVIDENCE | REAL_BITCOIN |
+| elliptic | cetra_motif_elliptic | temporal_gnn | -0.0364 | -0.0546 | 0.0023 | 0.9675 | 1.0000 | PAIRED_GROUP_PERMUTATION | native_time_step | [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] | non-significance does not establish equivalence | REAL_BITCOIN |
+| elliptic | cetra_rare_adapted | cetra_motif_elliptic | -0.1323 | -0.2336 | 0.0541 | 0.9155 | 1.0000 | PAIRED_GROUP_PERMUTATION | native_time_step | [   "Previously exposed historical benchmark; not pristine confirmatory test",   "Few temporal blocks and cross-block dependence limit Elliptic inference" ] | non-significance does not establish equivalence | REAL_BITCOIN |

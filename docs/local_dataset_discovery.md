@@ -15,3 +15,9 @@ registry and phase report.
 Every non-empty `Source.txt` line is retained exactly. Eleven source files contain twelve
 valid URLs, including the Elliptic2 Kaggle provenance added after the initial audit. No URL was downloaded or used as proof of the
 local release schema.
+
+## Phase21 validation compatibility
+
+`data/investigations/` contains generated Phase19 investigation packages and is infrastructure, not another registered dataset. Discovery excludes it without reading package contents; unknown dataset folders still fail accounting. The role registry records the same classification. Dataset source URLs may live in the generated dataset catalog when the top-level README explicitly links that catalog. Validation still requires every local source URL to appear in those linked documents.
+
+The repository hygiene test excludes the existing `.venv-dashboard` environment as well as `.venv`; installed third-party test data are not project dataset artifacts. Raw-data restrictions outside these explicit runtime directories remain unchanged.

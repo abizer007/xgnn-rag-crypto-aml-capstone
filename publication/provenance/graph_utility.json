@@ -1,0 +1,134 @@
+{
+  "artifact_id": "graph_utility",
+  "claim_bindings": [
+    "C21-3"
+  ],
+  "data": "publication/data/graph_utility.json",
+  "fingerprint": "0c3c3a0e851c8369d1750ae2372b0c66b46cb146acc2d8fb2d14f23cdd1de307",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "table",
+  "outputs": {
+    "publication/data/graph_utility.csv": "c6c1819b45415c43fce46b20bbd8569dd4cb42f5987553282eebea539bd76167",
+    "publication/data/graph_utility.json": "0c3c3a0e851c8369d1750ae2372b0c66b46cb146acc2d8fb2d14f23cdd1de307",
+    "publication/tables/graph_utility.md": "2efc2ed9a7eeb86f0723aa882e018daece18bef31916f270c9fd0d2dc396117e",
+    "publication/tables/graph_utility.tex": "ebbfc41d223725bd34969f311e0154c7680d10153262d25087a0ecd41512061b"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "all_positive": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/all_positive",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": false
+      },
+      "comparison": {
+        "operation": "label",
+        "value": "real_minus_no_edge"
+      },
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "direction_consistency": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/direction_consistency",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": "ALL_NEGATIVE"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/maximum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.03929573143664278
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/mean",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.04747829338314313
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/median",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.048615569084681676
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/minimum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.054523579628104946
+      }
+    },
+    {
+      "all_positive": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/all_positive",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": true
+      },
+      "comparison": {
+        "operation": "label",
+        "value": "real_minus_shuffled"
+      },
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "direction_consistency": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/direction_consistency",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": "ALL_POSITIVE"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/maximum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.059620544620457405
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/mean",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.038442853325363936
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/median",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.03737181969383352
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/minimum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.01833619566180089
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.",
+  "sources": {
+    "evaluation_registry/phase21_graph_utility.json": "d45062b20941e95cb426ee7549ed1cb79872c0a2afb683972a602902ddf799e0"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P186",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Matched topology-control effects"
+}

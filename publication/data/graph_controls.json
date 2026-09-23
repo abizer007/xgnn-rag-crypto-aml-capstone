@@ -1,0 +1,194 @@
+{
+  "bindings": [
+    {
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "no_edge_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/no_edge_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7956009926761332
+      },
+      "real_minus_no_edge": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/real_minus_no_edge",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.048615569084681676
+      },
+      "real_minus_shuffled": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/real_minus_shuffled",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.01833619566180089
+      },
+      "real_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/real_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7469854235914515
+      },
+      "scope": {
+        "operation": "label",
+        "value": "Matched development controls; no final-test graph utility estimate"
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/seed",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 42
+      },
+      "shuffled_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/0/shuffled_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7286492279296506
+      }
+    },
+    {
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "no_edge_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/no_edge_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7898351871258876
+      },
+      "real_minus_no_edge": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/real_minus_no_edge",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.054523579628104946
+      },
+      "real_minus_shuffled": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/real_minus_shuffled",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.03737181969383352
+      },
+      "real_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/real_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7353116074977827
+      },
+      "scope": {
+        "operation": "label",
+        "value": "Matched development controls; no final-test graph utility estimate"
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/seed",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 123
+      },
+      "shuffled_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/1/shuffled_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.6979397878039492
+      }
+    },
+    {
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "no_edge_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/no_edge_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.8152947995979022
+      },
+      "real_minus_no_edge": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/real_minus_no_edge",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.03929573143664278
+      },
+      "real_minus_shuffled": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/real_minus_shuffled",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.059620544620457405
+      },
+      "real_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/real_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.7759990681612594
+      },
+      "scope": {
+        "operation": "label",
+        "value": "Matched development controls; no final-test graph utility estimate"
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/seed",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 3407
+      },
+      "shuffled_pr_auc": {
+        "operation": "identity",
+        "pointer": "/evidence/three_seed_table/2/shuffled_pr_auc",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.716378523540802
+      }
+    }
+  ],
+  "id": "graph_controls",
+  "note": "Only matched controls; feature-HGB versus GCN is never used as topology value.",
+  "rows": [
+    {
+      "dataset": "elliptic2",
+      "evidence_class": "HISTORICAL_DEVELOPMENT",
+      "no_edge_pr_auc": 0.7956009926761332,
+      "real_minus_no_edge": -0.048615569084681676,
+      "real_minus_shuffled": 0.01833619566180089,
+      "real_pr_auc": 0.7469854235914515,
+      "scope": "Matched development controls; no final-test graph utility estimate",
+      "seed": 42,
+      "shuffled_pr_auc": 0.7286492279296506
+    },
+    {
+      "dataset": "elliptic2",
+      "evidence_class": "HISTORICAL_DEVELOPMENT",
+      "no_edge_pr_auc": 0.7898351871258876,
+      "real_minus_no_edge": -0.054523579628104946,
+      "real_minus_shuffled": 0.03737181969383352,
+      "real_pr_auc": 0.7353116074977827,
+      "scope": "Matched development controls; no final-test graph utility estimate",
+      "seed": 123,
+      "shuffled_pr_auc": 0.6979397878039492
+    },
+    {
+      "dataset": "elliptic2",
+      "evidence_class": "HISTORICAL_DEVELOPMENT",
+      "no_edge_pr_auc": 0.8152947995979022,
+      "real_minus_no_edge": -0.03929573143664278,
+      "real_minus_shuffled": 0.059620544620457405,
+      "real_pr_auc": 0.7759990681612594,
+      "scope": "Matched development controls; no final-test graph utility estimate",
+      "seed": 3407,
+      "shuffled_pr_auc": 0.716378523540802
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P186",
+  "title": "REAL_GRAPH / NO_EDGE / SHUFFLED_GRAPH"
+}

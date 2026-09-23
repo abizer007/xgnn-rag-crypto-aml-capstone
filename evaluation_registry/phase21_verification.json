@@ -176,6 +176,211 @@
       "stdout": "",
       "stderr": "warning: in the working copy of 'data_registry/dataset_cards/elliptic2.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/README.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/prediction_tasks/elliptic2_subgraph_v1.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'research_registry/source_audit.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'src/cetra_aml/dashboard/__init__.py', LF will be replaced by CRLF the next time Git touches it\n",
       "expected_failure": false
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 1.4628107999888016,
+      "stdout": "268 files already formatted\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4397240999969654,
+      "stdout": "All checks passed!\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m mypy src",
+      "exit_code": 0,
+      "elapsed_seconds": 57.627994800001034,
+      "stdout": "Success: no issues found in 153 source files\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_phase3.py tests/test_registries_and_hygiene.py tests/test_phase21.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 64.40173620000132,
+      "stdout": "..............................................                           [100%]\n46 passed in 59.02s\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase3.py",
+      "exit_code": 1,
+      "elapsed_seconds": 1.8084276000008686,
+      "stdout": "",
+      "stderr": "Phase 3 validation failed: source URLs missing from README: ['https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/GKAQYN', 'https://github.com/IBM/AMLSim', 'https://github.com/YingtongDou/CARE-GNN/tree/master', 'https://github.com/git-disl/EllipticPlusPlus', 'https://www.kaggle.com/competitions/ieee-fraud-detection/data', 'https://www.kaggle.com/datasets/anshankul/ibm-amlsim-example-dataset', 'https://www.kaggle.com/datasets/ealaxi/paysim1', 'https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml', 'https://www.kaggle.com/datasets/ellipticco/elliptic-data-set?resource=download', 'https://www.kaggle.com/datasets/ellipticco/elliptic2-data-set', 'https://www.kaggle.com/datasets/hamishhall/labelled-ethereum-addresses', 'https://www.kaggle.com/datasets/hexuezhi/elliptic-illegal-address']\n",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.16156690000207163,
+      "stdout": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.5023418000055244,
+      "stdout": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4143600000097649,
+      "stdout": "Generated master documentation matches the YAML ledger.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.21917550000944175,
+      "stdout": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase21.py --real-local --require-predictive-ready --require-statistical-ready",
+      "exit_code": 0,
+      "elapsed_seconds": 11.326081000006525,
+      "stdout": "{\"status\": \"PASS\", \"real_local\": true, \"prediction_sets\": 46, \"five_seed_studies\": 7, \"comparisons\": 5, \"scientific_ready\": false}\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.1000800000037998,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/phase_21_report.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_cross_chain_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_cross_dataset_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_evidence.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_explanation_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_firewall.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_governance_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_graph_utility.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_hypotheses.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_inductive_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_negative_findings.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_operational_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_rag_status.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_report_status.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_rolling_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_temporal_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_typology_results.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/research_claims_phase21.yaml', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\n",
+      "expected_failure": false,
+      "stage": "after_narrow_compatibility_fixes"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0693428000085987,
+      "stdout": "268 files already formatted\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "exit_code": 0,
+      "elapsed_seconds": 0.4531286999990698,
+      "stdout": "All checks passed!\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m mypy src",
+      "exit_code": 0,
+      "elapsed_seconds": 106.45453160000034,
+      "stdout": "Success: no issues found in 153 source files\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe -m pytest tests/test_phase3.py tests/test_registries_and_hygiene.py tests/test_phase21.py -q",
+      "exit_code": 0,
+      "elapsed_seconds": 40.974899599998025,
+      "stdout": "...............................................                          [100%]\n47 passed in 36.37s\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase3.py",
+      "exit_code": 0,
+      "elapsed_seconds": 5.882936099995277,
+      "stdout": "Phase 3 validation passed: 13 roles, 60 raw inventory records, 4 immutable splits, 12 features, 12 artifacts and motif library valid; real AMLSim validation=executed.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.12172339999233373,
+      "stdout": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.6594325000041863,
+      "stdout": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.603099400002975,
+      "stdout": "Generated master documentation matches the YAML ledger.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.24377969998749904,
+      "stdout": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "D:\\Capstone\\.venv\\Scripts\\python.exe scripts/validate_phase21.py --real-local --require-predictive-ready --require-statistical-ready",
+      "exit_code": 0,
+      "elapsed_seconds": 12.892812599995523,
+      "stdout": "{\"status\": \"PASS\", \"real_local\": true, \"prediction_sets\": 46, \"five_seed_studies\": 7, \"comparisons\": 5, \"scientific_ready\": false}\n",
+      "stderr": "",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "elapsed_seconds": 0.06646489999548066,
+      "stdout": "",
+      "stderr": "warning: in the working copy of 'docs/phase_21_report.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_evidence.json', LF will be replaced by CRLF the next time Git touches it\n",
+      "expected_failure": false,
+      "stage": "final_compatibility_verification"
     }
-  ]
+  ],
+  "interpretation": {
+    "full_suite": "One full run: 638 passed, 2 failed, 3 skipped. The two failures were addressed by narrow discovery/hygiene compatibility fixes; targeted reruns are recorded below. No second full run was performed.",
+    "phase20": "Default historical validator rejects authorized P151-P168 progression as OUT_OF_SCOPE_LEDGER_MUTATION. Historical Phase20 code/evidence was not weakened or rewritten.",
+    "scientific_gate": "Expected rejection: retrieval human judgments, real generated reports, and other partial evaluation lanes are still missing.",
+    "skipped": "Three dashboard UI tests require plotly, absent from the scientific .venv. No packages were installed.",
+    "external_commit": "Earlier Phase21 progress was externally consolidated into e56f40a before continuation. This agent did not stage, commit, reset, restore, clean or push."
+  }
 }

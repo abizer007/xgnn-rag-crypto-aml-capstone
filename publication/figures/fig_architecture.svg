@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="437" viewBox="0 0 1000 437">
+<rect width="100%" height="100%" fill="white"/>
+<text x="28.000" y="32.000" font-family="sans-serif" font-size="23" fill="#172b4d">Architecture benchmark / AMLSim</text>
+<text x="28.000" y="59.000" font-family="sans-serif" font-size="14" fill="#172b4d">CONTROLLED_SYNTHETIC</text>
+<line x1="425.000" y1="78.000" x2="425.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="408.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0</text>
+<line x1="532.000" y1="78.000" x2="532.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="515.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0.00127</text>
+<line x1="639.000" y1="78.000" x2="639.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="622.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0.00254</text>
+<line x1="746.000" y1="78.000" x2="746.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="729.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0.00381</text>
+<line x1="853.000" y1="78.000" x2="853.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="836.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0.00508</text>
+<line x1="960.000" y1="78.000" x2="960.000" y2="300.000" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="943.000" y="323.000" font-family="sans-serif" font-size="13" fill="#172b4d">0.00635</text>
+<line x1="425.000" y1="78.000" x2="425.000" y2="300.000" stroke="#172b4d" stroke-width="1.5"/>
+<text x="28.000" y="94.000" font-family="sans-serif" font-size="14" fill="#172b4d">gcn</text>
+<line x1="489.592" y1="99.000" x2="592.217" y2="99.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="489.592" y1="95.000" x2="489.592" y2="103.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="592.217" y1="95.000" x2="592.217" y2="103.000" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="540.904" cy="99.000" r="4" fill="#006b8f"/>
+<text x="28.000" y="136.000" font-family="sans-serif" font-size="14" fill="#172b4d">graphsage</text>
+<line x1="455.160" y1="141.000" x2="685.894" y2="141.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="455.160" y1="137.000" x2="455.160" y2="145.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="685.894" y1="137.000" x2="685.894" y2="145.000" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="570.527" cy="141.000" r="4" fill="#006b8f"/>
+<text x="28.000" y="178.000" font-family="sans-serif" font-size="14" fill="#172b4d">gat</text>
+<line x1="472.928" y1="183.000" x2="929.717" y2="183.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="472.928" y1="179.000" x2="472.928" y2="187.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="929.717" y1="179.000" x2="929.717" y2="187.000" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="701.322" cy="183.000" r="4" fill="#006b8f"/>
+<text x="28.000" y="220.000" font-family="sans-serif" font-size="14" fill="#172b4d">gin</text>
+<line x1="475.437" y1="225.000" x2="896.663" y2="225.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="475.437" y1="221.000" x2="475.437" y2="229.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="896.663" y1="221.000" x2="896.663" y2="229.000" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="686.050" cy="225.000" r="4" fill="#006b8f"/>
+<text x="28.000" y="262.000" font-family="sans-serif" font-size="14" fill="#172b4d">skip_gcn</text>
+<line x1="497.624" y1="267.000" x2="636.699" y2="267.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="497.624" y1="263.000" x2="497.624" y2="271.000" stroke="#64748b" stroke-width="1.5"/>
+<line x1="636.699" y1="263.000" x2="636.699" y2="271.000" stroke="#64748b" stroke-width="1.5"/>
+<circle cx="567.161" cy="267.000" r="4" fill="#006b8f"/>
+<text x="28.000" y="360.000" font-family="sans-serif" font-size="13" fill="#172b4d">CONTROLLED_SYNTHETIC. Points = mean AP; whiskers = seed SD, not CI. No universal GNN claim. SD is descriptive</text>
+<text x="28.000" y="378.000" font-family="sans-serif" font-size="13" fill="#172b4d">across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs</text>
+<text x="28.000" y="396.000" font-family="sans-serif" font-size="13" fill="#172b4d">confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. Transaction task; split:</text>
+<text x="28.000" y="414.000" font-family="sans-serif" font-size="13" fill="#172b4d">amlsim_temporal_v1.</text>
+</svg>

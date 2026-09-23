@@ -1,0 +1,95 @@
+dataset,labels,rights,local_status,feature_semantics,limitations,prediction_unit,graph,temporal,role,domain,evidence_class,prevalence
+elliptic,"Source classes licit, illicit, and unknown are preserved independently.",PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""94 local features including time step"",
+  ""72 aggregated neighbor features""
+]","[
+  ""Unknown labels dominate"",
+  ""source aggregated-neighbour temporal safety is unverified"",
+  ""dataset terms remain pending.""
+]",transaction node,directed transaction-flow graph,49 native discrete time steps,primary benchmark,cryptocurrency AML,REAL_BITCOIN,N/A: split-specific prevalence in primary results
+elliptic_plus_plus,Source transaction and address classes; exact release domains remain pending local verification.,PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""transaction features"",
+  ""address behavioural features""
+]","[
+  ""Address and bipartite views remain blocked on exact view-level duplicate/missingness audits"",
+  ""data terms remain pending.""
+]",transaction or wallet address by selected view,"transaction, address, and heterogeneous address-transaction views",native time step and block-derived wallet fields,secondary and transfer benchmark,cryptocurrency AML,REAL_BITCOIN,N/A: split-specific prevalence in primary results
+amlsim,Simulator suspicious/alert fields are preserved; CETRA fixture output is not represented as AMLSim output.,Apache-2.0 software; generated-data terms PENDING_VERIFICATION,RAW_FILES_PRESENT_DOWNLOADED_EXAMPLE,"[
+  ""account attributes"",
+  ""transaction attributes"",
+  ""scenario provenance""
+]","[
+  ""Synthetic realism"",
+  ""simulator commit not pinned locally"",
+  ""generated-data terms pending.""
+]",transaction edge,directed account transaction multigraph,integer simulator timestamp,motif-validation and scenario benchmark,synthetic financial AML,CONTROLLED_SYNTHETIC,N/A: split-specific prevalence in primary results
+ibm_aml_synthetic,Is Laundering is preserved; typologies are exposed only when source-supplied.,CDLA-Sharing-1.0 for the data,RAW_FILES_PRESENT_SIX_VARIANTS,"[
+  ""bank and account identifiers"",
+  ""paid/received amounts and currencies"",
+  ""payment format""
+]","[
+  ""Synthetic virtual world"",
+  ""pattern fields vary by release"",
+  ""Kaggle credentials required.""
+]",transaction edge,directed bank-account transaction multigraph,wall-clock timestamp without explicit timezone,laundering-pattern and motif benchmark,synthetic financial AML,CONTROLLED_SYNTHETIC,N/A: split-specific prevalence in primary results
+elliptic2,"Suspicious and licit labels apply to subgraphs, not inferred node labels.",Apache-2.0 repository; dataset terms PENDING_VERIFICATION,FULL_FIVE_TABLE_ACQUISITION_PRESENT,"[
+  ""background nodes"",
+  ""background edges"",
+  ""subgraph membership"",
+  ""subgraph labels""
+]","[
+  ""Approximately 88.25 GB raw storage"",
+  ""shared background graph is disclosed rather than claimed entity-disjoint"",
+  ""temporal support is unverified"",
+  ""data terms remain pending.""
+]",subgraph,labelled subgraphs in a background directed graph,unverified for the prepared labeled-subgraph view,large-scale subgraph benchmark,cryptocurrency AML,REAL_BITCOIN,N/A: split-specific prevalence in primary results
+ethereum_fraud,Community-flagged illicit versus selected normal accounts; label provenance must remain attached.,PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""account transaction-history aggregates"",
+  ""Ether and ERC20 aggregates""
+]","[
+  ""One contradictory-label address and four same-label feature-conflict duplicate addresses remain unresolved and quarantined"",
+  ""no native transaction edges"",
+  ""licence pending.""
+]",account row,no native edges in this release,aggregate durations only; no event timeline,account-classification robustness benchmark,cryptocurrency fraud,REAL_ETHEREUM,N/A: split-specific prevalence in primary results
+amlworld,HI/LI dataset descriptions and illegal activity labels remain source-derived expectations.,PENDING_VERIFICATION,NOT_AVAILABLE_LOCALLY,"[
+  ""PENDING_VERIFICATION""
+]","[
+  ""No authoritative dataset download"",
+  ""schema"",
+  ""or licence was verified.""
+]",PENDING_VERIFICATION,PENDING_VERIFICATION,unavailable,conditional external benchmark,synthetic financial AML,CONTROLLED_SYNTHETIC,N/A: split-specific prevalence in primary results
+ieee_cis,isFraud applies to transaction rows.,Kaggle competition rules; acceptance required,PARTIAL_SUBMISSION_TEMPLATE_ONLY,"[
+  ""transaction"",
+  ""card/address"",
+  ""anonymized C/D/M/V"",
+  ""identity/device""
+]","[
+  ""Kaggle rules and credentials"",
+  ""identity rows are missing for many transactions"",
+  ""no native graph.""
+]",transaction row,no native graph,unavailable in local template,tabular transfer benchmark,card-not-present financial fraud,NOT_EVALUABLE,N/A: split-specific prevalence in primary results
+paysim,isFraud and isFlaggedFraud remain separate source fields.,GPL-3.0 simulator; dataset terms PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""transaction type and amount"",
+  ""origin/destination identifiers"",
+  ""before/after balances""
+]","[
+  ""Synthetic mobile-money domain"",
+  ""dataset terms pending"",
+  ""prepared artifact and immutable split pending.""
+]",transaction edge,derivable directed account transaction multigraph,integer simulator step,transaction and graph robustness benchmark,synthetic mobile-money fraud,CONTROLLED_SYNTHETIC,N/A: split-specific prevalence in primary results
+yelpchi,Yelp filter-derived review labels; not AML labels.,PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""review features"",
+  ""separate relation matrices""
+]","[
+  ""Cross-domain labels are not AML evidence"",
+  ""no temporal support"",
+  ""dataset-file terms pending.""
+]",review node,review-node multi-relational graph,unavailable in local MAT variables,cross-domain robustness benchmark,review spam,NOT_EVALUABLE,N/A: split-specific prevalence in primary results
+amazon_fraud_graph,Benchmark fraud labels; not AML labels.,PENDING_VERIFICATION,RAW_FILES_PRESENT,"[
+  ""user/review features"",
+  ""separate relation matrices""
+]","[
+  ""Generic fraud benchmark rather than AML evidence"",
+  ""no temporal support"",
+  ""dataset-file terms pending.""
+]",user node,user-node multi-relational graph,unavailable in local MAT variables,cross-domain robustness benchmark,review fraud,NOT_EVALUABLE,N/A: split-specific prevalence in primary results

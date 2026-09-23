@@ -1,0 +1,725 @@
+{
+  "audit_kind": "INDEPENDENT_CODEPATH_AUDIT",
+  "calibration_models_checked": [
+    "elliptic2_feature_hgb",
+    "elliptic2_topology_free_native_context",
+    "ethereum_hgb"
+  ],
+  "calibration_source": "evaluation_registry/phase11_calibration_firewall.yaml",
+  "coverage_gaps": [
+    "amlsim_temporal_v1: time ranges checked in manifest; per-transaction timestamp reconstruction not performed",
+    "Feature fit-partition provenance inspected, but no new fit or full causal re-derivation performed",
+    "Graph visibility, resampling, class-weight and target-alias audit requires model-specific implementation review; not proven by split disjointness",
+    "Anonymous feature semantics and source aggregate temporal safety remain unverified",
+    "Historical test exposure limits confirmatory independence; test set is not pristine"
+  ],
+  "critical_findings": [],
+  "phase22_freeze": {
+    "created_at": "2026-09-22T05:17:06.668960+00:00",
+    "fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+    "selection_policy": "existing engine validation criterion and epoch budget; no retuning",
+    "test_exposure": "HISTORICAL_TEST_EXPOSURE_PREEXISTS"
+  },
+  "preprocessing": [
+    {
+      "dataset": "elliptic",
+      "record": {
+        "artifact": "data/prepared/elliptic/elliptic_stratified_random_v1.preprocessing.npz",
+        "constant_or_unavailable_feature_count": 0,
+        "fit_partition": "train_only",
+        "imputation": "training_mean; unavailable or all-missing features excluded",
+        "scaling": "training_mean_and_population_std",
+        "selected_feature_count": 93,
+        "sha256": "9ea635ad81b3b8185ed216afb186609b823eccdf125e4f2cb0e2a17d3e28ab18"
+      },
+      "source": "data/prepared/elliptic/manifest.json"
+    },
+    {
+      "dataset": "elliptic",
+      "record": {
+        "artifact": "data/prepared/elliptic/elliptic_temporal_v1.preprocessing.npz",
+        "constant_or_unavailable_feature_count": 0,
+        "fit_partition": "train_only",
+        "imputation": "training_mean; unavailable or all-missing features excluded",
+        "scaling": "training_mean_and_population_std",
+        "selected_feature_count": 93,
+        "sha256": "3ff4b0f94d68504c075377a6fb05249c273091dc525866cdedfa2ef00e3fef35"
+      },
+      "source": "data/prepared/elliptic/manifest.json"
+    },
+    {
+      "dataset": "elliptic_plus_plus",
+      "record": {
+        "artifact": "data/prepared/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.preprocessing.npz",
+        "constant_or_unavailable_feature_count": 0,
+        "fit_partition": "train_only",
+        "imputation": "training_mean; unavailable or all-missing features excluded",
+        "scaling": "training_mean_and_population_std",
+        "selected_feature_count": 93,
+        "sha256": "2ac1c893c4687f1bf1566cedba5ecd0182ea85d399e839df5597fdead467a4db"
+      },
+      "source": "data/prepared/elliptic_plus_plus/manifest.json"
+    },
+    {
+      "dataset": "elliptic_plus_plus",
+      "record": {
+        "artifact": "data/prepared/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.preprocessing.npz",
+        "constant_or_unavailable_feature_count": 0,
+        "fit_partition": "train_only",
+        "imputation": "training_mean; unavailable or all-missing features excluded",
+        "scaling": "training_mean_and_population_std",
+        "selected_feature_count": 93,
+        "sha256": "3ff4b0f94d68504c075377a6fb05249c273091dc525866cdedfa2ef00e3fef35"
+      },
+      "source": "data/prepared/elliptic_plus_plus/manifest.json"
+    },
+    {
+      "dataset": "ethereum_fraud",
+      "record": {
+        "artifact": "data/prepared/ethereum_fraud/ethereum_fraud_stratified_address_v1.preprocessing.npz",
+        "constant_or_unavailable_feature_count": 11,
+        "fit_partition": "train_only",
+        "imputation": "training_mean; unavailable or all-missing features excluded",
+        "scaling": "training_mean_and_population_std",
+        "selected_feature_count": 34,
+        "sha256": "d710d7f1d19405119c6d8682e10c8f02f81726c66e6b10fcd28015fee7c2146f"
+      },
+      "source": "data/prepared/ethereum_fraud/manifest.json"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "seed_checks": [
+    {
+      "identities": [
+        [
+          "elliptic_temporal_v1",
+          "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+          "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+          "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933"
+        ]
+      ],
+      "model": "feature_baseline",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "elliptic_temporal_v1",
+          "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+          "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+          "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933"
+        ]
+      ],
+      "model": "gcn",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "elliptic_temporal_v1",
+          "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+          "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+          "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933"
+        ]
+      ],
+      "model": "temporal_gnn",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "elliptic_temporal_v1",
+          "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+          "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+          "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933"
+        ]
+      ],
+      "model": "cetra_motif_elliptic",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "elliptic_temporal_v1",
+          "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+          "12dc1e6f765d8ccb28742c1ad71c66bfd05696e5863a5ff2c05c3a6155a95c54",
+          "33d1dabdb2725f15a39495289fa4f2ea248cd71955dff8b9249d690b6d5a6933"
+        ]
+      ],
+      "model": "cetra_rare_adapted",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "ethereum_fraud_stratified_address_v1",
+          "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+          "7295876a875cd5ce9db2c19af51b79db8850b78f06d9100bc941344b050f3209",
+          "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6"
+        ]
+      ],
+      "model": "random_forest",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "ethereum_fraud_stratified_address_v1",
+          "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+          "7295876a875cd5ce9db2c19af51b79db8850b78f06d9100bc941344b050f3209",
+          "4884b9fd6bbf1b5965550ac7462c063236cbba5fa3e2cbbf70e52684339f00d6"
+        ]
+      ],
+      "model": "histogram_gradient_boosting",
+      "phase": 21,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "gcn",
+      "phase": 22,
+      "seeds": [
+        101,
+        29,
+        42,
+        71,
+        13
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "graphsage",
+      "phase": 22,
+      "seeds": [
+        71,
+        13,
+        29,
+        101,
+        42
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "gat",
+      "phase": 22,
+      "seeds": [
+        29,
+        101,
+        42,
+        13,
+        71
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "gin",
+      "phase": 22,
+      "seeds": [
+        71,
+        101,
+        29,
+        13,
+        42
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "skip_gcn",
+      "phase": 22,
+      "seeds": [
+        42,
+        29,
+        101,
+        13,
+        71
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "scratch",
+      "phase": 22,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "pretrained",
+      "phase": 22,
+      "seeds": [
+        71,
+        42,
+        101,
+        13,
+        29
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "motif_full",
+      "phase": 22,
+      "seeds": [
+        13,
+        29,
+        101,
+        71,
+        42
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "no_temporal_channel",
+      "phase": 22,
+      "seeds": [
+        101,
+        13,
+        29,
+        71,
+        42
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "no_subgraph_bce",
+      "phase": 22,
+      "seeds": [
+        101,
+        42,
+        13,
+        29,
+        71
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "weighted_bce_off",
+      "phase": 22,
+      "seeds": [
+        13,
+        42,
+        71,
+        29,
+        101
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "weighted_bce",
+      "phase": 22,
+      "seeds": [
+        29,
+        101,
+        71,
+        13,
+        42
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "causal_augmentation_off",
+      "phase": 22,
+      "seeds": [
+        71,
+        42,
+        101,
+        13,
+        29
+      ]
+    },
+    {
+      "identities": [
+        [
+          "amlsim_temporal_v1",
+          "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+          "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+          "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585"
+        ]
+      ],
+      "model": "causal_augmentation",
+      "phase": 22,
+      "seeds": [
+        42,
+        101,
+        71,
+        13,
+        29
+      ]
+    }
+  ],
+  "splits": [
+    {
+      "bindings": {
+        "data_registry/split_indices/amlsim/indices.npz": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84"
+      },
+      "claimed_isolation": {
+        "entity_disjoint": false,
+        "label_stratified": true,
+        "subgraph_disjoint": false,
+        "temporal_ordered": false,
+        "typology_disjoint": false
+      },
+      "counts": {
+        "test": 198487,
+        "train": 926263,
+        "validation": 198484
+      },
+      "dataset": "amlsim",
+      "findings": [],
+      "manifest": "data_registry/split_indices/amlsim/amlsim_stratified_random_v1.json",
+      "manifest_sha256": "f47136730098aa43592dc4bed992fe4599a956cb4a8e287ffc32b2de62a919ed",
+      "split": "amlsim_stratified_random_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {},
+      "verified_isolation": "transaction ID disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/amlsim/indices.npz": "7fc1bfc62c845d4eb0eab13b9d02f82dd0aa07b26d5acf2e39741a9b5cebdf84"
+      },
+      "claimed_isolation": {
+        "entity_disjoint": false,
+        "label_stratified": false,
+        "subgraph_disjoint": false,
+        "temporal_ordered": true,
+        "typology_disjoint": false
+      },
+      "counts": {
+        "test": 200118,
+        "train": 923579,
+        "validation": 199537
+      },
+      "dataset": "amlsim",
+      "findings": [],
+      "manifest": "data_registry/split_indices/amlsim/amlsim_temporal_v1.json",
+      "manifest_sha256": "7974909b4a5ae3b65764f705930a7f993694e6c55befe3dc9f4c49e5689b4246",
+      "split": "amlsim_temporal_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {
+        "test": {
+          "maximum": 199,
+          "minimum": 170
+        },
+        "train": {
+          "maximum": 139,
+          "minimum": 0
+        },
+        "validation": {
+          "maximum": 169,
+          "minimum": 140
+        }
+      },
+      "verified_isolation": "transaction ID disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.indices.npz": "61b550239ac642f08899ee0d7fdd9e9bd261654bcbbd21fee3095ab57d76181d"
+      },
+      "claimed_isolation": {
+        "seed": 42,
+        "strategy": "stratified_random_known_labels_only",
+        "unknown_context_policy": "retained_in_graph_excluded_from_supervision"
+      },
+      "counts": {
+        "test": 6987,
+        "train": 32594,
+        "validation": 6983
+      },
+      "dataset": "elliptic",
+      "findings": [],
+      "manifest": "data_registry/split_indices/elliptic/elliptic_stratified_random_v1.json",
+      "manifest_sha256": "b92a661311fdcbfbde73305adcfceff6df8d138f4454f01f8e98166e0c24f990",
+      "split": "elliptic_stratified_random_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {},
+      "verified_isolation": "transaction_ids disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/elliptic/elliptic_temporal_v1.indices.npz": "716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3"
+      },
+      "claimed_isolation": {
+        "strategy": "contiguous_native_time_steps",
+        "train_end_inclusive": 34,
+        "unknown_context_policy": "past_or_current_context_only_in_strict_temporal_regime",
+        "validation_end_inclusive": 41
+      },
+      "counts": {
+        "test": 8841,
+        "train": 29894,
+        "validation": 7829
+      },
+      "dataset": "elliptic",
+      "findings": [],
+      "manifest": "data_registry/split_indices/elliptic/elliptic_temporal_v1.json",
+      "manifest_sha256": "6850401b432d2fdb975808910f5f0e693e51c466581a2d5ea602766dd3bbffc2",
+      "split": "elliptic_temporal_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {
+        "test": {
+          "max": 49,
+          "min": 42
+        },
+        "train": {
+          "max": 34,
+          "min": 1
+        },
+        "validation": {
+          "max": 41,
+          "min": 35
+        }
+      },
+      "verified_isolation": "transaction_ids disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.indices.npz": "05eb31782b9b25cd11ee0114c94ea0c646b1ce1ee74cbf887c0cc7b04e52e1a2"
+      },
+      "claimed_isolation": {
+        "background_graph_policy": "shared_source_context_not_materialized_in_split",
+        "node_overlap_policy": "prohibited_by_unique_component_membership",
+        "seed": 42,
+        "strategy": "stratified_connected_component"
+      },
+      "counts": {
+        "test": 18273,
+        "train": 85266,
+        "validation": 18271
+      },
+      "dataset": "elliptic2",
+      "findings": [],
+      "manifest": "data_registry/split_indices/elliptic2/elliptic2_subgraph_random_v1.json",
+      "manifest_sha256": "456f4e7a89c6b7398a5c90e3e439694bb7b8021e3987a8c6d532ee29395237ab",
+      "split": "elliptic2_subgraph_random_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {},
+      "verified_isolation": "component_id disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.indices.npz": "4474006b74811ecaca840ed67c44a469c19da19d4095a9c9055c682996c90355"
+      },
+      "claimed_isolation": {
+        "seed": 42,
+        "strategy": "stratified_random_known_labels_only",
+        "unknown_context_policy": "retained_in_graph_excluded_from_supervision"
+      },
+      "counts": {
+        "test": 6987,
+        "train": 32594,
+        "validation": 6983
+      },
+      "dataset": "elliptic_plus_plus",
+      "findings": [],
+      "manifest": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_stratified_random_v1.json",
+      "manifest_sha256": "44d7e385308ff94aede43036fc32ac73033f99f2e4daf48d546ab132650ff7cb",
+      "split": "elliptic_plus_plus_stratified_random_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {},
+      "verified_isolation": "transaction_ids disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.indices.npz": "b2f140c0a5fea3cac78891cf29db40b84f4f8930d2fa985810572933a89f0796"
+      },
+      "claimed_isolation": {
+        "strategy": "contiguous_native_time_steps",
+        "train_end_inclusive": 34,
+        "unknown_context_policy": "past_or_current_context_only_in_strict_temporal_regime",
+        "validation_end_inclusive": 41
+      },
+      "counts": {
+        "test": 8841,
+        "train": 29894,
+        "validation": 7829
+      },
+      "dataset": "elliptic_plus_plus",
+      "findings": [],
+      "manifest": "data_registry/split_indices/elliptic_plus_plus/elliptic_plus_plus_temporal_v1.json",
+      "manifest_sha256": "0b259d0bd74f96ed61a2a93090003b89c12c0b2343c9f3ef7c1be6c395726996",
+      "split": "elliptic_plus_plus_temporal_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {
+        "test": {
+          "max": 49,
+          "min": 42
+        },
+        "train": {
+          "max": 34,
+          "min": 1
+        },
+        "validation": {
+          "max": 41,
+          "min": 35
+        }
+      },
+      "verified_isolation": "transaction_ids disjoint"
+    },
+    {
+      "bindings": {
+        "data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.indices.npz": "190eeb4743c24f3fd08d184171b3715aeaa8f5c3a3c9bfeeb51b249bdc9baedc"
+      },
+      "claimed_isolation": {
+        "duplicate_address_policy": "all non-identical duplicate address rows quarantined; conflicting labels explicitly AMBIGUOUS",
+        "seed": 42,
+        "strategy": "stratified_unique_address"
+      },
+      "counts": {
+        "test": 703,
+        "train": 3269,
+        "validation": 699
+      },
+      "dataset": "ethereum_fraud",
+      "findings": [],
+      "manifest": "data_registry/split_indices/ethereum_fraud/ethereum_fraud_stratified_address_v1.json",
+      "manifest_sha256": "f5f2698b552dc4c56b3430011296f9ab8a730789da5a12e70454e4534b51dc11",
+      "split": "ethereum_fraud_stratified_address_v1",
+      "stronger_isolation_not_claimed": "No additional entity, background-graph or inductive isolation inferred",
+      "temporal": {},
+      "verified_isolation": "address disjoint"
+    }
+  ],
+  "status": "PARTIAL_AUDIT_EVIDENCE_UNAVAILABLE"
+}

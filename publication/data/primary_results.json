@@ -1,0 +1,5099 @@
+{
+  "bindings": [
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9743694550531827
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9285714285714286
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9219682496278776
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9946121730793527
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "feature_baseline"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/0/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/0/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/0/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/0/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/0/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/0/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/0/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.09360556993027014
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.13845702552068054
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.03010866840095554
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5197761908124057
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/1/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/1/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/1/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/1/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/1/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/1/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/1/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.36814281387037295
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8029397310313562
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "graphsage"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/2/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/2/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/2/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/2/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/2/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/2/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/2/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.1481941316828059
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.2362303664921466
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.16043916613749423
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.6790986781963716
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/3/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/3/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "gat"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/3/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/3/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/3/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/3/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/3/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/3/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/3/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.6294874193285516
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0029239766081871343
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.03634824609311734
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8663802433649694
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/4/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/4/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "temporal_gnn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/4/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/4/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/4/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/4/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/4/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/4/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/4/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.672958640235371
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.01741654571843251
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.08906653490154151
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9035168356236668
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/5/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/5/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/5/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/5/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/5/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/5/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/5/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/5/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/5/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/6/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.6586100676921955
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/6/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.21380497730474252
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/6/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.155959175589185
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/6/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.915303490869633
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/6/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/6/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_rare_frozen"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/6/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/6/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/6/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/6/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/6/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/6/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/6/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/7/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.6451117796109992
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/7/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.2186999679795069
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/7/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.16653392358907682
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/7/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.91372520921435
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/7/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/7/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_rare_adapted"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/7/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/7/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/7/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/7/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/7/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/7/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/7/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5369395943644613
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/2/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.7820334707054178
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/2/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.02855814008338498
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5454545454545454
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5344746956358118
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.848178142358568
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/8/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/8/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "feature_baseline"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/8/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/8/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/8/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/8/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/8/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/8/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/8/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/9/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0470582127756503
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/3/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.0831072475004016
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/3/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.014608822683875507
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/9/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.08698334361505243
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/9/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.011799977051186239
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/9/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5276256269138748
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/9/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/9/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/9/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/9/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/9/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/9/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/9/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/9/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/9/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/10/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0344826206855797
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/10/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.02497027348394768
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/10/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.058016170372255406
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/10/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.38895297535591966
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/10/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/10/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "graphsage"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/10/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/10/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/10/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/10/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/10/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/10/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/10/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/11/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.05533136273758459
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/11/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.11007841998257334
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/11/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.09751803378468744
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/11/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.6079234996500675
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/11/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/11/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "gat"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/11/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/11/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/11/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/11/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/11/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/11/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/11/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/12/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.39131871318999306
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/4/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.6508375395932566
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/4/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.013176200735946234
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/12/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.3843283582089552
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/12/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.43820691795998795
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/12/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7236527600486418
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/12/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/12/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "temporal_gnn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/12/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/12/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/12/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/12/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/12/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/12/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/12/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/13/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.35490905175923626
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/5/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.6231808692339948
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/5/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.01220378781903834
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/13/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.17371937639198218
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/13/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.29445127979229435
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/13/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7002875026448383
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/13/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/13/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_motif_elliptic"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/13/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/13/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/13/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/13/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/13/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/13/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/13/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/14/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.2080026453479858
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/14/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.09634002361275089
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/14/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.06837327196347527
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/14/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8139279220522551
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/14/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/14/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_rare_frozen"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/14/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/14/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/14/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/14/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/14/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/14/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/14/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/15/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.22265435720062524
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/6/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.41666343251817783
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/6/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.03053975195334837
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/15/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.09728183118741059
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/15/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0722502179349609
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/15/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8163183036762671
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/15/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/15/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "cetra_rare_adapted"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/15/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/15/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/15/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/15/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/15/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/15/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/15/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/16/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.980933995386744
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/16/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9465648854961832
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/16/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9420968270338468
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/16/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.995904898514318
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/16/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/16/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "feature_baseline"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/16/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0977529698010591
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/16/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/16/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/16/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/16/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/16/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/16/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/17/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5319558933925981
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/17/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5344585091420534
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/17/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5215973799062131
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/17/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8378350806704752
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/17/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/17/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "feature_baseline"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/17/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.04614862572107228
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/17/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/17/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/17/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/17/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic_plus_plus_transaction_node_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/17/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/17/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction_node"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/18/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8628613491093083
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/18/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7106598984771574
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/18/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.39196330564312676
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/18/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8726747967479674
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/18/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/18/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "logistic_regression"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/18/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4665718349928876
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/18/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/18/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/18/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/18/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_account_address_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/18/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/18/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "account_address"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/19/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.996220139646435
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/1/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.9987905383101492
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/1/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.9923142659326576
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/19/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9666666666666667
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/19/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9372392323940256
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/19/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9968861788617885
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/19/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/19/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "random_forest"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/19/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4665718349928876
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/19/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/19/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/19/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/19/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_account_address_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/19/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/19/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "account_address"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/20/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9976123240665082
+      },
+      "CI_high": {
+        "operation": "identity",
+        "pointer": "/results/0/intervals/illicit_pr_auc/high",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.9993266737391092
+      },
+      "CI_low": {
+        "operation": "identity",
+        "pointer": "/results/0/intervals/illicit_pr_auc/low",
+        "source": "evaluation_registry/phase21_bootstrap_results.json",
+        "value": 0.9953091196910445
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/20/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.983206106870229
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/20/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9685629900817836
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/20/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9978943089430895
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/20/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/20/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "histogram_gradient_boosting"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/20/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4665718349928876
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/20/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/20/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/20/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/20/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_account_address_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/20/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/20/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "account_address"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/21/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9564885963473779
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/21/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9157733537519143
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/21/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8427660710378275
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/21/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9542439024390243
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/21/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/21/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "mlp"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/21/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4665718349928876
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/21/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/21/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_fraud_stratified_address_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/21/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/21/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "ethereum_account_address_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/21/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/21/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "account_address"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/22/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.025739560520075144
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/22/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.051815181518151815
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/22/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022892834646813364
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/22/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5477306245926701
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/22/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/22/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "summary_hgb"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/22/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/22/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/22/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/22/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/22/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/22/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/22/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "connected_component_subgraph"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/23/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.02665138740427874
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/23/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.051308683007893645
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/23/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.027743845474189996
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/23/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5591915202528112
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/23/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/23/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "deepsets"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/23/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/23/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/23/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/23/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/23/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/23/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/23/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "connected_component_subgraph"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/24/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.02761663525007016
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/24/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.050119808306709264
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/24/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.024239076561636114
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/24/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5539648795652989
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/24/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/24/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "graphsage_subgraph"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/24/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/24/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/24/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/24/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/24/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/24/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/24/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "connected_component_subgraph"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/25/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0274936648886913
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/25/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.050565806912019576
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/25/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.025467659065446402
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/25/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5538266404176455
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/25/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/25/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "boundary_gin"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/25/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/25/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/25/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/25/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/25/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/25/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/25/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "connected_component_subgraph"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/26/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0034256945485464894
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/26/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/26/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -8.113391684066401e-05
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/26/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7537928322933469
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/26/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/26/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gat"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/26/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/26/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/26/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/26/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/26/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/26/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/26/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/27/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0073903614501212665
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/27/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/27/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -8.277281641576442e-05
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/27/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8326245566432329
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/27/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/27/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gat"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/27/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/27/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/27/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/27/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/27/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/27/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/27/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/28/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0010063084296903146
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/28/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.00173979231229272
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/28/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.007382215605885324
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/28/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4077530686359913
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/28/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/28/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/28/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/28/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/28/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/28/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/28/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/28/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/28/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/29/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001107799643531843
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/29/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0007859318204145791
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/29/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.00595744219081733
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/29/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4283981742985806
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/29/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/29/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/29/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/29/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/29/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/29/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/29/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/29/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/29/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/30/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.005941277725395244
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/30/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/30/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/30/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7565086219892807
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/30/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/30/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gin"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/30/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/30/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/30/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/30/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/30/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/30/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/30/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/31/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.006504205318245488
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/31/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/31/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/31/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.842221403497648
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/31/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/31/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_gin"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/31/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/31/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/31/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/31/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/31/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/31/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/31/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/32/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0011322842254970465
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/32/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0020913210177762286
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/32/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.0009791040487924553
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/32/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.42367998224890285
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/32/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/32/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_graphsage"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/32/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/32/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/32/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/32/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/32/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/32/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/32/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/33/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0011854042833387857
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/33/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0024764735017335313
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/33/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": -0.000152835098336818
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/33/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.39252201571240164
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/33/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/33/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_graphsage"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/33/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/33/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/33/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/33/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/33/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/33/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/33/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/34/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001514766650294629
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/34/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0026136667524433747
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/34/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0019175167560651083
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/34/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5472360402743597
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/34/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/34/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_skip_gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/34/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/34/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/34/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/34/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/34/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/34/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/34/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/35/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0012761254281514777
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/35/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.002739096098287565
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/35/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0014957171638736609
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/35/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.49352357064787905
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/35/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/35/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase5_skip_gcn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/35/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/35/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/35/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/35/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/35/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/35/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/35/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/36/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.007584874667564995
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/36/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/36/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/36/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8892386544786811
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/36/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/36/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_contrastive_temporal"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/36/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/36/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/36/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/36/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/36/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/36/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/36/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/37/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.012243568069713297
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/37/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/37/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/37/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9301798559810959
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/37/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/37/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_contrastive_temporal"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/37/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/37/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/37/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/37/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/37/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/37/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/37/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/38/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.010383044115780643
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/38/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/38/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/38/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9206637117603278
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/38/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/38/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_temporal_gnn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/38/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/38/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/38/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/38/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/38/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/38/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/38/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/39/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.03935036504537743
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/39/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/39/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/39/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.965618337412671
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/39/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/39/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_temporal_gnn"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/39/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/39/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/39/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/39/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/39/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/39/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/39/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/40/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.010273447483889765
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/40/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/40/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/40/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9036808010868185
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/40/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/40/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_temporal_transformer"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/40/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/40/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/40/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/40/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/40/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/40/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/40/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/41/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.036220777000392855
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/41/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/41/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/41/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.96618873670368
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/41/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/41/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_temporal_transformer"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/41/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/41/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/41/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/41/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/41/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/41/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/41/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/42/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.004503460072621524
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/42/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/42/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/42/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8201610964263062
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/42/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/42/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_wavelet_temporal"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/42/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.001304871351776187
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/42/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/42/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_stratified_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/42/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/42/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/42/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/42/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.010736057040007367
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": null
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.8710148477856523
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/43/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/43/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "phase6_wavelet_temporal"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/43/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.0013691921766157966
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/43/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/43/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_temporal_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/43/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/43/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "amlsim_transaction_alert_membership_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/43/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/43/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "transaction"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/44/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.4906545392062183
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/44/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.2626818718049548
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/44/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.32713752760096293
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/44/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9365059296430879
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/44/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/44/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "Feature HGB"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/44/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/44/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/44/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/44/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/44/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/44/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/44/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"
+      }
+    },
+    {
+      "AP": {
+        "operation": "identity",
+        "pointer": "/results/45/metrics/illicit_pr_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.7684957597248665
+      },
+      "CI_high": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "CI_low": {
+        "operation": "label",
+        "value": "N/A"
+      },
+      "F1": {
+        "operation": "identity",
+        "pointer": "/results/45/metrics/illicit_f1",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5241561879549967
+      },
+      "MCC": {
+        "operation": "identity",
+        "pointer": "/results/45/metrics/mcc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.5741052465295329
+      },
+      "ROC_AUC": {
+        "operation": "identity",
+        "pointer": "/results/45/metrics/roc_auc",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.9888442559576417
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/45/dataset",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/45/model",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "Topology-Free Node Context Encoder"
+      },
+      "prevalence": {
+        "operation": "identity",
+        "pointer": "/results/45/metrics/prevalence",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 0.022711103814370928
+      },
+      "seed": {
+        "operation": "identity",
+        "pointer": "/results/45/seed",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": 42
+      },
+      "split": {
+        "operation": "identity",
+        "pointer": "/results/45/split",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_random_v1"
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/results/45/status",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "VALID"
+      },
+      "task": {
+        "operation": "identity",
+        "pointer": "/results/45/task_id",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "elliptic2_subgraph_v1"
+      },
+      "threshold_policy": {
+        "operation": "identity",
+        "pointer": "/results/45/threshold_source",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "FIXED_0_5_NO_TEST_TUNING"
+      },
+      "unit": {
+        "operation": "identity",
+        "pointer": "/results/45/target_unit",
+        "source": "evaluation_registry/phase21_predictive_results.json",
+        "value": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"
+      }
+    }
+  ],
+  "id": "primary_results",
+  "note": "AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Each row retains its split and fixed threshold policy; no global ranking.",
+  "rows": [
+    {
+      "AP": 0.9743694550531827,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.9285714285714286,
+      "MCC": 0.9219682496278776,
+      "ROC_AUC": 0.9946121730793527,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "feature_baseline",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.09360556993027014,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.13845702552068054,
+      "MCC": -0.03010866840095554,
+      "ROC_AUC": 0.5197761908124057,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "gcn",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.36814281387037295,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.8029397310313562,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "graphsage",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.1481941316828059,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.2362303664921466,
+      "MCC": 0.16043916613749423,
+      "ROC_AUC": 0.6790986781963716,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "gat",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.6294874193285516,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0029239766081871343,
+      "MCC": 0.03634824609311734,
+      "ROC_AUC": 0.8663802433649694,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "temporal_gnn",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.672958640235371,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.01741654571843251,
+      "MCC": 0.08906653490154151,
+      "ROC_AUC": 0.9035168356236668,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_motif_elliptic",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.6586100676921955,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.21380497730474252,
+      "MCC": 0.155959175589185,
+      "ROC_AUC": 0.915303490869633,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_rare_frozen",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.6451117796109992,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.2186999679795069,
+      "MCC": 0.16653392358907682,
+      "ROC_AUC": 0.91372520921435,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_rare_adapted",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.5369395943644613,
+      "CI_high": 0.7820334707054178,
+      "CI_low": 0.02855814008338498,
+      "F1": 0.5454545454545454,
+      "MCC": 0.5344746956358118,
+      "ROC_AUC": 0.848178142358568,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "feature_baseline",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.0470582127756503,
+      "CI_high": 0.0831072475004016,
+      "CI_low": 0.014608822683875507,
+      "F1": 0.08698334361505243,
+      "MCC": 0.011799977051186239,
+      "ROC_AUC": 0.5276256269138748,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "gcn",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.0344826206855797,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.02497027348394768,
+      "MCC": -0.058016170372255406,
+      "ROC_AUC": 0.38895297535591966,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "graphsage",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.05533136273758459,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.11007841998257334,
+      "MCC": 0.09751803378468744,
+      "ROC_AUC": 0.6079234996500675,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "gat",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.39131871318999306,
+      "CI_high": 0.6508375395932566,
+      "CI_low": 0.013176200735946234,
+      "F1": 0.3843283582089552,
+      "MCC": 0.43820691795998795,
+      "ROC_AUC": 0.7236527600486418,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "temporal_gnn",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.35490905175923626,
+      "CI_high": 0.6231808692339948,
+      "CI_low": 0.01220378781903834,
+      "F1": 0.17371937639198218,
+      "MCC": 0.29445127979229435,
+      "ROC_AUC": 0.7002875026448383,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_motif_elliptic",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.2080026453479858,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.09634002361275089,
+      "MCC": 0.06837327196347527,
+      "ROC_AUC": 0.8139279220522551,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_rare_frozen",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.22265435720062524,
+      "CI_high": 0.41666343251817783,
+      "CI_low": 0.03053975195334837,
+      "F1": 0.09728183118741059,
+      "MCC": 0.0722502179349609,
+      "ROC_AUC": 0.8163183036762671,
+      "dataset": "elliptic",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "cetra_rare_adapted",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.980933995386744,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.9465648854961832,
+      "MCC": 0.9420968270338468,
+      "ROC_AUC": 0.995904898514318,
+      "dataset": "elliptic_plus_plus",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "feature_baseline",
+      "prevalence": 0.0977529698010591,
+      "seed": 42,
+      "split": "elliptic_plus_plus_stratified_random_v1",
+      "status": "VALID",
+      "task": "elliptic_plus_plus_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.5319558933925981,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.5344585091420534,
+      "MCC": 0.5215973799062131,
+      "ROC_AUC": 0.8378350806704752,
+      "dataset": "elliptic_plus_plus",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "feature_baseline",
+      "prevalence": 0.04614862572107228,
+      "seed": 42,
+      "split": "elliptic_plus_plus_temporal_v1",
+      "status": "VALID",
+      "task": "elliptic_plus_plus_transaction_node_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction_node"
+    },
+    {
+      "AP": 0.8628613491093083,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.7106598984771574,
+      "MCC": 0.39196330564312676,
+      "ROC_AUC": 0.8726747967479674,
+      "dataset": "ethereum_fraud",
+      "evidence_class": "REAL_ETHEREUM",
+      "model": "logistic_regression",
+      "prevalence": 0.4665718349928876,
+      "seed": 42,
+      "split": "ethereum_fraud_stratified_address_v1",
+      "status": "VALID",
+      "task": "ethereum_account_address_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "account_address"
+    },
+    {
+      "AP": 0.996220139646435,
+      "CI_high": 0.9987905383101492,
+      "CI_low": 0.9923142659326576,
+      "F1": 0.9666666666666667,
+      "MCC": 0.9372392323940256,
+      "ROC_AUC": 0.9968861788617885,
+      "dataset": "ethereum_fraud",
+      "evidence_class": "REAL_ETHEREUM",
+      "model": "random_forest",
+      "prevalence": 0.4665718349928876,
+      "seed": 42,
+      "split": "ethereum_fraud_stratified_address_v1",
+      "status": "VALID",
+      "task": "ethereum_account_address_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "account_address"
+    },
+    {
+      "AP": 0.9976123240665082,
+      "CI_high": 0.9993266737391092,
+      "CI_low": 0.9953091196910445,
+      "F1": 0.983206106870229,
+      "MCC": 0.9685629900817836,
+      "ROC_AUC": 0.9978943089430895,
+      "dataset": "ethereum_fraud",
+      "evidence_class": "REAL_ETHEREUM",
+      "model": "histogram_gradient_boosting",
+      "prevalence": 0.4665718349928876,
+      "seed": 42,
+      "split": "ethereum_fraud_stratified_address_v1",
+      "status": "VALID",
+      "task": "ethereum_account_address_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "account_address"
+    },
+    {
+      "AP": 0.9564885963473779,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.9157733537519143,
+      "MCC": 0.8427660710378275,
+      "ROC_AUC": 0.9542439024390243,
+      "dataset": "ethereum_fraud",
+      "evidence_class": "REAL_ETHEREUM",
+      "model": "mlp",
+      "prevalence": 0.4665718349928876,
+      "seed": 42,
+      "split": "ethereum_fraud_stratified_address_v1",
+      "status": "VALID",
+      "task": "ethereum_account_address_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "account_address"
+    },
+    {
+      "AP": 0.025739560520075144,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.051815181518151815,
+      "MCC": 0.022892834646813364,
+      "ROC_AUC": 0.5477306245926701,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "summary_hgb",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "connected_component_subgraph"
+    },
+    {
+      "AP": 0.02665138740427874,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.051308683007893645,
+      "MCC": 0.027743845474189996,
+      "ROC_AUC": 0.5591915202528112,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "deepsets",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "connected_component_subgraph"
+    },
+    {
+      "AP": 0.02761663525007016,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.050119808306709264,
+      "MCC": 0.024239076561636114,
+      "ROC_AUC": 0.5539648795652989,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "graphsage_subgraph",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "connected_component_subgraph"
+    },
+    {
+      "AP": 0.0274936648886913,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.050565806912019576,
+      "MCC": 0.025467659065446402,
+      "ROC_AUC": 0.5538266404176455,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "boundary_gin",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "connected_component_subgraph"
+    },
+    {
+      "AP": 0.0034256945485464894,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": -8.113391684066401e-05,
+      "ROC_AUC": 0.7537928322933469,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gat",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.0073903614501212665,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": -8.277281641576442e-05,
+      "ROC_AUC": 0.8326245566432329,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gat",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.0010063084296903146,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.00173979231229272,
+      "MCC": -0.007382215605885324,
+      "ROC_AUC": 0.4077530686359913,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gcn",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.001107799643531843,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0007859318204145791,
+      "MCC": -0.00595744219081733,
+      "ROC_AUC": 0.4283981742985806,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gcn",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.005941277725395244,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.7565086219892807,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gin",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.006504205318245488,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.842221403497648,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_gin",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.0011322842254970465,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0020913210177762286,
+      "MCC": -0.0009791040487924553,
+      "ROC_AUC": 0.42367998224890285,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_graphsage",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.0011854042833387857,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0024764735017335313,
+      "MCC": -0.000152835098336818,
+      "ROC_AUC": 0.39252201571240164,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_graphsage",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.001514766650294629,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0026136667524433747,
+      "MCC": 0.0019175167560651083,
+      "ROC_AUC": 0.5472360402743597,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_skip_gcn",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.0012761254281514777,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.002739096098287565,
+      "MCC": 0.0014957171638736609,
+      "ROC_AUC": 0.49352357064787905,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase5_skip_gcn",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.007584874667564995,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.8892386544786811,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_contrastive_temporal",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.012243568069713297,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.9301798559810959,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_contrastive_temporal",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.010383044115780643,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.9206637117603278,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_temporal_gnn",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.03935036504537743,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.965618337412671,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_temporal_gnn",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.010273447483889765,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.9036808010868185,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_temporal_transformer",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.036220777000392855,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.96618873670368,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_temporal_transformer",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.004503460072621524,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.8201610964263062,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_wavelet_temporal",
+      "prevalence": 0.001304871351776187,
+      "seed": 42,
+      "split": "amlsim_stratified_random_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.010736057040007367,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.0,
+      "MCC": null,
+      "ROC_AUC": 0.8710148477856523,
+      "dataset": "amlsim",
+      "evidence_class": "CONTROLLED_SYNTHETIC",
+      "model": "phase6_wavelet_temporal",
+      "prevalence": 0.0013691921766157966,
+      "seed": 42,
+      "split": "amlsim_temporal_v1",
+      "status": "VALID",
+      "task": "amlsim_transaction_alert_membership_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "transaction"
+    },
+    {
+      "AP": 0.4906545392062183,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.2626818718049548,
+      "MCC": 0.32713752760096293,
+      "ROC_AUC": 0.9365059296430879,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "Feature HGB",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"
+    },
+    {
+      "AP": 0.7684957597248665,
+      "CI_high": "N/A",
+      "CI_low": "N/A",
+      "F1": 0.5241561879549967,
+      "MCC": 0.5741052465295329,
+      "ROC_AUC": 0.9888442559576417,
+      "dataset": "elliptic2",
+      "evidence_class": "REAL_BITCOIN",
+      "model": "Topology-Free Node Context Encoder",
+      "prevalence": 0.022711103814370928,
+      "seed": 42,
+      "split": "elliptic2_subgraph_random_v1",
+      "status": "VALID",
+      "task": "elliptic2_subgraph_v1",
+      "threshold_policy": "FIXED_0_5_NO_TEST_TUNING",
+      "unit": "CONNECTED_COMPONENT_SUBGRAPH_CLASSIFICATION"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P186",
+  "title": "Dataset/task-specific predictive results"
+}

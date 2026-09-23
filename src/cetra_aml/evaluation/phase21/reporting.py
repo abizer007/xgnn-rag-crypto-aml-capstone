@@ -228,6 +228,12 @@ def report(p: dict[str, Any], root: Path = ROOT) -> None:
         root / "scripts/run_phase21.py",
         root / "scripts/validate_phase21.py",
         root / "tests/test_phase21.py",
+        root / "src/cetra_aml/data/local.py",
+        root / "data_registry/dataset_roles.yaml",
+        root / "tests/test_phase3.py",
+        root / "tests/test_registries_and_hygiene.py",
+        root / "scripts/validate_phase3.py",
+        root / "docs/local_dataset_discovery.md",
     ]
     evidence["artifacts"] = [
         binding(f, root)
@@ -382,6 +388,8 @@ def report(p: dict[str, Any], root: Path = ROOT) -> None:
         "planning/master_work_breakdown.yaml",
         "docs/{master_execution_plan,phase_21_report,phase_21_verification}.md",
         "research_registry/source_audit.yaml",
+        "data_registry/dataset_roles.yaml and src/cetra_aml/data/local.py  # generated investigation infrastructure",
+        "tests/{test_phase3,test_registries_and_hygiene}.py  # infrastructure/environment regression fixes",
         "```",
         "",
         "Registered datasets: Elliptic, Elliptic++, Elliptic2, Ethereum Fraud, AMLSim, IBM AML, AMLworld, IEEE-CIS, PaySim, YelpChi, Amazon Fraud. Existing primary-source, dataset-file terms and feature-semantic issues remain unresolved; see source_audit.yaml.",
@@ -399,6 +407,6 @@ def report(p: dict[str, Any], root: Path = ROOT) -> None:
         ".venv/Scripts/python.exe scripts/validate_phase21.py --real-local --require-predictive-ready --require-statistical-ready",
         "```",
         "",
-        "All changes remain unstaged and uncommitted. No reset, clean, restore, stage, commit or push was performed. Phase1 itself implements contracts only: no real data integration, training, retrieval index, generated report or dashboard; those capabilities belong to later phases.",
+        "No reset, clean, restore, stage, commit or push was performed by this agent. At continuation, the earlier Phase21 work was already consolidated in external commit e56f40a; the final follow-up edits remain unstaged and uncommitted. Phase1 itself implements contracts only: no real data integration, training, retrieval index, generated report or dashboard; those capabilities belong to later phases.",
     ]
     atomic_write_text(root / "docs/phase_21_report.md", "\n".join(lines) + "\n")

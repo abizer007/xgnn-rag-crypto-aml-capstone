@@ -1,0 +1,91 @@
+{
+  "artifact_id": "dashboard_overhead",
+  "claim_bindings": [],
+  "data": "publication/data/dashboard_overhead.json",
+  "fingerprint": "5af0544a0744ad379032f0081ac9a6153d7e84a238b36c83509360f189e8b66a",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "table",
+  "outputs": {
+    "publication/data/dashboard_overhead.csv": "cd187ca71e52afab9525442982f9869b33c2bf874a72ad9bf380523c38c2e8ef",
+    "publication/data/dashboard_overhead.json": "5af0544a0744ad379032f0081ac9a6153d7e84a238b36c83509360f189e8b66a",
+    "publication/tables/dashboard_overhead.md": "1bd25d30c44c680096ab2f95a431ee5477c4b04b29bde089c056bbe016e4e8ff",
+    "publication/tables/dashboard_overhead.tex": "bca8f38954ce869118e4ca2892fea92c5519147993878e1474d8622876d18734"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "backend_loading_seconds": {
+        "operation": "identity",
+        "pointer": "/backend_loading_seconds",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": 0.10645309998653829
+      },
+      "browser_render_seconds": {
+        "operation": "identity",
+        "pointer": "/browser_render_seconds",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": null
+      },
+      "dashboard_loading_and_view_seconds": {
+        "operation": "identity",
+        "pointer": "/dashboard_loading_and_view_seconds",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": 0.3996458000037819
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "ENGINEERING_ONLY"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/limitations",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": [
+          "saved provisional packages; no new complete end-to-end inference",
+          "Streamlit server/browser startup not remeasured; Phase20 historical startup retained separately",
+          "process-lifetime memory, not incremental dashboard RAM",
+          "human usability unassessed; real reports remain absent"
+        ]
+      },
+      "overhead_seconds": {
+        "operation": "identity",
+        "pointer": "/overhead_seconds",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": 0.2931927000172436
+      },
+      "package_identity": {
+        "operation": "identity",
+        "pointer": "/package_identity",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": true
+      },
+      "startup_seconds": {
+        "operation": "identity",
+        "pointer": "/startup_seconds",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": null
+      },
+      "status": {
+        "operation": "identity",
+        "pointer": "/status",
+        "source": "evaluation_registry/phase22_p185.json",
+        "value": "VALID"
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Identical scientific packages do not imply the dashboard has no value. Browser/startup measurements are unavailable or historical.",
+  "sources": {
+    "evaluation_registry/phase22_p185.json": "7609468c0f12fc0991ca01c687cd5dc0aaf6accb5bb5317b1c59ef3c129b66ea"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P186",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Dashboard-free package identity and display overhead"
+}

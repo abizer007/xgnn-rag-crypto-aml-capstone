@@ -1,0 +1,133 @@
+{
+  "bindings": [
+    {
+      "all_positive": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/all_positive",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": false
+      },
+      "comparison": {
+        "operation": "label",
+        "value": "real_minus_no_edge"
+      },
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "direction_consistency": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/direction_consistency",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": "ALL_NEGATIVE"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/maximum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.03929573143664278
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/mean",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.04747829338314313
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/median",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.048615569084681676
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_no_edge/minimum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": -0.054523579628104946
+      }
+    },
+    {
+      "all_positive": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/all_positive",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": true
+      },
+      "comparison": {
+        "operation": "label",
+        "value": "real_minus_shuffled"
+      },
+      "dataset": {
+        "operation": "label",
+        "value": "elliptic2"
+      },
+      "direction_consistency": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/direction_consistency",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": "ALL_POSITIVE"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "HISTORICAL_DEVELOPMENT"
+      },
+      "maximum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/maximum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.059620544620457405
+      },
+      "mean": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/mean",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.038442853325363936
+      },
+      "median": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/median",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.03737181969383352
+      },
+      "minimum": {
+        "operation": "identity",
+        "pointer": "/evidence/aggregates/real_minus_shuffled/minimum",
+        "source": "evaluation_registry/phase21_graph_utility.json",
+        "value": 0.01833619566180089
+      }
+    }
+  ],
+  "id": "graph_utility",
+  "note": "Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.",
+  "rows": [
+    {
+      "all_positive": false,
+      "comparison": "real_minus_no_edge",
+      "dataset": "elliptic2",
+      "direction_consistency": "ALL_NEGATIVE",
+      "evidence_class": "HISTORICAL_DEVELOPMENT",
+      "maximum": -0.03929573143664278,
+      "mean": -0.04747829338314313,
+      "median": -0.048615569084681676,
+      "minimum": -0.054523579628104946
+    },
+    {
+      "all_positive": true,
+      "comparison": "real_minus_shuffled",
+      "dataset": "elliptic2",
+      "direction_consistency": "ALL_POSITIVE",
+      "evidence_class": "HISTORICAL_DEVELOPMENT",
+      "maximum": 0.059620544620457405,
+      "mean": 0.038442853325363936,
+      "median": 0.03737181969383352,
+      "minimum": 0.01833619566180089
+    }
+  ],
+  "schema_version": "1.0.0",
+  "task": "P186",
+  "title": "Matched topology-control effects"
+}

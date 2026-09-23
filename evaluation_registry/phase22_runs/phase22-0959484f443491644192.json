@@ -1,0 +1,118 @@
+{
+  "checkpoint": {
+    "path": "artifacts/phase22/phase22-0959484f443491644192/checkpoint.pt",
+    "sha256": "9f92822ef8e34c17bf7d4f7369c2c5b882396940c7a360d0df2923cf1529e32e"
+  },
+  "configuration": {
+    "contrastive_objective": "symmetric_nt_xent",
+    "device": "cpu",
+    "dropout": 0.2,
+    "early_stopping_patience": 1,
+    "encoder": "gated_recurrent_bounded_history",
+    "event_batch_size": 16384,
+    "event_dropout_probability": 0.1,
+    "event_order": "timestamp_then_transaction_id",
+    "feature_mask_probability": 0.1,
+    "frozen_encoder": false,
+    "gradient_clip": 1.0,
+    "head_hidden_dim": 16,
+    "hidden_dim": 16,
+    "history_signal_dim": 4,
+    "history_size": 4,
+    "history_strategy": "bounded_last_k_account_events",
+    "history_truncation_probability": 0.1,
+    "layers": 1,
+    "learning_rate": 0.001,
+    "maximum_epochs": 2,
+    "optimizer": "adamw",
+    "pretraining_batch_size": 4096,
+    "pretraining_enabled": true,
+    "pretraining_epochs": 1,
+    "pretraining_event_limit": null,
+    "projection_dim": 16,
+    "state_policy": "predict_before_update_ephemeral_per_run",
+    "temperature": 0.2,
+    "threshold": 0.5,
+    "time_encoding_dim": 4,
+    "weight_decay": 0.0001,
+    "weighted_loss": false
+  },
+  "dataset": "amlsim",
+  "dataset_fingerprint": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7",
+  "device": "cuda",
+  "elapsed_seconds": 11.15072780000628,
+  "evidence_class": "CONTROLLED_SYNTHETIC",
+  "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+  "id_checksum": "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+  "inference_seconds": 0.11443139999755658,
+  "label_checksum": "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585",
+  "metrics": {
+    "actual_positive_count": 274,
+    "brier": 0.0013647705259491956,
+    "confusion_matrix": {
+      "fn": 274,
+      "fp": 0,
+      "tn": 199844,
+      "tp": 0
+    },
+    "ece_10_equal_width": 0.0006001099355503465,
+    "illicit_f1": 0.0,
+    "illicit_pr_auc": 0.025148419500631205,
+    "mcc": null,
+    "precision": null,
+    "predicted_positive_count": 0,
+    "prevalence": 0.0013691921766157966,
+    "recall": 0.0,
+    "roc_auc": 0.9346597919369809,
+    "sample_count": 200118,
+    "threshold": 0.5,
+    "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+  },
+  "model": "contrastive_temporal",
+  "model_id": "pretrained",
+  "new_fit": true,
+  "parameter_count": 2961,
+  "peak_allocated_mib": 313.1171875,
+  "peak_reserved_mib": 464.0,
+  "prediction": {
+    "path": "artifacts/phase22/phase22-0959484f443491644192/predictions.npz",
+    "sha256": "dab837da935e0629a26a8e99c9b7265c0013b568042c35cc0523404553e5b2b3"
+  },
+  "prediction_checksum": "13fbd658f0627cac9d663174fd2d1d0bcc1c45f5d7ff19ac2daa4ecbeed99153",
+  "pretraining": {
+    "checkpoint": {
+      "path": "artifacts/phase22/phase22-0959484f443491644192/pretrained.pt",
+      "sha256": "d9aa48134cebd0a389a3bc77982bfe5d43d0450ae2a3b814855e197dc90b9803"
+    },
+    "event_count": 923579,
+    "labels_consumed": false,
+    "maximum_timestamp": 139
+  },
+  "pretraining_seconds": 8.357988600007957,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "provenance": "PHASE22_CANONICAL_ABLATION",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 1941.70703125
+  },
+  "run_id": "phase22-0959484f443491644192",
+  "seed": 71,
+  "split": "amlsim_temporal_v1",
+  "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+  "start_time": "2026-09-22T05:21:33.667785+00:00",
+  "status": "VALID",
+  "target_unit": "transaction",
+  "trace": [
+    {
+      "epoch": 1,
+      "training_loss": 0.17575922528198712,
+      "validation_loss": 0.014488884031443952
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.014914588124584042,
+      "validation_loss": 0.010131265877191039
+    }
+  ],
+  "training_seconds": 2.0945515999919735
+}

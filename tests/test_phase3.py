@@ -491,3 +491,22 @@ def test_real_amlsim_phase3_artifacts_when_local() -> None:
         )
     )
     assert sum(split["counts"]["temporal"].values()) == manifest["row_count"]
+
+
+def test_investigation_packages_are_infrastructure_not_datasets(tmp_path: Path) -> None:
+    (tmp_path / "investigations").mkdir()
+    report = discover_local_datasets(tmp_path)
+    assert report["valid"] is True
+    assert "investigations" in report["infrastructure_folders"]
+    (tmp_path / "unregistered_dataset").mkdir()
+    assert discover_local_datasets(tmp_path)["valid"] is False
+
+
+def test_source_links_may_live_in_explicitly_linked_dataset_catalog() -> None:
+    import runpy
+
+    check = runpy.run_path(str(ROOT / "scripts/validate_phase3.py"))["missing_documented_sources"]
+    url = "https://example.test/source"
+    assert check({url}, "[Catalog](docs/dataset_catalog.md)", url) == []
+    assert check({url}, "No catalog link", url) == [url]
+    assert check({url}, "[Catalog](docs/dataset_catalog.md)", "Missing source") == [url]

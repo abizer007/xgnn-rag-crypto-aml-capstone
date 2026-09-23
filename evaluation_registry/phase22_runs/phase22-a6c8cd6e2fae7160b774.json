@@ -1,0 +1,118 @@
+{
+  "checkpoint": {
+    "path": "artifacts/phase22/phase22-a6c8cd6e2fae7160b774/checkpoint.pt",
+    "sha256": "079cd529825c964f4146a92ff0fc5154238abd100ce3424fc3c0f148eeb0b4b9"
+  },
+  "configuration": {
+    "contrastive_objective": "symmetric_nt_xent",
+    "device": "cpu",
+    "dropout": 0.2,
+    "early_stopping_patience": 1,
+    "encoder": "gated_recurrent_bounded_history",
+    "event_batch_size": 16384,
+    "event_dropout_probability": 0.1,
+    "event_order": "timestamp_then_transaction_id",
+    "feature_mask_probability": 0.1,
+    "frozen_encoder": false,
+    "gradient_clip": 1.0,
+    "head_hidden_dim": 16,
+    "hidden_dim": 16,
+    "history_signal_dim": 4,
+    "history_size": 4,
+    "history_strategy": "bounded_last_k_account_events",
+    "history_truncation_probability": 0.1,
+    "layers": 1,
+    "learning_rate": 0.001,
+    "maximum_epochs": 2,
+    "optimizer": "adamw",
+    "pretraining_batch_size": 4096,
+    "pretraining_enabled": true,
+    "pretraining_epochs": 1,
+    "pretraining_event_limit": null,
+    "projection_dim": 16,
+    "state_policy": "predict_before_update_ephemeral_per_run",
+    "temperature": 0.2,
+    "threshold": 0.5,
+    "time_encoding_dim": 4,
+    "weight_decay": 0.0001,
+    "weighted_loss": false
+  },
+  "dataset": "amlsim",
+  "dataset_fingerprint": "cc4885da00fd4c6f854aae4e7bc8dd9c35a9b491f5ef871c51c9194ee1e292f7",
+  "device": "cuda",
+  "elapsed_seconds": 11.733399399992777,
+  "evidence_class": "CONTROLLED_SYNTHETIC",
+  "feature_fingerprint": "348b0076e6003f44e019e1743c6561d130eba0703012547e19a1865a3e916b42",
+  "id_checksum": "ad97292749b1aa76b5eb8606f20cee4778fd31f4245595bfc811aa5c4676065d",
+  "inference_seconds": 0.11931909999111667,
+  "label_checksum": "70b56e80911548700f34ccfb40efea69e513f1054697ba6cd597050de9cdc585",
+  "metrics": {
+    "actual_positive_count": 274,
+    "brier": 0.0013664741579431467,
+    "confusion_matrix": {
+      "fn": 274,
+      "fp": 0,
+      "tn": 199844,
+      "tp": 0
+    },
+    "ece_10_equal_width": 0.0005660332613901502,
+    "illicit_f1": 0.0,
+    "illicit_pr_auc": 0.027015721670927285,
+    "mcc": null,
+    "precision": null,
+    "predicted_positive_count": 0,
+    "prevalence": 0.0013691921766157966,
+    "recall": 0.0,
+    "roc_auc": 0.9532358414745984,
+    "sample_count": 200118,
+    "threshold": 0.5,
+    "undefined_policy": "NULL_NO_DENOMINATOR_NOT_ZERO"
+  },
+  "model": "contrastive_temporal",
+  "model_id": "pretrained",
+  "new_fit": true,
+  "parameter_count": 2961,
+  "peak_allocated_mib": 313.1171875,
+  "peak_reserved_mib": 464.0,
+  "prediction": {
+    "path": "artifacts/phase22/phase22-a6c8cd6e2fae7160b774/predictions.npz",
+    "sha256": "98f9e6b68395f689168278bc21e91d91698f96c6a971a03b3241598ef9898a4d"
+  },
+  "prediction_checksum": "493bd525c26dc32ca242fb90f9d1c2ed2a1cc0cd4868c10a2160e23b241fa680",
+  "pretraining": {
+    "checkpoint": {
+      "path": "artifacts/phase22/phase22-a6c8cd6e2fae7160b774/pretrained.pt",
+      "sha256": "f09a545e4035d4beb6f8828168cd4016a0048e2c3024e6bf46b01c1c83a90214"
+    },
+    "event_count": 923579,
+    "labels_consumed": false,
+    "maximum_timestamp": 139
+  },
+  "pretraining_seconds": 8.761682999989716,
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "provenance": "PHASE22_CANONICAL_ABLATION",
+  "resources": {
+    "method": "PROCESS_LIFETIME_PEAK_WORKING_SET",
+    "peak_ram_mib": 1941.70703125
+  },
+  "run_id": "phase22-a6c8cd6e2fae7160b774",
+  "seed": 101,
+  "split": "amlsim_temporal_v1",
+  "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+  "start_time": "2026-09-22T05:21:45.036355+00:00",
+  "status": "VALID",
+  "target_unit": "transaction",
+  "trace": [
+    {
+      "epoch": 1,
+      "training_loss": 0.09334238190929277,
+      "validation_loss": 0.010644023315792606
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.011485031459756205,
+      "validation_loss": 0.010178846165858131
+    }
+  ],
+  "training_seconds": 2.2112945999833755
+}

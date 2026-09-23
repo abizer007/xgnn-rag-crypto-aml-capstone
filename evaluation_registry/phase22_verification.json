@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0.0",
+  "checks": [
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "exit_code": 0,
+      "seconds": 0.6148354999895673,
+      "output": "278 files already formatted\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "exit_code": 0,
+      "seconds": 0.4077796000055969,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m mypy src",
+      "exit_code": 0,
+      "seconds": 6.275627399998484,
+      "output": "Success: no issues found in 160 source files\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests/test_phase22.py -q",
+      "exit_code": 0,
+      "seconds": 5.388594699994428,
+      "output": ".....................                                                    [100%]\n21 passed in 3.85s\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests/test_phase5.py tests/test_phase6.py tests/test_phase7.py tests/test_phase8.py tests/test_phase11.py tests/test_phase21.py tests/test_smoke_graph.py -q",
+      "exit_code": 0,
+      "seconds": 13.939712000021245,
+      "output": "........................................................................ [ 52%]\n.................................................................        [100%]\n============================== warnings summary ===============================\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[temporal_transformer]\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[wavelet_temporal]\ntests/test_phase6.py::test_event_batches_are_causally_isolated\n  D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n    warnings.warn(\n\ntests/test_phase8.py::test_sampling_diagnostics_separate_real_and_synthetic_training_positives\n  D:\\Capstone\\.venv\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py:131: UserWarning: Could not find the number of physical cores for the following reason:\n  [WinError 2] The system cannot find the file specified\n  Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n137 passed, 4 warnings in 12.44s\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "exit_code": 0,
+      "seconds": 0.7353147999965586,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "exit_code": 0,
+      "seconds": 0.5503843000042252,
+      "output": "Generated master documentation matches the YAML ledger.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "exit_code": 0,
+      "seconds": 0.19104700000025332,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "exit_code": 0,
+      "seconds": 0.21468159998767078,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -c from cetra_aml.data.real_pipeline import validate_amlsim_splits; from pathlib import Path; print(validate_amlsim_splits(Path.cwd()))",
+      "exit_code": 1,
+      "seconds": 0.3816930999746546,
+      "output": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"D:\\Capstone\\src\\cetra_aml\\data\\real_pipeline.py\", line 781, in validate_amlsim_splits\n    metadata = json.loads((destination / \"metadata.json\").read_text(encoding=\"utf-8\"))\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1027, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors) as f:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1013, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Capstone\\\\metadata.json'\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase21.py",
+      "exit_code": 1,
+      "seconds": 4.122615600004792,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 30, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 19, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase21\\validation.py\", line 109, in validate\n    raise ValueError(\"upstream/downstream task changed\")\nValueError: upstream/downstream task changed\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -c from cetra_aml.data.real_pipeline import validate_amlsim_splits; print(validate_amlsim_splits())",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-c",
+        "from cetra_aml.data.real_pipeline import validate_amlsim_splits; print(validate_amlsim_splits())"
+      ],
+      "exit_code": 0,
+      "seconds": 0.6978960999986157,
+      "output": "{'dataset_id': 'amlsim', 'valid': True, 'issues': [], 'temporal_ranges': [(0, 139), (140, 169), (170, 199)]}\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.42170969999278896,
+      "output": "278 files already formatted\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.5206815999990795,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m mypy src",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "src"
+      ],
+      "exit_code": 0,
+      "seconds": 2.4074116999981925,
+      "output": "Success: no issues found in 160 source files\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -q",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 1,
+      "seconds": 86.19811349999509,
+      "output": "........................................................................ [ 10%]\n........................................................................ [ 21%]\n..................F..................................................... [ 32%]\n........................................................................ [ 43%]\n........................................................................ [ 54%]\n........................................................................ [ 64%]\n.................................sss.................................... [ 75%]\n........................................................................ [ 86%]\n........................................................................ [ 97%]\n........F.........                                                       [100%]\n================================== FAILURES ===================================\n________________ test_repository_validator_and_readiness_gate _________________\n\n    def test_repository_validator_and_readiness_gate():\n        from scripts.validate_phase12 import validate\n    \n>       validate()\n\ntests\\test_phase12.py:211: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nscripts\\validate_phase12.py:67: in validate\n    require(file_sha256(root / historical) == checksum, \"evidence artifact changed: \" + path)\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\ncondition = False\nmessage = 'evidence artifact changed: data_registry/dataset_roles.yaml'\n\n    def require(condition: bool, message: str) -> None:\n        \"\"\"Fail closed with a reviewable integrity error.\"\"\"\n        if not condition:\n>           raise ValueError(message)\nE           ValueError: evidence artifact changed: data_registry/dataset_roles.yaml\n\nsrc\\cetra_aml\\knowledge\\provenance.py:32: ValueError\n____________ test_no_raw_or_proprietary_dataset_files_are_present _____________\n\n    def test_no_raw_or_proprietary_dataset_files_are_present() -> None:\n        forbidden_suffixes = {\n            \".csv\",\n            \".tsv\",\n            \".parquet\",\n            \".feather\",\n            \".arrow\",\n            \".npy\",\n            \".npz\",\n            \".pkl\",\n            \".joblib\",\n        }\n        for directory in (ROOT / \"data_registry/raw\", ROOT / \"data_registry/processed\"):\n            if directory.exists():\n                assert not [\n                    path for path in directory.rglob(\"*\") if path.is_file() and path.name != \".gitkeep\"\n                ]\n        searchable = [\n            path\n            for child in ROOT.iterdir()\n            if child.name not in {\".venv\", \".venv-dashboard\", \".git\", \"data\", \"artifacts\"}\n            for path in ([child] if child.is_file() else child.rglob(\"*\"))\n        ]\n>       assert not [\n            path\n            for path in searchable\n            if path.is_file()\n            and \"split_indices\" not in path.relative_to(ROOT).parts\n            and path.suffix.lower() in forbidden_suffixes\n        ]\nE       AssertionError: assert not [WindowsPath('D:/Capstone/evaluation_registry/phase22_ablation_matrix.csv'), WindowsPath('D:/Capstone/evaluation_regis...tion_registry/phase22_component_effects.csv'), WindowsPath('D:/Capstone/evaluation_registry/phase22_seed_summary.csv')]\n\ntests\\test_registries_and_hygiene.py:52: AssertionError\n============================== warnings summary ===============================\ntests/test_mda_e.py::test_feature_only_control_trains_without_topology\n  D:\\Capstone\\.venv\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py:131: UserWarning: Could not find the number of physical cores for the following reason:\n  [WinError 2] The system cannot find the file specified\n  Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n    warnings.warn(\n\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[temporal_transformer]\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[wavelet_temporal]\ntests/test_phase6.py::test_event_batches_are_causally_isolated\n  D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nSKIPPED [2] tests\\test_phase20_app.py:51: could not import 'plotly': No module named 'plotly'\nSKIPPED [1] tests\\test_phase20_app.py:160: could not import 'plotly': No module named 'plotly'\nFAILED tests/test_phase12.py::test_repository_validator_and_readiness_gate - ...\nFAILED tests/test_registries_and_hygiene.py::test_no_raw_or_proprietary_dataset_files_are_present\n2 failed, 661 passed, 3 skipped, 4 warnings in 79.97s (0:01:19)\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/run_phase22.py --report",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/run_phase22.py",
+        "--report"
+      ],
+      "exit_code": 1,
+      "seconds": 16.88350480000372,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\run_phase22.py\", line 47, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\run_phase22.py\", line 43, in main\n    report(p)\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase22\\reporting.py\", line 276, in report\n    atomic_write_text(ledger_path, text)\n  File \"D:\\Capstone\\src\\cetra_aml\\data\\local.py\", line 54, in atomic_write_text\n    temporary.replace(path)\n  File \"c:\\Users\\abize\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\pathlib.py\", line 1376, in replace\n    os.replace(self, target)\nPermissionError: [WinError 5] Access is denied: 'D:\\\\Capstone\\\\planning\\\\.master_work_breakdown.yaml.f4e6nnpy' -> 'D:\\\\Capstone\\\\planning\\\\master_work_breakdown.yaml'\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/render_master_plan.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4787810999841895,
+      "output": "Rendered 200 tasks to docs\\master_execution_plan.md.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.44823660000110976,
+      "output": "278 files already formatted\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4361273000249639,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m mypy src",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "src"
+      ],
+      "exit_code": 0,
+      "seconds": 75.4741051000019,
+      "output": "Success: no issues found in 160 source files\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests/test_phase12.py tests/test_registries_and_hygiene.py tests/test_phase22.py -q",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase12.py",
+        "tests/test_registries_and_hygiene.py",
+        "tests/test_phase22.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 6.39288490000763,
+      "output": "..................................................                       [100%]\n50 passed in 5.28s\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.5011233999975957,
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.4111696000036318,
+      "output": "Generated master documentation matches the YAML ledger.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.13428910000948235,
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.18872959999134764,
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase21.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase21.py"
+      ],
+      "exit_code": 1,
+      "seconds": 2.8569867000041995,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 30, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase21.py\", line 19, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase21\\validation.py\", line 52, in validate\n    check_binding(a, root)\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase21\\contracts.py\", line 62, in check_binding\n    raise ValueError(f\"artifact binding mismatch: {value['path']}\")\nValueError: artifact binding mismatch: tests/test_registries_and_hygiene.py\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py"
+      ],
+      "exit_code": 0,
+      "seconds": 2.148810799990315,
+      "output": "{\"status\": \"VALID\", \"decision\": \"ABLATION-PATH-2 \\u2014 PARTIAL_CORE_ABLATIONS_COMPONENT_OR_DATA_BLOCKED\", \"runs\": 70, \"matched_comparisons\": 9, \"real_local\": false, \"core_ablation_ready\": false, \"statistical_ready\": false, \"scientific_ready\": false}\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py --real-local",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py",
+        "--real-local"
+      ],
+      "exit_code": 0,
+      "seconds": 14.035736499994528,
+      "output": "{\"status\": \"VALID\", \"decision\": \"ABLATION-PATH-2 \\u2014 PARTIAL_CORE_ABLATIONS_COMPONENT_OR_DATA_BLOCKED\", \"runs\": 70, \"matched_comparisons\": 9, \"real_local\": true, \"core_ablation_ready\": false, \"statistical_ready\": false, \"scientific_ready\": false}\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py --require-core-ablation-ready",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py",
+        "--require-core-ablation-ready"
+      ],
+      "exit_code": 1,
+      "seconds": 2.162741800013464,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 33, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 22, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase22\\validation.py\", line 122, in validate\n    raise ValueError(\nValueError: PARTIAL_CORE_ABLATIONS_COMPONENT_OR_DATA_BLOCKED: P170 direct temporal fusion contribution only; P175 subgraph BCE contribution only; P178 exact motif-consistency objective unmapped\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py --require-statistical-ready",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py",
+        "--require-statistical-ready"
+      ],
+      "exit_code": 1,
+      "seconds": 2.178540699998848,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 33, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 22, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase22\\validation.py\", line 127, in validate\n    raise ValueError(\nValueError: PHASE22_STATISTICAL_INFERENCE_BLOCKED_NO_VALIDATED_AMLSIM_DEPENDENCE_GROUPS\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py --require-scientific-ready",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "seconds": 2.180872500000987,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 33, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 22, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase22\\validation.py\", line 120, in validate\n    raise ValueError(\"PHASE22_FULL_ABLATION_MATRIX_PENDING_UPSTREAM_HUMAN_EVIDENCE\")\nValueError: PHASE22_FULL_ABLATION_MATRIX_PENDING_UPSTREAM_HUMAN_EVIDENCE\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe tmp/phase22/check_phase21_historical.py",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "tmp/phase22/check_phase21_historical.py"
+      ],
+      "exit_code": 1,
+      "seconds": 20.779241300013382,
+      "output": "Diagnostic only: original Phase21 hygiene bytes checked against original frozen hash.\nTraceback (most recent call last):\n  File \"D:\\Capstone\\tmp\\phase22\\check_phase21_historical.py\", line 9, in <module>\n    v.validate()\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase21\\validation.py\", line 109, in validate\n    raise ValueError(\"upstream/downstream task changed\")\nValueError: upstream/downstream task changed\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/run_phase22.py --report",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/run_phase22.py",
+        "--report"
+      ],
+      "exit_code": 0,
+      "seconds": 30.263636799994856,
+      "output": ""
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/render_master_plan.py --check",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "seconds": 0.47533350001322106,
+      "output": "Generated master documentation matches the YAML ledger.\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff format --check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 1.3918777000217233,
+      "output": "278 files already formatted\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m ruff check src tests scripts",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "src",
+        "tests",
+        "scripts"
+      ],
+      "exit_code": 0,
+      "seconds": 0.3670337999938056,
+      "output": "All checks passed!\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m mypy src",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "src"
+      ],
+      "exit_code": 0,
+      "seconds": 58.55920139999944,
+      "output": "Success: no issues found in 160 source files\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests/test_phase12.py tests/test_registries_and_hygiene.py tests/test_phase22.py -q",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests/test_phase12.py",
+        "tests/test_registries_and_hygiene.py",
+        "tests/test_phase22.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 30.542275999992853,
+      "output": "..................................................                       [100%]\n50 passed in 25.06s\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest -q",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "seconds": 85.13536190000013,
+      "output": "........................................................................ [ 10%]\n........................................................................ [ 21%]\n........................................................................ [ 32%]\n........................................................................ [ 43%]\n........................................................................ [ 53%]\n........................................................................ [ 64%]\n.................................sss.................................... [ 75%]\n........................................................................ [ 86%]\n........................................................................ [ 97%]\n...................                                                      [100%]\n============================== warnings summary ===============================\ntests/test_mda_e.py::test_feature_only_control_trains_without_topology\n  D:\\Capstone\\.venv\\Lib\\site-packages\\joblib\\externals\\loky\\backend\\context.py:131: UserWarning: Could not find the number of physical cores for the following reason:\n  [WinError 2] The system cannot find the file specified\n  Returning the number of logical cores instead. You can silence this warning by setting LOKY_MAX_CPU_COUNT to the number of cores you want to use.\n    warnings.warn(\n\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[temporal_transformer]\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[wavelet_temporal]\ntests/test_phase6.py::test_event_batches_are_causally_isolated\n  D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nSKIPPED [2] tests\\test_phase20_app.py:51: could not import 'plotly': No module named 'plotly'\nSKIPPED [1] tests\\test_phase20_app.py:160: could not import 'plotly': No module named 'plotly'\n664 passed, 3 skipped, 4 warnings in 79.02s (0:01:19)\n"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "seconds": 0.06882270000642166,
+      "output": "warning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/phase_21_report.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_evidence.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "command": "git status --short",
+      "exit_code": 0,
+      "seconds": 0.1583929999906104,
+      "output": " M .gitattributes\n M data_registry/dataset_roles.yaml\n M docs/local_dataset_discovery.md\n M docs/master_execution_plan.md\n M docs/phase_21_report.md\n M evaluation_registry/phase21_evidence.json\n M evaluation_registry/phase21_verification.json\n M planning/master_work_breakdown.yaml\n M research_registry/source_audit.yaml\n M scripts/validate_phase12.py\n M scripts/validate_phase3.py\n M src/cetra_aml/data/local.py\n M src/cetra_aml/evaluation/phase21/reporting.py\n M tests/test_phase3.py\n M tests/test_registries_and_hygiene.py\n?? docs/phase_21_verification.md\n?? docs/phase_22_report.md\n?? evaluation_registry/phase22_ablation_matrix.csv\n?? evaluation_registry/phase22_ablation_registry.yaml\n?? evaluation_registry/phase22_architecture_summary.json\n?? evaluation_registry/phase22_blocked_ablations.csv\n?? evaluation_registry/phase22_component_effects.csv\n?? evaluation_registry/phase22_compute_plan.json\n?? evaluation_registry/phase22_evidence.json\n?? evaluation_registry/phase22_experiments/\n?? evaluation_registry/phase22_firewall.yaml\n?? evaluation_registry/phase22_historical_integrity_repair.json\n?? evaluation_registry/phase22_history/\n?? evaluation_registry/phase22_hypotheses.yaml\n?? evaluation_registry/phase22_hypothesis_results.yaml\n?? evaluation_registry/phase22_ledger_baseline.json\n?? evaluation_registry/phase22_negative_findings.json\n?? evaluation_registry/phase22_p169.json\n?? evaluation_registry/phase22_p170.json\n?? evaluation_registry/phase22_p171.json\n?? evaluation_registry/phase22_p172.json\n?? evaluation_registry/phase22_p173.json\n?? evaluation_registry/phase22_p174.json\n?? evaluation_registry/phase22_p175.json\n?? evaluation_registry/phase22_p176.json\n?? evaluation_registry/phase22_p177.json\n?? evaluation_registry/phase22_p178.json\n?? evaluation_registry/phase22_p179.json\n?? evaluation_registry/phase22_p180.json\n?? evaluation_registry/phase22_p181.json\n?? evaluation_registry/phase22_p182.json\n?? evaluation_registry/phase22_p183.json\n?? evaluation_registry/phase22_p184.json\n?? evaluation_registry/phase22_p185.json\n?? evaluation_registry/phase22_protocol.yaml\n?? evaluation_registry/phase22_readiness.yaml\n?? evaluation_registry/phase22_runs/\n?? evaluation_registry/phase22_seed_results.json\n?? evaluation_registry/phase22_seed_summary.csv\n?? evaluation_registry/phase22_statistics.json\n?? evaluation_registry/phase22_verification.json\n?? evaluation_registry/research_claims_phase22.yaml\n?? knowledge_registry/history/phase12_data_local.py.txt\n?? knowledge_registry/history/phase12_dataset_roles.yaml\n?? scripts/run_phase22.py\n?? scripts/validate_phase22.py\n?? src/cetra_aml/evaluation/phase22/\n?? src/cetra_aml/schemas/phase22_ablation_result.schema.json\n?? tests/test_phase22.py\nwarning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\nwarning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\n"
+    },
+    {
+      "command": "git log -1 --oneline",
+      "exit_code": 0,
+      "seconds": 0.08302469999762252,
+      "output": "e56f40a chore: consolidate phase 21 progress and documentation\n"
+    },
+    {
+      "command": ".\\.venv\\Scripts\\python.exe scripts/validate_phase22.py --require-scientific-ready",
+      "argv": [
+        "D:\\Capstone\\.venv\\Scripts\\python.exe",
+        "scripts/validate_phase22.py",
+        "--require-scientific-ready"
+      ],
+      "exit_code": 1,
+      "seconds": 14.718490100000054,
+      "output": "Traceback (most recent call last):\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 33, in <module>\n    main()\n  File \"D:\\Capstone\\scripts\\validate_phase22.py\", line 22, in main\n    validate(\n  File \"D:\\Capstone\\src\\cetra_aml\\evaluation\\phase22\\validation.py\", line 120, in validate\n    raise ValueError(\"PHASE22_FULL_ABLATION_MATRIX_PENDING_UPSTREAM_HUMAN_EVIDENCE\")\nValueError: PHASE22_FULL_ABLATION_MATRIX_PENDING_UPSTREAM_HUMAN_EVIDENCE\n"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0,
+      "seconds": 0.0598001999896951,
+      "output": "warning: in the working copy of 'docs/master_execution_plan.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'docs/phase_21_report.md', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'evaluation_registry/phase21_evidence.json', LF will be replaced by CRLF the next time Git touches it\nwarning: in the working copy of 'planning/master_work_breakdown.yaml', LF will be replaced by CRLF the next time Git touches it\n"
+    },
+    {
+      "command": "git status --short",
+      "exit_code": 0,
+      "seconds": 0.056927099998574704,
+      "output": " M .gitattributes\n M data_registry/dataset_roles.yaml\n M docs/local_dataset_discovery.md\n M docs/master_execution_plan.md\n M docs/phase_21_report.md\n M evaluation_registry/phase21_evidence.json\n M evaluation_registry/phase21_verification.json\n M planning/master_work_breakdown.yaml\n M research_registry/source_audit.yaml\n M scripts/validate_phase12.py\n M scripts/validate_phase3.py\n M src/cetra_aml/data/local.py\n M src/cetra_aml/evaluation/phase21/reporting.py\n M tests/test_phase3.py\n M tests/test_registries_and_hygiene.py\n?? docs/phase_21_verification.md\n?? docs/phase_22_report.md\n?? docs/phase_22_verification.md\n?? evaluation_registry/phase22_ablation_matrix.csv\n?? evaluation_registry/phase22_ablation_registry.yaml\n?? evaluation_registry/phase22_architecture_summary.json\n?? evaluation_registry/phase22_blocked_ablations.csv\n?? evaluation_registry/phase22_component_effects.csv\n?? evaluation_registry/phase22_compute_plan.json\n?? evaluation_registry/phase22_evidence.json\n?? evaluation_registry/phase22_experiments/\n?? evaluation_registry/phase22_file_manifest.json\n?? evaluation_registry/phase22_firewall.yaml\n?? evaluation_registry/phase22_historical_integrity_repair.json\n?? evaluation_registry/phase22_history/\n?? evaluation_registry/phase22_hypotheses.yaml\n?? evaluation_registry/phase22_hypothesis_results.yaml\n?? evaluation_registry/phase22_ledger_baseline.json\n?? evaluation_registry/phase22_negative_findings.json\n?? evaluation_registry/phase22_p169.json\n?? evaluation_registry/phase22_p170.json\n?? evaluation_registry/phase22_p171.json\n?? evaluation_registry/phase22_p172.json\n?? evaluation_registry/phase22_p173.json\n?? evaluation_registry/phase22_p174.json\n?? evaluation_registry/phase22_p175.json\n?? evaluation_registry/phase22_p176.json\n?? evaluation_registry/phase22_p177.json\n?? evaluation_registry/phase22_p178.json\n?? evaluation_registry/phase22_p179.json\n?? evaluation_registry/phase22_p180.json\n?? evaluation_registry/phase22_p181.json\n?? evaluation_registry/phase22_p182.json\n?? evaluation_registry/phase22_p183.json\n?? evaluation_registry/phase22_p184.json\n?? evaluation_registry/phase22_p185.json\n?? evaluation_registry/phase22_protocol.yaml\n?? evaluation_registry/phase22_readiness.yaml\n?? evaluation_registry/phase22_runs/\n?? evaluation_registry/phase22_seed_results.json\n?? evaluation_registry/phase22_seed_summary.csv\n?? evaluation_registry/phase22_statistics.json\n?? evaluation_registry/phase22_verification.json\n?? evaluation_registry/research_claims_phase22.yaml\n?? knowledge_registry/history/phase12_data_local.py.txt\n?? knowledge_registry/history/phase12_dataset_roles.yaml\n?? scripts/run_phase22.py\n?? scripts/validate_phase22.py\n?? src/cetra_aml/evaluation/phase22/\n?? src/cetra_aml/schemas/phase22_ablation_result.schema.json\n?? tests/test_phase22.py\nwarning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\nwarning: unable to access 'C:\\Users\\abize/.config/git/ignore': Permission denied\n"
+    },
+    {
+      "command": "git log -1 --oneline",
+      "exit_code": 0,
+      "seconds": 0.04279160001897253,
+      "output": "e56f40a chore: consolidate phase 21 progress and documentation\n"
+    }
+  ],
+  "notes": [
+    "60 new CUDA model fits, 10 exact historical seed42 fit reuses, 4 new contrastive pretraining stages; zero failed experiment cells and zero OOM. Training command: .\\.venv\\Scripts\\python.exe scripts/run_phase22.py --train --resume; exit 0. Per-cell experiment-schema receipts are authoritative.",
+    "Early preflight failed because Phase15 has no phase15_evidence.json; fixed before protocol freeze and before canonical execution.",
+    "Initial Phase22 tests: 21 passed. Early related Phase5-8/11/21/CPU tests: 137 passed. Later targeted receipt includes the historical checksum regression test.",
+    "Initial full suite: 2 failed, 661 passed, 3 skipped. Failures: pre-existing mutable Phase12 input checksums and missing narrow aggregate-CSV exception. Both repaired; original failures remain in checks.",
+    "A targeted intermediate Phase12 rerun found the second pre-existing changed input src/cetra_aml/data/local.py: 1 failed, 49 passed. Exact historical bytes for both changed inputs were recovered and verified without rewriting original evidence.",
+    "One full-suite invocation was interrupted before producing a receipt when the task continued; no outcome is claimed for it. The final completed invocation is the authoritative complete-suite result.",
+    "One report rerun encountered Windows file replacement WinError 5 on an unchanged ledger. Reporting now skips no-op ledger writes; the successful rerun receipt is retained.",
+    "Phase21 original validator first failed its historical ledger guard. After the aggregate-CSV hygiene test extension, it fails the frozen implementation checksum on that intentionally changed test. Its exact original bytes are archived against the unchanged Phase21 hash. A separate diagnostic resolving only that historical test reaches the same unchanged ledger guard. Neither check is reported as a pass.",
+    "Phase22 core-ready, statistical-ready and scientific-ready nonzero exits reflect real component coverage, unavailable dependence groups, and upstream human/provider evidence gaps. They are not passing gates.",
+    "CuBLAS warnings preclude bitwise CUDA reproducibility claims. No architecture or hyperparameter was changed to rescue an outcome. Three Plotly-dependent UI tests may skip in the scientific environment; no package install was performed.",
+    "No staging, commit, push, reset, clean, restore, model/data download, human-label access, provider invocation, or Phase23 execution occurred."
+  ]
+}

@@ -1,0 +1,8 @@
+% Requires longtable; full precision in CSV/JSON. Wide tables may need landscape.
+\begin{longtable}{lllllllll}
+package\_identity & backend\_loading\_seconds & dashboard\_loading\_and\_view\_seconds & overhead\_seconds & browser\_render\_seconds & startup\_seconds & limitations & status & evidence\_class \\
+\hline
+\endhead
+true & 0.106 & 0.400 & 0.293 & N/A & N/A & [   "saved provisional packages; no new complete end-to-end inference",   "Streamlit server/browser startup not remeasured; Phase20 historical startup retained separately",   "process-lifetime memory, not incremental dashboard RAM",   "human usability unassessed; real reports remain absent" ] & VALID & ENGINEERING\_ONLY \\
+\end{longtable}
+% Identical scientific packages do not imply the dashboard has no value. Browser/startup measurements are unavailable or historical.

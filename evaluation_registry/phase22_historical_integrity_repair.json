@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "source_commit": "e56f40a",
+  "source_path": "data_registry/dataset_roles.yaml",
+  "historical_artifact": "knowledge_registry/history/phase12_dataset_roles.yaml",
+  "sha256": "acced710daff81811d1509d0e533b360909ccd04e7613a3e0cb1f7aeb7cec541",
+  "byte_encoding": "UTF-8 CRLF, matching original frozen Phase12 checksum",
+  "reason": "live dataset_roles had a pre-existing investigations infrastructure-folder addition; historical evidence must validate historical bytes",
+  "upstream_evidence_modified": false,
+  "current_dataset_roles_modified": false,
+  "additional_snapshot": {
+    "source_path": "src/cetra_aml/data/local.py",
+    "historical_artifact": "knowledge_registry/history/phase12_data_local.py.txt",
+    "sha256": "4f0ba97fd3d6f169d20dae65cf131f1af5aa185aeda598e372ce2f575b65c938",
+    "reason": "same pre-existing investigations infrastructure change"
+  },
+  "phase21_hygiene_archive": {
+    "path": "evaluation_registry/phase22_history/phase21_hygiene.py.txt",
+    "sha256": "65117e7d07201ba225e3da1d82b5a4a665e3b6ad9e7292dd5e45d27121bf52e8",
+    "recovery": "e56f40a bytes plus pre-existing .venv-dashboard exclusion, CRLF; exact match to frozen Phase21 evidence",
+    "phase21_validator_modified": false,
+    "current_phase21_validator_result": "checksum failure on intentionally evolved hygiene test; not classified as data corruption or a passing check"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase24_audit/1.0.0",
+  "title": "Phase 24 frozen audit gate",
+  "type": "object",
+  "required": ["schema_version", "audit_gate", "critical_findings", "audit_kind", "protocol_sha256", "audit_records", "prediction_parity_sha256", "audit_coverage", "FULL_SCIENTIFIC_EVIDENCE_COMPLETE", "FULL_PROJECT_SCIENTIFIC_READY"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "audit_gate": {"enum": ["AUDIT-GATE-1", "AUDIT-GATE-2", "AUDIT-GATE-3", "AUDIT-GATE-4"]},
+    "critical_findings": {"type": "array", "items": {"type": "string"}},
+    "audit_kind": {"const": "INDEPENDENT_CODEPATH_AUDIT"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "prediction_parity_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "audit_records": {"type": "object", "required": ["P194", "P195", "P196", "P197"], "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+    "audit_coverage": {"type": "string"},
+    "FULL_SCIENTIFIC_EVIDENCE_COMPLETE": {"const": false},
+    "FULL_PROJECT_SCIENTIFIC_READY": {"const": false}
+  },
+  "additionalProperties": false,
+  "allOf": [{"if": {"properties": {"audit_gate": {"enum": ["AUDIT-GATE-1", "AUDIT-GATE-2"]}}}, "then": {"properties": {"critical_findings": {"maxItems": 0}}}}]
+}

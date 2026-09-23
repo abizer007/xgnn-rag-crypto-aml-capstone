@@ -1,0 +1,241 @@
+{
+  "anchors": 3682,
+  "audit_kind": "INDEPENDENT_CODEPATH_AUDIT",
+  "chunks": 603,
+  "citation_hits_checked": 4398,
+  "critical_findings": [],
+  "document_count": 16,
+  "fixture_status": "FIXTURE_ONLY",
+  "human_qrels": "INCOMPLETE_NOT_ACCESSED",
+  "limitations": [
+    "Mechanical citation resolution does not establish relevance or semantic support",
+    "Zero real generated reports; no real precision, recall, hallucination or grounding rate",
+    "Jurisdiction, publication date and currentness remain frozen source metadata, including UNKNOWN values"
+  ],
+  "pages": 457,
+  "query_count": 48,
+  "real_report_metrics": null,
+  "saved_result_count": 228,
+  "schema_version": "1.0.0",
+  "semantic_entailment": "UNAVAILABLE",
+  "source_checks": [
+    {
+      "actual": "3c2553430fdff2c181c1e4c590373c1ad36c5adba36eda50c82a2bbb219f5919",
+      "expected": "3c2553430fdff2c181c1e4c590373c1ad36c5adba36eda50c82a2bbb219f5919",
+      "metadata": {
+        "currentness": "CURRENT_AS_OF_SNAPSHOT",
+        "jurisdiction": "GLOBAL_STANDARD",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "UNKNOWN",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FATF_REC_2026"
+    },
+    {
+      "actual": "85240528438654b9adb9d0272675afdd3d4b16962ba0298a7569a4097197371c",
+      "expected": "85240528438654b9adb9d0272675afdd3d4b16962ba0298a7569a4097197371c",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "GLOBAL_STANDARD",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2021-10-28",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FATF_VASP_2021"
+    },
+    {
+      "actual": "fbe6ed7c80df0c80c4c40b3a3a68ebab0e1f18160065603d36af4a251b049587",
+      "expected": "fbe6ed7c80df0c80c4c40b3a3a68ebab0e1f18160065603d36af4a251b049587",
+      "metadata": {
+        "currentness": "CURRENT_AS_OF_SNAPSHOT",
+        "jurisdiction": "GLOBAL_STANDARD",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2026-07-16",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FATF_UPDATE_2026"
+    },
+    {
+      "actual": "d3f22954e130c8ead813d2755a6590d35bb4130c8ebecebe85742f44fb0d992e",
+      "expected": "d3f22954e130c8ead813d2755a6590d35bb4130c8ebecebe85742f44fb0d992e",
+      "metadata": {
+        "currentness": "CURRENT_AS_OF_SNAPSHOT",
+        "jurisdiction": "GLOBAL_STANDARD",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2026-07-21",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FATF_DEFI_2026"
+    },
+    {
+      "actual": "ad028f6af192b7c87cf48bab16a8229b963090218bd72c7e291bb57d4ca8baa2",
+      "expected": "ad028f6af192b7c87cf48bab16a8229b963090218bd72c7e291bb57d4ca8baa2",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2021-10-15",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "OFAC_VC_GUIDANCE_2021"
+    },
+    {
+      "actual": "e4da34d6ad355a631351556bba9af0fa9042ea0f09d3d9a0fa8c7f267c199937",
+      "expected": "e4da34d6ad355a631351556bba9af0fa9042ea0f09d3d9a0fa8c7f267c199937",
+      "metadata": {
+        "currentness": "PENDING_VERIFICATION",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "UNKNOWN",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "OFAC_VC_FAQS"
+    },
+    {
+      "actual": "3f96bf947503c529de44cee9856939100a7d313dad75463b69064d5882bf1db7",
+      "expected": "3f96bf947503c529de44cee9856939100a7d313dad75463b69064d5882bf1db7",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2019-05-09",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_CVC_GUIDANCE_2019"
+    },
+    {
+      "actual": "228e69fc0219ac2504fa5029e8bac88611e7832f4d2872ef013f0f49da61ba7b",
+      "expected": "228e69fc0219ac2504fa5029e8bac88611e7832f4d2872ef013f0f49da61ba7b",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2019-05-09",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_CVC_ADVISORY_2019"
+    },
+    {
+      "actual": "f4f28995f714476a454bc8e1235cc304b462ab830cc730aeff7dc75590e89e92",
+      "expected": "f4f28995f714476a454bc8e1235cc304b462ab830cc730aeff7dc75590e89e92",
+      "metadata": {
+        "currentness": "CURRENT_AS_OF_SNAPSHOT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2026-09-03",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_SCAM_ALERT_2026"
+    },
+    {
+      "actual": "c5d0876efb58ba90f6658f824a3411c58f58e707541b2d70945d65e732ed8852",
+      "expected": "c5d0876efb58ba90f6658f824a3411c58f58e707541b2d70945d65e732ed8852",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2025-08-04",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_KIOSK_2025"
+    },
+    {
+      "actual": "65d2f3f9d48a50345ac3954c507561f1ccbc310adacff81a295469a2e2670533",
+      "expected": "65d2f3f9d48a50345ac3954c507561f1ccbc310adacff81a295469a2e2670533",
+      "metadata": {
+        "currentness": "PENDING_VERIFICATION",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "2026-09-03",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_SCAM_TRENDS_2026"
+    },
+    {
+      "actual": "4d0ce234c50b2cea13d087264e29c36512b16374edd0408745b286331a5f3c44",
+      "expected": "4d0ce234c50b2cea13d087264e29c36512b16374edd0408745b286331a5f3c44",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "PENALTY_ASSESSED",
+        "publication_date": "2025-12-09",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "FINCEN_PAXFUL_2025"
+    },
+    {
+      "actual": "5e9dca342f23873365aed88dcea759ade2e8bfad96ec9c15dcc0d011e0500de8",
+      "expected": "5e9dca342f23873365aed88dcea759ade2e8bfad96ec9c15dcc0d011e0500de8",
+      "metadata": {
+        "currentness": "PENDING_VERIFICATION",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "SEIZED",
+        "publication_date": "2026-06-23",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "DOJ_HUIONE_2026"
+    },
+    {
+      "actual": "c44521266b70cfb08349657bbc6bbdf90e508cb3bcc71a6e4c33a4b101f86513",
+      "expected": "c44521266b70cfb08349657bbc6bbdf90e508cb3bcc71a6e4c33a4b101f86513",
+      "metadata": {
+        "currentness": "PENDING_VERIFICATION",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "CHARGED",
+        "publication_date": "2026-06-11",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "DOJ_AUDIA6_2026"
+    },
+    {
+      "actual": "354b51e4b2cbde8651e737d54f62719cbe5c491ea68fbd5ba4b9a90b0633a0db",
+      "expected": "354b51e4b2cbde8651e737d54f62719cbe5c491ea68fbd5ba4b9a90b0633a0db",
+      "metadata": {
+        "currentness": "PENDING_VERIFICATION",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "CIVIL_FORFEITURE_ALLEGED",
+        "publication_date": "2026-07-21",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "DOJ_SCAM_FORFEITURE_2026"
+    },
+    {
+      "actual": "7af164c50f16a44c71401180351dac86cd0f90292406124e284b88f5a7501761",
+      "expected": "7af164c50f16a44c71401180351dac86cd0f90292406124e284b88f5a7501761",
+      "metadata": {
+        "currentness": "HISTORICAL_WITH_CONTEXT",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "SENTENCED",
+        "publication_date": "2015-10-19",
+        "source_kind": "NARRATIVE_DOCUMENT"
+      },
+      "source_id": "DOJ_FORCE_2015"
+    },
+    {
+      "actual": "a6fe1073e4cc3a9ea9b827f63f5ab56b80933603a8af791b21d7cacbf99da598",
+      "expected": "a6fe1073e4cc3a9ea9b827f63f5ab56b80933603a8af791b21d7cacbf99da598",
+      "metadata": {
+        "currentness": "DYNAMIC_SNAPSHOT_ONLY",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "UNKNOWN",
+        "source_kind": "STRUCTURED_AUTHORITY_RESOURCE"
+      },
+      "source_id": "OFAC_SDN"
+    },
+    {
+      "actual": "eb7707fde936d3c1660dea589948763cef25faf5e96d24d54a91fe8d3b591955",
+      "expected": "eb7707fde936d3c1660dea589948763cef25faf5e96d24d54a91fe8d3b591955",
+      "metadata": {
+        "currentness": "DYNAMIC_SNAPSHOT_ONLY",
+        "jurisdiction": "US_FEDERAL",
+        "procedural_status": "NOT_APPLICABLE",
+        "publication_date": "UNKNOWN",
+        "source_kind": "STRUCTURED_AUTHORITY_RESOURCE"
+      },
+      "source_id": "OFAC_NON_SDN"
+    }
+  ],
+  "source_count": 18,
+  "status": "STRUCTURAL_GROUNDING_AND_CITATION_LINEAGE_AUDITED_SEMANTIC_QUALITY_BLOCKED"
+}

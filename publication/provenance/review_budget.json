@@ -1,0 +1,1292 @@
+{
+  "artifact_id": "review_budget",
+  "claim_bindings": [],
+  "data": "publication/data/review_budget.json",
+  "fingerprint": "2f2aeff58faa48d15e51fbb3861e70c7cf36e173a9bbfc77a3d7bac3ea0341cd",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "table",
+  "outputs": {
+    "publication/data/review_budget.csv": "49ebfd9ed3d39c571ff9e9f02f822f7506f2f4c49df076dd425ede6ffab29bb8",
+    "publication/data/review_budget.json": "2f2aeff58faa48d15e51fbb3861e70c7cf36e173a9bbfc77a3d7bac3ea0341cd",
+    "publication/tables/review_budget.md": "8e8e690c84020dfda997607cd693f4fda10f58f403798858dd22b54b4f9be5a2",
+    "publication/tables/review_budget.tex": "b2c88075ed095d01f52620e635e57de0961affe2154bedeacc12dc04af66a5cc"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 85
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.005
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9176470588235294
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.18795180722891566
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/0/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.7391304347826086
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 163
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.01
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.7730061349693251
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.3036144578313253
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/1/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.25396825396825395
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 408
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.02
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 42
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.46078431372549017
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.4530120481927711
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/2/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.2037037037037037
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1036
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.05
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 122
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.26640926640926643
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.6650602409638554
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/3/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.10285714285714286
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1351
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.1
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.22131754256106587
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.7204819277108434
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/4/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.05519480519480519
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 3786
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.2
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 131
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/0/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/0/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/0/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "isotonic"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/0/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_feature_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.098256735340729
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.8963855421686747
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/0/review_capacity/capacity_by_calibrated_threshold/5/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.016483516483516484
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 94
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.005
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 2
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9361702127659575
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.21204819277108433
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/0/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9251047417612197
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 201
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.01
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 18
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.8557213930348259
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.41445783132530123
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/1/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.753186416474747
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 391
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.02
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 25
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.7186700767263428
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.6771084337349398
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/2/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.46999109438773723
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 967
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.05
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 53
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.4043433298862461
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9421686746987952
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/3/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.042309518122839965
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1858
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.1
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 30
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.21905274488697524
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.980722891566265
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/4/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.006746364774202772
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 3676
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.2
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 21
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/1/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_BITCOIN"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/1/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/1/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "platt"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/1/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "elliptic2_topology_free_native_context"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.11207834602829161
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9927710843373494
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/1/review_capacity/capacity_by_calibrated_threshold/5/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.00222007153952755
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 2
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.005
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.006097560975609756
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/0/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9999811518094182
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 6
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.01
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.018292682926829267
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/1/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9999736297756245
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 9
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.02
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.027439024390243903
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/2/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9999699447276285
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 34
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.05
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.10365853658536585
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/3/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.999959224228386
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 85
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.1
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 14
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.25914634146341464
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/4/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.9999496679398233
+      }
+    },
+    {
+      "alerts": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/alerts",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 135
+      },
+      "budget": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/budget",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.2
+      },
+      "capacity_overrun": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/capacity_overrun",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0
+      },
+      "dataset": {
+        "operation": "identity",
+        "pointer": "/results/2/dataset",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_fraud"
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "REAL_ETHEREUM"
+      },
+      "limitations": {
+        "operation": "identity",
+        "pointer": "/results/2/limitations",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": [
+          "historical Phase11 test assessment, no refit or retuning",
+          "isotonic ties may change AP; probability quality is distinct from ranking",
+          "abstained/deprioritized never means benign"
+        ]
+      },
+      "method": {
+        "operation": "identity",
+        "pointer": "/results/2/selected_calibrator",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "identity"
+      },
+      "model": {
+        "operation": "identity",
+        "pointer": "/results/2/model",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": "ethereum_hgb"
+      },
+      "precision": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/precision",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 1.0
+      },
+      "recall": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/recall",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.4115853658536585
+      },
+      "threshold": {
+        "operation": "identity",
+        "pointer": "/results/2/review_capacity/capacity_by_calibrated_threshold/5/threshold",
+        "source": "evaluation_registry/phase22_p179.json",
+        "value": 0.999944246411724
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Deprioritized does not mean benign; budgets frozen on validation.",
+  "sources": {
+    "evaluation_registry/phase22_p179.json": "61cfc5ea4f38eb6cc4247b096f9086521b7ef5b76bf932677ad1aec871d8423a"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P186",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "Review-budget performance"
+}

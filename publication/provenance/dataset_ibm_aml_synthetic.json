@@ -1,0 +1,540 @@
+{
+  "artifact_id": "dataset_ibm_aml_synthetic",
+  "claim_bindings": [],
+  "data": "publication/data/dataset_ibm_aml_synthetic.json",
+  "fingerprint": "b646f655313cc95dc7bc23437746b8a22caad6515324df6c2d4d2cbe25402aa2",
+  "generation_timestamp": "2026-09-23T04:28:41.650064+00:00",
+  "generator_config": {
+    "backend": "structured_projection",
+    "preset": "double_column",
+    "rounding": "canonical full precision; rendered four decimals; small nonzero scientific notation"
+  },
+  "generator_version": "1.0.0",
+  "kind": "card",
+  "outputs": {
+    "publication/cards/dataset_ibm_aml_synthetic.md": "af1d3f6b3d686d174aa1c8332de2d8b6b1f863b965e91fac95ff584fc150f0ab",
+    "publication/data/dataset_ibm_aml_synthetic.json": "b646f655313cc95dc7bc23437746b8a22caad6515324df6c2d4d2cbe25402aa2"
+  },
+  "protocol_fingerprint": "4c5b501d40f6cad6405281c0958b893608aae974ce2efe2896d95ae90baf7675",
+  "row_series_bindings": [
+    {
+      "access_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/access_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CREDENTIALS_REQUIRED"
+      },
+      "acquisition_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/acquisition_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_FILES_PRESENT_SIX_VARIANTS"
+      },
+      "adapter_class": {
+        "operation": "identity",
+        "pointer": "/datasets/3/adapter_class",
+        "source": "data_registry/datasets.yaml",
+        "value": "cetra_aml.data.adapters.IBMAmlSyntheticAdapter"
+      },
+      "adapter_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/adapter_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "IMPLEMENTED_FIXTURE_TESTED"
+      },
+      "aliases": {
+        "operation": "identity",
+        "pointer": "/datasets/3/aliases",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "IBM AML",
+          "IBM AML-Data"
+        ]
+      },
+      "alternate_sources": {
+        "operation": "identity",
+        "pointer": "/datasets/3/alternate_sources",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml"
+        ]
+      },
+      "applicable_models": {
+        "operation": "identity",
+        "pointer": "/datasets/3/applicable_models",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_IMPLEMENTATION"
+        ]
+      },
+      "applicable_split_protocols": {
+        "operation": "identity",
+        "pointer": "/datasets/3/applicable_split_protocols",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "PENDING_PHASE_3"
+        ]
+      },
+      "availability_blocker": {
+        "operation": "identity",
+        "pointer": "/datasets/3/availability_blocker",
+        "source": "data_registry/datasets.yaml",
+        "value": "No acquisition blocker; scalable per-variant preparation and immutable splits remain pending."
+      },
+      "canonical_name": {
+        "operation": "identity",
+        "pointer": "/datasets/3/canonical_name",
+        "source": "data_registry/datasets.yaml",
+        "value": "IBM Transactions for Anti Money Laundering (AML)"
+      },
+      "checksum_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/3/checksum_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "NOT_AVAILABLE_NO_LOCAL_RAW_DATA"
+      },
+      "checksum_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/checksum_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SHA256_VERIFIED"
+      },
+      "citation": {
+        "operation": "identity",
+        "pointer": "/datasets/3/citation",
+        "source": "data_registry/datasets.yaml",
+        "value": "Altman et al. (2023), Realistic Synthetic Financial Transactions for AML Models"
+      },
+      "compute_risk": {
+        "operation": "identity",
+        "pointer": "/datasets/3/compute_risk",
+        "source": "data_registry/datasets.yaml",
+        "value": "MEDIUM"
+      },
+      "current_use": {
+        "operation": "label",
+        "value": "No eligible Phase21 predictive result; registry remains in scope"
+      },
+      "dataset_card_path": {
+        "operation": "identity",
+        "pointer": "/datasets/3/dataset_card_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data_registry/dataset_cards/ibm_aml_synthetic.md"
+      },
+      "download_method_placeholder": {
+        "operation": "identity",
+        "pointer": "/datasets/3/download_method_placeholder",
+        "source": "data_registry/datasets.yaml",
+        "value": "Use the dataset-specific acquisition command and follow documented source terms."
+      },
+      "edge_types": {
+        "operation": "identity",
+        "pointer": "/datasets/3/edge_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "directed synthetic financial transaction"
+        ]
+      },
+      "ethical_notes": {
+        "operation": "identity",
+        "pointer": "/datasets/3/ethical_notes",
+        "source": "data_registry/datasets.yaml",
+        "value": "Risk research only; preserve provenance, uncertainty, licence restrictions, and human review."
+      },
+      "evidence_class": {
+        "operation": "label",
+        "value": "CONTROLLED_SYNTHETIC"
+      },
+      "expected_scale": {
+        "operation": "identity",
+        "pointer": "/datasets/3/expected_scale",
+        "source": "data_registry/datasets.yaml",
+        "value": "Six local transaction variants totaling approximately 41.6 GB are SHA-256 registered."
+      },
+      "feature_groups": {
+        "operation": "identity",
+        "pointer": "/datasets/3/feature_groups",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "bank and account identifiers",
+          "paid/received amounts and currencies",
+          "payment format"
+        ]
+      },
+      "graph_unit": {
+        "operation": "identity",
+        "pointer": "/datasets/3/graph_unit",
+        "source": "data_registry/datasets.yaml",
+        "value": "synthetic bank-account transaction multigraph"
+      },
+      "id": {
+        "operation": "identity",
+        "pointer": "/datasets/3/id",
+        "source": "data_registry/datasets.yaml",
+        "value": "ibm_aml_synthetic"
+      },
+      "intended_project_role": {
+        "operation": "identity",
+        "pointer": "/datasets/3/intended_project_role",
+        "source": "data_registry/datasets.yaml",
+        "value": "Synthetic laundering-pattern and motif evaluation, separate from AMLSim."
+      },
+      "known_limitations": {
+        "operation": "identity",
+        "pointer": "/datasets/3/known_limitations",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "Synthetic virtual world",
+          "pattern fields vary by release",
+          "Kaggle credentials required."
+        ]
+      },
+      "label_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/3/label_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "Is Laundering is preserved; typologies are exposed only when source-supplied."
+      },
+      "licence_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/licence_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CDLA-Sharing-1.0 for the data"
+      },
+      "local_folder": {
+        "operation": "identity",
+        "pointer": "/datasets/3/local_folder",
+        "source": "data_registry/datasets.yaml",
+        "value": "IBM AML"
+      },
+      "local_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/local_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "CHECKSUM_VERIFIED"
+      },
+      "node_types": {
+        "operation": "identity",
+        "pointer": "/datasets/3/node_types",
+        "source": "data_registry/datasets.yaml",
+        "value": [
+          "bank account"
+        ]
+      },
+      "preparation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/preparation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PARTIAL"
+      },
+      "primary_source": {
+        "operation": "identity",
+        "pointer": "/datasets/3/primary_source",
+        "source": "data_registry/datasets.yaml",
+        "value": "https://github.com/IBM/AML-Data"
+      },
+      "raw_format": {
+        "operation": "identity",
+        "pointer": "/datasets/3/raw_format",
+        "source": "data_registry/datasets.yaml",
+        "value": "CSV transaction tables"
+      },
+      "raw_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/raw_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "PASS_OBSERVED_SCHEMA"
+      },
+      "real_data_validation_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/real_data_validation_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SCHEMA_PROFILED_NOT_PREPARED"
+      },
+      "redistribution": {
+        "operation": "label",
+        "value": "NOT_GRANTED_BY_LOCAL_ACCESS; follow exact registered terms, unresolved rights remain unresolved"
+      },
+      "role_adapter_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/3/adapter_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ibm_aml_synthetic"
+      },
+      "role_aliases": {
+        "operation": "identity",
+        "pointer": "/roles/3/aliases",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "IBM AML",
+          "IBM AML-Data"
+        ]
+      },
+      "role_amount_availability": {
+        "operation": "identity",
+        "pointer": "/roles/3/amount_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "paid and received amounts with currencies"
+      },
+      "role_canonical_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/3/canonical_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ibm_aml_synthetic"
+      },
+      "role_currency_or_asset": {
+        "operation": "identity",
+        "pointer": "/roles/3/currency_or_asset",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "multicurrency fiat"
+      },
+      "role_display_name": {
+        "operation": "identity",
+        "pointer": "/roles/3/display_name",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "IBM Transactions for Anti Money Laundering (AML)"
+      },
+      "role_domain": {
+        "operation": "identity",
+        "pointer": "/roles/3/domain",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic financial AML"
+      },
+      "role_edge_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/3/edge_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed payment"
+      },
+      "role_entity_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/3/entity_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "bank and account composite",
+          "Entity ID"
+        ]
+      },
+      "role_graph_format": {
+        "operation": "identity",
+        "pointer": "/roles/3/graph_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "directed bank-account transaction multigraph"
+      },
+      "role_integration_status": {
+        "operation": "identity",
+        "pointer": "/roles/3/integration_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "PARTIAL"
+      },
+      "role_intended_tasks": {
+        "operation": "identity",
+        "pointer": "/roles/3/intended_tasks",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "edge classification",
+          "temporal generalization",
+          "typology holdout",
+          "motif validation"
+        ]
+      },
+      "role_label_granularity": {
+        "operation": "identity",
+        "pointer": "/roles/3/label_granularity",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "edge with pattern-file scenario grouping"
+      },
+      "role_label_status": {
+        "operation": "identity",
+        "pointer": "/roles/3/label_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "binary with source-supplied pattern descriptors"
+      },
+      "role_label_target": {
+        "operation": "identity",
+        "pointer": "/roles/3/label_target",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction"
+      },
+      "role_ledger_model": {
+        "operation": "identity",
+        "pointer": "/roles/3/ledger_model",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "conventional financial system"
+      },
+      "role_licence_status": {
+        "operation": "identity",
+        "pointer": "/roles/3/licence_status",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "CDLA-Sharing-1.0"
+      },
+      "role_limitations": {
+        "operation": "identity",
+        "pointer": "/roles/3/limitations",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "synthetic virtual world",
+          "timezone absent",
+          "variants must remain distinct"
+        ]
+      },
+      "role_local_folder": {
+        "operation": "identity",
+        "pointer": "/roles/3/local_folder",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "IBM AML"
+      },
+      "role_natural_observation_unit": {
+        "operation": "identity",
+        "pointer": "/roles/3/natural_observation_unit",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "transaction edge"
+      },
+      "role_network": {
+        "operation": "identity",
+        "pointer": "/roles/3/network",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "simulated bank network"
+      },
+      "role_node_meaning": {
+        "operation": "identity",
+        "pointer": "/roles/3/node_meaning",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "bank account or source entity"
+      },
+      "role_origin": {
+        "operation": "identity",
+        "pointer": "/roles/3/origin",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "synthetic"
+      },
+      "role_raw_format": {
+        "operation": "identity",
+        "pointer": "/roles/3/raw_format",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "six transaction variants, six account tables, and six pattern files"
+      },
+      "role_research_role": {
+        "operation": "identity",
+        "pointer": "/roles/3/research_role",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "laundering-pattern and motif benchmark"
+      },
+      "role_schema_identifier": {
+        "operation": "identity",
+        "pointer": "/roles/3/schema_identifier",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "ibm_aml_data_csv"
+      },
+      "role_subgraph_identifiers": {
+        "operation": "identity",
+        "pointer": "/roles/3/subgraph_identifiers",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "laundering attempt block in pattern file"
+        ]
+      },
+      "role_supported_graph_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/3/supported_graph_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "account_transaction_edge",
+          "entity_transaction_edge",
+          "multi_relational"
+        ]
+      },
+      "role_supported_motif_analysis": {
+        "operation": "identity",
+        "pointer": "/roles/3/supported_motif_analysis",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "full pattern-informed motif library"
+      },
+      "role_supported_split_strategies": {
+        "operation": "identity",
+        "pointer": "/roles/3/supported_split_strategies",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "stratified_random",
+          "temporal",
+          "inductive_entity",
+          "group_aware",
+          "typology_held_out",
+          "generator_configuration_held_out"
+        ]
+      },
+      "role_supported_temporal_features": {
+        "operation": "identity",
+        "pointer": "/roles/3/supported_temporal_features",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "causal_windows",
+          "inter_arrival",
+          "velocity",
+          "calendar_features"
+        ]
+      },
+      "role_timestamp_availability": {
+        "operation": "identity",
+        "pointer": "/roles/3/timestamp_availability",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": "wall-clock timestamp without explicit timezone"
+      },
+      "role_typology_or_scenario_labels": {
+        "operation": "identity",
+        "pointer": "/roles/3/typology_or_scenario_labels",
+        "source": "data_registry/dataset_roles.yaml",
+        "value": [
+          "pattern heading"
+        ]
+      },
+      "schema_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/schema_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "RAW_SCHEMA_INSPECTED"
+      },
+      "source_status": {
+        "operation": "identity",
+        "pointer": "/datasets/3/source_status",
+        "source": "data_registry/datasets.yaml",
+        "value": "SOURCE_VERIFIED"
+      },
+      "source_txt_path": {
+        "operation": "identity",
+        "pointer": "/datasets/3/source_txt_path",
+        "source": "data_registry/datasets.yaml",
+        "value": "data/IBM AML/Source.txt"
+      },
+      "task_type": {
+        "operation": "identity",
+        "pointer": "/datasets/3/task_type",
+        "source": "data_registry/datasets.yaml",
+        "value": "laundering transaction classification"
+      },
+      "timestamp_semantics": {
+        "operation": "identity",
+        "pointer": "/datasets/3/timestamp_semantics",
+        "source": "data_registry/datasets.yaml",
+        "value": "source timestamp"
+      },
+      "unknown_label_policy": {
+        "operation": "identity",
+        "pointer": "/datasets/3/unknown_label_policy",
+        "source": "data_registry/datasets.yaml",
+        "value": "Preserve UNKNOWN as a separate value; never map unknown or unlabeled samples to benign."
+      }
+    }
+  ],
+  "schema_version": "1.0.0",
+  "scientific_scope": "Final documentation, not a licence upgrade. Obtain inputs lawfully from registered official sources. Unknown labels remain unknown. Source-audit fingerprint is bound; unresolved conflicts remain in the source audit. No test preprocessing or redistribution authorization is implied.",
+  "sources": {
+    "data_registry/dataset_roles.yaml": "b96acdd1fb9dff43d4869e7caa3eead8a9f1cfbc4e400504a1f6b43c5db3482f",
+    "data_registry/datasets.yaml": "c48f74cc9a06f50214418eaa222ce65d763cc1c4101e7d79e5fb1248d93276fc",
+    "research_registry/source_audit.yaml": "5d66b82a9806e510c1e99378fad6349e3c842adc6cb0067d72c235b8265966f8"
+  },
+  "status": "GENERATED_CURRENT_EVIDENCE",
+  "task": "P190",
+  "timestamp_policy": "first Phase23 baseline creation; wall clock excluded from scientific content hash",
+  "title": "IBM Transactions for Anti Money Laundering (AML)"
+}
