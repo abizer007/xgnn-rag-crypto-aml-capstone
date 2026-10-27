@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1200 720">
+<title id="title">Temporal evaluation scope</title>
+<desc id="desc">Partition boundaries and aggregate label counts from the immutable manifest; performance is intentionally absent for steps 42-49.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#172033}
+.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#4b5563}
+.label{font-size:16px}.small{font-size:14px;fill:#4b5563}
+.value{font-size:16px;font-weight:700}.grid{stroke:#d1d5db;stroke-width:1}
+</style>
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="55" y="48" class="title">Temporal evaluation scope</text>
+<text x="55" y="78" class="sub">Partition boundaries and aggregate label counts from the immutable manifest; performance is intentionally absent for steps 42-49.</text>
+<rect x="75.0" y="210" width="728.5714285714286" height="150" rx="8" fill="#0f766e" opacity="0.88"/>
+<text x="89.0" y="255" fill="#ffffff" style="font-size:19px;font-weight:700">Training</text>
+<text x="89.0" y="292" fill="#ffffff" style="font-size:16px">steps 1-34</text>
+<text x="89.0" y="325" fill="#ffffff" style="font-size:16px">29,894 labeled rows</text>
+<rect x="803.5714285714286" y="210" width="150.0" height="150" rx="8" fill="#d97706" opacity="0.88"/>
+<text x="817.5714285714286" y="255" fill="#ffffff" style="font-size:19px;font-weight:700">Validation</text>
+<text x="817.5714285714286" y="292" fill="#ffffff" style="font-size:16px">steps 35-41</text>
+<text x="817.5714285714286" y="325" fill="#ffffff" style="font-size:16px">7,829 labeled rows</text>
+<rect x="953.5714285714287" y="210" width="171.42857142857142" height="150" rx="8" fill="#9ca3af" opacity="0.88"/>
+<text x="967.5714285714287" y="255" fill="#ffffff" style="font-size:19px;font-weight:700">Locked assessment</text>
+<text x="967.5714285714287" y="292" fill="#ffffff" style="font-size:16px">steps 42-49</text>
+<text x="967.5714285714287" y="325" fill="#ffffff" style="font-size:16px">8,841 labeled rows</text>
+<text x="75" y="430" class="label">Final temporal AP/ROC-AUC: PENDING OWNER AUTHORIZATION</text>
+<text x="75" y="470" class="small">No step-42-49 Phase 25F predictions, metrics, or per-step performance values are present.</text>
+<text x="75" y="515" class="small">Step 43 is a historically motivated analysis boundary, not a proven causal regime change.</text>
+</svg>

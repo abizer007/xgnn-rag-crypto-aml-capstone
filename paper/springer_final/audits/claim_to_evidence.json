@@ -1,0 +1,2998 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "scope": "Every nonstructural number-bearing line, including quantitative captions and all table rows. Decimal magnitudes checked to displayed rounding; integer facts and signs independently source-reviewed, not inferred from coincidental scalar matching.",
+  "manuscript_sha256": "46eb43ac95eb7649c68837a8c0781d416bd16446f42aecd3f0a7ca0c956fc6a1",
+  "source_records": [
+    {
+      "path": "artifacts/phase25h/assessment/final/execution_manifest.json",
+      "sha256": "7ceca621ff0fdf8f298901bcada7b181f450a63ec194d9068069669cedd4d755"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+      "sha256": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/final/summary.json",
+      "sha256": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+      "sha256": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s101/record.json",
+      "sha256": "19fcf78940a152edae227ff968ce43cb31c6ff0047ef43845d418d355ab864e4"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s13/record.json",
+      "sha256": "29a485df21182199a1c024c27b699ac82fb9de18fdc52c8020414b81be168a43"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s29/record.json",
+      "sha256": "c417307b08e9be611019ad0887d629929282358086ed638ced767e73f464b955"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s42/record.json",
+      "sha256": "dafa5277372f6f35cf6ca6305bad55c7e4a222c4e5afd4d349df7da695e6835d"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s71/record.json",
+      "sha256": "a9b8d21e6e1aafa587b88abc651a9c8522fb883d11b027f8f0ac26e111c630c2"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s101/record.json",
+      "sha256": "3df79b93634f3803734508610783975802e8a4e1ec31da746ac9b1104509f961"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s13/record.json",
+      "sha256": "cc7d8cc76540d9898661e7042a8094db299b65996b0fca8037eb0ce40c09944a"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s29/record.json",
+      "sha256": "f28470cda70ebded28a9d6c7eae4f6658e444c8b3812e0787bf92261cf462671"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/record.json",
+      "sha256": "ddadb62f69492f1f1e261c5a8880a263556dd9a3d93c0ba61f490b7465450599"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s71/record.json",
+      "sha256": "7274240ed06f01e9f0c6b672649dfbcd1174005dfdd415ef646c2b2c32903335"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s101/record.json",
+      "sha256": "9fc064860b6ff5c754b3e3516313e702dcf03732d1570fbbfbd1f2123f4f934e"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s13/record.json",
+      "sha256": "2d89fc367a90e7c29a0d4c326eece26e966d1077b1e29e5f04048808a61a7e45"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s29/record.json",
+      "sha256": "0e84d24282295a3970139827b27eed1cd177976f3e51c97059c6b93f917c9f38"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s42/record.json",
+      "sha256": "e6c8a9d2f2da34aad43703526a1529cf23fca0e49d294089a12275d2548d721b"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s71/record.json",
+      "sha256": "b82006c647ccd3c5deab9b1a6d908e7eb38cd10b872e9bb165457382b6ebd5f3"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s101/record.json",
+      "sha256": "efae271fed87e1e1c8815826ec3592e4a6331383128b6bbb2f10c60f33c32306"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s13/record.json",
+      "sha256": "13cb5c70a92ec2279bdc9b44af4f4122bade967c513b8e2a51a51062292ae379"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s29/record.json",
+      "sha256": "87bad05d0e566722ec046bcd53462318e6675b7f35486cae99cecdfbace2db9a"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s42/record.json",
+      "sha256": "b4dc958680c0d85989b76fbe926b533ea97aad5286d7b5bb6199972743c1ba53"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s71/record.json",
+      "sha256": "97e780d613d44fb56b3bdc78f01090e2a58bc6c637edca9f2ded9f5176234f5c"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s101/record.json",
+      "sha256": "50e61f0013ce17be083e6b602db66f622de82f4684a4e87961dffd6f4c582777"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s13/record.json",
+      "sha256": "2a0fb0311dca08b5ffd773dd0216b919926ba8e51543463589332030e7c85cb4"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s29/record.json",
+      "sha256": "69a1ada108bc40a91b5f078883e5ca248d0e797f4095dbe888a2dd1f4e440602"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s42/record.json",
+      "sha256": "40312f05f8319c57869731e5809b23fb1b6b96c3bac4b4aa5b1752b40648ee49"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s71/record.json",
+      "sha256": "2a85ba4052bb5af647ada6361348da2c664b66d47bdd6f2e5d56d04f009a0f27"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s101/record.json",
+      "sha256": "b5cd499b48a49d62d2512544e54e534922b6db4448eb36edf822f2b75246b3ec"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s13/record.json",
+      "sha256": "cf37c2728d020e4e58bd199eeb0813eba23720a986fb60f9218cceff077844aa"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s29/record.json",
+      "sha256": "7d8d47b8239b7e87872315839ef36b9e6bceaa7e3747d98f6675445c50bdc1b8"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s42/record.json",
+      "sha256": "97c1585e90cc9c833fae68e669d587f6d338cfca2b67bea3c740775cb1ff5be1"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s71/record.json",
+      "sha256": "b2e28db33266fd6b17dd1824966eab4b90d693ef1b5cb50e061f0ae3e8185318"
+    },
+    {
+      "path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/record.json",
+      "sha256": "d6665d499b481edc90e866c4d66875147899cd21e29e7c32405cfd4b0e1db1b5"
+    },
+    {
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783/learning_curve.json",
+      "sha256": "38327ab7c0f9a74770c4d688e043199ed843bac060d870be1e33d13ac11b9c86"
+    },
+    {
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92/learning_curve.json",
+      "sha256": "5bbab02f61d6a8c5088141dc302aef51490f069510226df1a78ce8e263490bb8"
+    },
+    {
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1/learning_curve.json",
+      "sha256": "4101041da4d69286bb7af0ba66dbcec7f76bcdbfc08e90ee427b571bdc5af6eb"
+    },
+    {
+      "path": "configs/models/phase25c/elliptic_graph_audit.yaml",
+      "sha256": "21e03d99c7b35297b493b39ab5931a4574a6b1a3de2f15beb2e2aa30795a4e52"
+    },
+    {
+      "path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+      "sha256": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc"
+    },
+    {
+      "path": "configs/models/phase25h/gcn_rehabilitation.yaml",
+      "sha256": "0fe4398b1159f0708fec9ef0b0cae5fc515ab0d9d3c62c2d1846f236d27cc5e7"
+    },
+    {
+      "path": "data/prepared/elliptic/manifest.json",
+      "sha256": "1928893038ea2cdcbdf762ae5733b40564671235049c2a7ea1bf599772682e3d"
+    },
+    {
+      "path": "evaluation_registry/mda_b_frozen_configs.yaml",
+      "sha256": "b858e8ed3ef31fa845756e2395d37c7ae336e18027592000eea10b7d3c3319f6"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+      "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+      "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+      "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+      "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+      "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+      "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+      "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+      "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+      "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+      "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+      "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+      "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+      "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+      "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+    },
+    {
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+      "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+    },
+    {
+      "path": "evaluation_registry/phase25d/graph_explainability.json",
+      "sha256": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96"
+    },
+    {
+      "path": "evaluation_registry/phase25e/explainability_evidence.json",
+      "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+    },
+    {
+      "path": "evaluation_registry/phase25f/development_evidence.json",
+      "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13.json",
+      "sha256": "efeace8b51e380d4eb335799d70ebcb23870a9b731a9979f82cb59a3023cf161"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6.json",
+      "sha256": "fe41777f418057e3ff0ae308c5f2d6fd6b05b3f5d6ecda36408481cea28a47c0"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41.json",
+      "sha256": "ae3905d0cfb4038dfbaa9bc25a562e5e7784751c87f9aa7189f67e5b7d8fa8ec"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783.json",
+      "sha256": "720bee631a17203b5ca2329c869341a93e60c4c449d654922ecdbbc91a16dca4"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d.json",
+      "sha256": "1a5c67744acaa536382b157a705a68378c50ff359ce6e3d3db188733061a5550"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc.json",
+      "sha256": "e3db6997b530e0b9e84effc76e80c9016deeb59a44d146498bb7381b4555a3c1"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8.json",
+      "sha256": "de8abe0a4ad0edf83df0341dc4b314c07691834f9a16afe77d00b21d01985353"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32.json",
+      "sha256": "1b9108499e1358c9934cfdbdc094899437a0723859a1d7eeb6d88082fcbf0524"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92.json",
+      "sha256": "9e990bc67864f0e9fe3efca992b821e3b6629c08cf56c5fe306dd85c2ab376b1"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40.json",
+      "sha256": "702ae5ea1179a5cfcf34ec3e1ed987685ba647ec9e57de9a2485e2fad99c487e"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7.json",
+      "sha256": "d2574366115aba7cd222bc01fd94a09781bd3a4fcb0f8ae6ed235f25771b56b3"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b.json",
+      "sha256": "b662ddf62d0b42ba98f33b310e455e7af7c2cc71ce8dfc001e6427a4a7f9536b"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9.json",
+      "sha256": "e48b3ff7267e3832d9a8cbb91aa6b79e8fd7121bb949283d223c346faa05d216"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1.json",
+      "sha256": "bf7962c097a055f1f7c7dda96e1f49b25754c4128c4af4bf5300020a8d3d87cf"
+    },
+    {
+      "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616.json",
+      "sha256": "50ce73826dc58b0a241d09cc7e5bf8d6d8e944cd8607c86ca89a7928e66aa3c6"
+    },
+    {
+      "path": "evaluation_registry/phase25h/hgb_validation_reproduction.json",
+      "sha256": "302c41305e86681c640442c7889589a86f4b73993fe7a29c50a70df13b1593cb"
+    },
+    {
+      "path": "evaluation_registry/phase25h_post_assessment/verification.json",
+      "sha256": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610"
+    },
+    {
+      "path": "paper/springer_final/audits/reconciliation.json",
+      "sha256": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7"
+    },
+    {
+      "path": "paper/springer_final/audits/reference_verification.json",
+      "sha256": "34f6b86d817457fe791570f33e655f7fec702412a8d18a875e9c9ae2e3e17495"
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "Q001",
+      "section": "Abstract and front matter",
+      "exact_numerical_claim": "\\author*[1]{\\fnm{Author details} \\sur{pending approval}}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 12
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q002",
+      "section": "Abstract and front matter",
+      "exact_numerical_claim": "\\affil*[1]{\\orgname{Affiliation pending author confirmation}}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 13
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q003",
+      "section": "Abstract and front matter",
+      "exact_numerical_claim": "\\abstract{Transaction graphs motivate graph neural networks for cryptocurrency anti-money laundering, but informative connectivity need not make neighbor aggregation beneficial. We distinguish topology-information value, measured against randomized edges, from net message-passing utility, measured against the same architecture without inter-node edges. On the Elliptic Bitcoin transaction graph, we compare seven model families using 93 source-local features, chronological training and validation, five matched neural seeds, and a deterministic histogram-gradient-boosting baseline. Frozen assessment covers 8,841 labeled transactions at native steps 42--49, including 408 illicit annotations. Corrected strict-scope GCN development checkpoints are reconciled with their assessment predictions. Gradient boosting has the highest pooled average precision (AP), 0.536940. Real-edge GCN reaches 0.372351 AP: its matched mean difference is negative against no-edge GCN ($-0.130358$) but positive against shuffled-edge GCN ($+0.213953$), consistently across seeds. GraphSAGE instead has a mean real-edge gain of 0.014068 AP, positive in all five assessment seeds, reversing its negative development contrast. Temporal rankings vary, with some steps containing only two or five positives. All assessment metrics are independently reproducible from preserved predictions. These contrasts support architecture- and period-dependent predictive utility, rather than universal graph superiority. One graph, one retrospective interval, historical test exposure, and an imperfect shuffled control limit generalization and preclude causal interpretation.}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 14
+      },
+      "numeric_tokens": [
+        "93",
+        "8,841",
+        "42",
+        "-49,",
+        "408",
+        "0.536940",
+        "0.372351",
+        "-0.130358",
+        "+0.213953",
+        "0.014068"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.536940",
+          "exact_source_value": 0.5369395943644613,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/histogram_gradient_boosting_none/average_precision_mean"
+        },
+        {
+          "displayed": "0.372351",
+          "exact_source_value": 0.3723512006842767,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_real/average_precision_mean"
+        },
+        {
+          "displayed": "-0.130358",
+          "exact_source_value": -0.13035755517881195,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/0/mean_paired_difference"
+        },
+        {
+          "displayed": "+0.213953",
+          "exact_source_value": 0.21395253393466462,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/1/mean_paired_difference"
+        },
+        {
+          "displayed": "0.014068",
+          "exact_source_value": 0.01406784994962922,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/mean_paired_difference"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q004",
+      "section": "Transaction and subgraph learning for cryptocurrency AML",
+      "exact_numerical_claim": "Weber et al. introduced the Elliptic Bitcoin transaction dataset and investigated GCN-based financial forensics \\cite{weber2019elliptic}. They evaluate the first 34 steps for training and the final 15 for testing, and report a strong Random Forest reference. Their work establishes both the domain setting and the importance of comparing graph learning with non-graph methods. Our experiment uses the same kind of prediction unit, a transaction node, but a deliberately restricted source-local feature view and an explicit matched topology-control design. Published performance obtained with different feature inventories, partitions, or supervision rules cannot serve as a directly comparable leaderboard entry.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 33
+      },
+      "numeric_tokens": [
+        "34",
+        "15"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q005",
+      "section": "Chronological transaction ranking",
+      "exact_numerical_claim": "Let $G_{\\leq c}=(V_{\\leq c},E_{\\leq c},X_{\\leq c})$ denote the visible transaction graph at native cutoff $c$. Node $i$ has time $\\tau_i$, a retained source-local vector $x_i\\in\\mathbb{R}^{93}$, and label $y_i\\in\\{0,1,\\bot\\}$, where $1$ denotes an illicit annotation, $0$ a licit annotation, and $\\bot$ an unknown label. A directed edge $(j,i)$ carries information from transaction $j$ into transaction $i$. The retained prefix requires both endpoints to be visible and $\\tau_j\\leq\\tau_i$. Native steps are dataset indices; we do not assign them external event dates.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 55
+      },
+      "numeric_tokens": [
+        "93",
+        "0,1,",
+        "1",
+        "0"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q006",
+      "section": "Chronological transaction ranking",
+      "exact_numerical_claim": "The labeled training, validation, and assessment sets are disjoint sets $L_{\\rm tr}$, $L_{\\rm val}$, and $L_{\\rm as}$ at native steps 1--34, 35--41, and 42--49, respectively. Unknown nodes can supply permitted graph context but never contribute a supervised target or evaluation label. A fitted neural model produces $p_i=\\sigma(f_{\\theta}(x_i,E))$, where $\\sigma$ is the logistic sigmoid. During assessment, the score for a transaction at step $k$ is computed using its own visible prefix:",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 57
+      },
+      "numeric_tokens": [
+        "1",
+        "-34,",
+        "35",
+        "-41,",
+        "42",
+        "-49,"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q007",
+      "section": "Ranking metric and paired contrasts",
+      "exact_numerical_claim": "AP evaluates the concentration of illicit labels near the top of a score ranking. For successive distinct score thresholds, let $P_r$ and $R_r$ be precision and recall after including threshold group $r$, with $R_0=0$. The registered calculation is",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 64
+      },
+      "numeric_tokens": [
+        "0",
+        "0"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q008",
+      "section": "Ranking metric and paired contrasts",
+      "exact_numerical_claim": " \\operatorname{AP}=\\sum_r (R_r-R_{r-1})P_r.\\label{eq:ap}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 66
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "eq:ap"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q009",
+      "section": "Dataset, annotations, and preprocessing",
+      "exact_numerical_claim": "The study uses the original Elliptic transaction-node view. Table~\\ref{tab:partitions} gives the immutable labeled partitions. Source class 1 maps to illicit, source class 2 maps to licit, and all unknown labels remain excluded from loss and metrics. These are dataset annotations rather than adjudicated findings about every transaction. Annotation incompleteness may affect both apparent negatives and the unobserved population; the study evaluates the registered labels without relabeling unknowns.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 81
+      },
+      "numeric_tokens": [
+        "1",
+        "2"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "tab:partitions"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q010",
+      "section": "Dataset, annotations, and preprocessing",
+      "exact_numerical_claim": "Training & 1--34 & 29,894 & 3,462 & 11.581\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 89
+      },
+      "numeric_tokens": [
+        "1",
+        "-34",
+        "29,894",
+        "3,462",
+        "11.581"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "11.581",
+          "exact_source_value": 11.580919248009634,
+          "artifact_path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+          "source_checksum": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+          "field_or_computation": "/split/training/positives_divided_by_labeled_rows_times_100"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q011",
+      "section": "Dataset, annotations, and preprocessing",
+      "exact_numerical_claim": "Validation & 35--41 & 7,829 & 675 & 8.622\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 90
+      },
+      "numeric_tokens": [
+        "35",
+        "-41",
+        "7,829",
+        "675",
+        "8.622"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "8.622",
+          "exact_source_value": 8.621790777877123,
+          "artifact_path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+          "source_checksum": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+          "field_or_computation": "/split/validation/positives_divided_by_labeled_rows_times_100"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q012",
+      "section": "Dataset, annotations, and preprocessing",
+      "exact_numerical_claim": "Assessment & 42--49 & 8,841 & 408 & 4.615\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 91
+      },
+      "numeric_tokens": [
+        "42",
+        "-49",
+        "8,841",
+        "408",
+        "4.615"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "4.615",
+          "exact_source_value": 4.614862572107228,
+          "artifact_path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+          "source_checksum": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+          "field_or_computation": "/split/assessment/positives_divided_by_labeled_rows_times_100"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q013",
+      "section": "Dataset, annotations, and preprocessing",
+      "exact_numerical_claim": "The feature view contains 93 source-local attributes. Transaction identifiers, the native time-step field, and the 72 source-provided aggregate attributes are excluded. This removes a precomputed neighborhood feature channel from the feature-only comparison. It does not prove that anonymous local attributes are statistically independent of graph position. Because their detailed meanings are undisclosed, we refer to the registered view rather than assigning economic semantics to individual columns.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 96
+      },
+      "numeric_tokens": [
+        "93",
+        "72"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q014",
+      "section": "Chronological computation and its access boundary",
+      "exact_numerical_claim": "Corrected GCN fitting uses only the graph prefix through step 34: 136,265 nodes and 156,843 directed edges, including permitted unknown context. Validation uses a separate prefix through step 41: 166,945 nodes and 192,203 directed edges. Both require temporally ordered, visible endpoints. Validation has no gradient path. At each assessment step, the authorized evaluator constructs the corresponding prefix independently and records predictions only for that step's labeled transactions, as in Eq.~\\ref{eq:prefix}.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 110
+      },
+      "numeric_tokens": [
+        "34",
+        "136,265",
+        "156,843",
+        "41",
+        "166,945",
+        "192,203"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "eq:prefix"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q015",
+      "section": "Chronological computation and its access boundary",
+      "exact_numerical_claim": "There is an important difference between computational scope and earlier source preparation. The corrected GCN loader skips post-cutoff numerical feature and class decoding. Earlier MLP and GraphSAGE development code loads the prepared source before restricting the actual fitting tensors to step 34 and validation tensors to step 41. Their graph computations use the registered prefixes and their preprocessing uses training labels, but they do not share the stronger raw-decoding guarantee. The frozen HGB also originates from an earlier feature-baseline pipeline; its later validation reproduction confirms checkpoint and preprocessing fingerprints without retroactively changing its original preparation. We therefore avoid describing every checkpoint's entire history as categorically free of future-data materialization.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 112
+      },
+      "numeric_tokens": [
+        "34",
+        "41"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q016",
+      "section": "Implemented neural operators",
+      "exact_numerical_claim": "Let $h_i^{(0)}$ be the standardized input. In the directed GCN layer, the implementation appends one self-edge per node to the supplied edge multiset, producing $\\widetilde E$. Let $\\widetilde d_j^{\\rm out}$ and $\\widetilde d_i^{\\rm in}$ be the corresponding source out-degree and destination in-degree, counting multiplicities. The layer computes",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 117
+      },
+      "numeric_tokens": [
+        "0"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q017",
+      "section": "Implemented neural operators",
+      "exact_numerical_claim": " u_i^{(\\ell+1)}=\\sum_{(j,i)\\in\\widetilde E}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 119
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q018",
+      "section": "Implemented neural operators",
+      "exact_numerical_claim": " u_i^{(\\ell+1)}=W_{\\rm root}^{(\\ell)}h_i^{(\\ell)}+b^{(\\ell)}+",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 126
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q019",
+      "section": "Implemented neural operators",
+      "exact_numerical_claim": " W_{\\rm nbr}^{(\\ell)}\\frac{\\sum_{(j,i)\\in E}h_j^{(\\ell)}}{\\max(1,d_i^{\\rm in})}.\\label{eq:sage}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 127
+      },
+      "numeric_tokens": [
+        "1,"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "eq:sage"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q020",
+      "section": "Implemented neural operators",
+      "exact_numerical_claim": "Both graph models apply LayerNorm, ReLU, and dropout after each of two hidden layers of width 64, then a linear node-level output head and sigmoid. There is no added residual pathway. The MLP uses two 64-unit affine hidden layers with the same normalization, activation, and dropout, followed by a linear output. Its input is the same local feature vector. GCN and MLP each contain 10,497 trainable parameters; GraphSAGE contains 20,545 because its root and neighbor transforms are separate. Thus the study matches within-architecture interventions more tightly than cross-architecture capacity. A GraphSAGE--GCN difference is not an isolated operator experiment with identical parameter count.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 131
+      },
+      "numeric_tokens": [
+        "64,",
+        "64",
+        "10,497",
+        "20,545"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q021",
+      "section": "Optimization, topology controls, and freezing",
+      "exact_numerical_claim": "All neural families use AdamW, learning rate 0.003, weight decay 0.0001, dropout 0.2, gradient clipping at 5, and no automatic mixed precision. The diagnostic budget is at least 100 epochs, with a ceiling of 200 and early-stopping patience of 20. Checkpoints maximize validation AP. The weighted binary cross-entropy objective on known training labels is",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 134
+      },
+      "numeric_tokens": [
+        "0.003",
+        "0.0001",
+        "0.2",
+        "5,",
+        "100",
+        "200",
+        "20"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.003",
+          "exact_source_value": 0.003,
+          "artifact_path": "configs/models/phase25c/elliptic_graph_audit.yaml",
+          "source_checksum": "21e03d99c7b35297b493b39ab5931a4574a6b1a3de2f15beb2e2aa30795a4e52",
+          "field_or_computation": "/training/learning_rate"
+        },
+        {
+          "displayed": "0.0001",
+          "exact_source_value": 0.0001,
+          "artifact_path": "configs/models/phase25c/elliptic_graph_audit.yaml",
+          "source_checksum": "21e03d99c7b35297b493b39ab5931a4574a6b1a3de2f15beb2e2aa30795a4e52",
+          "field_or_computation": "/training/weight_decay"
+        },
+        {
+          "displayed": "0.2",
+          "exact_source_value": 0.2,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/3/alert_budgets/100/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q022",
+      "section": "Optimization, topology controls, and freezing",
+      "exact_numerical_claim": " \\mathcal{L}=-\\frac{1}{|L_{\\rm tr}|}\\sum_{i\\in L_{\\rm tr}}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 136
+      },
+      "numeric_tokens": [
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q023",
+      "section": "Optimization, topology controls, and freezing",
+      "exact_numerical_claim": " \\left[w_+ y_i\\log p_i+(1-y_i)\\log(1-p_i)\\right],\\quad",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 137
+      },
+      "numeric_tokens": [
+        "1",
+        "1"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q024",
+      "section": "Optimization, topology controls, and freezing",
+      "exact_numerical_claim": "The frozen neural seeds are 13, 29, 42, 71, and 101. Each topology has a separately selected checkpoint for every seed. HGB is one registered deterministic fit rather than a five-seed neural family. Neural decision thresholds maximize validation F1 and are reused unchanged; HGB retains its registered fixed threshold of 0.5. Ranking metrics do not depend on those decision thresholds. Their threshold-dependent results therefore describe transfer of a fixed policy, not an assessment-optimized operating point.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 146
+      },
+      "numeric_tokens": [
+        "13,",
+        "29,",
+        "42,",
+        "71,",
+        "101",
+        "0.5"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.5",
+          "exact_source_value": 0.5,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/4/alert_budgets/100/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q025",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "The assessment inventory contains 31 runs: six five-seed neural families and the single HGB run. Frozen dependencies bind protocol, configuration, split indices, checkpoint identity, and thresholds. The committed evaluator preserves per-run prediction arrays, result records, and completion receipts. A separate post-assessment verifier checks their schema and hashes, aligns indices and labels, and recomputes pooled, temporal, threshold, budget, and paired summaries. The publication reconciliation additionally matches each development vector to its actual assessment checkpoint generation and independently recomputes AP from both preserved vectors. No model is restored, retrained, or queried during manuscript production.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 149
+      },
+      "numeric_tokens": [
+        "31"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q026",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "HGB & Histogram tree ensemble; learning rate 0.08; maximum 100 iterations; 31 leaf nodes & One registered fit, seed 42; selected from two candidate configurations; fixed threshold 0.5\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 159
+      },
+      "numeric_tokens": [
+        "0.08",
+        "100",
+        "31",
+        "42",
+        "0.5"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.08",
+          "exact_source_value": 0.08,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/15/steps/7/alert_budgets/100/precision"
+        },
+        {
+          "displayed": "0.5",
+          "exact_source_value": 0.5,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/4/alert_budgets/100/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q027",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "Feature MLP & Two width-64 layers; 10,497 parameters & Five seeds; AdamW; weighted BCE\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 160
+      },
+      "numeric_tokens": [
+        "64",
+        "10,497"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q028",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "GCN & Two width-64 directed layers; 10,497 parameters; real, no-edge, shuffled & Five seeds per topology; corrected strict-scope generation\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 161
+      },
+      "numeric_tokens": [
+        "64",
+        "10,497"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q029",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "GraphSAGE & Two width-64 mean-neighbor layers; 20,545 parameters; real, no-edge & Five seeds per topology; registered earlier strict tensor scope\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 162
+      },
+      "numeric_tokens": [
+        "64",
+        "20,545"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q030",
+      "section": "Evidence verification and statistical interpretation",
+      "exact_numerical_claim": "The HGB configuration uses learning rate 0.08, maximum 100 iterations, and at most 31 leaf nodes. Two candidate baseline configurations were considered in its earlier registered development procedure. Other estimator settings follow the preserved scikit-learn object; we do not invent an equal epoch interpretation for boosting and neural training. Its estimator fitting is restricted to labeled training rows. This provides a strong practical reference, although the search spaces and computational costs are not identical across model families. Table~\\ref{tab:models} therefore describes a controlled within-architecture topology comparison and a bounded cross-family benchmark, rather than perfectly equalized global optimization.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 167
+      },
+      "numeric_tokens": [
+        "0.08",
+        "100",
+        "31"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.08",
+          "exact_source_value": 0.08,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/15/steps/7/alert_budgets/100/precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "tab:models"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q031",
+      "section": "Frozen questions and comparison boundaries",
+      "exact_numerical_claim": "The review-budget population is the same known-label population used for AP. Unknown transactions remain eligible graph context but are absent from the ranked evaluation denominator. Consequently, a budget of 100 means 100 labeled evaluation records, not 100 alerts from every observed transaction in a production stream. This distinction prevents a benchmark precision estimate from being interpreted as an independently validated live-investigation yield. A deployment study would need to define the candidate stream, missing-label handling, review timing, and adjudication process explicitly.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 176
+      },
+      "numeric_tokens": [
+        "100",
+        "100",
+        "100"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q032",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "Table~\\ref{tab:performance} and Fig.~\\ref{fig:comparison} align each assessment family with the development predictions of the actual frozen checkpoint generation. Corrected GCN validation means are 0.908586 without inter-node edges, 0.695887 with real edges, and 0.564978 with shuffled edges. These values replace the historical corresponding GCN development results only for this comparison; earlier experiment records remain intact. The corrected comparison matters quantitatively even though the GCN ordering is unchanged.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 181
+      },
+      "numeric_tokens": [
+        "0.908586",
+        "0.695887",
+        "0.564978"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.908586",
+          "exact_source_value": 0.9085856804987966,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_no_edge/development_mean"
+        },
+        {
+          "displayed": "0.695887",
+          "exact_source_value": 0.695886632444939,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_real/development_mean"
+        },
+        {
+          "displayed": "0.564978",
+          "exact_source_value": 0.5649784690276378,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_shuffled/development_mean"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "tab:performance",
+        "fig:comparison"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q033",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "HGB & 0.924415 & --- & 0.536940 & --- & -0.387475\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 190
+      },
+      "numeric_tokens": [
+        "0.924415",
+        "0.536940",
+        "-0.387475"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.924415",
+          "exact_source_value": 0.9244146720564912,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/0/validation_average_precision_mean"
+        },
+        {
+          "displayed": "0.536940",
+          "exact_source_value": 0.5369395943644613,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/histogram_gradient_boosting_none/average_precision_mean"
+        },
+        {
+          "displayed": "-0.387475",
+          "exact_source_value": -0.38747507769202993,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/development_to_assessment/histogram_gradient_boosting_none/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q034",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "Feature MLP & 0.909190 & 0.001874 & 0.512858 & 0.009218 & -0.396332\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 191
+      },
+      "numeric_tokens": [
+        "0.909190",
+        "0.001874",
+        "0.512858",
+        "0.009218",
+        "-0.396332"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.909190",
+          "exact_source_value": 0.9091897223636513,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/1/validation_average_precision_mean"
+        },
+        {
+          "displayed": "0.001874",
+          "exact_source_value": 0.0018742979575973524,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/1/validation_average_precision_sample_sd"
+        },
+        {
+          "displayed": "0.512858",
+          "exact_source_value": 0.5128577602474995,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/feature_mlp_none/average_precision_mean"
+        },
+        {
+          "displayed": "0.009218",
+          "exact_source_value": 0.009218195362473508,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/feature_mlp_none/average_precision_sample_standard_deviation"
+        },
+        {
+          "displayed": "-0.396332",
+          "exact_source_value": -0.39633196211615174,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/development_to_assessment/feature_mlp_none/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q035",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "GCN no-edge & 0.908586 & 0.001921 & 0.502709 & 0.010444 & -0.405877\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 192
+      },
+      "numeric_tokens": [
+        "0.908586",
+        "0.001921",
+        "0.502709",
+        "0.010444",
+        "-0.405877"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.908586",
+          "exact_source_value": 0.9085856804987966,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_no_edge/development_mean"
+        },
+        {
+          "displayed": "0.001921",
+          "exact_source_value": 0.0019207447310870666,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_no_edge/development_sd"
+        },
+        {
+          "displayed": "0.502709",
+          "exact_source_value": 0.5027087558630886,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_no_edge/average_precision_mean"
+        },
+        {
+          "displayed": "0.010444",
+          "exact_source_value": 0.010444227360046944,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_no_edge/average_precision_sample_standard_deviation"
+        },
+        {
+          "displayed": "-0.405877",
+          "exact_source_value": -0.405876924635708,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_no_edge/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q036",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "GCN real & 0.695887 & 0.019689 & 0.372351 & 0.023691 & -0.323535\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 193
+      },
+      "numeric_tokens": [
+        "0.695887",
+        "0.019689",
+        "0.372351",
+        "0.023691",
+        "-0.323535"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.695887",
+          "exact_source_value": 0.695886632444939,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_real/development_mean"
+        },
+        {
+          "displayed": "0.019689",
+          "exact_source_value": 0.019689223268135082,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_real/development_sd"
+        },
+        {
+          "displayed": "0.372351",
+          "exact_source_value": 0.3723512006842767,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_real/average_precision_mean"
+        },
+        {
+          "displayed": "0.023691",
+          "exact_source_value": 0.0236907671121093,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_real/average_precision_sample_standard_deviation"
+        },
+        {
+          "displayed": "-0.323535",
+          "exact_source_value": -0.3235354317606623,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_real/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q037",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "GCN shuffled & 0.564978 & 0.015595 & 0.158399 & 0.021264 & -0.406580\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 194
+      },
+      "numeric_tokens": [
+        "0.564978",
+        "0.015595",
+        "0.158399",
+        "0.021264",
+        "-0.406580"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.564978",
+          "exact_source_value": 0.5649784690276378,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_shuffled/development_mean"
+        },
+        {
+          "displayed": "0.015595",
+          "exact_source_value": 0.015595238752307401,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_shuffled/development_sd"
+        },
+        {
+          "displayed": "0.158399",
+          "exact_source_value": 0.1583986667496121,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_aggregates/gcn_shuffled/average_precision_mean"
+        },
+        {
+          "displayed": "0.021264",
+          "exact_source_value": 0.021264012710848736,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_shuffled/average_precision_sample_standard_deviation"
+        },
+        {
+          "displayed": "-0.406580",
+          "exact_source_value": -0.40657980227802576,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/gcn_shuffled/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q038",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "GraphSAGE no-edge & 0.908956 & 0.003317 & 0.489940 & 0.006914 & -0.419017\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 195
+      },
+      "numeric_tokens": [
+        "0.908956",
+        "0.003317",
+        "0.489940",
+        "0.006914",
+        "-0.419017"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.908956",
+          "exact_source_value": 0.9089561462862616,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/6/validation_average_precision_mean"
+        },
+        {
+          "displayed": "0.003317",
+          "exact_source_value": 0.003317120531596939,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/6/validation_average_precision_sample_sd"
+        },
+        {
+          "displayed": "0.489940",
+          "exact_source_value": 0.4899395047320018,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/graphsage_no_edge/average_precision_mean"
+        },
+        {
+          "displayed": "0.006914",
+          "exact_source_value": 0.006914056697413084,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/graphsage_no_edge/average_precision_sample_standard_deviation"
+        },
+        {
+          "displayed": "-0.419017",
+          "exact_source_value": -0.41901664155425994,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/graphsage_no_edge/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q039",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "GraphSAGE real & 0.834790 & 0.016811 & 0.504007 & 0.009276 & -0.330783\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 196
+      },
+      "numeric_tokens": [
+        "0.834790",
+        "0.016811",
+        "0.504007",
+        "0.009276",
+        "-0.330783"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.834790",
+          "exact_source_value": 0.8347903294119579,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/aggregates/5/validation_average_precision_mean"
+        },
+        {
+          "displayed": "0.016811",
+          "exact_source_value": 0.016811082561261494,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/aggregates/graphsage_real/development_sd"
+        },
+        {
+          "displayed": "0.504007",
+          "exact_source_value": 0.504007354681631,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/graphsage_real/average_precision_mean"
+        },
+        {
+          "displayed": "0.009276",
+          "exact_source_value": 0.009276170243598041,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/24/steps/3/average_precision"
+        },
+        {
+          "displayed": "-0.330783",
+          "exact_source_value": -0.3307829747303268,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/development_to_assessment/graphsage_real/assessment_minus_development"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q040",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "Every family has lower pooled assessment AP than validation AP. With the corrected GCN development generation, the smallest absolute decline is 0.323535 for real-edge GCN. The large reductions establish a development-to-later-period discrepancy in this setting. They do not identify how much is due to class composition, changes in attribute ranking, graph context, label selection, or another temporal factor. Assessment prevalence is 4.614863\\%, compared with 8.621791\\% in validation.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 207
+      },
+      "numeric_tokens": [
+        "0.323535",
+        "4.614863",
+        "8.621791"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.323535",
+          "exact_source_value": 0.3235354317606623,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "absolute_magnitude(/aggregates/gcn_real/assessment_minus_development)"
+        },
+        {
+          "displayed": "4.614863",
+          "exact_source_value": 4.614862572107228,
+          "artifact_path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+          "source_checksum": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+          "field_or_computation": "/split/assessment/positives_divided_by_labeled_rows_times_100"
+        },
+        {
+          "displayed": "8.621791",
+          "exact_source_value": 8.621790777877123,
+          "artifact_path": "configs/models/phase25h/final_evaluation_protocol.yaml",
+          "source_checksum": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+          "field_or_computation": "/split/validation/positives_divided_by_labeled_rows_times_100"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q041",
+      "section": "Corrected development-to-assessment comparison",
+      "exact_numerical_claim": "HGB has the highest observed pooled assessment AP, 0.536940, followed by the MLP at 0.512858. Real-edge GraphSAGE reaches 0.504007, no-edge GCN 0.502709, no-edge GraphSAGE 0.489940, real-edge GCN 0.372351, and shuffled-edge GCN 0.158399. ``Highest'' here describes the registered inventory on one interval. It does not imply that HGB is uniformly preferable across all time steps, all operating budgets, or all possible graph architectures. The close pooled ordering of real-edge GraphSAGE and no-edge GCN also discourages treating every leaderboard position as a distinct scientific effect.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 209
+      },
+      "numeric_tokens": [
+        "0.536940",
+        "0.512858",
+        "0.504007",
+        "0.502709",
+        "0.489940",
+        "0.372351",
+        "0.158399"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.536940",
+          "exact_source_value": 0.5369395943644613,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/histogram_gradient_boosting_none/average_precision_mean"
+        },
+        {
+          "displayed": "0.512858",
+          "exact_source_value": 0.5128577602474995,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/feature_mlp_none/average_precision_mean"
+        },
+        {
+          "displayed": "0.504007",
+          "exact_source_value": 0.504007354681631,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/graphsage_real/average_precision_mean"
+        },
+        {
+          "displayed": "0.502709",
+          "exact_source_value": 0.5027087558630886,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_no_edge/average_precision_mean"
+        },
+        {
+          "displayed": "0.489940",
+          "exact_source_value": 0.4899395047320018,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/graphsage_no_edge/average_precision_mean"
+        },
+        {
+          "displayed": "0.372351",
+          "exact_source_value": 0.3723512006842767,
+          "artifact_path": "artifacts/phase25h/assessment/final/summary.json",
+          "source_checksum": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa",
+          "field_or_computation": "/aggregates/gcn_real/average_precision_mean"
+        },
+        {
+          "displayed": "0.158399",
+          "exact_source_value": 0.1583986667496121,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_aggregates/gcn_shuffled/average_precision_mean"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q042",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "The paired contrasts in Table~\\ref{tab:contrasts} are the central result. In development, real-edge GCN underperforms no-edge GCN by 0.212699 AP on average but exceeds shuffled-edge GCN by 0.130908. During assessment, the corresponding means are $-0.130358$ and $+0.213953$. Both assessment signs are consistent in every registered seed. The two comparisons therefore disagree in sign without contradicting each other: real transaction pairings are better than the evaluated randomized alternative, while the real-edge learning procedure remains worse than the same architecture trained without inter-node aggregation.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 214
+      },
+      "numeric_tokens": [
+        "0.212699",
+        "0.130908",
+        "-0.130358",
+        "+0.213953"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.212699",
+          "exact_source_value": 0.2126990480538578,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "absolute_magnitude(/contrasts/0/development/mean)"
+        },
+        {
+          "displayed": "0.130908",
+          "exact_source_value": 0.130908163417301,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/contrasts/1/development/mean"
+        },
+        {
+          "displayed": "-0.130358",
+          "exact_source_value": -0.13035755517881195,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/0/mean_paired_difference"
+        },
+        {
+          "displayed": "+0.213953",
+          "exact_source_value": 0.21395253393466462,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/1/mean_paired_difference"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "tab:contrasts"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q043",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "GCN real $-$ GCN no-edge & -0.212699 & 0.021534 & -0.130358 & 0.020475\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 223
+      },
+      "numeric_tokens": [
+        "-0.212699",
+        "0.021534",
+        "-0.130358",
+        "0.020475"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "-0.212699",
+          "exact_source_value": -0.2126990480538578,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/contrasts/0/development/mean"
+        },
+        {
+          "displayed": "0.021534",
+          "exact_source_value": 0.02153386566323194,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/contrasts/0/development/sample_sd"
+        },
+        {
+          "displayed": "-0.130358",
+          "exact_source_value": -0.13035755517881195,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/0/mean_paired_difference"
+        },
+        {
+          "displayed": "0.020475",
+          "exact_source_value": 0.020475476672525406,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/0/sample_standard_deviation"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q044",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "GCN real $-$ GCN shuffled & +0.130908 & 0.013807 & +0.213953 & 0.033959\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 224
+      },
+      "numeric_tokens": [
+        "+0.130908",
+        "0.013807",
+        "+0.213953",
+        "0.033959"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "+0.130908",
+          "exact_source_value": 0.130908163417301,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/contrasts/1/development/mean"
+        },
+        {
+          "displayed": "0.013807",
+          "exact_source_value": 0.013807136920620057,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/contrasts/1/development/sample_sd"
+        },
+        {
+          "displayed": "+0.213953",
+          "exact_source_value": 0.21395253393466462,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/1/mean_paired_difference"
+        },
+        {
+          "displayed": "0.033959",
+          "exact_source_value": 0.03395937783729987,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/1/sample_standard_deviation"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q045",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "GraphSAGE real $-$ GraphSAGE no-edge & -0.074166 & 0.017557 & +0.014068 & 0.010781\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 225
+      },
+      "numeric_tokens": [
+        "-0.074166",
+        "0.017557",
+        "+0.014068",
+        "0.010781"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "-0.074166",
+          "exact_source_value": -0.07416581687430379,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/paired_effects/2/mean"
+        },
+        {
+          "displayed": "0.017557",
+          "exact_source_value": 0.01755738688877628,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/paired_effects/2/sample_sd"
+        },
+        {
+          "displayed": "+0.014068",
+          "exact_source_value": 0.01406784994962922,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/mean_paired_difference"
+        },
+        {
+          "displayed": "0.010781",
+          "exact_source_value": 0.010781221927936811,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/sample_standard_deviation"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q046",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "GraphSAGE real $-$ Feature MLP & -0.074399 & 0.015849 & -0.008850 & 0.007007\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 226
+      },
+      "numeric_tokens": [
+        "-0.074399",
+        "0.015849",
+        "-0.008850",
+        "0.007007"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "-0.074399",
+          "exact_source_value": -0.07439939295169333,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/paired_effects/3/mean"
+        },
+        {
+          "displayed": "0.015849",
+          "exact_source_value": 0.0158487214316286,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/paired_effects/3/sample_sd"
+        },
+        {
+          "displayed": "-0.008850",
+          "exact_source_value": -0.008850405565868413,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/3/mean_paired_difference"
+        },
+        {
+          "displayed": "0.007007",
+          "exact_source_value": 0.0070070822064586796,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/3/sample_standard_deviation"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q047",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "GraphSAGE exhibits a different period-specific pattern. Its development real-minus-no-edge effect is $-0.074166$ AP. On assessment, the effect is $+0.014068$ with sample standard deviation 0.010781, and all five matched differences are positive. The smallest assessment difference is approximately 0.000123, so unanimous direction does not imply that every seed has a large gain. The observed reversal satisfies the frozen direction rule; it is not evidence that GraphSAGE will reliably gain from edges on an independent graph or future period.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 237
+      },
+      "numeric_tokens": [
+        "-0.074166",
+        "+0.014068",
+        "0.010781",
+        "0.000123"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "-0.074166",
+          "exact_source_value": -0.07416581687430379,
+          "artifact_path": "evaluation_registry/phase25f/development_evidence.json",
+          "source_checksum": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44",
+          "field_or_computation": "/paired_effects/2/mean"
+        },
+        {
+          "displayed": "+0.014068",
+          "exact_source_value": 0.01406784994962922,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/mean_paired_difference"
+        },
+        {
+          "displayed": "0.010781",
+          "exact_source_value": 0.010781221927936811,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/sample_standard_deviation"
+        },
+        {
+          "displayed": "0.000123",
+          "exact_source_value": 0.00012252121492090096,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/2/per_seed_average_precision_difference/42"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q048",
+      "section": "Topology identity and net message-passing utility",
+      "exact_numerical_claim": "A useful further reference is real-edge GraphSAGE against the MLP. Its mean matched difference is $-0.008850$ AP, negative in every seed. Thus a modest benefit over GraphSAGE's own root-only control coexists with a small deficit against another feature-only architecture. Likewise, a positive real-minus-shuffled GCN contrast does not rehabilitate the lower real-edge GCN pooled score. Figure~\\ref{fig:contrasts} makes these distinct questions visible rather than selecting the comparison that best supports a preferred architecture.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 239
+      },
+      "numeric_tokens": [
+        "-0.008850"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "-0.008850",
+          "exact_source_value": -0.008850405565868413,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/comparisons/3/mean_paired_difference"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:contrasts"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q049",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "42 & 2,154 & 239 & 11.096 & HGB & 0.884776\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 252
+      },
+      "numeric_tokens": [
+        "42",
+        "2,154",
+        "239",
+        "11.096",
+        "0.884776"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "11.096",
+          "exact_source_value": 11.095636025998143,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/0/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.884776",
+          "exact_source_value": 0.8847763529474832,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/0/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q050",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "43 & 1,370 & 24 & 1.752 & GCN real & 0.031556\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 253
+      },
+      "numeric_tokens": [
+        "43",
+        "1,370",
+        "24",
+        "1.752",
+        "0.031556"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "1.752",
+          "exact_source_value": 1.7518248175182483,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/1/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.031556",
+          "exact_source_value": 0.031555566311544755,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/gcn_real/43"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q051",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "44 & 1,591 & 24 & 1.508 & HGB & 0.058877\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 254
+      },
+      "numeric_tokens": [
+        "44",
+        "1,591",
+        "24",
+        "1.508",
+        "0.058877"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "1.508",
+          "exact_source_value": 1.508485229415462,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/2/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.058877",
+          "exact_source_value": 0.058876878733029776,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/2/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q052",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "45 & 1,221 & 5 & 0.410 & HGB & 0.024200\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 255
+      },
+      "numeric_tokens": [
+        "45",
+        "1,221",
+        "5",
+        "0.410",
+        "0.024200"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.410",
+          "exact_source_value": 0.41,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/14/steps/0/alert_budgets/500/precision"
+        },
+        {
+          "displayed": "0.024200",
+          "exact_source_value": 0.02419954236199501,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/3/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q053",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "46 & 712 & 2 & 0.281 & HGB & 0.181373\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 256
+      },
+      "numeric_tokens": [
+        "46",
+        "712",
+        "2",
+        "0.281",
+        "0.181373"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.281",
+          "exact_source_value": 0.2810074985027313,
+          "artifact_path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1/learning_curve.json",
+          "source_checksum": "4101041da4d69286bb7af0ba66dbcec7f76bcdbfc08e90ee427b571bdc5af6eb",
+          "field_or_computation": "/114/gradient_norm_before_clip"
+        },
+        {
+          "displayed": "0.181373",
+          "exact_source_value": 0.18137254901960784,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/4/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q054",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "47 & 846 & 22 & 2.600 & HGB & 0.040352\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 257
+      },
+      "numeric_tokens": [
+        "47",
+        "846",
+        "22",
+        "2.600",
+        "0.040352"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "2.600",
+          "exact_source_value": 2.600472813238771,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/5/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.040352",
+          "exact_source_value": 0.04035203238455984,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/5/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q055",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "48 & 471 & 36 & 7.643 & GraphSAGE real & 0.187019\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 258
+      },
+      "numeric_tokens": [
+        "48",
+        "471",
+        "36",
+        "7.643",
+        "0.187019"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "7.643",
+          "exact_source_value": 7.643312101910828,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/6/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.187019",
+          "exact_source_value": 0.18701939110017682,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/graphsage_real/48"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q056",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "49 & 476 & 56 & 11.765 & GraphSAGE real & 0.243536\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 259
+      },
+      "numeric_tokens": [
+        "49",
+        "476",
+        "56",
+        "11.765",
+        "0.243536"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "11.765",
+          "exact_source_value": 11.764705882352942,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/0/steps/7/positive_count/evaluated_rows*100"
+        },
+        {
+          "displayed": "0.243536",
+          "exact_source_value": 0.24353593815067054,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/graphsage_real/49"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q057",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "\\caption{Temporal AP with illicit support and prevalence across steps 42--49. Family means summarize neural seeds; HGB is a single fit. Low-support steps require particular caution: step 45 has five illicit labels and step 46 has two. The prevalence reference describes each step's class composition and does not convert its AP into a prevalence-adjusted causal effect. AI-assisted figure preparation is disclosed in Declarations.}\\label{fig:temporal}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 265
+      },
+      "numeric_tokens": [
+        "42",
+        "-49",
+        "45",
+        "46"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:temporal"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q058",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "Step 42 contains 239 of the interval's 408 illicit annotations and supports high AP for the leading models. The remaining steps contain much smaller positive sets. Real-edge GCN leads at step 43 with mean AP 0.031556 and 24 positives. This is a low absolute ranking score, despite being first within the evaluated inventory. It cannot establish that a market event favored GCN, that the architecture adapted, or that it learned a specific laundering mechanism.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 268
+      },
+      "numeric_tokens": [
+        "42",
+        "239",
+        "408",
+        "43",
+        "0.031556",
+        "24"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.031556",
+          "exact_source_value": 0.031555566311544755,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/gcn_real/43"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q059",
+      "section": "Temporal ranking and class support",
+      "exact_numerical_claim": "Real-edge GraphSAGE leads at steps 48 and 49 with mean AP 0.187019 and 0.243536, supported by 36 and 56 illicit labels. These later observations complement the pooled positive GraphSAGE contrast, but they are neither independent replications nor proof of an emerging temporal mechanism. At step 46, HGB AP is 0.181373 despite only two positives. Such a score can be strongly affected by the placement of individual positives; a seemingly favorable metric does not resolve the scarcity of evidence.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 270
+      },
+      "numeric_tokens": [
+        "48",
+        "49",
+        "0.187019",
+        "0.243536",
+        "36",
+        "56",
+        "46,",
+        "0.181373"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.187019",
+          "exact_source_value": 0.18701939110017682,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/graphsage_real/48"
+        },
+        {
+          "displayed": "0.243536",
+          "exact_source_value": 0.24353593815067054,
+          "artifact_path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "source_checksum": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610",
+          "field_or_computation": "/family_mean_average_precision_by_time_step/graphsage_real/49"
+        },
+        {
+          "displayed": "0.181373",
+          "exact_source_value": 0.18137254901960784,
+          "artifact_path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "source_checksum": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2",
+          "field_or_computation": "/runs/30/steps/4/average_precision"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q060",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "Figure~\\ref{fig:pr} shows precision--recall curves from preserved assessment probabilities. Neural curves use the fixed illustrative seed 42, selected by identifier rather than performance; HGB uses its deterministic fit. This avoids presenting seed-averaged probabilities as though they were an evaluated model or selecting the best seed after assessment. The plotted curve is a descriptive view of one run per selected family; the full comparison remains the five-seed summaries in Table~\\ref{tab:performance}. AP annotations use Eq.~\\ref{eq:ap}, independently of the geometric area readers might infer from the displayed lines.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 275
+      },
+      "numeric_tokens": [
+        "42,"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:pr",
+        "tab:performance",
+        "eq:ap"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q061",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "\\caption{Preserved assessment precision--recall curves for explicitly labeled representative runs: seed 42 for neural models and the registered deterministic HGB. The prevalence reference uses the actual assessment labels. Displayed AP is non-interpolated average precision; no trapezoidal PR-AUC is substituted. These curves are not five-seed ensemble predictions. AI-assisted figure preparation is disclosed in Declarations.}\\label{fig:pr}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 279
+      },
+      "numeric_tokens": [
+        "42"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:pr"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q062",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "\\caption{Pooled assessment precision (P) and recall (R) at fixed review budgets. Neural entries are five-seed means. Each run has 408 positives. Ranking budgets are distinct from frozen decision thresholds.}\\label{tab:budgets}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 286
+      },
+      "numeric_tokens": [
+        "408"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "tab:budgets"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q063",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "Family & P@100 & R@100 & P@500 & R@500\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 289
+      },
+      "numeric_tokens": [
+        "100",
+        "100",
+        "500",
+        "500"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q064",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "HGB & 1.0000 & 0.2451 & 0.4140 & 0.5074\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 291
+      },
+      "numeric_tokens": [
+        "1.0000",
+        "0.2451",
+        "0.4140",
+        "0.5074"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "1.0000",
+          "exact_source_value": 1.0,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/independent_dataset_replications"
+        },
+        {
+          "displayed": "0.2451",
+          "exact_source_value": 0.24509803921568626,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s101/record.json",
+          "source_checksum": "19fcf78940a152edae227ff968ce43cb31c6ff0047ef43845d418d355ab864e4",
+          "field_or_computation": "/metrics/alert_budgets/100/recall"
+        },
+        {
+          "displayed": "0.4140",
+          "exact_source_value": 0.414,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/record.json",
+          "source_checksum": "d6665d499b481edc90e866c4d66875147899cd21e29e7c32405cfd4b0e1db1b5",
+          "field_or_computation": "/metrics/alert_budgets/500/precision"
+        },
+        {
+          "displayed": "0.5074",
+          "exact_source_value": 0.5073529411764706,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/record.json",
+          "source_checksum": "d6665d499b481edc90e866c4d66875147899cd21e29e7c32405cfd4b0e1db1b5",
+          "field_or_computation": "/metrics/alert_budgets/500/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q065",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "Feature MLP & 0.9760 & 0.2392 & 0.3912 & 0.4794\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 292
+      },
+      "numeric_tokens": [
+        "0.9760",
+        "0.2392",
+        "0.3912",
+        "0.4794"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.9760",
+          "exact_source_value": 0.976,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/feature_mlp_none/100/precision"
+        },
+        {
+          "displayed": "0.2392",
+          "exact_source_value": 0.2392156862745098,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/feature_mlp_none/100/recall"
+        },
+        {
+          "displayed": "0.3912",
+          "exact_source_value": 0.3912,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/feature_mlp_none/500/precision"
+        },
+        {
+          "displayed": "0.4794",
+          "exact_source_value": 0.4794117647058823,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/feature_mlp_none/500/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q066",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "GraphSAGE no-edge & 0.9580 & 0.2348 & 0.3900 & 0.4779\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 293
+      },
+      "numeric_tokens": [
+        "0.9580",
+        "0.2348",
+        "0.3900",
+        "0.4779"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.9580",
+          "exact_source_value": 0.958,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_no_edge/100/precision"
+        },
+        {
+          "displayed": "0.2348",
+          "exact_source_value": 0.23480392156862745,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_no_edge/100/recall"
+        },
+        {
+          "displayed": "0.3900",
+          "exact_source_value": 0.39,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/record.json",
+          "source_checksum": "ddadb62f69492f1f1e261c5a8880a263556dd9a3d93c0ba61f490b7465450599",
+          "field_or_computation": "/metrics/alert_budgets/500/precision"
+        },
+        {
+          "displayed": "0.4779",
+          "exact_source_value": 0.4779411764705882,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_no_edge/500/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q067",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "GraphSAGE real & 0.9620 & 0.2358 & 0.3852 & 0.4721\\\\",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 294
+      },
+      "numeric_tokens": [
+        "0.9620",
+        "0.2358",
+        "0.3852",
+        "0.4721"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.9620",
+          "exact_source_value": 0.962,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_real/100/precision"
+        },
+        {
+          "displayed": "0.2358",
+          "exact_source_value": 0.2357843137254902,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_real/100/recall"
+        },
+        {
+          "displayed": "0.3852",
+          "exact_source_value": 0.38520000000000004,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_real/500/precision"
+        },
+        {
+          "displayed": "0.4721",
+          "exact_source_value": 0.47205882352941175,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_real/500/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q068",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "The positive GraphSAGE AP contrast does not imply a gain at every operating budget. In particular, real-edge GraphSAGE's pooled mean precision at 500 reviews is 0.3852, below the no-edge value of 0.3900. HGB reaches precision 1.0 at 100 reviews, but recall is only 0.2451. A high top-of-list precision can therefore coexist with many missed positives. These examples show why a claim of useful message passing must specify the metric and operating rule.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 300
+      },
+      "numeric_tokens": [
+        "500",
+        "0.3852",
+        "0.3900",
+        "1.0",
+        "100",
+        "0.2451"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.3852",
+          "exact_source_value": 0.38520000000000004,
+          "artifact_path": "paper/springer_final/audits/reconciliation.json",
+          "source_checksum": "3c391d4fbe0d20ebcc05284d1848839e0f0963fa3f5da53b38c12edf6c3fe6f7",
+          "field_or_computation": "/derived_mean_budget/graphsage_real/500/precision"
+        },
+        {
+          "displayed": "0.3900",
+          "exact_source_value": 0.39,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/record.json",
+          "source_checksum": "ddadb62f69492f1f1e261c5a8880a263556dd9a3d93c0ba61f490b7465450599",
+          "field_or_computation": "/metrics/alert_budgets/500/precision"
+        },
+        {
+          "displayed": "1.0",
+          "exact_source_value": 1.0,
+          "artifact_path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "source_checksum": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb",
+          "field_or_computation": "/independent_dataset_replications"
+        },
+        {
+          "displayed": "0.2451",
+          "exact_source_value": 0.24509803921568626,
+          "artifact_path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s101/record.json",
+          "source_checksum": "19fcf78940a152edae227ff968ce43cb31c6ff0047ef43845d418d355ab864e4",
+          "field_or_computation": "/metrics/alert_budgets/100/recall"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q069",
+      "section": "Ranking curves and review budgets",
+      "exact_numerical_claim": "Native-step budgets require further care. At steps 48 and 49, a budget of 500 exceeds the 471 and 476 labeled rows, respectively. Reviewing the whole step yields recall one by construction and precision equal to prevalence. That is coverage, not selective-ranking success. Frozen-threshold confusion matrices and related diagnostics remain available in the evidence package, but thresholds are not reselected here and do not establish calibrated probabilities or a deployable decision policy.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 302
+      },
+      "numeric_tokens": [
+        "48",
+        "49,",
+        "500",
+        "471",
+        "476"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q070",
+      "section": "Optimization and bounded explanation evidence",
+      "exact_numerical_claim": "Recorded learning traces provide a check against comparing an obviously unfinished real-edge fit with a better-developed local control. Figure~\\ref{fig:convergence} shows corrected GCN seed-42 traces. Its selected epochs are 102 for real edges, 72 for no edges, and 142 for shuffled edges; the corresponding stop epochs are 122, 100, and 162. A selected checkpoint can precede the minimum diagnostic epoch because monitoring continues before the early-stop condition is eligible. Across the registered neural inventory, runs stop below the 200-epoch ceiling. This establishes compliance with the registered stopping policy, not mathematical convergence or exhaustion of alternative learning-rate schedules.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 305
+      },
+      "numeric_tokens": [
+        "42",
+        "102",
+        "72",
+        "142",
+        "122,",
+        "100,",
+        "162",
+        "200"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:convergence"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q071",
+      "section": "Optimization and bounded explanation evidence",
+      "exact_numerical_claim": "\\caption{Actual corrected GCN development optimization traces for registered seed 42 under real, literal no-edge, and shuffled inputs. Circles identify validation-selected checkpoints; each trace ends at its recorded stopping epoch. The selected validation checkpoint can precede the minimum diagnostic budget. Later epochs are not extrapolated, and early stopping is not a proof of global convergence. AI-assisted figure preparation is disclosed in Declarations.}\\label{fig:convergence}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 309
+      },
+      "numeric_tokens": [
+        "42"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:convergence"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q072",
+      "section": "Optimization and bounded explanation evidence",
+      "exact_numerical_claim": "The supporting explanation study concerns a separately bounded validation-case audit. It is not an explanation of every assessment prediction and does not create an additional benchmark family. Its 20 GraphSAGE cases have mean deletion fidelity 0.074902, versus 0.060955 for a same-size randomized deletion. The mean advantage, 0.013947, is concentrated in two cases; the remaining eighteen have exactly zero advantage. Appendix~\\ref{app:explanation} shows the distribution and explains why a positive mean is insufficient evidence for reliable case-level explanations. The result limits investigator-facing interpretation even where predictive ranking is useful.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 312
+      },
+      "numeric_tokens": [
+        "20",
+        "0.074902",
+        "0.060955",
+        "0.013947"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.074902",
+          "exact_source_value": 0.07490163939073682,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/deletion_fidelity_mean"
+        },
+        {
+          "displayed": "0.060955",
+          "exact_source_value": 0.060954940806841475,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/random_deletion_fidelity_mean"
+        },
+        {
+          "displayed": "0.013947",
+          "exact_source_value": 0.01394669858389535,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/deletion_fidelity_advantage_over_random"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "app:explanation"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q073",
+      "section": "Temporal evidence and what AP decline cannot identify",
+      "exact_numerical_claim": "The later-step trajectories add detail but not a causal explanation. A lead at a low-support step is an ordering of evaluated scores on that step's labels. It does not show adaptation because the checkpoints are frozen, and it does not identify an external intervention. Similarly, the large contribution of step 42 to the positive set helps explain why pooled AP should be considered alongside native-step behavior, but it is not an algebraic decomposition of pooled AP into independent step contributions. Cross-step score ordering also affects the concatenated ranking.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 332
+      },
+      "numeric_tokens": [
+        "42"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q074",
+      "section": "Reproducibility as a condition for interpretation",
+      "exact_numerical_claim": "The frozen inventory and preserved probabilities make several errors detectable: mixing GCN generations, reversing a contrast, averaging step AP instead of pooling, or silently changing a threshold. Independent recomputation confirms numerical consistency without reopening model selection. It also exposes the limits of verification. Recomputing 31 runs on one graph does not transform them into 31 independent experiments, and preserving an authorization receipt does not remove earlier test exposure.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 337
+      },
+      "numeric_tokens": [
+        "31",
+        "31"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q075",
+      "section": "Bounded graph explanation diagnostic",
+      "exact_numerical_claim": "Graph explanation methods such as GNNExplainer seek compact graph and feature subsets associated with a prediction \\cite{ying2019gnnexplainer}. Fidelity and evaluation studies caution that plausible-looking structures and perturbation scores need not establish correct explanations \\cite{agarwal2023evaluating,faber2021groundtruth}. The registered supporting study here is a checkpoint-bound GraphSAGE occlusion diagnostic on 20 validation cases selected by confusion cohort. It is reported to bound interpretation, not as a new explanation algorithm or a final-assessment attribution study.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 385
+      },
+      "numeric_tokens": [
+        "20"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q076",
+      "section": "Bounded graph explanation diagnostic",
+      "exact_numerical_claim": "Mean deletion fidelity is 0.074902, the same-size random comparator is 0.060955, and their mean difference is 0.013947. Eighteen differences are exactly zero and only two are positive. Small contexts can make the randomized deletion identical to the selected deletion. A positive mean over these cases therefore does not imply case-stable superiority, and shared context precludes independent-case significance claims. The figure shows the actual concentration rather than only the favorable mean. Anonymous numerical features further prevent a defensible semantic narrative that a particular attributed field proves laundering.",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 387
+      },
+      "numeric_tokens": [
+        "0.074902",
+        "0.060955",
+        "0.013947"
+      ],
+      "rounded_decimal_verification": [
+        {
+          "displayed": "0.074902",
+          "exact_source_value": 0.07490163939073682,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/deletion_fidelity_mean"
+        },
+        {
+          "displayed": "0.060955",
+          "exact_source_value": 0.060954940806841475,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/random_deletion_fidelity_mean"
+        },
+        {
+          "displayed": "0.013947",
+          "exact_source_value": 0.01394669858389535,
+          "artifact_path": "evaluation_registry/phase25d/graph_explainability.json",
+          "source_checksum": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+          "field_or_computation": "/payload/aggregate/deletion_fidelity_advantage_over_random"
+        }
+      ],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    },
+    {
+      "claim_id": "Q077",
+      "section": "Bounded graph explanation diagnostic",
+      "exact_numerical_claim": "\\caption{Supporting validation-case explanation diagnostic. Actual per-case deletion and same-size random comparisons show that the mean advantage is concentrated in two of 20 cases; eighteen have zero advantage. This is bounded model-sensitivity evidence on selected cases, not causal financial evidence or explanation validation for the assessment population. AI-assisted figure preparation is disclosed in Declarations.}\\label{fig:explanation}",
+      "manuscript_location": {
+        "path": "paper/springer_final/source/sn-article.tex",
+        "line": 391
+      },
+      "numeric_tokens": [
+        "20"
+      ],
+      "rounded_decimal_verification": [],
+      "integer_verification": "Source/code reviewed in scientific_review.md and scientific_evidence_notes.md; equation constants and identifiers distinguished from empirical observations.",
+      "scientific_source": "Registered same-checkpoint reconciliation, frozen protocol, temporal/paired/budget records and figure-bound source tables.",
+      "computation_or_aggregation": "Exact registered quantities or explicitly calculated seed means, paired differences, sample SD and prevalence; no inference.",
+      "independent_verification_result": "PASS_ROUNDED_DECIMALS_AND_INDEPENDENT_SOURCE_REVIEW",
+      "figure_table_reference": [
+        "fig:explanation"
+      ],
+      "interpretation_limitation": "One graph, historical exposure, five optimization seeds; no causal or population inference. Validation explanation evidence is secondary."
+    }
+  ],
+  "unmatched_decimals": []
+}

@@ -1,0 +1,42 @@
+schema_version: 2.0.0
+phase: PHASE_25H
+protocol_id: phase25h_elliptic_retrospective_v2
+dataset_id: elliptic
+split_id: elliptic_temporal_v1
+feature_view: STRICT_SOURCE_LOCAL_93
+architecture: gcn
+topologies: [real, no_edge, shuffled]
+seeds: [13, 29, 42, 71, 101]
+model:
+  hidden_dim: 64
+  layers: 2
+  dropout: 0.2
+training:
+  optimizer: AdamW
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  loss: weighted_bce
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 100
+  early_stopping_patience: 20
+  gradient_clip: 5.0
+  amp: false
+  device: cuda:0
+  allow_cpu_fallback: false
+  single_gpu_queue: true
+selection:
+  metric: validation_average_precision
+  threshold_rule: maximize_validation_f1
+temporal_access:
+  training_cutoff_inclusive: 34
+  validation_cutoff_inclusive: 41
+  fitting_tensor_scope: nodes_features_and_causal_edges_at_or_before_training_cutoff_only
+  validation_tensor_scope: nodes_features_and_causal_edges_at_or_before_validation_cutoff_only
+  preprocessing_fit_partition: labeled_training_rows_only
+  unknown_labels: context_only_never_supervision_or_benign
+  assessment_partition_access: forbidden
+topology_interventions:
+  real: registered_directed_causal_edges_within_each_cutoff
+  no_edge: literal_empty_inter_node_edge_tensor_with_gcn_architecture_self_transform_retained
+  shuffled: historical_destination_permutation_within_destination_time_strata_preserving_exact_directed_degrees_and_possible_artificial_self_edges
+

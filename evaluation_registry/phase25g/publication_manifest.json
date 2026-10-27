@@ -1,0 +1,209 @@
+{
+  "assessment_status": "NOT_EXECUTED",
+  "builder": {
+    "bytes": 18249,
+    "path": "scripts/build_phase25g_publication.py",
+    "sha256": "192b8bfdbf079857cbbad567ecc8a5d6ca6168df735cfa37b2ee2b95f4193a19"
+  },
+  "final_readiness_classification": "NOT_READY_FOR_SUBMISSION",
+  "inputs": {
+    "development_evidence": {
+      "bytes": 39497,
+      "path": "evaluation_registry/phase25f/development_evidence.json",
+      "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+    },
+    "explanation_evidence": {
+      "bytes": 3571,
+      "path": "evaluation_registry/phase25e/explainability_evidence.json",
+      "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+    },
+    "freeze_receipt": {
+      "bytes": 31741,
+      "path": "evaluation_registry/phase25f/freeze_receipt.json",
+      "sha256": "2ceda38cad541086a1ff5bf8877d69f2127dfdcab2bf8a13d522d7fcf1c41585"
+    },
+    "frozen_protocol": {
+      "bytes": 8489,
+      "path": "configs/models/phase25f/final_evaluation_protocol.yaml",
+      "sha256": "65ed5734bba747d118b640344b00f3ad4c08d2213744bd6e50f34b42d8e44d70"
+    },
+    "phase25c_graph_audit": {
+      "bytes": 29085,
+      "path": "evaluation_registry/phase25c/elliptic_graph_audit.json",
+      "sha256": "a1666331400b3848aae610c9c29f81d024d25799fee61fc112034c3b7322d32d"
+    },
+    "phase25f_publication_manifest": {
+      "bytes": 28428,
+      "path": "evaluation_registry/phase25f/publication_manifest.json",
+      "sha256": "9278b67704817f045618bbe96bff22bc9d4899af6fe5085620e8e996af00c7f6"
+    },
+    "preparation_status": {
+      "bytes": 55188,
+      "path": "evaluation_registry/phase25g/preparation_status.json",
+      "sha256": "9ba5b25a8e203a2bab8cecaddf92ae0769e08ce560d267058a1b50715a2cfdd3"
+    }
+  },
+  "manuscript_archive": {
+    "archive": {
+      "bytes": 34991,
+      "path": "paper/archive/manuscript_pre_phase25g.md",
+      "sha256": "20f79ae53ed3ea549c12b20836a978e88bab1ad9a67b54a9fab8adca63a91902"
+    },
+    "live_manuscript": {
+      "bytes": 19957,
+      "path": "paper/manuscript.md",
+      "sha256": "8e571c402d2fe536945f24a11df83d169d61e0ff894f66dcc50a351b8d8e858f"
+    },
+    "phase25f_source_sha256": "20f79ae53ed3ea549c12b20836a978e88bab1ad9a67b54a9fab8adca63a91902"
+  },
+  "outputs": {
+    "README": {
+      "bytes": 1114,
+      "path": "publication/phase25g/README.md",
+      "sha256": "54ff3e594efb854a99c795568452df4ea6aab32a20a824b1ed755e07bd8fdf7c"
+    },
+    "supplement": {
+      "bytes": 3076,
+      "path": "publication/phase25g/supplement.md",
+      "sha256": "8caa1bc38a1ea019f99b36cd2ddf8d4f7621b3f37ceb9e38ab9be6c4252a18aa"
+    },
+    "table1_dataset_and_split": {
+      "bytes": 650,
+      "path": "publication/phase25g/tables/table1_dataset_and_split.md",
+      "sha256": "a271a5701bf2aad6b8362e67662e1612d15b50fb425c39b15335f556fcdf0460"
+    },
+    "table2_model_configurations": {
+      "bytes": 965,
+      "path": "publication/phase25g/tables/table2_model_configurations.md",
+      "sha256": "c08122198fef6750c3fc2ebb4ded68b77dbf9767917d02ec6d1da3fdee21b75c"
+    },
+    "table3_convergence": {
+      "bytes": 557,
+      "path": "publication/phase25g/tables/table3_convergence.md",
+      "sha256": "014f21b7953ddbe8cdf90bbbf3653878d992cadf57f97d9632bfd2038ee2c22d"
+    },
+    "table4_validation_results": {
+      "bytes": 595,
+      "path": "publication/phase25g/tables/table4_validation_results.md",
+      "sha256": "fd80b7c74745d256fdabd5abf564e5df953e482def32962af1cf2ab1d196c001"
+    },
+    "table5_paired_topology": {
+      "bytes": 676,
+      "path": "publication/phase25g/tables/table5_paired_topology.md",
+      "sha256": "0e27076df8fe2e8135c2efff8ae610b0ae7954eac26340c910acc88fb7da1867"
+    },
+    "table6_final_assessment_status": {
+      "bytes": 496,
+      "path": "publication/phase25g/tables/table6_final_assessment_status.md",
+      "sha256": "3e49a3894a1dd770cdfadb8beb862d26f232224e8adf01a18662b0ae7c661036"
+    },
+    "table7_temporal_robustness_status": {
+      "bytes": 447,
+      "path": "publication/phase25g/tables/table7_temporal_robustness_status.md",
+      "sha256": "a159b4972c18dc9aa36e8fdbfcd86f59f0219736343b704cd4e83170dc09f5b2"
+    },
+    "table8_operational_decision_status": {
+      "bytes": 444,
+      "path": "publication/phase25g/tables/table8_operational_decision_status.md",
+      "sha256": "3ffbda99f2072d11da6f1214aca051015ca396e1074508b673fdcd0e0cbcef2a"
+    },
+    "table9_explanation_diagnostics": {
+      "bytes": 387,
+      "path": "publication/phase25g/tables/table9_explanation_diagnostics.md",
+      "sha256": "ee3e434348980c6aa85d0dcdd76af8c257e271738a05bc89f0f7068c9b78f486"
+    }
+  },
+  "phase": "PHASE_25G",
+  "referenced_figures": {
+    "figure1_framework.png": {
+      "bytes": 48226,
+      "path": "publication/phase25f/figures/figure1_framework.png",
+      "sha256": "1969244ae12cfcb3fa5f73481f9631646914322ffc1ab462bb8baf9834507844"
+    },
+    "figure1_framework.svg": {
+      "bytes": 2805,
+      "path": "publication/phase25f/figures/figure1_framework.svg",
+      "sha256": "03e2a9022fb052e8b91ea824f701eb599f3ea7b0779dcc082d48af30c05f2b71"
+    },
+    "figure2_convergence_curves.png": {
+      "bytes": 35888,
+      "path": "publication/phase25f/figures/figure2_convergence_curves.png",
+      "sha256": "2cee2665873ff23f6477c7b23d991b1002e7770552db113345462566c37e0902"
+    },
+    "figure2_convergence_curves.svg": {
+      "bytes": 10417,
+      "path": "publication/phase25f/figures/figure2_convergence_curves.svg",
+      "sha256": "66168ceebad478b0d8c1fb60a006a47d57738843174737de98aeb6e6445a2dae"
+    },
+    "figure3_validation_model_comparison.png": {
+      "bytes": 51253,
+      "path": "publication/phase25f/figures/figure3_validation_model_comparison.png",
+      "sha256": "defcd29658b637b769df3cda2e576172caca4f0b416a630f454552ea50f6569a"
+    },
+    "figure3_validation_model_comparison.svg": {
+      "bytes": 2959,
+      "path": "publication/phase25f/figures/figure3_validation_model_comparison.svg",
+      "sha256": "49c71e6a3ce3206ae735e2ea92ed64db5289dd6c4cf6c9fa5054c94db4f449f9"
+    },
+    "figure4_paired_topology_effects.png": {
+      "bytes": 38954,
+      "path": "publication/phase25f/figures/figure4_paired_topology_effects.png",
+      "sha256": "ef5ff65ad44157b4d4538d921a21ad2a8990504f05c6fad14a7595aa404c98cd"
+    },
+    "figure4_paired_topology_effects.svg": {
+      "bytes": 2036,
+      "path": "publication/phase25f/figures/figure4_paired_topology_effects.svg",
+      "sha256": "a575fff10a1e51778c498a3a6c0b118291aa158393234fdcf0872db04cc97fd2"
+    },
+    "figure5_temporal_scope_pending.png": {
+      "bytes": 56630,
+      "path": "publication/phase25f/figures/figure5_temporal_scope_pending.png",
+      "sha256": "31a949d151d169d291c8bc55db26e50f00b1e4ba63980cfb3ccabb457de55540"
+    },
+    "figure5_temporal_scope_pending.svg": {
+      "bytes": 2458,
+      "path": "publication/phase25f/figures/figure5_temporal_scope_pending.svg",
+      "sha256": "827b2b8461624b2072835f5aa63b54fbb47ddee123a795e246e84b9d7ab3d2da"
+    },
+    "figure6_explanation_sensitivity.png": {
+      "bytes": 44273,
+      "path": "publication/phase25f/figures/figure6_explanation_sensitivity.png",
+      "sha256": "09af78286e1286c8c361576dd090c0dcb0904f6d54e3a768f2bc4b7afea06eb3"
+    },
+    "figure6_explanation_sensitivity.svg": {
+      "bytes": 1643,
+      "path": "publication/phase25f/figures/figure6_explanation_sensitivity.svg",
+      "sha256": "b8899dbd6e7e92b9fa1d466be1de71e9c06b40314d85e29a91d74e23a2866651"
+    }
+  },
+  "schema_version": "1.0.0",
+  "status": "PREPARATION_ONLY_PROTOCOL_REVIEW_REQUIRED",
+  "supporting_documents": {
+    "phase25g_completion_report": {
+      "bytes": 8969,
+      "path": "docs/phase25/phase25g_completion_report.md",
+      "sha256": "1e0226355662af69ca9a622fb46a6257b2ca56b2afa5ad00ce0b84d6b73914e6"
+    },
+    "phase25g_freeze_integrity": {
+      "bytes": 11047,
+      "path": "docs/phase25/phase25g_freeze_integrity.md",
+      "sha256": "40bd94079154bd0cb4e4a2a5e7e711f33b870890a3bca2d0886377e5300b5cce"
+    },
+    "phase25g_independent_review": {
+      "bytes": 5631,
+      "path": "docs/phase25/phase25g_independent_review.md",
+      "sha256": "c0f41c31c5d69d55415c0a495fa62160ad9a4dd9a6faac63ce8222befd66e168"
+    },
+    "phase25g_temporal_robustness": {
+      "bytes": 3227,
+      "path": "docs/phase25/phase25g_temporal_robustness.md",
+      "sha256": "e8d7bf44aee4377fd3d3e9a7ad028293c4890097dd3981dcd10c99395f8cae6e"
+    },
+    "phase25g_topology_conclusions": {
+      "bytes": 4031,
+      "path": "docs/phase25/phase25g_topology_conclusions.md",
+      "sha256": "26455a77cbc8e0dfb232e30833af20887a66cba1b8130b33fff18dae04bd8be8"
+    }
+  },
+  "test_partition_accessed": false
+}

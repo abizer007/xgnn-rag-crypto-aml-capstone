@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25g_publication_manifest.schema.json",
+  "title": "Phase 25G preparation-only publication manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "status",
+    "final_readiness_classification",
+    "assessment_status",
+    "test_partition_accessed",
+    "builder",
+    "inputs",
+    "outputs",
+    "referenced_figures",
+    "supporting_documents",
+    "manuscript_archive"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25G"},
+    "status": {"const": "PREPARATION_ONLY_PROTOCOL_REVIEW_REQUIRED"},
+    "final_readiness_classification": {"const": "NOT_READY_FOR_SUBMISSION"},
+    "assessment_status": {"const": "NOT_EXECUTED"},
+    "test_partition_accessed": {"const": false},
+    "builder": {"$ref": "#/$defs/fileFingerprint"},
+    "inputs": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}
+    },
+    "outputs": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}
+    },
+    "referenced_figures": {
+      "type": "object",
+      "minProperties": 12,
+      "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}
+    },
+    "supporting_documents": {
+      "type": "object",
+      "minProperties": 5,
+      "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}
+    },
+    "manuscript_archive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phase25f_source_sha256", "archive", "live_manuscript"],
+      "properties": {
+        "phase25f_source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "archive": {"$ref": "#/$defs/fileFingerprint"},
+        "live_manuscript": {"$ref": "#/$defs/fileFingerprint"}
+      }
+    }
+  },
+  "$defs": {
+    "fileFingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

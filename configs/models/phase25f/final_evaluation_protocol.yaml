@@ -1,0 +1,198 @@
+schema_version: 1.0.0
+phase: PHASE_25F
+protocol_id: phase25f_elliptic_frozen_retrospective_v1
+assessment_classification: FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE
+status: FROZEN_AWAITING_PROJECT_OWNER_AUTHORIZATION
+
+dataset:
+  dataset_id: elliptic
+  view_id: transaction_node
+  prepared_manifest: data/prepared/elliptic/manifest.json
+  prepared_artifact: data/prepared/elliptic/transaction_view.npz
+  prepared_artifact_sha256: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  raw_source_sha256:
+    elliptic_txs_features.csv: fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0
+    elliptic_txs_classes.csv: 93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493
+    elliptic_txs_edgelist.csv: a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e
+  label_policy:
+    positive: source_class_1_illicit_annotation
+    negative: source_class_2_licit_annotation
+    unknown: retained_as_context_and_excluded_from_supervision_and_metrics
+    unknown_mapped_to_benign: false
+
+feature_view:
+  id: STRICT_SOURCE_LOCAL_93
+  dimension: 93
+  transaction_identifier_is_feature: false
+  native_time_step_is_feature: false
+  source_aggregate_feature_count_in_model: 0
+  preprocessing_fit_partition: train_only
+  preprocessing_artifact: data/prepared/elliptic/elliptic_temporal_v1.preprocessing.npz
+  preprocessing_sha256: 3ff4b0f94d68504c075377a6fb05249c273091dc525866cdedfa2ef00e3fef35
+
+split:
+  split_id: elliptic_temporal_v1
+  manifest: data_registry/split_indices/elliptic/elliptic_temporal_v1.json
+  manifest_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  indices_artifact: data_registry/split_indices/elliptic/elliptic_temporal_v1.indices.npz
+  indices_sha256: 716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3
+  training:
+    partition: train
+    time_steps_inclusive: [1, 34]
+    labeled_rows: 29894
+    positives: 3462
+  validation:
+    partition: validation
+    time_steps_inclusive: [35, 41]
+    labeled_rows: 7829
+    positives: 675
+  evaluation:
+    partition: locked_test
+    array_partition_name: test
+    time_steps_inclusive: [42, 49]
+    labeled_rows: 8841
+    positives: 408
+    access_before_owner_authorization: forbidden
+  visibility:
+    graph_direction: directed_transaction_flow
+    causal_rule: source_time_not_greater_than_destination_time
+    strict_temporal_pretraining_future_access: forbidden
+    preprocessing_uses_validation_or_evaluation_statistics: false
+
+models:
+  deterministic_hgb:
+    display_name: Histogram Gradient Boosting
+    architecture: sklearn_histogram_gradient_boosting
+    source_registry: evaluation_registry/mda_b_frozen_configs.yaml
+    freeze_id: mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969
+    repeated_seed_policy: one_deterministic_frozen_fit_no_fabricated_seed_variation
+    checkpoint_selection: validation_average_precision
+  neural_families:
+    source_registries:
+      - evaluation_registry/phase25b/runs
+      - evaluation_registry/phase25c/runs
+    seeds: [13, 29, 42, 71, 101]
+    loss: weighted_bce
+    checkpoint_selection: maximum_validation_average_precision_with_registered_early_stopping
+    families:
+      - {display_name: Feature-only MLP, architecture: feature_mlp, topology: none, source_phase: PHASE_25C}
+      - {display_name: GCN real edges, architecture: gcn, topology: real, source_phase: PHASE_25B}
+      - {display_name: GCN no edges, architecture: gcn, topology: no_edge, source_phase: PHASE_25B}
+      - {display_name: GCN shuffled edges, architecture: gcn, topology: shuffled, source_phase: PHASE_25B}
+      - {display_name: GraphSAGE real edges, architecture: graphsage, topology: real, source_phase: PHASE_25C}
+      - {display_name: GraphSAGE no edges, architecture: graphsage, topology: no_edge, source_phase: PHASE_25C}
+    matched_configuration:
+      hidden_dimension: 64
+      layers: 2
+      dropout: 0.2
+      optimizer: AdamW
+      learning_rate: 0.003
+      weight_decay: 0.0001
+      maximum_epochs: 200
+      minimum_diagnostic_epochs: 100
+      early_stopping_patience: 20
+      gradient_clip: 5.0
+      amp: false
+  topology_interventions:
+    real: registered_directed_edges_visible_at_or_before_target_time
+    no_edge: literal_empty_inter_node_edge_tensor_architecture_root_or_self_transform_retained
+    shuffled: destination_permutation_within_destination_time_strata_preserving_exact_directed_degrees
+
+threshold_policy:
+  selection_partition: validation
+  rule: use_each_registered_checkpoint_threshold_without_final_evaluation_retuning
+  neural_rule: maximize_f1_on_each_frozen_checkpoint_validation_predictions
+  deterministic_hgb_rule: preserve_registered_fixed_0_5_threshold
+  final_evaluation_retuning: forbidden
+  ranking_metrics_threshold_free: true
+
+metrics:
+  primary: average_precision
+  secondary:
+    - roc_auc
+    - precision
+    - recall
+    - f1
+    - f2
+    - precision_at_100
+    - recall_at_100
+    - precision_at_500
+    - recall_at_500
+    - inference_seconds
+    - serialized_checkpoint_bytes
+    - parameter_count_where_defined
+  temporal:
+    group_by: native_time_step
+    report: [evaluated_rows, positives, positive_prevalence, average_precision, roc_auc_where_defined]
+
+statistical_plan:
+  unit_of_repetition: matched_random_initialization_seed
+  independent_dataset_replications: 1
+  report_per_seed: true
+  aggregation: [mean, sample_standard_deviation]
+  paired_differences:
+    - [gcn_real, gcn_no_edge]
+    - [gcn_real, gcn_shuffled]
+    - [graphsage_real, graphsage_no_edge]
+    - [graphsage_real, feature_mlp]
+  uncertainty:
+    method: descriptive_seed_bootstrap_percentile_interval
+    level: 0.95
+    replicates: 50000
+    random_seed: 25025
+    limitation: seeds_are_not_independent_datasets_and_graph_nodes_are_not_independent_samples
+  observation_level_bootstrap: forbidden
+  null_hypothesis_significance_claim_from_five_seeds: forbidden
+
+frozen_hypotheses:
+  - id: H1
+    statement: Real-edge GCN evaluation AP differs from literal no-edge GCN evaluation AP under matched seeds.
+    directional: false
+  - id: H2
+    statement: Real-edge GCN evaluation AP differs from degree-and-time-controlled shuffled-edge GCN evaluation AP under matched seeds.
+    directional: false
+  - id: H3
+    statement: Real-edge GraphSAGE evaluation AP differs from literal no-edge GraphSAGE evaluation AP under matched seeds.
+    directional: false
+  - id: H4
+    statement: Model ranking and AP vary across evaluation time steps, with step 43 treated as a historically motivated analysis boundary rather than a proven causal intervention.
+    directional: false
+
+historical_test_exposure:
+  disclosed: true
+  classification: FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE
+  prior_project_test_observations_exist: true
+  pristine_prospective_claim_allowed: false
+  post_assessment_model_replacement_or_retuning: forbidden
+
+authorization:
+  required: true
+  authorized_at_freeze: false
+  required_acknowledgment: I AUTHORIZE THE PHASE 25F FROZEN RETROSPECTIVE TEST ASSESSMENT AND ACKNOWLEDGE HISTORICAL TEST EXPOSURE
+  authorization_receipt_schema: src/cetra_aml/schemas/phase25f_authorization.schema.json
+  command: .venv/Scripts/python.exe scripts/run_phase25f_final_evaluation.py --authorization-receipt evaluation_registry/phase25f/owner_authorization.json
+
+supporting_studies:
+  weber_style:
+    status: REGISTERED_NOT_EXECUTED
+    development_training_steps: [1, 30]
+    development_validation_steps: [31, 34]
+    permitted_final_training_steps: [1, 34]
+    retrospective_assessment_steps: [35, 49]
+    limitation: steps_35_to_41_were_previously_used_for_development
+    execution_policy: separate_standalone_cuda_launcher_after_owner_authorization
+  elliptic2:
+    status: HISTORICAL_SUPPORT_ONLY_PENDING_MATCHED_EXTENDED_EXPERIMENTS
+    prediction_unit: connected_component_subgraph
+    split: random_component_level
+    minimum_claim: topology_free_representation_is_not_graph_information_free
+    reason_not_executed_in_freeze: matched_extended_training_feasibility_and_comparable_no_edge_control_not_established
+
+expected_outputs:
+  - evaluation_registry/phase25f/assessment/runs/*.json
+  - evaluation_registry/phase25f/assessment/summary.json
+  - evaluation_registry/phase25f/assessment/temporal_metrics.json
+  - evaluation_registry/phase25f/assessment/paired_comparisons.json
+  - artifacts/phase25f/<experiment_id>/test_predictions.npz
+  - publication/phase25f/figures/figure5_temporal_robustness.svg
+

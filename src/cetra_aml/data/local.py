@@ -22,6 +22,7 @@ from cetra_aml.data.models import JsonRecord
 INFRASTRUCTURE_FOLDERS = frozenset(
     {
         "cache",
+        "dashboard",
         "downloads",
         "generated",
         "interim",

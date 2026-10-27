@@ -96,6 +96,19 @@ def build_view(package: dict[str, Any], sources: dict[str, Any] | None = None) -
         "transactions": absent("TRANSACTION DETAIL NOT AVAILABLE IN THIS PACKAGE"),
         "timeline": absent("EVENT-LEVEL TIMESTAMPS NOT AVAILABLE IN THIS PACKAGE"),
         "limitations": c["limitations"],
+        "pipeline": {
+            key: {"status": c[key]["status"], "reason": c[key]["reason"]}
+            for key in (
+                "prediction",
+                "governance",
+                "explanation",
+                "query_alignment",
+                "retrieval",
+                "investigation_context",
+                "report",
+                "report_safety",
+            )
+        },
         "provenance": {
             "integration_status": c["integration_status"],
             "integration_config_fingerprint": c["provenance"]["integration_config_fingerprint"],
@@ -199,12 +212,13 @@ def filter_cases(
     capability: str = "All",
 ) -> list[DashboardCaseView]:
     """Sort by dataset and pseudonymous ID, never by heterogeneous probabilities."""
+    aliases = case_aliases(views)
     return sorted(
         (
             v
             for v in views
             if (dataset == "All" or v.dataset == dataset)
-            and search.lower() in v.case_id.lower()
+            and search.lower() in (v.case_id + " " + v.dataset + " " + aliases[v.case_id]).lower()
             and (pipeline == "All" or v.pipeline_status == pipeline)
             and (
                 governance == "All"
@@ -214,3 +228,14 @@ def filter_cases(
         ),
         key=lambda v: (v.dataset, v.case_id),
     )
+
+
+def case_aliases(views: list[DashboardCaseView]) -> dict[str, str]:
+    """Assign stable presentation aliases before filtering; canonical IDs remain intact."""
+    prefixes = {"ethereum": "ETH", "elliptic2": "BTC", "amlsim": "SIM"}
+    counts: dict[str, int] = {}
+    aliases = {}
+    for view in sorted(views, key=lambda v: (v.dataset, v.case_id)):
+        counts[view.dataset] = counts.get(view.dataset, 0) + 1
+        aliases[view.case_id] = f"{prefixes[view.dataset]}-{counts[view.dataset]:02d}"
+    return aliases

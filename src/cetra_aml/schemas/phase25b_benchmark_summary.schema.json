@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25b_benchmark_summary/1.0.0",
+  "title": "Phase 25B Benchmark Summary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "generated_at",
+    "status",
+    "run_count",
+    "new_phase25b_run_count",
+    "reused_phase25a_run_count",
+    "test_partition_accessed",
+    "seeds",
+    "aggregates",
+    "paired_effects",
+    "runs",
+    "conclusions"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25B"},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "status": {"const": "COMPLETE_VALIDATION_ONLY_MATRIX"},
+    "run_count": {"const": 25},
+    "new_phase25b_run_count": {"const": 24},
+    "reused_phase25a_run_count": {"const": 1},
+    "test_partition_accessed": {"const": false},
+    "seeds": {"const": [13, 29, 42, 71, 101]},
+    "aggregates": {"type": "object", "minProperties": 6},
+    "paired_effects": {"type": "object", "minProperties": 4},
+    "runs": {"type": "array", "minItems": 25, "maxItems": 25},
+    "conclusions": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "SUPPORTED_BY_VALIDATION_EVIDENCE",
+          "SUPPORTED_WITH_LIMITATIONS",
+          "INCONCLUSIVE",
+          "NOT_SUPPORTED",
+          "BLOCKED_BY_EXECUTION_OR_DATA"
+        ]
+      }
+    }
+  }
+}

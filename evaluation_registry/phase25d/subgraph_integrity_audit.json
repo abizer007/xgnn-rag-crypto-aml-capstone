@@ -1,0 +1,78 @@
+{
+  "artifact_type": "subgraph_integrity_audit",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:31.101918+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "artifact_metadata_leakage": {
+      "dashboard_or_downstream_exclusion_required": true,
+      "matched_source_alert_id_encodes_negative_construction": true,
+      "source_label_type_encodes_target": true,
+      "source_provenance_encodes_target": true,
+      "source_typology_missingness_encodes_target": true,
+      "subgraph_id_prefix_encodes_target": true,
+      "these_fields_enter_model_tensor": false
+    },
+    "future_information": {
+      "causal_timestamp_enforced": true,
+      "locked_test_records_loaded": false,
+      "test_labels_used": false,
+      "validation_end_inclusive": 169
+    },
+    "interpretation": {
+      "classification": "SYNTHETIC_TASK_WITH_LABEL_SEMANTIC_COUPLING_AND_CONSTRUCTION_SHORTCUT_RISK",
+      "direct_model_input_label_leakage_found": false,
+      "near_perfect_ap_is_real_world_detection_evidence": false,
+      "reason": "Positive subgraphs and transaction fraud supervision derive from the same source alerts; artifact metadata also trivially exposes class and must remain excluded from predictive/dashboard inputs."
+    },
+    "overlap": {
+      "entity_disjoint_claimed": false,
+      "train_validation_account_overlap": 199,
+      "train_validation_transaction_overlap": 0
+    },
+    "population": {
+      "test_subgraphs_loaded": false,
+      "training_subgraphs": 521,
+      "validation_negative": 63,
+      "validation_positive": 59,
+      "validation_subgraphs": 122
+    },
+    "simple_diagnostic_baselines": {
+      "model_accessible_aggregated_event_tensors": {
+        "hist_gradient_boosting": {
+          "average_precision": 0.982495137538205,
+          "roc_auc": 0.9830508474576272
+        },
+        "logistic": {
+          "average_precision": 1.0,
+          "roc_auc": 1.0
+        }
+      },
+      "post_hoc_non_deployable_label_proxies": {
+        "member_transaction_alert_id_fraction_ap": 1.0,
+        "member_transaction_fraud_fraction_ap": 1.0,
+        "transaction_identifier_gap_ap": 0.9999999999999998,
+        "warning": "Fraud/alert labels and transaction identifiers are diagnostic construction probes and are not model inputs."
+      },
+      "record_size_time_metadata_only": {
+        "hist_gradient_boosting": {
+          "average_precision": 1.0,
+          "roc_auc": 1.0
+        },
+        "logistic": {
+          "average_precision": 0.9999999999999999,
+          "roc_auc": 1.0
+        }
+      }
+    }
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS_WITH_MATERIAL_SHORTCUT_RISK",
+  "test_partition_accessed": false
+}

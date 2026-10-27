@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25e_evidence/1.0.0",
+  "title": "Phase 25E Scientific Evidence Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "artifact_type",
+    "status",
+    "generated_at",
+    "test_partition_accessed",
+    "evidence_classification",
+    "payload",
+    "source_fingerprints",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25E"},
+    "artifact_type": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "minLength": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "test_partition_accessed": {"const": false},
+    "evidence_classification": {"const": "exploratory_development_only"},
+    "payload": {"type": "object"},
+    "source_fingerprints": {
+      "type": "object",
+      "additionalProperties": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+    },
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "readiness": "TECHNICALLY_COMPILED_AUTHOR_REVIEW_REQUIRED",
+  "template_archive_sha256": "a0ec019a2efb1d0668ac0731c4ccc600b7f10ecb2a9313fca6de07adfe4a4c60",
+  "template_class_sha256": "afdd709e43a76c1452c8696429d428b1c35a9339de050c7ca8a9b6f32c180556",
+  "template_bst_sha256": "fbe2ad5ada72b1080791fc2ecf64455d68d815c3c1e3f9b77bdb50658548d734",
+  "compiler_version": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+  "engine": "pdfLaTeX",
+  "bibliography_backend": "BibTeX",
+  "source_build": {
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\paper\\springer_final\\source",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/source_pass1.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\bibtex.exe",
+          "sn-article"
+        ],
+        "cwd": "D:\\Capstone\\paper\\springer_final\\source",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/source_pass2.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\paper\\springer_final\\source",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/source_pass3.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\paper\\springer_final\\source",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/source_pass4.log"
+      }
+    ],
+    "final_pdf_sha256": "7119651081dc2ae04d88deb9aa9eb68c555d13aa8ca25c6a5fb40c951ee54fb0",
+    "warnings": [
+      "Package epstopdf Warning: Shell escape feature is not enabled.",
+      "Package hyperref Warning: Difference (4) between bookmark levels is greater ",
+      "Package hyperref Warning: Difference (3) between bookmark levels is greater ",
+      "Package hyperref Warning: Difference (2) between bookmark levels is greater "
+    ],
+    "final_log": "D:\\Capstone\\paper\\springer_final\\source\\sn-article.log",
+    "forbidden_diagnostics": []
+  },
+  "fresh_extraction_build": {
+    "status": "PASS",
+    "commands": [
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\artifacts\\publication_runtime\\fresh_extract_ac1fa5cb31453089__4u9d7nb",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/fresh_extraction_pass1.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\bibtex.exe",
+          "sn-article"
+        ],
+        "cwd": "D:\\Capstone\\artifacts\\publication_runtime\\fresh_extract_ac1fa5cb31453089__4u9d7nb",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/fresh_extraction_pass2.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\artifacts\\publication_runtime\\fresh_extract_ac1fa5cb31453089__4u9d7nb",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/fresh_extraction_pass3.log"
+      },
+      {
+        "command": [
+          "D:\\Capstone\\artifacts\\publication_runtime\\toolchain\\TinyTeX\\bin\\windows\\pdflatex.exe",
+          "-no-shell-escape",
+          "-interaction=nonstopmode",
+          "-halt-on-error",
+          "-file-line-error",
+          "sn-article.tex"
+        ],
+        "cwd": "D:\\Capstone\\artifacts\\publication_runtime\\fresh_extract_ac1fa5cb31453089__4u9d7nb",
+        "exit_code": 0,
+        "log": "paper/springer_final/audits/build/fresh_extraction_pass4.log"
+      }
+    ],
+    "final_pdf_sha256": "4adfa91204f5999525ce58458e61e3d6f83b6ad31b893961900f8b7997ea85ea",
+    "warnings": [
+      "Package epstopdf Warning: Shell escape feature is not enabled.",
+      "Package hyperref Warning: Difference (4) between bookmark levels is greater ",
+      "Package hyperref Warning: Difference (3) between bookmark levels is greater ",
+      "Package hyperref Warning: Difference (2) between bookmark levels is greater "
+    ],
+    "final_log": "D:\\Capstone\\artifacts\\publication_runtime\\fresh_extract_ac1fa5cb31453089__4u9d7nb\\sn-article.log",
+    "forbidden_diagnostics": []
+  },
+  "archive": {
+    "path": "paper/springer_final/CETRA_AML_Springer_Nature_Overleaf.zip",
+    "sha256": "ac1fa5cb31453089ee104aa55b8d25af4b702591949767fc190d41ad16ca540d",
+    "bytes": 194762,
+    "member_count": 13,
+    "members": [
+      "sn-article.tex",
+      "sn-jnl.cls",
+      "sn-mathphys-num.bst",
+      "references.bib",
+      "README_OVERLEAF.md",
+      "figures/figure_01_research_design.pdf",
+      "figures/figure_02_dataset_timeline.pdf",
+      "figures/figure_03_model_comparison.pdf",
+      "figures/figure_04_topology_effects.pdf",
+      "figures/figure_05_temporal_robustness.pdf",
+      "figures/figure_06_precision_recall.pdf",
+      "figures/figure_07_convergence.pdf",
+      "figures/figure_08_explanation_diagnostics.pdf"
+    ]
+  },
+  "preview_pdf": {
+    "path": "paper/springer_final/CETRA_AML_Research_Paper.pdf",
+    "sha256": "4adfa91204f5999525ce58458e61e3d6f83b6ad31b893961900f8b7997ea85ea",
+    "built_from_exact_zip": true
+  },
+  "actual_overleaf_import": "NOT_RUN_NO_AUTHENTICATED_OVERLEAF_SESSION",
+  "similarity_status": "SIMILARITY_PERCENTAGE_NOT_INDEPENDENTLY_MEASURED"
+}

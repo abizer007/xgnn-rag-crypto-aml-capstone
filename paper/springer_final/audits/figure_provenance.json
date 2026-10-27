@@ -1,0 +1,427 @@
+{
+  "schema_version": "1.0.0",
+  "generation": "deterministic_matplotlib_no_inference",
+  "figures": [
+    {
+      "figure_id": "figure_01_research_design",
+      "caption": "Implemented evaluation design. The freeze boundary prevents new selection from the assessment; it does not erase historical test exposure. The categorical no-future fitting firewall is directly verified for corrected GCN; retained non-GCN models retain their documented generation qualifications.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/assessment/final/execution_manifest.json",
+          "sha256": "7ceca621ff0fdf8f298901bcada7b181f450a63ec194d9068069669cedd4d755"
+        },
+        {
+          "path": "docs/phase25/phase25h_temporal_protocol_repair.md",
+          "sha256": "2778024bcd145122965c07f04a854739e3b84acb62926e6cddcdff715c092ceb"
+        },
+        {
+          "path": "evaluation_registry/phase25h_post_assessment/verification.json",
+          "sha256": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": null,
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_01_research_design.pdf",
+          "sha256": "98c29e80db2695033e973f2ab3658241cc8ac7d5c00c44345f23772b9b2c7708"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_01_research_design.png",
+          "sha256": "8aec8e8681c4ddf8f66dee4ac1d4121b3579377b1f362491fac953114f83c8d9"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_02_dataset_timeline",
+      "caption": "Known-label counts and illicit prevalence by native Elliptic time step. Unknown labels are excluded from both denominators and supervision. Shading identifies the immutable chronological partitions; no source-aggregate features enter the 93-feature view.",
+      "sources": [
+        {
+          "path": "data/prepared/elliptic/manifest.json",
+          "sha256": "1928893038ea2cdcbdf762ae5733b40564671235049c2a7ea1bf599772682e3d"
+        },
+        {
+          "path": "data/prepared/elliptic/transaction_view.npz",
+          "sha256": "7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1"
+        },
+        {
+          "path": "evaluation_registry/phase25f/development_evidence.json",
+          "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_02_dataset_timeline.csv",
+        "sha256": "eb6c8587809d74dab46c45c7e4e75d6cbcb5247ddb8eaf880c70f4c2b66c534d"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_02_dataset_timeline.pdf",
+          "sha256": "2e08245befe39c68ad4138b208cc9f14d5cddb41f97f1003d3454c8c87e1e7c1"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_02_dataset_timeline.png",
+          "sha256": "77a869fa24f96afae5eba5da43734d2f9e149304e6a1320fb256d2b512127d9e"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_03_model_comparison",
+      "caption": "Development versus retrospective assessment pooled AP. Small markers show individual neural seeds; outlined large markers show their means. HGB is one deterministic observation. Corrected strict-scope Phase 25H GCN validation runs replace historical GCN generations. The periods have different illicit prevalence, so AP differences do not isolate a drift mechanism.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/assessment/final/summary.json",
+          "sha256": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa"
+        },
+        {
+          "path": "evaluation_registry/phase25f/development_evidence.json",
+          "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13.json",
+          "sha256": "efeace8b51e380d4eb335799d70ebcb23870a9b731a9979f82cb59a3023cf161"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6.json",
+          "sha256": "fe41777f418057e3ff0ae308c5f2d6fd6b05b3f5d6ecda36408481cea28a47c0"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41.json",
+          "sha256": "ae3905d0cfb4038dfbaa9bc25a562e5e7784751c87f9aa7189f67e5b7d8fa8ec"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783.json",
+          "sha256": "720bee631a17203b5ca2329c869341a93e60c4c449d654922ecdbbc91a16dca4"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d.json",
+          "sha256": "1a5c67744acaa536382b157a705a68378c50ff359ce6e3d3db188733061a5550"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc.json",
+          "sha256": "e3db6997b530e0b9e84effc76e80c9016deeb59a44d146498bb7381b4555a3c1"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8.json",
+          "sha256": "de8abe0a4ad0edf83df0341dc4b314c07691834f9a16afe77d00b21d01985353"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32.json",
+          "sha256": "1b9108499e1358c9934cfdbdc094899437a0723859a1d7eeb6d88082fcbf0524"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92.json",
+          "sha256": "9e990bc67864f0e9fe3efca992b821e3b6629c08cf56c5fe306dd85c2ab376b1"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40.json",
+          "sha256": "702ae5ea1179a5cfcf34ec3e1ed987685ba647ec9e57de9a2485e2fad99c487e"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7.json",
+          "sha256": "d2574366115aba7cd222bc01fd94a09781bd3a4fcb0f8ae6ed235f25771b56b3"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b.json",
+          "sha256": "b662ddf62d0b42ba98f33b310e455e7af7c2cc71ce8dfc001e6427a4a7f9536b"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9.json",
+          "sha256": "e48b3ff7267e3832d9a8cbb91aa6b79e8fd7121bb949283d223c346faa05d216"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1.json",
+          "sha256": "bf7962c097a055f1f7c7dda96e1f49b25754c4128c4af4bf5300020a8d3d87cf"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616.json",
+          "sha256": "50ce73826dc58b0a241d09cc7e5bf8d6d8e944cd8607c86ca89a7928e66aa3c6"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_03_model_comparison.csv",
+        "sha256": "c17ba7ef64b75014dff1f398232fe96c90472a12f4d2f9b24034c6f96f07b2a2"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_03_model_comparison.pdf",
+          "sha256": "55580cfda446d91bba022bd7f676bda52d134def20cda70d9cb641bd5272a41f"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_03_model_comparison.png",
+          "sha256": "e0b262e5c7c66dbdadc36be3e459eb1f1f07dd111c9f8d3f9f8dfe659e9c5523"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_04_topology_effects",
+      "caption": "Matched topology contrasts across periods. Each thin segment connects the same seed; diamonds give descriptive five-seed means. GCN remains below its no-edge control and above shuffled connectivity. GraphSAGE changes sign from negative development utility to a small positive assessment utility. These are empirical predictive contrasts, not causal effects or independent-network replications.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+          "sha256": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/final/summary.json",
+          "sha256": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa"
+        },
+        {
+          "path": "evaluation_registry/phase25f/development_evidence.json",
+          "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13.json",
+          "sha256": "efeace8b51e380d4eb335799d70ebcb23870a9b731a9979f82cb59a3023cf161"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6.json",
+          "sha256": "fe41777f418057e3ff0ae308c5f2d6fd6b05b3f5d6ecda36408481cea28a47c0"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41.json",
+          "sha256": "ae3905d0cfb4038dfbaa9bc25a562e5e7784751c87f9aa7189f67e5b7d8fa8ec"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783.json",
+          "sha256": "720bee631a17203b5ca2329c869341a93e60c4c449d654922ecdbbc91a16dca4"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d.json",
+          "sha256": "1a5c67744acaa536382b157a705a68378c50ff359ce6e3d3db188733061a5550"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc.json",
+          "sha256": "e3db6997b530e0b9e84effc76e80c9016deeb59a44d146498bb7381b4555a3c1"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8.json",
+          "sha256": "de8abe0a4ad0edf83df0341dc4b314c07691834f9a16afe77d00b21d01985353"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32.json",
+          "sha256": "1b9108499e1358c9934cfdbdc094899437a0723859a1d7eeb6d88082fcbf0524"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92.json",
+          "sha256": "9e990bc67864f0e9fe3efca992b821e3b6629c08cf56c5fe306dd85c2ab376b1"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40.json",
+          "sha256": "702ae5ea1179a5cfcf34ec3e1ed987685ba647ec9e57de9a2485e2fad99c487e"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7.json",
+          "sha256": "d2574366115aba7cd222bc01fd94a09781bd3a4fcb0f8ae6ed235f25771b56b3"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b.json",
+          "sha256": "b662ddf62d0b42ba98f33b310e455e7af7c2cc71ce8dfc001e6427a4a7f9536b"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9.json",
+          "sha256": "e48b3ff7267e3832d9a8cbb91aa6b79e8fd7121bb949283d223c346faa05d216"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1.json",
+          "sha256": "bf7962c097a055f1f7c7dda96e1f49b25754c4128c4af4bf5300020a8d3d87cf"
+        },
+        {
+          "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616.json",
+          "sha256": "50ce73826dc58b0a241d09cc7e5bf8d6d8e944cd8607c86ca89a7928e66aa3c6"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_04_topology_effects.csv",
+        "sha256": "e48386b1ef84896f19d80055b98d8368154cb206893ea51252aca78978d16e07"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_04_topology_effects.pdf",
+          "sha256": "c4414b3e2e6b3b9024114b3c241e8d2d8e77e1a010a0403f365c21284ee40c56"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_04_topology_effects.png",
+          "sha256": "4b5bab48b829ef6d89499c73ba4bad16c31b6970537430c8c4f3d0e884710c6f"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_05_temporal_robustness",
+      "caption": "Temporal ranking and label support on native steps 42-49. AP is calculated separately within each step and averaged over five neural seeds; HGB is deterministic. The dotted reference is illicit prevalence. Highlighted steps 45-46 have five and two positives. A temporal lead does not identify a causal market event, and pooled AP is not the mean of stepwise AP.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+          "sha256": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_05_temporal_robustness.csv",
+        "sha256": "fa170a145ba14311fe2e2047ec0fdef185145920c540f8866f76c393099a7b6c"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_05_temporal_robustness.pdf",
+          "sha256": "870ee50bb9fd4f0f4c16f396b6bf5dddad2341c1e02aaafbc1ae8f3613f4abe0"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_05_temporal_robustness.png",
+          "sha256": "19937b35b54f7d779e5f2f9ab74fc5376d9b89178cd2f65e887d6fc5796f3a06"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_06_precision_recall",
+      "caption": "Precision-recall curves from preserved assessment predictions for fixed neural seed 42 and deterministic HGB. Legend values are non-interpolated average precision from these vectors, not trapezoidal PR area and not five-seed means. No seed was selected using assessment performance; all families use the same fixed seed for this diagnostic.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s42/predictions.npz",
+          "sha256": "7cf211c97e2e9ef8a89d573801b8d56c144d67d3184ad32e2f7eb254628a7033"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/predictions.npz",
+          "sha256": "5d972e009a75b845f2a86ed988b4b6187c02e62c0f69cec6861f320f227f147b"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s42/predictions.npz",
+          "sha256": "ea686642ae77e0b6d3fe88ccbe8e0e9ba17c989887a58c795c55193d9be9f96b"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s42/predictions.npz",
+          "sha256": "fbbfbaccc00d78d9be51b30081cc38fb4e274c7d2d6d0e1006d9dfea6b43b8a4"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s42/predictions.npz",
+          "sha256": "f385a984480c35dda3be2ddd8e079920c326ce72d752bdbc88c5768839c95b18"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s42/predictions.npz",
+          "sha256": "fa6bce36762d321bdfe4a837365d7f322005066e7c8d61dc0d140931904af173"
+        },
+        {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/predictions.npz",
+          "sha256": "54341a2d17cc406be077c13c076797abfe084b33f6a8a3a3e366b593bd105c10"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_06_precision_recall.csv",
+        "sha256": "bff10fb885add013e987d2ec165f6ca468969a07eeed21177d1c1eab858c1b8f"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_06_precision_recall.pdf",
+          "sha256": "f75977c80e0543543532de8b168e9b0e7257748c7b7da244473dda3f2ec9a01c"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_06_precision_recall.png",
+          "sha256": "3f8d5d3f259e11be60f594eba69287d117121183b1c0515a3a6ab5303beb88a5"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_07_convergence",
+      "caption": "Recorded corrected strict-scope GCN learning curves for seed 42. Markers identify validation-AP-selected checkpoints; final curve points identify stopping epochs. Training used equal registered ceilings and stopping policies across topologies. A stopping rule is diagnostic evidence of optimization behavior, not proof of a global optimum.",
+      "sources": [
+        {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783/learning_curve.json",
+          "sha256": "38327ab7c0f9a74770c4d688e043199ed843bac060d870be1e33d13ac11b9c86"
+        },
+        {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92/learning_curve.json",
+          "sha256": "5bbab02f61d6a8c5088141dc302aef51490f069510226df1a78ce8e263490bb8"
+        },
+        {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1/learning_curve.json",
+          "sha256": "4101041da4d69286bb7af0ba66dbcec7f76bcdbfc08e90ee427b571bdc5af6eb"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_07_convergence.csv",
+        "sha256": "7fd371ea88dcbfdb7fa222eb1ae9bc85a80b5ab7b9962df3f47abfc064fe4269"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_07_convergence.pdf",
+          "sha256": "cc04c18accc18e5083f488f137f4b1a15ff3a2fea1b3ae5a2d47c8bd05974d71"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_07_convergence.png",
+          "sha256": "90b140cd866dab85593a3cae5efe23a3792261d818b55a39aa46149cb4c80ce4"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    },
+    {
+      "figure_id": "figure_08_explanation_diagnostics",
+      "caption": "Historical development-only GraphSAGE explanation diagnostics (appendix). The mean absolute probability-change advantage over same-size random deletion is concentrated in two of twenty cohort-selected cases; eighteen cases show zero advantage. These checkpoint-bound model-sensitivity results do not establish causal laundering explanations and are not final-assessment explanation validation.",
+      "sources": [
+        {
+          "path": "evaluation_registry/phase25d/graph_explainability.json",
+          "sha256": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96"
+        },
+        {
+          "path": "evaluation_registry/phase25e/explainability_evidence.json",
+          "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+        }
+      ],
+      "generation_script": {
+        "path": "paper/springer_final/scripts/generate_figures.py",
+        "sha256": "406a7862213ddb18bb7f460e0daca741d140fe881dabdcb22cb36a745ceecb06"
+      },
+      "numeric_table": {
+        "path": "paper/springer_final/tables/figure_08_explanation_diagnostics.csv",
+        "sha256": "cb03fc44bdc14ae9e237c9e15d8facacd5f3fa1890a407b263ff620df187ee99"
+      },
+      "outputs": [
+        {
+          "path": "paper/springer_final/source/figures/figure_08_explanation_diagnostics.pdf",
+          "sha256": "5e0cebc0f4de7f96785986d3e5fd6818388fa7390b6e98cad7f255a5af0a0170"
+        },
+        {
+          "path": "paper/springer_final/source/figures/figure_08_explanation_diagnostics.png",
+          "sha256": "aba355f4f6be4c421ac475988344b839eefa6ecdec03d75249473f87ab6117ac"
+        }
+      ],
+      "verification": "SOURCE_BOUND_GENERATED_NO_INFERENCE",
+      "uncertainty": "Optimization seeds on one graph; no population confidence interval."
+    }
+  ]
+}

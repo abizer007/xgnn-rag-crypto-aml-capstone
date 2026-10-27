@@ -1,0 +1,57 @@
+{
+  "artifact_type": "dashboard_integration",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:31.223539+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "capabilities": {
+      "detection": {
+        "calibration_status": "PASS_DEVELOPMENT_ONLY",
+        "model_identity": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+        "status": "AVAILABLE_AS_SCIENTIFIC_STATUS"
+      },
+      "explanation": {
+        "case_count": 20,
+        "methods": [
+          "bounded_exact_two_hop_receptive_field",
+          "individual_edge_occlusion",
+          "top_k_edge_deletion_and_insertion",
+          "anonymous_feature_dimension_mean_occlusion",
+          "random_same_size_edge_baseline",
+          "small_feature_perturbation_stability",
+          "matched_architecture_seed_stability"
+        ],
+        "status": "PASS_BOUNDED_OCCLUSION"
+      },
+      "investigation_report": {
+        "reason": "ZERO_REAL_GENERATED_REPORTS",
+        "status": "UNAVAILABLE",
+        "synthetic_placeholder_allowed": false
+      },
+      "retrieved_evidence": {
+        "snapshot_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+        "status": "STRUCTURAL_LINEAGE_AVAILABLE_EFFECTIVENESS_BLOCKED"
+      }
+    },
+    "case_package_binding": "NOT_PERFORMED_PHASE25D_RESULTS_ARE_VALIDATION_COHORT_EVIDENCE_NOT_PHASE19_CASE_IDENTITIES",
+    "dashboard_parent_decision": "DASHBOARD-PATH-1 \u2014 PROVISIONAL_INVESTIGATOR_DASHBOARD_READY",
+    "integration_mode": "READ_ONLY_PHASE25D_SCIENTIFIC_STATUS_SIDECAR",
+    "missing_artifact_policy": "FAIL_TRANSPARENTLY_WITH_UNAVAILABLE_REASON",
+    "scientific_status_view": "SUPPORTED_BY_src/cetra_aml/dashboard/phase25d.py",
+    "verified_sources": {
+      "calibration": "evaluation_registry/phase25d/calibration_and_decisions.json",
+      "graph_explanations": "evaluation_registry/phase25d/graph_explainability.json",
+      "model_selection": "evaluation_registry/phase25d/model_selection.json",
+      "retrieval_and_rag": "evaluation_registry/phase25d/retrieval_and_rag.json"
+    }
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PARTIAL_STATUS_INTEGRATION",
+  "test_partition_accessed": false
+}

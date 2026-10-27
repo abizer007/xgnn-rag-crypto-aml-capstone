@@ -1,0 +1,47 @@
+schema_version: 1.0.0
+phase: PHASE_25C
+profile: elliptic_no_edge_safety_and_controls_v1
+dataset_id: elliptic
+split_id: elliptic_temporal_v1
+selection_metric: validation_average_precision
+seeds: [13, 29, 42, 71, 101]
+loss: weighted_bce
+controls:
+  feature_mlp:
+    topologies: [none]
+    hidden_dims: [64, 64]
+    dropout: 0.2
+  graphsage:
+    topologies: [real, no_edge]
+    hidden_dim: 64
+    layers: 2
+    dropout: 0.2
+training:
+  device: cuda
+  allow_cpu_fallback: false
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 100
+  early_stopping_patience: 20
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  gradient_clip: 5.0
+  amp: false
+  test_partition_access: forbidden
+monitoring:
+  nvidia_smi_interval_seconds: 0.2
+  calibration_bins: 10
+  alert_budgets: [25, 100, 500]
+execution:
+  single_gpu_queue: true
+scientific_contract:
+  feature_view: STRICT_SOURCE_LOCAL_93
+  transaction_identifier_is_model_feature: false
+  native_time_step_is_model_feature: false
+  source_aggregate_features_in_model_input: false
+  unknown_labels_are_benign: false
+  preprocessing_fit_partition: train_only
+  fitting_tensor_scope: nodes_and_edges_at_or_before_training_cutoff_only
+  validation_tensor_scope: nodes_and_edges_at_or_before_validation_cutoff_only
+  post_validation_feature_tensorization: forbidden
+  test_partition_access: forbidden
+

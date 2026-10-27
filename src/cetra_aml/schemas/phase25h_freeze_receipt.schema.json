@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_freeze_receipt.schema.json",
+  "title": "Phase 25H complete executable freeze receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "protocol_id",
+    "assessment_classification",
+    "status",
+    "frozen_at",
+    "protocol",
+    "source_state",
+    "environment",
+    "frozen_inputs",
+    "selected_models",
+    "threshold_policy",
+    "graph_construction_rules",
+    "topology_intervention_rules",
+    "expected_outputs",
+    "authorization"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "assessment_classification": {
+      "const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"
+    },
+    "status": {"const": "FROZEN_AWAITING_PROJECT_OWNER_AUTHORIZATION"},
+    "frozen_at": {"type": "string", "format": "date-time"},
+    "protocol": {"$ref": "#/$defs/file"},
+    "source_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "git_revision",
+        "dependency_closure_sha256",
+        "dependencies",
+        "tracked_clean_count",
+        "tracked_modified_count",
+        "untracked_count"
+      ],
+      "properties": {
+        "git_revision": {"type": "string", "minLength": 7},
+        "dependency_closure_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "dependencies": {
+          "type": "array",
+          "minItems": 10,
+          "items": {"$ref": "#/$defs/dependency"}
+        },
+        "tracked_clean_count": {"type": "integer", "minimum": 0},
+        "tracked_modified_count": {"type": "integer", "minimum": 0},
+        "untracked_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "environment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "python",
+        "implementation",
+        "platform",
+        "packages",
+        "torch_cuda_runtime",
+        "cudnn_version",
+        "cuda_available_at_freeze",
+        "cuda_device"
+      ],
+      "properties": {
+        "python": {"type": "string"},
+        "implementation": {"type": "string"},
+        "platform": {"type": "string"},
+        "packages": {
+          "type": "object",
+          "additionalProperties": {"type": "string"},
+          "required": ["numpy", "torch", "scikit-learn", "PyYAML", "jsonschema"]
+        },
+        "torch_cuda_runtime": {"type": ["string", "null"]},
+        "cudnn_version": {"type": ["integer", "null"]},
+        "cuda_available_at_freeze": {"type": "boolean"},
+        "cuda_device": {"type": ["string", "null"]}
+      }
+    },
+    "frozen_inputs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dataset",
+        "split",
+        "feature_view",
+        "model_checkpoints",
+        "model_source_records",
+        "hgb_validation_reproduction"
+      ],
+      "properties": {
+        "dataset": {"type": "object"},
+        "split": {"type": "object"},
+        "feature_view": {"type": "object"},
+        "model_checkpoints": {
+          "type": "array",
+          "minItems": 31,
+          "maxItems": 31,
+          "items": {"$ref": "#/$defs/file"}
+        },
+        "model_source_records": {
+          "type": "array",
+          "minItems": 31,
+          "maxItems": 31,
+          "items": {"$ref": "#/$defs/file"}
+        },
+        "hgb_validation_reproduction": {"$ref": "#/$defs/file"}
+      }
+    },
+    "selected_models": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "required": [
+          "model_key",
+          "experiment_id",
+          "architecture",
+          "topology",
+          "seed",
+          "configuration_fingerprint",
+          "checkpoint",
+          "threshold",
+          "source_record"
+        ]
+      }
+    },
+    "threshold_policy": {"type": "object"},
+    "graph_construction_rules": {"type": "object"},
+    "topology_intervention_rules": {"type": "object"},
+    "expected_outputs": {
+      "type": "array",
+      "minItems": 7,
+      "items": {"type": "string"},
+      "uniqueItems": true
+    },
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "present_at_freeze",
+        "schema",
+        "test_partition_opened_by_phase25h"
+      ],
+      "properties": {
+        "required": {"const": true},
+        "present_at_freeze": {"const": false},
+        "schema": {
+          "const": "src/cetra_aml/schemas/phase25h_authorization.schema.json"
+        },
+        "test_partition_opened_by_phase25h": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1}
+      }
+    },
+    "dependency": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes", "source_state"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1},
+        "source_state": {
+          "enum": [
+            "TRACKED_CLEAN_AT_REVISION",
+            "TRACKED_MODIFIED_CAPTURED_BY_CONTENT_HASH",
+            "UNTRACKED_CAPTURED_BY_CONTENT_HASH"
+          ]
+        }
+      }
+    }
+  }
+}

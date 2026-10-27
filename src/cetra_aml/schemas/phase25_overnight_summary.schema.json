@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25_overnight_summary/1.0.0",
+  "title": "Phase 25 Overnight Machine Summary",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "phase",
+    "updated_at",
+    "evidence_classification",
+    "completed_experiment_count",
+    "pending_experiment_count",
+    "partial_experiment_count",
+    "failed_experiment_count",
+    "total_training_seconds_completed",
+    "gpu_telemetry_sample_count",
+    "paired_comparisons",
+    "experiments",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25_OVERNIGHT"},
+    "evidence_classification": {"const": "exploratory_development_only"},
+    "completed_experiment_count": {"type": "integer", "minimum": 0},
+    "pending_experiment_count": {"type": "integer", "minimum": 0},
+    "partial_experiment_count": {"type": "integer", "minimum": 0},
+    "failed_experiment_count": {"type": "integer", "minimum": 0},
+    "total_training_seconds_completed": {"type": "number", "minimum": 0},
+    "gpu_telemetry_sample_count": {"type": "integer", "minimum": 0},
+    "paired_comparisons": {"type": "array"},
+    "experiments": {"type": "array"},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  }
+}

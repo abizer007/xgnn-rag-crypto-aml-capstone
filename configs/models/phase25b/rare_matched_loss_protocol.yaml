@@ -1,0 +1,28 @@
+schema_version: "1.0.0"
+phase: PHASE_25B
+profile: native_amlsim_rare_matched_loss_v1
+execution_status: PROTOCOL_PREPARED_EXECUTION_DEFERRED
+dataset_id: amlsim
+split_id: amlsim_temporal_v1
+backbone: phase6_gru_history_encoder
+backbone_description: causal_predict_before_update_gru_history_encoder_not_temporal_graph_message_passing
+seeds: [13, 29, 42, 71, 101]
+losses: [weighted_bce, inverse_frequency_bce, cetra_rare]
+matched_fields:
+  - backbone_initialization_seed
+  - split
+  - features
+  - maximum_epochs
+  - early_stopping
+  - validation_selection_metric
+training:
+  device: cuda
+  allow_cpu_fallback: false
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 100
+  early_stopping_patience: 20
+  selection_metric: validation_average_precision
+  test_partition_access: forbidden
+claim_boundary: >-
+  No CETRA-RARE superiority is supported until all matched five-seed arms complete and paired
+  effects are reported. Historical single-seed differences are not imported as confirmation.

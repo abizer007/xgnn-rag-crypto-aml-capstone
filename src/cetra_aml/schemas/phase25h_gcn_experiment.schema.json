@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_gcn_experiment.schema.json",
+  "title": "Phase 25H strictly scoped GCN development experiment",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "phase", "experiment_id", "status", "configuration_fingerprint",
+    "dataset", "split", "model", "training", "selection", "metrics", "runtime",
+    "artifacts", "provenance", "test_partition_accessed", "failure_state"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "experiment_id": {"type": "string", "minLength": 1},
+    "status": {"const": "SUCCEEDED"},
+    "configuration_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "dataset": {
+      "type": "object", "additionalProperties": false,
+      "required": ["dataset_id", "raw_source_sha256", "feature_view", "training_scope", "development_scope", "firewall"],
+      "properties": {
+        "dataset_id": {"const": "elliptic"},
+        "raw_source_sha256": {"type": "object", "minProperties": 3, "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}},
+        "feature_view": {"const": "STRICT_SOURCE_LOCAL_93"},
+        "training_scope": {"$ref": "#/$defs/scope"},
+        "development_scope": {"$ref": "#/$defs/scope"},
+        "firewall": {"type": "object", "additionalProperties": false, "required": ["post_training_features_decoded_during_fit", "post_validation_features_decoded", "assessment_labels_decoded", "assessment_features_decoded"], "properties": {"post_training_features_decoded_during_fit": {"const": false}, "post_validation_features_decoded": {"const": false}, "assessment_labels_decoded": {"const": false}, "assessment_features_decoded": {"const": false}}}
+      }
+    },
+    "split": {"type": "object", "additionalProperties": false, "required": ["split_id", "split_fingerprint", "training_time_steps", "validation_time_steps", "train_count", "validation_count"], "properties": {"split_id": {"const": "elliptic_temporal_v1"}, "split_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "training_time_steps": {"const": [1, 34]}, "validation_time_steps": {"const": [35, 41]}, "train_count": {"type": "integer", "minimum": 1}, "validation_count": {"type": "integer", "minimum": 1}}},
+    "model": {"type": "object", "additionalProperties": false, "required": ["architecture", "topology", "configuration", "parameter_count", "topology_audit"], "properties": {"architecture": {"const": "gcn"}, "topology": {"enum": ["real", "no_edge", "shuffled"]}, "configuration": {"type": "object"}, "parameter_count": {"type": "integer", "minimum": 1}, "topology_audit": {"type": "object"}}},
+    "training": {"type": "object", "additionalProperties": false, "required": ["seed", "loss", "positive_weight", "maximum_epochs", "minimum_diagnostic_epochs", "early_stopping_patience", "stopped_epoch", "best_epoch", "selection_metric", "training_seconds"], "properties": {"seed": {"enum": [13, 29, 42, 71, 101]}, "loss": {"const": "weighted_bce"}, "positive_weight": {"type": "number", "exclusiveMinimum": 0}, "maximum_epochs": {"const": 200}, "minimum_diagnostic_epochs": {"const": 100}, "early_stopping_patience": {"const": 20}, "stopped_epoch": {"type": "integer", "minimum": 1, "maximum": 200}, "best_epoch": {"type": "integer", "minimum": 1, "maximum": 200}, "selection_metric": {"const": "validation_average_precision"}, "training_seconds": {"type": "number", "minimum": 0}}},
+    "selection": {"type": "object", "additionalProperties": false, "required": ["best_validation_average_precision", "threshold", "checkpoint_restore_maximum_score_delta", "test_labels_used"], "properties": {"best_validation_average_precision": {"type": "number", "minimum": 0, "maximum": 1}, "threshold": {"type": "object"}, "checkpoint_restore_maximum_score_delta": {"type": "number", "minimum": 0}, "test_labels_used": {"const": false}}},
+    "metrics": {"type": "object", "additionalProperties": false, "required": ["validation"], "properties": {"validation": {"type": "object"}}},
+    "runtime": {"type": "object", "additionalProperties": false, "required": ["requested_device", "resolved_device", "torch_version", "cuda_runtime"], "properties": {"requested_device": {"type": "string"}, "resolved_device": {"type": "string"}, "torch_version": {"type": "string"}, "cuda_runtime": {"type": ["string", "null"]}}},
+    "artifacts": {"type": "object", "additionalProperties": false, "required": ["checkpoint", "validation_predictions", "learning_curve"], "properties": {"checkpoint": {"$ref": "#/$defs/file"}, "validation_predictions": {"$ref": "#/$defs/file"}, "learning_curve": {"$ref": "#/$defs/file"}}},
+    "provenance": {"type": "object", "additionalProperties": false, "required": ["protocol_id", "source_files", "preprocessing", "started_at", "ended_at", "python", "numpy", "determinism"], "properties": {"protocol_id": {"const": "phase25h_elliptic_retrospective_v2"}, "source_files": {"type": "object", "minProperties": 3, "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}, "preprocessing": {"type": "object"}, "started_at": {"type": "string", "format": "date-time"}, "ended_at": {"type": "string", "format": "date-time"}, "python": {"type": "string"}, "numpy": {"type": "string"}, "determinism": {"type": "object"}}},
+    "test_partition_accessed": {"const": false},
+    "failure_state": {"type": "null"}
+  },
+  "$defs": {
+    "file": {"type": "object", "additionalProperties": false, "required": ["path", "sha256", "bytes"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "bytes": {"type": "integer", "minimum": 1}}},
+    "scope": {"type": "object", "additionalProperties": false, "required": ["cutoff_inclusive", "node_count", "edge_count", "fingerprint"], "properties": {"cutoff_inclusive": {"type": "integer", "minimum": 1, "maximum": 41}, "node_count": {"type": "integer", "minimum": 1}, "edge_count": {"type": "integer", "minimum": 0}, "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}}
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25_overnight_experiment/1.0.0",
+  "title": "Phase 25 Overnight Development Experiment",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "phase",
+    "experiment_id",
+    "identity",
+    "status",
+    "configuration_fingerprint",
+    "dataset",
+    "split",
+    "model",
+    "training",
+    "selection",
+    "gpu",
+    "artifacts",
+    "provenance",
+    "test_partition_accessed"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25_OVERNIGHT"},
+    "experiment_id": {"type": "string", "pattern": "^phase25o-"},
+    "identity": {
+      "type": "object",
+      "required": ["comparison", "variant", "loss", "seed"],
+      "properties": {
+        "comparison": {"enum": ["motif_ablation", "rare_benchmark"]},
+        "variant": {"enum": ["full", "without_relation", "without_motif", "temporal_only", "without_auxiliary_losses"]},
+        "loss": {"enum": ["bce", "inverse_frequency_bce", "cetra_rare"]},
+        "seed": {"enum": [13, 29, 42, 71, 101]}
+      }
+    },
+    "status": {"enum": ["SUCCEEDED", "PARTIAL", "FAILED"]},
+    "configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "dataset": {"type": "object", "required": ["dataset_id", "prepared_checksum"]},
+    "split": {
+      "type": "object",
+      "required": ["split_id", "split_fingerprint", "split_checksum", "test_partition_loaded"],
+      "properties": {
+        "test_partition_loaded": {"const": false},
+        "test_labels_used": {"const": false}
+      }
+    },
+    "model": {"type": "object", "required": ["name", "variant", "configuration"]},
+    "training": {
+      "type": "object",
+      "required": [
+        "seed",
+        "loss",
+        "maximum_epochs",
+        "minimum_diagnostic_epochs",
+        "early_stopping_patience",
+        "minimum_meaningful_improvement",
+        "stopped_epoch",
+        "selection_metric",
+        "training_seconds",
+        "resume_count",
+        "continuation_mode"
+      ],
+      "properties": {
+        "maximum_epochs": {"type": "integer", "minimum": 1, "maximum": 2000},
+        "selection_metric": {"const": "validation_average_precision"},
+        "training_seconds": {"type": "number", "minimum": 0},
+        "resume_count": {"type": "integer", "minimum": 0},
+        "continuation_mode": {"enum": ["fresh_versioned_run", "exact_overnight_checkpoint_resume"]}
+      }
+    },
+    "selection": {
+      "type": "object",
+      "required": ["best_validation_average_precision", "best_epoch", "test_labels_used"],
+      "properties": {"test_labels_used": {"const": false}}
+    },
+    "gpu": {
+      "type": "object",
+      "required": ["requested", "resolved", "monitor"],
+      "properties": {
+        "requested": {"const": "cuda"},
+        "resolved": {"const": "cuda:0"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["latest_checkpoint", "learning_curve", "gpu_samples"]
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source_phase25c_experiment_id", "source_phase25c_record_sha256"]
+    },
+    "test_partition_accessed": {"const": false}
+  }
+}

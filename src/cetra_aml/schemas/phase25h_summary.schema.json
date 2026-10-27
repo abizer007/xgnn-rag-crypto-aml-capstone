@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_summary.schema.json",
+  "title": "Phase 25H aggregate and hypothesis evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "protocol_id", "protocol_sha256", "status", "run_count", "aggregates", "hypotheses", "historical_test_exposure", "synthetic", "test_partition_accessed", "generated_at"],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "status": {"enum": ["COMPLETED_FROZEN_RETROSPECTIVE_ASSESSMENT", "COMPLETED_SYNTHETIC_REHEARSAL"]},
+    "run_count": {"type": "integer", "minimum": 1},
+    "aggregates": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "object"}},
+    "hypotheses": {"type": "object", "additionalProperties": false, "required": ["H1", "H2", "H3", "H4"], "properties": {"H1": {"$ref": "#/$defs/hypothesis"}, "H2": {"$ref": "#/$defs/hypothesis"}, "H3": {"$ref": "#/$defs/hypothesis"}, "H4": {"$ref": "#/$defs/hypothesis"}}},
+    "historical_test_exposure": {"const": true},
+    "synthetic": {"type": "boolean"},
+    "test_partition_accessed": {"type": "boolean"},
+    "generated_at": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"hypothesis": {"type": "object", "required": ["status", "evidence"], "properties": {"status": {"enum": ["SUPPORTED_IN_RETROSPECTIVE_ASSESSMENT", "PARTIALLY_SUPPORTED", "NOT_SUPPORTED", "DIRECTION_REVERSED", "INCONCLUSIVE", "NOT_EXECUTED"]}, "evidence": {"type": "object"}}}}
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_25D",
+  "artifact_type": "quality_gate_closure",
+  "status": "PASS_WITH_HISTORICAL_PHASE20_RECEIPT_MISMATCH",
+  "generated_at": "2026-10-25T03:08:50.6105240Z",
+  "test_partition_accessed": false,
+  "evidence_classification": "exploratory_development_only",
+  "payload": {
+    "authorized_scope": "MECHANICAL_DASHBOARD_FORMAT_IMPORT_SORT_AND_UNUSED_VARIABLE_CLOSURE_PLUS_PHASE25D_STATUS_SIDECAR",
+    "preexisting_dirty_worktree_preserved": true,
+    "files": [
+      {
+        "path": "src/cetra_aml/dashboard/app.py",
+        "before_sha256": "382dd02ced36eda07f52c932a0c2a3860bdb20312407f02f55958c8f8cb6f37e",
+        "after_sha256": "46fbc311e028ff2b75b8a7f07d1050050a17136333542bb67a3d789217ac1407",
+        "after_bytes": 29121,
+        "phase25d_behavior_change": "READ_ONLY_SCIENTIFIC_STATUS_EXPANDER"
+      },
+      {
+        "path": "src/cetra_aml/dashboard/settings.py",
+        "before_sha256": "5856c41a974bd93c6f36ac04696ded86675ff64880f2841e7ae2946fce5c58ea",
+        "after_sha256": "93bbf55f4af65673f54fe1c364fadf57fe05e77f881da9b53ab4294e4787603f",
+        "after_bytes": 1427,
+        "phase25d_behavior_change": null
+      },
+      {
+        "path": "src/cetra_aml/dashboard/export.py",
+        "before_sha256": "631ac5343d83fe4fd18a2a668b4307ebbbcbb03c9f28639f9570556cb297cb76",
+        "after_sha256": "02e0646a4f3ac34a6ab84d66f6f9a7093247ad093cadd02eb50bf4029d17cc53",
+        "after_bytes": 4931,
+        "phase25d_behavior_change": null
+      },
+      {
+        "path": "tests/test_phase20_app.py",
+        "before_sha256": "4c010f48a54e81009edb387a9dc57de1707c85d36bc53a9e1a2b0a22070b17c0",
+        "after_sha256": "cbed574600ea870f77ed3b131e2c049dfc386320e083e194c79c4e7af6f39849",
+        "after_bytes": 8811,
+        "phase25d_behavior_change": null
+      }
+    ],
+    "checks": [
+      {
+        "command": ".venv/Scripts/python.exe -m ruff format --check .",
+        "result": "PASS_667_FILES"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m ruff check .",
+        "result": "PASS"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m mypy src",
+        "result": "PASS_189_SOURCE_FILES"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest",
+        "result": "PASS_751_PASSED_5_SKIPPED_3_WARNINGS"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_phase20_app.py tests/test_dashboard_productization.py tests/test_phase25d.py -q",
+        "result": "PASS_7_PASSED_3_SKIPPED_OPTIONAL_PLOTLY_UNAVAILABLE"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_phase25_overnight.py -q",
+        "result": "PASS_6_PASSED_AFTER_FULL_SUITE"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -m pytest tests/test_smoke_graph.py -q",
+        "result": "PASS_3_PASSED"
+      },
+      {
+        "command": "scripts/validate_master_plan.py; scripts/validate_dataset_registry.py; scripts/validate_evidence_matrix.py",
+        "result": "PASS_ALL_THREE_REGISTRIES"
+      },
+      {
+        "command": "scripts/validate_phase15.py --real-local",
+        "result": "PASS_READY_48_QUERIES_228_METHOD_RUNS"
+      },
+      {
+        "command": "scripts/validate_phase25_overnight.py --require-cuda --require-smoke",
+        "result": "PASS_22_ELIGIBLE_6_SUCCESSFUL_108_PRESERVED_GPU_SMOKE_PASS"
+      },
+      {
+        "command": "scripts/validate_phase25a.py --real-local",
+        "result": "PASS_2_RUNS"
+      },
+      {
+        "command": "scripts/validate_phase25b.py --real-local --require-complete",
+        "result": "PASS_25_IDENTITIES_24_NEW_RUNS"
+      },
+      {
+        "command": "scripts/validate_phase25c.py --require-complete",
+        "result": "PASS_50_SUCCESSFUL_RECORDS"
+      },
+      {
+        "command": "scripts/validate_phase25d.py",
+        "result": "PASS_9_PRIMARY_RECORDS_510_PRESERVED_ENTRIES_20_EXPLANATION_CASES"
+      },
+      {
+        "command": "git diff --check",
+        "result": "PASS_WITH_CRLF_CONVERSION_WARNINGS_ONLY"
+      }
+    ],
+    "historical_phase20_validator": {
+      "command": "scripts/validate_phase20.py",
+      "result": "EXPECTED_FAIL_DASHBOARD_IMPLEMENTATION_CHANGED:.streamlit/config.toml",
+      "interpretation": "The frozen Phase 20 receipt correctly detects a pre-existing changed dashboard workspace. Historical evidence was not rewritten; Phase 25D is validated by its sidecar schema, adapter tests, full regression suite, and Phase 25D validator."
+    },
+    "post_full_suite_changes": {
+      "scope": "OVERNIGHT_PRESERVATION_AND_IDENTITY_FIX; ORPHAN_PROGRESS_RECONCILIATION; GRAPH_METRIC_AGGREGATION",
+      "verified_by": [
+        "ruff_format_check",
+        "ruff_lint",
+        "strict_mypy_targeted",
+        "tests/test_phase25_overnight.py",
+        "tests/test_phase25d.py",
+        "scripts/validate_phase25_overnight.py --require-cuda --require-smoke",
+        "scripts/validate_phase25d.py"
+      ]
+    }
+  },
+  "limitations": [
+    "The Phase 20 validator remains bound to its historical implementation hashes and is intentionally not rebaselined.",
+    "Optional Streamlit UI tests requiring Plotly were skipped because Plotly is not installed in the active environment.",
+    "All Phase 25D model results remain exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels were loaded."
+  ]
+}

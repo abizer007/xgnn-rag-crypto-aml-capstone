@@ -1,0 +1,49 @@
+schema_version: "1.0.0"
+phase: PHASE_25B
+scientific_budget: shared_phase25_25_hour_cap
+gpu_queue_policy: single_exclusive_process
+primary_metric: validation_average_precision
+target_seeds: [13, 29, 42, 71, 101]
+test_partition_access: forbidden
+experiments:
+  - queue_id: P25B-B1
+    title: Elliptic GCN matched convergence and loss comparison
+    status: SUCCEEDED
+    model: gcn
+    topology: real
+    losses: [bce, weighted_bce, effective_number_bce]
+    seeds: [13, 29, 42, 71, 101]
+    reusable_evidence: P25A-CANONICAL-REPLAY-S13
+    config: configs/models/phase25b/gcn_convergence_and_topology.yaml
+    evidence: evaluation_registry/phase25b/benchmark_summary.json
+  - queue_id: P25B-B2
+    title: Elliptic GCN literal topology falsification
+    status: SUCCEEDED
+    model: gcn
+    loss: weighted_bce
+    topologies: [real, no_edge, shuffled]
+    seeds: [13, 29, 42, 71, 101]
+    config: configs/models/phase25b/gcn_convergence_and_topology.yaml
+    evidence: evaluation_registry/phase25b/benchmark_summary.json
+  - queue_id: P25B-B3
+    title: Native AMLSim CETRA-MoTIF inactive-channel rehabilitation
+    status: IMPLEMENTED_AND_VERIFIED
+    implementation: src/cetra_aml/models/cetra_motif.py
+    test: tests/test_phase25b.py
+    cuda_smoke: evaluation_registry/phase25b/motif_cuda_smoke.json
+    legacy_evidence: evaluation_registry/phase25b/legacy_motif_evidence_limitations.yaml
+  - queue_id: P25B-B4-MOTIF
+    title: Corrected native CETRA-MoTIF matched convergence protocol
+    status: PROTOCOL_PREPARED_ADAPTER_PENDING
+    config: configs/models/phase25b/motif_convergence_protocol.yaml
+    dependency: native_amlsim_phase25_gpu_adapter
+  - queue_id: P25B-B4-RARE
+    title: CETRA-RARE matched loss protocol
+    status: PROTOCOL_PREPARED_EXECUTION_DEFERRED
+    config: configs/models/phase25b/rare_matched_loss_protocol.yaml
+    dependency: corrected_native_motif_baseline
+  - queue_id: P25B-GUARD
+    title: CETRA-GUARD minimum subsequent verification
+    status: DEFERRED_PHASE25C_OR_LATER
+    minimum_required_comparison: matched_feature_expert_real_no_edge_shuffled_with_curves
+

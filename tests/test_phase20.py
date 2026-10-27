@@ -171,6 +171,10 @@ class Recorder:
     def __getattr__(self, name: str) -> Any:
         def record(*args: Any, **kwargs: Any) -> Any:
             self.values.extend(str(a) for a in args)
+            if name == "columns":
+                return [self] * (args[0] if isinstance(args[0], int) else len(args[0]))
+            if name == "selectbox":
+                return args[1][0]
             return self
 
         return record
@@ -293,7 +297,7 @@ def test_feedback_failed_publish_preserves_existing(
     def fail(*args: Any, **kwargs: Any) -> None:
         raise OSError("fixture publication failure")
 
-    monkeypatch.setattr(os, "link", fail)
+    monkeypatch.setattr(os, "replace", fail)
     with pytest.raises(OSError):
         append_event(tmp_path, view, "CASE_OPENED")
     assert len(history(tmp_path, view)) == 1

@@ -1,0 +1,58 @@
+{
+  "artifact_type": "phase25e_verification",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T08:15:00.078840+00:00",
+  "limitations": [
+    "The five matched extended CETRA-RARE runs have not completed.",
+    "Human retrieval qrels and genuine generated reports remain unavailable.",
+    "Historical test exposure and unresolved dataset rights preclude confirmatory claims."
+  ],
+  "payload": {
+    "gates": {
+      "E-GATE-01": "PASS_PRESERVED_BY_PHASE25D_MANIFEST",
+      "E-GATE-02": "PASS",
+      "E-GATE-03": "PASS_FIVE_RUN_QUEUE_AND_CUDA_RESUME_SMOKE",
+      "E-GATE-04": "PENDING_FIVE_MATCHED_RUNS",
+      "E-GATE-05": "PASS_CORRECTED_CLAIM",
+      "E-GATE-06": "PASS_BOUNDED_ARCHITECTURE_SPECIFIC",
+      "E-GATE-07": "PASS_DESCRIPTIVE_NON_CAUSAL",
+      "E-GATE-08": "PASS_WITH_MINORITY_AND_TIE_DIAGNOSTICS",
+      "E-GATE-09": "PASS_CORRECTED_CLAIM",
+      "E-GATE-10": "BLOCKED_NO_COMPLETE_HUMAN_QRELS",
+      "E-GATE-11": "BLOCKED_ZERO_GENUINE_REPORTS",
+      "E-GATE-12": "PASS_NO_CROSS_DATASET_CASE_BINDING",
+      "E-GATE-13": "PASS_VERIFIED_EVIDENCE_ONLY",
+      "E-GATE-14": "PASS_SOURCE_FINGERPRINTED",
+      "E-GATE-15": "PASS_WITH_EXTERNAL_ARTIFACT_LIMITS",
+      "E-GATE-16": "PASS",
+      "E-GATE-17": "PASS_WITH_EXPECTED_HISTORICAL_PHASE20_MISMATCH",
+      "E-GATE-18": "PASS",
+      "E-GATE-19": "PASS_CONDITIONAL_RESEARCH_MANUSCRIPT_READY"
+    },
+    "genuine_reports": 0,
+    "human_annotation": {
+      "complete_two_annotator_qrels": false,
+      "judgments_used_for_metrics": 0
+    },
+    "manuscript_sha256": "fa006f0a8488149815ce1e3f88a20dca620f5ce7720715ad34aa88d927848f95",
+    "matched_extended_rare": {
+      "completed_count": 0,
+      "conclusion": "INCONCLUSIVE_PENDING_FIVE_MATCHED_RUNS",
+      "cuda_smoke": "PASS",
+      "queue_count": 5
+    },
+    "publication_claim_count": 8,
+    "publication_output_count": 5,
+    "quality_gate_check_count": 19
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25e/claim_to_evidence.json": "2dc449a4aedcdfef9b52c479e59df168f9a66953a2f2aab5f7eb0c68dfe8b0e2",
+    "evaluation_registry/phase25e/extended_rare/preflight.json": "34c7a725957ccc0dd32b0e49b5d59d19d5224241c7b78f2e175d8adc6ddbc01c",
+    "evaluation_registry/phase25e/publication_manifest.json": "1baf1c8eace02ccb098602f57e1a559e20a448b4216fff71b7c2e571cf6201bd",
+    "paper/manuscript.md": "fa006f0a8488149815ce1e3f88a20dca620f5ce7720715ad34aa88d927848f95"
+  },
+  "status": "PASS_WITH_DISCLOSED_EXTERNAL_BLOCKERS",
+  "test_partition_accessed": false
+}

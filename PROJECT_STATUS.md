@@ -2,41 +2,56 @@
 
 ## Current checkpoint
 
-**Phase 21 — `EVAL-PATH-2 — PARTIAL_PREDICTIVE_EVALUATION_COMPUTE_OR_DATA_BLOCKED`**
+**Phase 25H post-assessment verification complete; publication package requires human review.**
 
-Phase 21 replayed 46 checksum-verified prediction/checkpoint pairs, completed seven five-seed studies (28 new fits plus seven reused seed-42 runs), performed five paired statistical comparisons, and evaluated six missing-measurement robustness cells. Full scientific readiness is **false**. P160 and P161 remain dependency-blocked, and no Phase 22 execution is authorized.
+The final focused Elliptic assessment contains 31 frozen runs over seven model families, 8,841 labeled transactions, 408 illicit positives, and native steps 42–49. Independent recomputation from preserved predictions passed with zero unverified calculations.
 
-Authoritative detail: [Phase 21 report](docs/phase_21_report.md) · [verification](evaluation_registry/phase21_verification.json)
+Permanent classification: `FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE`.
 
-## Ledger coverage
+The strongest pooled assessment AP is HGB at 0.536940. Real-edge GCN is below no-edge GCN by 0.130358 AP but above the registered shuffled-edge GCN by 0.213953 AP. Real-edge GraphSAGE is above no-edge GraphSAGE by 0.014068 AP, reversing its development direction.
 
-The source of truth is [`planning/master_work_breakdown.yaml`](planning/master_work_breakdown.yaml), with the generated view in [`docs/master_execution_plan.md`](docs/master_execution_plan.md).
+Authoritative detail: [research results](docs/research/RESEARCH_RESULTS.md), [post-assessment verification](docs/phase25/phase25h_post_assessment_verification.md), and [publication readiness](publication/phase25h/publication_readiness.md).
+
+## Canonical P001–P200 coverage
+
+The immutable source is [`planning/master_work_breakdown.yaml`](planning/master_work_breakdown.yaml); [`docs/master_execution_plan.md`](docs/master_execution_plan.md) is generated from it.
 
 | Status | Count |
 |---|---:|
-| `complete` | 99 |
+| `complete` | 117 |
 | `PARTIAL` | 4 |
-| `partial` | 44 |
-| `planned` | 53 |
+| `partial` | 58 |
+| `planned` | 21 |
 | **Total** | **200** |
 
-P151–P153 and P166–P168 have completed evidence. P154–P165 contain partial or dependency-limited lanes. P160 requires a frozen human relevance set and canonical retriever; P161 requires real generated reports and human quality assessment. P169–P200 remain unexecuted.
+Phase 25 is a later corrective/publication program outside the original 200-task numbering. It does not rewrite historical task states.
 
-## Evidence and limitations
+## Component status
 
-- AP is the primary predictive metric; ROC-AUC, minority metrics, MCC, Brier, ECE, prevalence, and positive counts are recorded where defined.
-- New neural five-seed results combine historical CPU seed-42 execution with new CUDA runs, so the dispersion is not pure seed uncertainty.
-- Inductive, transfer, Bitcoin-to-Ethereum, full-pipeline latency, human usefulness, demographic fairness, and complete RAG/report evaluation are unavailable or not scientifically evaluable.
-- Historical test exposure precedes Phase 21; the results are not a pristine confirmatory claim.
-- Dataset rights, source conflicts, feature semantics, and local-data licensing remain explicit registry issues.
-- Research scores and explanations are not legal, sanctions, ownership, or criminal-conduct determinations.
+- Dataset registry: 11 sources with explicit access, licence, preparation, and evidence states.
+- CETRA-MoTIF: corrected five-seed synthetic development evidence complete.
+- CETRA-RARE: original matched study complete; extended comparison inconclusive.
+- CETRA-GUARD: implemented candidate; superiority unsupported.
+- Elliptic final study: frozen retrospective assessment complete and independently verified.
+- Explainability: feature evidence plus bounded graph sensitivity; semantic/causal claims unsupported.
+- Retrieval: infrastructure and provenance complete; human relevance evaluation incomplete.
+- Generated reports: zero real outputs; semantic grounding evaluation blocked.
+- Dashboard: local research interface implemented; scientific-status integration partial and operational validation incomplete.
+- Technical manuscript: compiled; author/venue/submission review required.
 
-## Repository and phase report
+## Publication and privacy boundary
 
-The repository contains the contracts, registries, validators, phase artifacts, model/evaluation code, knowledge-corpus and retrieval infrastructure, grounded-report contracts, dashboard infrastructure, and Phase 21 evaluation records accumulated through this checkpoint. Phase reports are historical handoffs; the root status and Phase 21 report define the current state.
+Public source, tests, schemas, aggregate evidence, figures, manuscript source/PDF, report source, and presentation source are suitable for release. Raw datasets, checkpoints, private predictions, vector indexes, raw authorization records, student-ID/signature documents, third-party source PDFs, caches, and duplicate archives remain excluded.
 
-See the [documentation hub](docs/README.md), [results summary](docs/results_summary.md), [reproducibility guide](docs/reproducibility.md), and [source audit](research_registry/source_audit.yaml).
+## Scientific limitations
 
-## Phase 1 contract boundary
+- Historical test exposure is permanent.
+- One graph, one retrospective interval, and five neural seeds limit inference.
+- Low-support time steps are unstable.
+- The shuffled topology control is imperfect.
+- Results across incompatible prediction units are not pooled.
+- No causal, calibrated, operational-deployment, universal-GNN, or legal-determination claim is supported.
 
-Phase 1 defined contracts and registries only. The repository now contains later-phase research infrastructure and evidence, but no claim should be inferred beyond the artifact-backed status recorded in the ledger and phase reports. In particular, absent or blocked evidence must remain absent or blocked; this repository does not silently promote planned work to completed science.
+## Historical Phase 1 boundary
+
+Phase 1 implemented contracts only: no real data integration, training, retrieval index, generated report, or dashboard. Later phases added those implementation paths and evidence; they do not retroactively change the Phase 1 completion claim.

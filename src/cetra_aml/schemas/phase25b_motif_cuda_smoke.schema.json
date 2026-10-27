@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25b_motif_cuda_smoke/1.0.0",
+  "title": "Phase 25B MoTIF CUDA Engineering Smoke",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "status",
+    "scientific_result",
+    "device",
+    "torch",
+    "source_sha256",
+    "variants",
+    "test_partition_accessed"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25B"},
+    "status": {"const": "PASS"},
+    "scientific_result": {"const": false},
+    "device": {
+      "type": "object",
+      "required": ["requested", "resolved", "name", "peak_allocated_mib"],
+      "properties": {
+        "requested": {"const": "cuda"},
+        "resolved": {"const": "cuda:0"},
+        "name": {"type": "string", "minLength": 1},
+        "peak_allocated_mib": {"type": "number", "minimum": 0}
+      }
+    },
+    "torch": {"type": "object"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "variants": {"type": "array", "minItems": 5, "maxItems": 5},
+    "test_partition_accessed": {"const": false}
+  }
+}

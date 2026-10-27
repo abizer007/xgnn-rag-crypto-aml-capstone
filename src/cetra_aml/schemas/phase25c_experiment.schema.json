@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25c_experiment/1.0.0",
+  "title": "Phase 25C Scientific Experiment",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "phase",
+    "experiment_kind",
+    "experiment_id",
+    "status",
+    "configuration_fingerprint",
+    "git_revision",
+    "dataset",
+    "split",
+    "model",
+    "training",
+    "selection",
+    "metrics",
+    "gpu",
+    "artifacts",
+    "provenance",
+    "test_partition_accessed"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25C"},
+    "experiment_kind": {
+      "enum": ["native_motif", "elliptic_graph_control"]
+    },
+    "experiment_id": {"type": "string", "pattern": "^phase25c-"},
+    "status": {"const": "SUCCEEDED"},
+    "configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "git_revision": {"type": "string", "minLength": 1},
+    "dataset": {
+      "type": "object",
+      "required": ["dataset_id", "prepared_checksum"]
+    },
+    "split": {
+      "type": "object",
+      "required": ["split_id", "split_fingerprint", "split_checksum", "test_partition_loaded"],
+      "properties": {
+        "test_partition_loaded": {"const": false}
+      }
+    },
+    "model": {"type": "object", "required": ["name", "configuration"]},
+    "training": {
+      "type": "object",
+      "required": [
+        "seed",
+        "loss",
+        "maximum_epochs",
+        "minimum_diagnostic_epochs",
+        "early_stopping_patience",
+        "stopped_epoch",
+        "best_epoch",
+        "selection_metric",
+        "training_seconds"
+      ],
+      "properties": {
+        "maximum_epochs": {"const": 200},
+        "selection_metric": {"const": "validation_average_precision"},
+        "training_seconds": {"type": "number", "minimum": 0}
+      }
+    },
+    "selection": {
+      "type": "object",
+      "required": ["best_validation_average_precision", "threshold", "test_labels_used"],
+      "properties": {"test_labels_used": {"const": false}}
+    },
+    "metrics": {"type": "object"},
+    "gpu": {
+      "type": "object",
+      "required": ["requested", "resolved", "monitor"],
+      "properties": {
+        "requested": {"const": "cuda"},
+        "resolved": {"const": "cuda:0"}
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "required": ["checkpoint", "validation_predictions", "learning_curve", "gpu_samples"]
+    },
+    "provenance": {"type": "object"},
+    "test_partition_accessed": {"const": false}
+  }
+}
+

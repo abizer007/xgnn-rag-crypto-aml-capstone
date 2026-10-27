@@ -26,6 +26,11 @@ def main() -> int:
     mode.add_argument("--real-local", action="store_true")
     parser.add_argument("--validate", "--validate-only", action="store_true", dest="validate")
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument(
+        "--serve",
+        action="store_true",
+        help="Explicitly launch the local console (also the default unless --validate).",
+    )
     parser.add_argument("--headless", action="store_true")
     parser.add_argument("--port", type=int, default=8501)
     parser.add_argument("--data-root", type=Path)
@@ -64,6 +69,7 @@ def main() -> int:
         "--browser.gatherUsageStats=false",
         "--server.fileWatcherType=none",
     ]
+    print(f"Local console: http://127.0.0.1:{args.port}", flush=True)
     if args.smoke:
         # Refuse an occupied port so a different server cannot satisfy our probe.
         import socket

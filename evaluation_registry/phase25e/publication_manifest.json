@@ -1,0 +1,83 @@
+{
+  "artifact_type": "publication_manifest",
+  "inputs": {
+    "evaluation_registry/phase25b/benchmark_summary.json": {
+      "bytes": 30356,
+      "sha256": "ef741d38dcb5133191cb1d8eb2e577b52a4c4b79d7da967f997d30236c8962b1"
+    },
+    "evaluation_registry/phase25c/benchmark_summary.json": {
+      "bytes": 84073,
+      "sha256": "6337f7a886762db16f303581ed82d8d3c88d76dedb5bb57ce1e2097f6355bb96"
+    },
+    "evaluation_registry/phase25d/calibration_and_decisions.json": {
+      "bytes": 73650,
+      "sha256": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11"
+    },
+    "evaluation_registry/phase25d/extended_training_comparison.json": {
+      "bytes": 11844,
+      "sha256": "aea19fd2d9c7ab8d4c993755d662fead79d5e38e624605589335ad062cf6fd5d"
+    },
+    "evaluation_registry/phase25d/graph_explainability.json": {
+      "bytes": 99885,
+      "sha256": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96"
+    },
+    "evaluation_registry/phase25d/model_selection.json": {
+      "bytes": 4012,
+      "sha256": "397fbe8c2745559bbaa3e7d99d8d4a8e4ecdd91be5037cafab9540e597f5d289"
+    },
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": {
+      "bytes": 3081,
+      "sha256": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+    },
+    "evaluation_registry/phase25e/explainability_evidence.json": {
+      "bytes": 3571,
+      "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+    },
+    "evaluation_registry/phase25e/extended_rare/preflight.json": {
+      "bytes": 7932,
+      "sha256": "34c7a725957ccc0dd32b0e49b5d59d19d5224241c7b78f2e175d8adc6ddbc01c"
+    },
+    "evaluation_registry/phase25e/extended_rare/summary.json": {
+      "bytes": 803,
+      "sha256": "944e2e9dc6b71a9afdc7028c4f94e415239fef3c78603355bd834f1b91d19b25"
+    },
+    "evaluation_registry/phase25e/operational_validity.json": {
+      "bytes": 19427,
+      "sha256": "9d16cee975256752881ed80b76634ad1f1340a90c2e19aff0f047ad72ceb27f5"
+    },
+    "evaluation_registry/phase25e/retrieval_and_grounding.json": {
+      "bytes": 4316,
+      "sha256": "caf7de96bd2132779ff86bbbc644db09fdc0da18a5d3628cf6aab5753f5abf64"
+    }
+  },
+  "limitations": [
+    "Figures summarize registered validation/development evidence only.",
+    "Values from distinct datasets or prediction units are not pooled.",
+    "No pending experiment, human judgment, or generated report is imputed."
+  ],
+  "outputs": {
+    "evaluation_registry/phase25e/claim_to_evidence.json": {
+      "bytes": 12532,
+      "sha256": "2dc449a4aedcdfef9b52c479e59df168f9a66953a2f2aab5f7eb0c68dfe8b0e2"
+    },
+    "publication/phase25e/figures/amlsim_loss_comparison.svg": {
+      "bytes": 1820,
+      "sha256": "2ff74826f75b98d23c68c2418f9f5843f90e3f3aff7f0cc6d1af41b16c7132ad"
+    },
+    "publication/phase25e/figures/elliptic_model_families.svg": {
+      "bytes": 1997,
+      "sha256": "1dd025fcded3824d14d062819db20e4139d389f6b24beff47ee980a60b7130fe"
+    },
+    "publication/phase25e/figures/explanation_fidelity.svg": {
+      "bytes": 1501,
+      "sha256": "2cc162d08eff96e622c39a862cfc0719f7db55f1c667096467787e75482c4934"
+    },
+    "publication/phase25e/tables/dataset_specific_results.md": {
+      "bytes": 1792,
+      "sha256": "0d6ef6a5cbe6ec6e002c09ea0877b5bfc33c3775911cba189dc316d42323aaff"
+    }
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "test_partition_accessed": false
+}

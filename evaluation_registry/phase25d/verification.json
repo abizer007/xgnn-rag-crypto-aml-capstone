@@ -1,0 +1,23 @@
+{
+  "artifact_type": "verification",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T08:06:38.861473+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "calibration_artifact_count": 5,
+    "failed_hash_count": 0,
+    "graph_explanation_case_count": 20,
+    "preservation_entry_count": 510,
+    "test_partition_accessed": false,
+    "validated_record_count": 10
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "test_partition_accessed": false
+}

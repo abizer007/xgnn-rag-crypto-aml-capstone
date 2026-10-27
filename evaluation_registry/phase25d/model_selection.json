@@ -1,0 +1,81 @@
+{
+  "artifact_type": "model_selection",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:31.222542+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "independent_test_confirmation": false,
+    "models_unsuitable_for_operational_deployment": [
+      "all Phase 25A-25D validation-selected models",
+      "all AMLSim models because the benchmark is synthetic",
+      "all Elliptic models because the test partition remains locked and historically exposed"
+    ],
+    "roles": {
+      "best_validated_cetra_motif_configuration": {
+        "convergence": "FIVE_OF_FIVE_PATIENCE_STOPPED",
+        "identity": "phase25o full CETRA-MoTIF inverse_frequency_bce five-seed family",
+        "mean_validation_average_precision": 0.7119520045378221,
+        "sample_sd": 0.055573265325200696,
+        "selection_status": "EXTENDED_VALIDATION_EVIDENCE"
+      },
+      "best_validated_feature_only_predictor": {
+        "identity": "phase25c Elliptic feature_mlp five-seed family",
+        "mean_validation_average_precision": 0.9091897223636511,
+        "reason": "Stable feature-only ranking and lower cost; no graph dependence claimed.",
+        "selection_status": "VALIDATION_ONLY_FAMILY_NOT_DEPLOYMENT_MODEL"
+      },
+      "best_validated_graph_dependent_predictor": {
+        "identity": "phase25c Elliptic GraphSAGE real five-seed family",
+        "mean_validation_average_precision": 0.8347903294119579,
+        "reason": "Genuine inter-node aggregation, but worse than feature-only/no-edge controls.",
+        "selection_status": "VALIDATION_ONLY_GRAPH_FAMILY"
+      },
+      "best_validated_imbalance_aware_configuration": {
+        "extended_baseline_comparison": "INCONCLUSIVE_DUE_TO_NO_MATCHED_EXTENDED_CETRA_RARE_RUNS",
+        "identity": "phase25c CETRA-RARE five-seed family",
+        "mean_validation_average_precision": 0.7270437503668081,
+        "selection_status": "RANKING_PROMISING_CALIBRATION_REQUIRED_EXTENDED_MATCH_INCOMPLETE"
+      },
+      "calibration_candidate": {
+        "evaluation_status": "PASS_DEVELOPMENT_ONLY",
+        "identity": "phase25c CETRA-RARE five-seed stored validation predictions",
+        "policy": "RANKING_SUPPORTS_ALERT_PRIORITIZATION_BUT_RAW_PROBABILITIES_ARE_NOT_OPERATIONALLY_RELIABLE; USE_ONLY_FROZEN_CALIBRATED_AND_CAPACITY_POLICIES_WITH_HUMAN_REVIEW"
+      },
+      "feature_explanation_model": {
+        "identity": "phase9a frozen Ethereum HGB",
+        "limitation": "Different dataset/task from Phase 25C GraphSAGE and CETRA-RARE.",
+        "method": "TreeSHAP",
+        "selection_status": "EXISTING_REAL_FEATURE_EXPLANATION_EVIDENCE"
+      },
+      "graph_explanation_explainee": {
+        "checkpoint": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+          "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+        },
+        "identity": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+        "reason": "Explicit Phase 25C handoff identity, verified real edges, reproducible inference, and bounded causal receptive field.",
+        "validation_average_precision": 0.8561167275097865
+      }
+    },
+    "selection_policy": [
+      "ranking_quality",
+      "decision_quality",
+      "calibration",
+      "convergence",
+      "stability",
+      "computational_cost",
+      "graph_dependence",
+      "scientific_validity"
+    ],
+    "test_partition_accessed": false
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS_VALIDATION_ONLY",
+  "test_partition_accessed": false
+}

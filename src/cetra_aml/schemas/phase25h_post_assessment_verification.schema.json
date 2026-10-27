@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_post_assessment_verification.schema.json",
+  "title": "Phase 25H post-assessment verification record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "verification_mode",
+    "status",
+    "publication_readiness",
+    "assessment_classification",
+    "protocol_id",
+    "protocol_sha256",
+    "authorization",
+    "execution_manifest",
+    "population",
+    "family_aggregates",
+    "family_mean_average_precision_by_time_step",
+    "paired_comparisons",
+    "temporal_ranking",
+    "development_to_assessment",
+    "run_verifications",
+    "checks",
+    "unverified",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25H_POST_ASSESSMENT"},
+    "verification_mode": {"const": "READ_ONLY_PRESERVED_PREDICTION_RECOMPUTATION_NO_INFERENCE"},
+    "status": {"enum": ["PASS", "FAIL", "UNVERIFIED"]},
+    "publication_readiness": {
+      "enum": [
+        "READY_WITH_MANDATORY_RETROSPECTIVE_QUALIFICATION",
+        "NOT_READY_SCIENTIFIC_VERIFICATION_FAILED"
+      ]
+    },
+    "assessment_classification": {
+      "const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"
+    },
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authorization": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["path", "sha256", "authorized_at", "project_owner_identifier", "scope", "status"]
+    },
+    "execution_manifest": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["path", "sha256", "status", "completed_run_count", "recovery_count", "synthetic", "test_partition_accessed"]
+    },
+    "population": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["evaluated_rows", "positive_count", "positive_prevalence", "native_time_steps", "by_time_step"],
+      "properties": {
+        "evaluated_rows": {"const": 8841},
+        "positive_count": {"const": 408},
+        "positive_prevalence": {"type": "number", "minimum": 0, "maximum": 1},
+        "native_time_steps": {"const": [42, 43, 44, 45, 46, 47, 48, 49]},
+        "by_time_step": {"type": "array", "minItems": 8, "maxItems": 8}
+      }
+    },
+    "family_aggregates": {"type": "object", "minProperties": 7, "maxProperties": 7},
+    "family_mean_average_precision_by_time_step": {"type": "object", "minProperties": 7, "maxProperties": 7},
+    "paired_comparisons": {"type": "array", "minItems": 4, "maxItems": 4},
+    "temporal_ranking": {"type": "object"},
+    "development_to_assessment": {"type": "object", "minProperties": 7, "maxProperties": 7},
+    "run_verifications": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "required": ["experiment_id", "model_key", "seed", "threshold", "prediction_sha256", "record_sha256", "completion_sha256", "status"]
+      }
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 10,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["check_id", "status", "detail"],
+        "properties": {
+          "check_id": {"type": "string", "pattern": "^P25H-POST-[0-9]{3}$"},
+          "status": {"enum": ["PASS", "FAIL", "UNVERIFIED"]},
+          "detail": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "unverified": {"type": "array"},
+    "limitations": {"type": "array", "minItems": 5, "items": {"type": "string", "minLength": 1}}
+  }
+}

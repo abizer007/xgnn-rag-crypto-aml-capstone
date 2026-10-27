@@ -1,0 +1,1128 @@
+{
+  "schema_version": "1.0.0",
+  "source": {
+    "path": "paper/manuscript.md",
+    "sha256": "8e571c402d2fe536945f24a11df83d169d61e0ff894f66dcc50a351b8d8e858f"
+  },
+  "scope": "Every original manuscript line containing numeric tokens; structural numbering distinguished from scientific quantities.",
+  "numeric_line_count": 90,
+  "records": [
+    {
+      "line": 9,
+      "section": "Abstract",
+      "exact_text": "Cryptocurrency transaction graphs make message passing an appealing mechanism for anti-money-laundering (AML) prediction, but topology may help or hurt depending on architecture and temporal conditions. We study this variation on the public Elliptic Bitcoin transaction graph. The frozen protocol fixes a 93-feature source-local view, chronological training steps 1\u201334, development-validation steps 35\u201341, retrospective assessment steps 42\u201349, five matched neural seeds, a deterministic histogram-gradient-boosting (HGB) baseline, and real-edge, literal no-edge, and degree-and-time-controlled shuffled-edge interventions. All 31 checkpoints and thresholds were frozen before authorized assessment.",
+      "numeric_tokens": [
+        "93",
+        "1",
+        "34,",
+        "35",
+        "41,",
+        "42",
+        "49,",
+        "31"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 11,
+      "section": "Abstract",
+      "exact_text": "Performance degrades sharply from development validation to assessment for every family. Pooled assessment average precision (AP) is 0.536940 for HGB, 0.512858 for a feature-only multilayer perceptron (MLP), 0.504007 for real-edge GraphSAGE, 0.502709 for no-edge GCN, 0.489940 for no-edge GraphSAGE, 0.372351 for real-edge GCN, and 0.158399 for shuffled-edge GCN. Real-edge GCN trails no-edge GCN by 0.130358 AP in matched-seed mean, with a negative difference in all five seeds, but exceeds shuffled-edge GCN by 0.213953 AP in all five seeds. In contrast, real-edge GraphSAGE exceeds no-edge GraphSAGE by 0.014068 AP in all five seeds, reversing the negative development effect. Rankings vary temporally: real-edge GCN ranks first at step 43, and real-edge GraphSAGE ranks first at steps 48 and 49. These observations must be read with step-specific illicit prevalence from 0.281% to 11.765% and positive support from 2 to 239 transactions.",
+      "numeric_tokens": [
+        "0.536940",
+        "0.512858",
+        "0.504007",
+        "0.502709",
+        "0.489940",
+        "0.372351",
+        "0.158399",
+        "0.130358",
+        "0.213953",
+        "0.014068",
+        "43,",
+        "48",
+        "49.",
+        "0.281%",
+        "11.765%",
+        "2",
+        "239"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 17,
+      "section": "1. Introduction",
+      "exact_text": "## 1. Introduction",
+      "numeric_tokens": [
+        "1."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 19,
+      "section": "1. Introduction",
+      "exact_text": "Public cryptocurrency ledgers expose transaction relationships at unusual scale. The Elliptic dataset combines transaction nodes, directed payment-flow edges, attributes, labels, and native time steps [1]. The existence of a graph, however, does not establish that neighborhood aggregation improves prediction. Local attributes may dominate; messages may add relational signal; or aggregation may mix dissimilar transactions and erase useful distinctions.",
+      "numeric_tokens": [
+        "1"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 27,
+      "section": "1. Introduction",
+      "exact_text": "We evaluate HGB, a feature-only MLP, GCN [5], and GraphSAGE [6] under a chronological split, matched seeds, a common feature view, and literal topology interventions. AP is primary because illicit transactions are rare and ranking is more informative than accuracy [11]. Thresholds selected on validation are reused unchanged.",
+      "numeric_tokens": [
+        "5",
+        "6",
+        "11"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 29,
+      "section": "1. Introduction",
+      "exact_text": "The study contributes: (1) separation of topology identity from net message-passing value; (2) frozen development-to-assessment comparison without retraining or assessment-driven selection; (3) architecture-specific topology conclusions; and (4) claim-to-source binding through read-only recomputation from preserved predictions and authorized labels.",
+      "numeric_tokens": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 31,
+      "section": "2. Related work",
+      "exact_text": "## 2. Related work",
+      "numeric_tokens": [
+        "2."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 33,
+      "section": "2. Related work",
+      "exact_text": "Weber et al. introduced the Elliptic transaction graph and emphasized temporal evaluation [1]. Elliptic2 later shifted attention toward connected components and subgraph representation learning [2]. This study remains a transaction-node task and does not pool unmatched component-level or synthetic evidence.",
+      "numeric_tokens": [
+        "1",
+        "2"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 35,
+      "section": "2. Related work",
+      "exact_text": "GCN propagates transformed features through a normalized neighborhood operator [5]. GraphSAGE combines neighbor aggregation with an explicit root contribution [6]. Removing inter-node edges retains architecture-specific self or root transforms, so \u201cno edge\u201d is an architecture control rather than a claim that all graph inductive bias disappears. Fair-comparison research shows that baselines, splits, budgets, and early stopping materially affect apparent graph rankings [3], and strong tabular models are essential when node attributes are informative [4].",
+      "numeric_tokens": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 37,
+      "section": "3. Questions and frozen comparisons",
+      "exact_text": "## 3. Questions and frozen comparisons",
+      "numeric_tokens": [
+        "3."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 44,
+      "section": "3. Questions and frozen comparisons",
+      "exact_text": "Development directions were negative for H1, positive for H2, and negative for H3. The frozen rule classifies an unanimous opposite sign as `DIRECTION_REVERSED`. Step 43 is a historically motivated inspection boundary, not a causal intervention.",
+      "numeric_tokens": [
+        "43"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 46,
+      "section": "4. Data and methods",
+      "exact_text": "## 4. Data and methods",
+      "numeric_tokens": [
+        "4."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 48,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "### 4.1 Data, labels, and temporal split",
+      "numeric_tokens": [
+        "4.1"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 50,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "The prediction unit is a labeled Bitcoin transaction. Source class 1 is illicit and source class 2 is licit. Unknown nodes may provide permitted context but are excluded from supervision and metrics; unknown labels are never mapped to benign.",
+      "numeric_tokens": [
+        "1",
+        "2"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 52,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "The feature view contains 93 source-local attributes. Transaction identifier, native time step, and 72 source-provided aggregate features are excluded. Preprocessing is fit on labeled training rows only.",
+      "numeric_tokens": [
+        "93",
+        "72"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 56,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "| Training | 1\u201334 | 29,894 | 3,462 | 11.581% | Fit preprocessing and models |",
+      "numeric_tokens": [
+        "1",
+        "34",
+        "29,894",
+        "3,462",
+        "11.581%"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 57,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "| Development validation | 35\u201341 | 7,829 | 675 | 8.622% | Select checkpoints and thresholds |",
+      "numeric_tokens": [
+        "35",
+        "41",
+        "7,829",
+        "675",
+        "8.622%"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 58,
+      "section": "4.1 Data, labels, and temporal split",
+      "exact_text": "| Retrospective assessment | 42\u201349 | 8,841 | 408 | 4.615% | Frozen authorized evaluation |",
+      "numeric_tokens": [
+        "42",
+        "49",
+        "8,841",
+        "408",
+        "4.615%"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 60,
+      "section": "4.2 Models and topology controls",
+      "exact_text": "### 4.2 Models and topology controls",
+      "numeric_tokens": [
+        "4.2"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 62,
+      "section": "4.2 Models and topology controls",
+      "exact_text": "The inventory contains one deterministic HGB checkpoint and six five-seed neural families: feature MLP, real/no-edge/shuffled GCN, and real/no-edge GraphSAGE. Seeds are 13, 29, 42, 71, and 101. Neural models use two 64-unit hidden layers, dropout 0.2, AdamW, weighted binary cross-entropy, a 200-epoch ceiling, registered early stopping, and validation-AP checkpoint selection.",
+      "numeric_tokens": [
+        "13,",
+        "29,",
+        "42,",
+        "71,",
+        "101.",
+        "64",
+        "0.2,",
+        "200"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 66,
+      "section": "4.3 Authorized assessment and independent verification",
+      "exact_text": "### 4.3 Authorized assessment and independent verification",
+      "numeric_tokens": [
+        "4.3"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 68,
+      "section": "4.3 Authorized assessment and independent verification",
+      "exact_text": "Owner authorization binds protocol `phase25h_elliptic_retrospective_v2` and SHA-256 `1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc`. The manifest reports 31/31 completed models, `synthetic: false`, `test_partition_accessed: true`, and recovery count 0.",
+      "numeric_tokens": [
+        "5",
+        "256",
+        "1",
+        "58",
+        "541",
+        "43",
+        "71",
+        "21",
+        "537",
+        "31/31",
+        "0."
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 70,
+      "section": "4.3 Authorized assessment and independent verification",
+      "exact_text": "Post-assessment verification is separate from the frozen 47-file dependency closure. It validates the owner receipt, protocol and dependency hashes, model identities, checkpoint bindings, thresholds, 31 prediction hashes, 31 record hashes, 31 completion receipts, aggregate hashes, and versioned schemas. Prediction archives are aligned to immutable split indices and prepared labels. Pooled, threshold, alert-budget, native-step, family, paired, and ranking results are recomputed from preserved probabilities. No checkpoint is restored and no inference is rerun.",
+      "numeric_tokens": [
+        "47",
+        "31",
+        "31",
+        "31"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 72,
+      "section": "4.3 Authorized assessment and independent verification",
+      "exact_text": "The historical `scripts/validate_phase25h.py` remains a non-assessment validator. Its rejection of a present authorization receipt is expected after the lifecycle transition and is not a post-assessment failure.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 74,
+      "section": "4.4 Statistical interpretation",
+      "exact_text": "### 4.4 Statistical interpretation",
+      "numeric_tokens": [
+        "4.4"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 78,
+      "section": "5. Results",
+      "exact_text": "## 5. Results",
+      "numeric_tokens": [
+        "5."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 80,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "### 5.1 Severe development-to-assessment degradation",
+      "numeric_tokens": [
+        "5.1"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 84,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| HGB | 0.924415 | 0.536940 | \u2014 | -0.387475 |",
+      "numeric_tokens": [
+        "0.924415",
+        "0.536940",
+        "-0.387475"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 85,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| Feature MLP | 0.909190 | 0.512858 | 0.009218 | -0.396332 |",
+      "numeric_tokens": [
+        "0.909190",
+        "0.512858",
+        "0.009218",
+        "-0.396332"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 86,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| GCN no edge | 0.909782 | 0.502709 | 0.010444 | -0.407073 |",
+      "numeric_tokens": [
+        "0.909782",
+        "0.502709",
+        "0.010444",
+        "-0.407073"
+      ],
+      "classification": "HISTORICAL_GCN_NOT_MATCHED_PRIMARY",
+      "disposition": "Replace development GCN AP and deltas by corrected Phase25H same-checkpoint results in reconciliation.json; retain original historical manuscript unchanged."
+    },
+    {
+      "line": 87,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| GCN real edge | 0.709006 | 0.372351 | 0.023691 | -0.336655 |",
+      "numeric_tokens": [
+        "0.709006",
+        "0.372351",
+        "0.023691",
+        "-0.336655"
+      ],
+      "classification": "HISTORICAL_GCN_NOT_MATCHED_PRIMARY",
+      "disposition": "Replace development GCN AP and deltas by corrected Phase25H same-checkpoint results in reconciliation.json; retain original historical manuscript unchanged."
+    },
+    {
+      "line": 88,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| GCN shuffled edge | 0.560324 | 0.158399 | 0.021264 | -0.401926 |",
+      "numeric_tokens": [
+        "0.560324",
+        "0.158399",
+        "0.021264",
+        "-0.401926"
+      ],
+      "classification": "HISTORICAL_GCN_NOT_MATCHED_PRIMARY",
+      "disposition": "Replace development GCN AP and deltas by corrected Phase25H same-checkpoint results in reconciliation.json; retain original historical manuscript unchanged."
+    },
+    {
+      "line": 89,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| GraphSAGE no edge | 0.908956 | 0.489940 | 0.006914 | -0.419017 |",
+      "numeric_tokens": [
+        "0.908956",
+        "0.489940",
+        "0.006914",
+        "-0.419017"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 90,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "| GraphSAGE real edge | 0.834790 | 0.504007 | 0.009276 | -0.330783 |",
+      "numeric_tokens": [
+        "0.834790",
+        "0.504007",
+        "0.009276",
+        "-0.330783"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 92,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "Every family loses at least 0.331 AP. The decline is severe, but it cannot be attributed solely to temporal distribution shift: prevalence changes, and covariates, graph context, and label processes may also differ.",
+      "numeric_tokens": [
+        "0.331"
+      ],
+      "classification": "NUMERICAL_ROUNDING_OVERSTATEMENT",
+      "disposition": "Corrected GCN real has smallest exact decline 0.3235354317606623; use 'declines range from 0.323535 to 0.419017 AP', not old at-least 0.331 claim."
+    },
+    {
+      "line": 94,
+      "section": "5.1 Severe development-to-assessment degradation",
+      "exact_text": "![Development validation and retrospective assessment AP](../publication/phase25h/figures/development_to_assessment_ap.svg)",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 96,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "### 5.2 Per-seed and family-level assessment results",
+      "numeric_tokens": [
+        "5.2"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 98,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| Family | Seed 13 | Seed 29 | Seed 42 | Seed 71 | Seed 101 | Mean |",
+      "numeric_tokens": [
+        "13",
+        "29",
+        "42",
+        "71",
+        "101"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 100,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| Feature MLP | 0.520801 | 0.503082 | 0.502813 | 0.516583 | 0.521010 | 0.512858 |",
+      "numeric_tokens": [
+        "0.520801",
+        "0.503082",
+        "0.502813",
+        "0.516583",
+        "0.521010",
+        "0.512858"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 101,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| GCN no edge | 0.500213 | 0.508577 | 0.506637 | 0.485762 | 0.512355 | 0.502709 |",
+      "numeric_tokens": [
+        "0.500213",
+        "0.508577",
+        "0.506637",
+        "0.485762",
+        "0.512355",
+        "0.502709"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 102,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| GCN real edge | 0.393193 | 0.368893 | 0.350289 | 0.349186 | 0.400195 | 0.372351 |",
+      "numeric_tokens": [
+        "0.393193",
+        "0.368893",
+        "0.350289",
+        "0.349186",
+        "0.400195",
+        "0.372351"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 103,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| GCN shuffled edge | 0.139327 | 0.191203 | 0.140147 | 0.164225 | 0.157091 | 0.158399 |",
+      "numeric_tokens": [
+        "0.139327",
+        "0.191203",
+        "0.140147",
+        "0.164225",
+        "0.157091",
+        "0.158399"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 104,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| GraphSAGE no edge | 0.484708 | 0.489978 | 0.489206 | 0.484367 | 0.501439 | 0.489940 |",
+      "numeric_tokens": [
+        "0.484708",
+        "0.489978",
+        "0.489206",
+        "0.484367",
+        "0.501439",
+        "0.489940"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 105,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| GraphSAGE real edge | 0.503901 | 0.503031 | 0.489328 | 0.513221 | 0.510555 | 0.504007 |",
+      "numeric_tokens": [
+        "0.503901",
+        "0.503031",
+        "0.489328",
+        "0.513221",
+        "0.510555",
+        "0.504007"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 106,
+      "section": "5.2 Per-seed and family-level assessment results",
+      "exact_text": "| HGB | \u2014 | \u2014 | deterministic | \u2014 | \u2014 | 0.536940 |",
+      "numeric_tokens": [
+        "0.536940"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 110,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "### 5.3 Paired topology effects",
+      "numeric_tokens": [
+        "5.3"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 114,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "| GCN real - no edge | -0.130358 | 0.020475 | Negative 5/5 | Development direction persists |",
+      "numeric_tokens": [
+        "-0.130358",
+        "0.020475",
+        "5/5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 115,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "| GCN real - shuffled | +0.213953 | 0.033959 | Positive 5/5 | Development direction persists |",
+      "numeric_tokens": [
+        "+0.213953",
+        "0.033959",
+        "5/5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 116,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "| GraphSAGE real - no edge | +0.014068 | 0.010781 | Positive 5/5 | `DIRECTION_REVERSED` |",
+      "numeric_tokens": [
+        "+0.014068",
+        "0.010781",
+        "5/5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 117,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "| GraphSAGE real - feature MLP | -0.008850 | 0.007007 | Negative 5/5 | Feature MLP remains stronger |",
+      "numeric_tokens": [
+        "-0.008850",
+        "0.007007",
+        "5/5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 121,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "GraphSAGE differs. Its real-edge model exceeds no-edge GraphSAGE in every seed, but only by 0.014068 AP on average, reversing the -0.074166 development effect. This shows architecture- and period-dependent value; it does not establish a general temporal mechanism.",
+      "numeric_tokens": [
+        "0.014068",
+        "-0.074166"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 123,
+      "section": "5.3 Paired topology effects",
+      "exact_text": "![Development and assessment paired topology effects](../publication/phase25h/figures/paired_topology_effects.svg)",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 125,
+      "section": "5.4 Feature-only versus graph-dependent models",
+      "exact_text": "### 5.4 Feature-only versus graph-dependent models",
+      "numeric_tokens": [
+        "5.4"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 127,
+      "section": "5.4 Feature-only versus graph-dependent models",
+      "exact_text": "HGB exceeds real-edge GraphSAGE by 0.032932 AP and real-edge GCN by 0.164588 at the family level. Matched-seed MLP exceeds real-edge GraphSAGE by 0.008850 and real-edge GCN by 0.140507. The GraphSAGE gap is small\u2014seed 29 differs by 0.000051\u2014but the MLP is higher in all five seeds. Feature models therefore remain competitive even though GraphSAGE gains modestly from real edges relative to its own control.",
+      "numeric_tokens": [
+        "0.032932",
+        "0.164588",
+        "0.008850",
+        "0.140507.",
+        "29",
+        "0.000051"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 129,
+      "section": "6. Temporal analysis",
+      "exact_text": "## 6. Temporal analysis",
+      "numeric_tokens": [
+        "6."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 133,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 42 | 2,154 | 239 | 11.096% | HGB 0.884776 | Feature MLP 0.879018 |",
+      "numeric_tokens": [
+        "42",
+        "2,154",
+        "239",
+        "11.096%",
+        "0.884776",
+        "0.879018"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 134,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 43 | 1,370 | 24 | 1.752% | GCN real 0.031556 | HGB 0.025638 |",
+      "numeric_tokens": [
+        "43",
+        "1,370",
+        "24",
+        "1.752%",
+        "0.031556",
+        "0.025638"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 135,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 44 | 1,591 | 24 | 1.508% | HGB 0.058877 | GraphSAGE real 0.034043 |",
+      "numeric_tokens": [
+        "44",
+        "1,591",
+        "24",
+        "1.508%",
+        "0.058877",
+        "0.034043"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 136,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 45 | 1,221 | 5 | 0.410% | HGB 0.024200 | GraphSAGE real 0.013727 |",
+      "numeric_tokens": [
+        "45",
+        "1,221",
+        "5",
+        "0.410%",
+        "0.024200",
+        "0.013727"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 137,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 46 | 712 | 2 | 0.281% | HGB 0.181373 | GraphSAGE real 0.033949 |",
+      "numeric_tokens": [
+        "46",
+        "712",
+        "2",
+        "0.281%",
+        "0.181373",
+        "0.033949"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 138,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 47 | 846 | 22 | 2.600% | HGB 0.040352 | GCN real 0.037418 |",
+      "numeric_tokens": [
+        "47",
+        "846",
+        "22",
+        "2.600%",
+        "0.040352",
+        "0.037418"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 139,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 48 | 471 | 36 | 7.643% | GraphSAGE real 0.187019 | HGB 0.168798 |",
+      "numeric_tokens": [
+        "48",
+        "471",
+        "36",
+        "7.643%",
+        "0.187019",
+        "0.168798"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 140,
+      "section": "6. Temporal analysis",
+      "exact_text": "| 49 | 476 | 56 | 11.765% | GraphSAGE real 0.243536 | HGB 0.233659 |",
+      "numeric_tokens": [
+        "49",
+        "476",
+        "56",
+        "11.765%",
+        "0.243536",
+        "0.233659"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 142,
+      "section": "6. Temporal analysis",
+      "exact_text": "Rankings vary, supporting H4. Step 42 supplies 239 of 408 positives. Steps 45 and 46 contain only five and two positives, so AP and recall are unstable. Real GCN's step-43 lead occurs at AP 0.031556 with 24 positives and does not identify a causal event. Real GraphSAGE leads at steps 48 and 49 with stronger positive support.",
+      "numeric_tokens": [
+        "42",
+        "239",
+        "408",
+        "45",
+        "46",
+        "43",
+        "0.031556",
+        "24",
+        "48",
+        "49"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 144,
+      "section": "6. Temporal analysis",
+      "exact_text": "Alert-budget precision and recall at 100 and 500 reviews were recomputed for every run and step. When a step has fewer than 500 rows, the effective budget is the whole step; its recall is coverage rather than selective-ranking evidence. Full values and effective budgets are source-bound in `publication/phase25h/tables/temporal_alert_budgets.csv`.",
+      "numeric_tokens": [
+        "100",
+        "500",
+        "500",
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 146,
+      "section": "6. Temporal analysis",
+      "exact_text": "![Temporal AP and illicit prevalence](../publication/phase25h/figures/temporal_ap_and_prevalence.svg)",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 148,
+      "section": "7. Discussion",
+      "exact_text": "## 7. Discussion",
+      "numeric_tokens": [
+        "7."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 160,
+      "section": "8. Limitations",
+      "exact_text": "## 8. Limitations",
+      "numeric_tokens": [
+        "8."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 174,
+      "section": "8. Limitations",
+      "exact_text": "**No causality or deployment claim.** Step-43 ranking does not identify an intervention. Scores are not proof of laundering and are not autonomous enforcement decisions.",
+      "numeric_tokens": [
+        "43"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 176,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": "## 9. Reproducibility and ethics",
+      "numeric_tokens": [
+        "9."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 178,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": "Each of 31 run directories preserves a prediction archive, schema-valid record, and completion receipt. The final manifest binds these and the summary, temporal, and paired outputs. Independent verification binds them to authorization, immutable indices, prepared labels, protocol, 47 dependencies, checkpoints, and thresholds.",
+      "numeric_tokens": [
+        "31",
+        "47"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 181,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": ".venv\\Scripts\\python.exe scripts\\verify_phase25h_post_assessment.py",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 182,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": ".venv\\Scripts\\python.exe scripts\\build_phase25h_post_assessment_publication.py",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 183,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": ".venv\\Scripts\\python.exe scripts\\review_phase25h_manuscript.py",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 186,
+      "section": "9. Reproducibility and ethics",
+      "exact_text": "These commands do not restore checkpoints or rerun inference. The previous manuscript is preserved byte-identically at `paper/archive/manuscript_pre_phase25h_assessment.md` with SHA-256 `92b5c772a9ca375b4a934bf93f54199bd84ac1059e4279417fe44d539eae4834`.",
+      "numeric_tokens": [
+        "5",
+        "256",
+        "92",
+        "72",
+        "75",
+        "34",
+        "3",
+        "4199",
+        "4",
+        "059",
+        "279417",
+        "4",
+        "39",
+        "834"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 190,
+      "section": "10. Conclusion",
+      "exact_text": "## 10. Conclusion",
+      "numeric_tokens": [
+        "10."
+      ],
+      "classification": "STRUCTURE_REFERENCE_OR_FIGURE_LINK",
+      "disposition": "Rebuild section/reference/figure numbering in LaTeX; no metric transfer."
+    },
+    {
+      "line": 198,
+      "section": "References",
+      "exact_text": "1. Weber, M. et al. (2019). *Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks for Financial Forensics*. arXiv:1908.02591.",
+      "numeric_tokens": [
+        "1.",
+        "2019",
+        "1908.02591."
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 199,
+      "section": "References",
+      "exact_text": "2. Bellei, C. et al. (2024). *The Shape of Money Laundering: Subgraph Representation Learning on the Blockchain with the Elliptic2 Dataset*. arXiv:2404.19109.",
+      "numeric_tokens": [
+        "2.",
+        "2024",
+        "2404.19109."
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 200,
+      "section": "References",
+      "exact_text": "3. Errica, F. et al. (2020). \u201cA Fair Comparison of Graph Neural Networks for Graph Classification.\u201d ICLR.",
+      "numeric_tokens": [
+        "3.",
+        "2020"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 201,
+      "section": "References",
+      "exact_text": "4. Grinsztajn, L., Oyallon, E., and Varoquaux, G. (2022). \u201cWhy do tree-based models still outperform deep learning on typical tabular data?\u201d NeurIPS.",
+      "numeric_tokens": [
+        "4.",
+        "2022"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 202,
+      "section": "References",
+      "exact_text": "5. Kipf, T. N. and Welling, M. (2017). \u201cSemi-Supervised Classification with Graph Convolutional Networks.\u201d ICLR.",
+      "numeric_tokens": [
+        "5.",
+        "2017"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 203,
+      "section": "References",
+      "exact_text": "6. Hamilton, W. L., Ying, R., and Leskovec, J. (2017). \u201cInductive Representation Learning on Large Graphs.\u201d NeurIPS.",
+      "numeric_tokens": [
+        "6.",
+        "2017"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 204,
+      "section": "References",
+      "exact_text": "7. Davis, J. and Goadrich, M. (2006). \u201cThe Relationship Between Precision-Recall and ROC Curves.\u201d ICML.",
+      "numeric_tokens": [
+        "7.",
+        "2006"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 208,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Verification record: `evaluation_registry/phase25h_post_assessment/verification.json`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 209,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Verification report: `docs/phase25/phase25h_post_assessment_verification.md`.",
+      "numeric_tokens": [
+        "5",
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 210,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Scientific results: `publication/phase25h/scientific_results.md`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 211,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Temporal analysis: `publication/phase25h/temporal_analysis.md`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 212,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Paired analysis: `publication/phase25h/paired_topology_analysis.md`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 213,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Figures: `publication/phase25h/figures/`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    },
+    {
+      "line": 214,
+      "section": "Appendix. Evidence and source map",
+      "exact_text": "- Source tables, including per-seed and alert budgets: `publication/phase25h/tables/`.",
+      "numeric_tokens": [
+        "5"
+      ],
+      "classification": "REVIEWED_PROTOCOL_OR_ASSESSMENT_CONTEXT",
+      "disposition": "Preserve evidence meaning; reconstruct fresh prose and citations; source-specific verification required for transfer."
+    }
+  ],
+  "review_findings": [
+    "Historical Phase25B GCN development values are mixed with Phase25H corrected assessment checkpoints in Results 5.1.",
+    "Literal 'at least 0.331 AP' fails under corrected GCN comparison; minimum corrected decline is 0.3235354317606623.",
+    "Generic causal or all-family raw-decoding firewall language would exceed actual inherited Phase25C training implementation.",
+    "Step42 contains 239/408 positives; pooled AP is not mean step AP.",
+    "Historical numbered references must be rebuilt as verified BibTeX keys; introduction cites [11] but only references 1-7 exist."
+  ]
+}

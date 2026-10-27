@@ -1,0 +1,94 @@
+schema_version: 1.0.0
+phase: PHASE_25C
+profile: native_amlsim_cetra_motif_temporal_firewall_v1
+dataset_id: amlsim
+split_id: amlsim_temporal_v1
+subgraph_split_id: amlsim_phase25c_temporal_subgraphs_v1
+selection_metric: validation_average_precision
+seeds: [13, 29, 42, 71, 101]
+model:
+  model_name: cetra_motif
+  layers: 1
+  hidden_dim: 16
+  fusion_dim: 16
+  head_hidden_dim: 16
+  history_size: 4
+  history_signal_dim: 4
+  time_encoding_dim: 4
+  attention_heads: 1
+  wavelet_level: 1
+  dropout: 0.2
+  pooling: motif_role_gated
+  typology_enabled: true
+  typology_classes: 2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip: 1.0
+  camouflage_probability: 0.15
+  lambda_subgraph: 0.5
+  lambda_typology: 0.2
+  lambda_camouflage: 0.2
+  lambda_cross_scale: 0.1
+variants:
+  full:
+    active_channels: [temporal, subgraph, motif, relation]
+  without_relation:
+    active_channels: [temporal, subgraph, motif]
+  without_motif:
+    active_channels: [temporal, subgraph, relation]
+  temporal_only:
+    active_channels: [temporal]
+    lambda_subgraph: 0.0
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.0
+  without_auxiliary_losses:
+    active_channels: [temporal, subgraph, motif, relation]
+    lambda_subgraph: 0.0
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.0
+motif_ablation_loss: inverse_frequency_bce
+rare_losses: [bce, inverse_frequency_bce, cetra_rare]
+rare:
+  effective_number_beta: 0.999999
+  alpha_positive: 0.9
+  alpha_negative: 0.1
+  gamma_positive: 1.0
+  gamma_negative: 4.0
+  lambda_ranking: 1.0
+  ranking_temperature: 1.0
+  ranking_maximum_pairs_per_batch: 256
+  hard_negative_fraction: 0.75
+training:
+  device: cuda
+  allow_cpu_fallback: false
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 20
+  early_stopping_patience: 20
+  event_batch_size: 65536
+  validation_batch_size: 131072
+  amp: false
+  gradient_clip: 1.0
+  test_partition_access: forbidden
+  best_checkpoint_restored: true
+  gpu_resident_development_tensors: true
+monitoring:
+  nvidia_smi_interval_seconds: 0.2
+  calibration_bins: 10
+  alert_budgets: [25, 100, 500]
+execution:
+  single_gpu_queue: true
+  cache_directory: artifacts/phase25c/cache
+scientific_contract:
+  transaction_target: source_defined_alert_membership_not_adjudicated_criminal_conduct
+  temporal_encoder: causal_predict_before_update_gru_history_encoder_not_temporal_graph_message_passing
+  class_weights: training_labels_only
+  test_transaction_features_tensorized: false
+  test_transaction_labels_used: false
+  temporal_subgraph_training_cutoff_inclusive: 139
+  temporal_subgraph_validation_start_inclusive: 140
+  temporal_subgraph_validation_end_inclusive: 169
+  source_typologies: [cycle, fan_in]
+  unsupported_typologies: excluded_from_typology_metrics
+

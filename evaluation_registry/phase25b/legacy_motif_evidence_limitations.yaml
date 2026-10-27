@@ -1,0 +1,21 @@
+schema_version: "1.0.0"
+phase: PHASE_25B
+status: SCIENTIFICALLY_LIMITED_RETAINED_AS_HISTORICAL_OBSERVATION
+affected_evidence:
+  - docs/phase_7_report.md
+  - evaluation_registry/phase7_evidence.json
+  - evaluation_registry/phase21_seed_results.json
+root_cause: >-
+  Inactive native CETRA-MoTIF channel embeddings entered the four-channel fusion-gate input before
+  the corresponding output logits were masked. Historical channel-removal variants therefore did
+  not implement strict causal component removal and could propagate prediction gradients through
+  inactive channel encoders.
+claim_boundary: >-
+  Historical scores remain immutable observations of the legacy implementation. They do not
+  establish motif, relation, temporal, or subgraph channel contribution under strict isolation.
+required_replacement_evidence:
+  - corrected_output_invariance_test
+  - corrected_channel_specific_gradient_isolation_test
+  - paired_five_seed_convergence_runs
+  - matched_budget_and_validation_selection
+

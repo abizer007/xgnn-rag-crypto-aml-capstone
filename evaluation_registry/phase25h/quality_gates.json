@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-10-26T03:48:54.7608183Z",
+  "results": [
+    {
+      "command": ".venv\\Scripts\\ruff.exe format --check .",
+      "status": "PASS",
+      "result": "748 files already formatted"
+    },
+    {
+      "command": ".venv\\Scripts\\ruff.exe check .",
+      "status": "PASS",
+      "result": "All checks passed"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -m mypy",
+      "status": "PASS",
+      "result": "Success: no issues found in 202 source files"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -m pytest -q",
+      "status": "PASS",
+      "result": "792 passed, 5 skipped, 3 warnings in 111.29s"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -m pytest tests/test_phase25h.py -q",
+      "status": "PASS",
+      "result": "24 passed in 7.94s"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe -m pytest tests/test_smoke_graph.py -q",
+      "status": "PASS",
+      "result": "3 passed in 0.26s"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+      "status": "PASS",
+      "result": "11 sources validated; no acquisition claimed"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_dataset_cards.py",
+      "status": "PASS",
+      "result": "11/11 dataset cards validated"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+      "status": "PASS",
+      "result": "P1-P26 and S1 validated with exclusion and hash policies"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+      "status": "PASS",
+      "result": "P001-P200 exactly once across 24 phases; references and artifacts resolve"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_phase25f.py",
+      "status": "PASS",
+      "result": "PASS_PENDING_OWNER_AUTHORIZATION; test_partition_accessed=false"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/validate_phase25g.py",
+      "status": "PASS",
+      "result": "Historical audit reproduced PREPARATION_BLOCKED_PROTOCOL_INCONSISTENCY without modifying Phase 25G"
+    },
+    {
+      "command": ".venv\\Scripts\\python.exe scripts/freeze_phase25h.py --check",
+      "status": "PASS",
+      "result": "47 dependencies and 31 selected models validated; test_partition_accessed=false"
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS",
+      "result": "No whitespace errors; only line-ending conversion warnings on pre-existing modified files"
+    }
+  ]
+}

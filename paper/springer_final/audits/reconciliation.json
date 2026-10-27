@@ -1,0 +1,2216 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "mode": "READ_ONLY_PRESERVED_PREDICTION_RECOMPUTATION_NO_INFERENCE",
+  "freeze_receipt": {
+    "path": "evaluation_registry/phase25h/freeze_receipt.json",
+    "sha256": "9b6fac23ad5e13b31c75bb8564e11e456ff48861e770e399fa6193fe9f3c4132"
+  },
+  "assessment_classification": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE",
+  "run_count": 31,
+  "prediction_archives_recomputed": 62,
+  "records": [
+    {
+      "model_family": "feature_mlp_none",
+      "seed": 13,
+      "development_experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z",
+      "assessment_experiment_id": "phase25h-feature_mlp_none-s13",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/best_checkpoint.pt",
+        "sha256": "c5b327efda5caa41d7202af9136d2d5b407b8f9282921543795e5f7a267f4f57"
+      },
+      "configuration_fingerprint": "0a0e9504256c854f74fa83d19e9889475c1d941134c6a0366b6286710540b6a0",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+        "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s13/record.json",
+        "sha256": "29a485df21182199a1c024c27b699ac82fb9de18fdc52c8020414b81be168a43"
+      },
+      "development_ap": 0.909877888335918,
+      "assessment_ap": 0.52080073180454,
+      "assessment_minus_development": -0.389077156531378,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/validation_predictions.npz",
+          "sha256": "23e84aca919f54e8f8186250aba247c3949a446321433794fe9f929b5a77a003"
+        },
+        "recomputed_ap": 0.9098778883359179,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s13/predictions.npz",
+          "sha256": "9db063909db795e2518dfe6fc391efc3018feded6ed9a89d782475fa0f0938fc"
+        },
+        "recomputed_ap": 0.52080073180454,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 86,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 106,
+        "training_seconds": 8.910574299981818
+      },
+      "threshold": 0.9833272099494934,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "feature_mlp_none",
+      "seed": 29,
+      "development_experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z",
+      "assessment_experiment_id": "phase25h-feature_mlp_none-s29",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/best_checkpoint.pt",
+        "sha256": "c35eb764578d96e9d3c59f0e46b907f5f98e5067e25fd9c7a1db2bd51c665e4d"
+      },
+      "configuration_fingerprint": "cc5a7be12062a33543d04c063fc422c2e05a888d71b164bb4cd3965aa9e6c6ab",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+        "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s29/record.json",
+        "sha256": "c417307b08e9be611019ad0887d629929282358086ed638ced767e73f464b955"
+      },
+      "development_ap": 0.9080659163500542,
+      "assessment_ap": 0.5030819740452585,
+      "assessment_minus_development": -0.40498394230479573,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/validation_predictions.npz",
+          "sha256": "a071b589606bb3ea7898161441a7d8f6432f8f17a2f3b96d4288dc295d07e776"
+        },
+        "recomputed_ap": 0.9080659163500541,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s29/predictions.npz",
+          "sha256": "3e3e39765f75aed5e2b0035904ee6a35a593fe034181ad3e016e873831857d0d"
+        },
+        "recomputed_ap": 0.5030819740452585,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 88,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 108,
+        "training_seconds": 2.8859631000086665
+      },
+      "threshold": 0.9724463224411011,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "feature_mlp_none",
+      "seed": 42,
+      "development_experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z",
+      "assessment_experiment_id": "phase25h-feature_mlp_none-s42",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/best_checkpoint.pt",
+        "sha256": "f8923df97a16dc4fddd9435ea357d66be817bbbabb203d0dd18b0917b4141e3e"
+      },
+      "configuration_fingerprint": "981c09949f4042afbeb967b8f9e8b893353160ea927b980fed6201ba5b7b21a3",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+        "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s42/record.json",
+        "sha256": "dafa5277372f6f35cf6ca6305bad55c7e4a222c4e5afd4d349df7da695e6835d"
+      },
+      "development_ap": 0.9100879228551699,
+      "assessment_ap": 0.5028127753316989,
+      "assessment_minus_development": -0.40727514752347105,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/validation_predictions.npz",
+          "sha256": "3d1ac54eb92cb618cac0c70718dbce733011b71b8ba841a9c4cc80c3b50cfdd6"
+        },
+        "recomputed_ap": 0.9100879228551699,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s42/predictions.npz",
+          "sha256": "7cf211c97e2e9ef8a89d573801b8d56c144d67d3184ad32e2f7eb254628a7033"
+        },
+        "recomputed_ap": 0.5028127753316989,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 135,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 155,
+        "training_seconds": 3.9959496000083163
+      },
+      "threshold": 0.9898868203163147,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "feature_mlp_none",
+      "seed": 71,
+      "development_experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z",
+      "assessment_experiment_id": "phase25h-feature_mlp_none-s71",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/best_checkpoint.pt",
+        "sha256": "70be64afe0a2e0ce7763ef3da8b8ffcfbdc9a67ab947a19205930e36c4877d10"
+      },
+      "configuration_fingerprint": "034b088de5d98d2b9026b76c8da7fa9a7cefe9c88c7cf043d3b4a8d5e2901010",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+        "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s71/record.json",
+        "sha256": "a9b8d21e6e1aafa587b88abc651a9c8522fb883d11b027f8f0ac26e111c630c2"
+      },
+      "development_ap": 0.9065707954136595,
+      "assessment_ap": 0.5165829610002735,
+      "assessment_minus_development": -0.389987834413386,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/validation_predictions.npz",
+          "sha256": "5f028375d58e4833d9f9593ce50fe61cc5619adc9714cd352b64193754682da3"
+        },
+        "recomputed_ap": 0.9065707954136595,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s71/predictions.npz",
+          "sha256": "11b00b5486f4245e7fda3c7ece1ecb15bf191426207c1f6f358dc4423c15223b"
+        },
+        "recomputed_ap": 0.5165829610002735,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 80,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 100,
+        "training_seconds": 2.6941555999219418
+      },
+      "threshold": 0.9698963165283203,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "feature_mlp_none",
+      "seed": 101,
+      "development_experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z",
+      "assessment_experiment_id": "phase25h-feature_mlp_none-s101",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/best_checkpoint.pt",
+        "sha256": "88ece39dbeff768caf791802ebbad81c1df8f73d7c52cd07628680e4094e18eb"
+      },
+      "configuration_fingerprint": "ce425090a602ce91903f0db674d58a21679a6e29b92c51ee71f3b8d58c23108e",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+        "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s101/record.json",
+        "sha256": "19fcf78940a152edae227ff968ce43cb31c6ff0047ef43845d418d355ab864e4"
+      },
+      "development_ap": 0.9113460888634546,
+      "assessment_ap": 0.5210103590557263,
+      "assessment_minus_development": -0.39033572980772824,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/validation_predictions.npz",
+          "sha256": "d29942a6b1a089b41b2d140634549082c96d0bb756cd81d5bba5825c5240a837"
+        },
+        "recomputed_ap": 0.9113460888634546,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-feature_mlp_none-s101/predictions.npz",
+          "sha256": "a15ee1779297ccd583801b17681a9fc7b10f11e9c33f4a57b809d6af29f6b0dc"
+        },
+        "recomputed_ap": 0.5210103590557263,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 147,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 167,
+        "training_seconds": 4.544501999975182
+      },
+      "threshold": 0.9776687622070312,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_no_edge",
+      "seed": 13,
+      "development_experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6",
+      "assessment_experiment_id": "phase25h-gcn_no_edge-s13",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6/best_checkpoint.pt",
+        "sha256": "e10b49f2060536c05fb1586b0eb7d17cb46726356c6d6cec70d0e6c734a46097"
+      },
+      "configuration_fingerprint": "ca4871ebe6bdbe7c2325ec8a7225d235dd8dccfdc42ce94d4ff391373bdec1f2",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6.json",
+        "sha256": "fe41777f418057e3ff0ae308c5f2d6fd6b05b3f5d6ecda36408481cea28a47c0"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s13/record.json",
+        "sha256": "cc7d8cc76540d9898661e7042a8094db299b65996b0fca8037eb0ce40c09944a"
+      },
+      "development_ap": 0.9096630608306888,
+      "assessment_ap": 0.5002127311082162,
+      "assessment_minus_development": -0.40945032972247264,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s13-ca4871ebe6/validation_predictions.npz",
+          "sha256": "91c16dd437f8fcd56cc6e1fbcb1e3340f9a715adf462d6e843d66f5d59d6be4d"
+        },
+        "recomputed_ap": 0.9096630608306889,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s13/predictions.npz",
+          "sha256": "2854977e454ea50b0faaa88d62760b68da2103457209bafac74c0ec7ef86fd7e"
+        },
+        "recomputed_ap": 0.5002127311082163,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 95,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 115,
+        "training_seconds": 6.32017779990565
+      },
+      "threshold": 0.9767025113105774,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_no_edge",
+      "seed": 29,
+      "development_experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41",
+      "assessment_experiment_id": "phase25h-gcn_no_edge-s29",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41/best_checkpoint.pt",
+        "sha256": "d98ab44a2c53d84ecdb03c2178c9884d0eb922e9856771f4b9bfd84b510a8ea4"
+      },
+      "configuration_fingerprint": "00aa48fd413f7c1148364c8d4382de9a1def9f925a6d20a8a2e1c3c7949d9325",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41.json",
+        "sha256": "ae3905d0cfb4038dfbaa9bc25a562e5e7784751c87f9aa7189f67e5b7d8fa8ec"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s29/record.json",
+        "sha256": "f28470cda70ebded28a9d6c7eae4f6658e444c8b3812e0787bf92261cf462671"
+      },
+      "development_ap": 0.9072547788483052,
+      "assessment_ap": 0.5085766271662671,
+      "assessment_minus_development": -0.39867815168203813,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s29-00aa48fd41/validation_predictions.npz",
+          "sha256": "a624909d42b9d2cd93404f84548cc609220c4438530402ae44a72a091ca3444c"
+        },
+        "recomputed_ap": 0.9072547788483053,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s29/predictions.npz",
+          "sha256": "d47145a68f877b8d4ca2ee4ccd6be1ab1403abbf82df2b6876a563886652cbc4"
+        },
+        "recomputed_ap": 0.5085766271662671,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 87,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 107,
+        "training_seconds": 5.8941434000153095
+      },
+      "threshold": 0.9742730855941772,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_no_edge",
+      "seed": 42,
+      "development_experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783",
+      "assessment_experiment_id": "phase25h-gcn_no_edge-s42",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783/best_checkpoint.pt",
+        "sha256": "c23e97bf280052c86421839dd5ad6b81c0207e410ee3387e913e8a041aef6752"
+      },
+      "configuration_fingerprint": "55b887c783e44660acba3050f6217a54d2e2fe86710037ac1995c31bb63fedca",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783.json",
+        "sha256": "720bee631a17203b5ca2329c869341a93e60c4c449d654922ecdbbc91a16dca4"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/record.json",
+        "sha256": "ddadb62f69492f1f1e261c5a8880a263556dd9a3d93c0ba61f490b7465450599"
+      },
+      "development_ap": 0.909185291847374,
+      "assessment_ap": 0.5066373257637262,
+      "assessment_minus_development": -0.40254796608364773,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s42-55b887c783/validation_predictions.npz",
+          "sha256": "92d8593870207d4206d2f7d45f78a4f9dd0fae79754e5659a068fff59aa22240"
+        },
+        "recomputed_ap": 0.909185291847374,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s42/predictions.npz",
+          "sha256": "5d972e009a75b845f2a86ed988b4b6187c02e62c0f69cec6861f320f227f147b"
+        },
+        "recomputed_ap": 0.5066373257637262,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 72,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 100,
+        "training_seconds": 5.488127199932933
+      },
+      "threshold": 0.9786295294761658,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_no_edge",
+      "seed": 71,
+      "development_experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d",
+      "assessment_experiment_id": "phase25h-gcn_no_edge-s71",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d/best_checkpoint.pt",
+        "sha256": "f5f1911db9e91ca51b0c266bed26b61612c9668ff38808e53070a28005025019"
+      },
+      "configuration_fingerprint": "ef03407c8d6985b3f031de2eb58ccb6a5e7e2c9e11160055b828ffdc8886c41d",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d.json",
+        "sha256": "1a5c67744acaa536382b157a705a68378c50ff359ce6e3d3db188733061a5550"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s71/record.json",
+        "sha256": "7274240ed06f01e9f0c6b672649dfbcd1174005dfdd415ef646c2b2c32903335"
+      },
+      "development_ap": 0.9108006860257141,
+      "assessment_ap": 0.4857622363877922,
+      "assessment_minus_development": -0.42503844963792187,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d/validation_predictions.npz",
+          "sha256": "5d3d73a2d4c7da79f78240878dd34d53c9b700fbf52ea741045a0bb9abb0cfd7"
+        },
+        "recomputed_ap": 0.9108006860257142,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s71/predictions.npz",
+          "sha256": "d65fd70c15dec4785328f85ce6b9fb7e72c441335ba55446410c956e0d5e239a"
+        },
+        "recomputed_ap": 0.48576223638779203,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 110,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 130,
+        "training_seconds": 7.1156096999766305
+      },
+      "threshold": 0.9774577617645264,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_no_edge",
+      "seed": 101,
+      "development_experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13",
+      "assessment_experiment_id": "phase25h-gcn_no_edge-s101",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13/best_checkpoint.pt",
+        "sha256": "c0d1b1674c6d9c01349293254b06ff1526c1e7fc08ce19219fb1bf50cbcada74"
+      },
+      "configuration_fingerprint": "2a5afcfa1389ac15d316907b2a52d9a11b8ae2a4ae4faf41879e44106f45037c",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13.json",
+        "sha256": "efeace8b51e380d4eb335799d70ebcb23870a9b731a9979f82cb59a3023cf161"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s101/record.json",
+        "sha256": "3df79b93634f3803734508610783975802e8a4e1ec31da746ac9b1104509f961"
+      },
+      "development_ap": 0.9060245849419014,
+      "assessment_ap": 0.5123548588894415,
+      "assessment_minus_development": -0.39366972605245987,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s101-2a5afcfa13/validation_predictions.npz",
+          "sha256": "ac23165c9987afe33eef6c3238ca7cacbf59fc8bd9db8cb92e3cdd17343a3977"
+        },
+        "recomputed_ap": 0.9060245849419015,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_no_edge-s101/predictions.npz",
+          "sha256": "9db546f5289e0ef5b45a2a94c82f8dbb2b2260d9e3c0b9e9011a02409a097149"
+        },
+        "recomputed_ap": 0.5123548588894415,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 74,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 100,
+        "training_seconds": 5.507566399988718
+      },
+      "threshold": 0.9684420228004456,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_real",
+      "seed": 13,
+      "development_experiment_id": "phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8",
+      "assessment_experiment_id": "phase25h-gcn_real-s13",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8/best_checkpoint.pt",
+        "sha256": "2431becf94e8debc14d43e70357bf9b994aec0355058e8edfbda1f1754224cba"
+      },
+      "configuration_fingerprint": "fb308fccf81aaee61a63de325b3ad46eae72c4eb8e87371f9d4bb61e6b179cc1",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8.json",
+        "sha256": "de8abe0a4ad0edf83df0341dc4b314c07691834f9a16afe77d00b21d01985353"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s13/record.json",
+        "sha256": "2d89fc367a90e7c29a0d4c326eece26e966d1077b1e29e5f04048808a61a7e45"
+      },
+      "development_ap": 0.6791514564450887,
+      "assessment_ap": 0.39319269478211555,
+      "assessment_minus_development": -0.2859587616629731,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s13-fb308fccf8/validation_predictions.npz",
+          "sha256": "0182ba31683b250684e5a858c97c8e594137b24ac7292a6350d480703cf513a2"
+        },
+        "recomputed_ap": 0.6791514564450885,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s13/predictions.npz",
+          "sha256": "59dcff8095cf772464471f10a2cdb37320d2f90ddac4ed99db250347ec4c926d"
+        },
+        "recomputed_ap": 0.39319269478211555,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 121,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 141,
+        "training_seconds": 15.40784340002574
+      },
+      "threshold": 0.9452199935913086,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_real",
+      "seed": 29,
+      "development_experiment_id": "phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32",
+      "assessment_experiment_id": "phase25h-gcn_real-s29",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32/best_checkpoint.pt",
+        "sha256": "f54aa182a828d8127a5a5192e85c2675d618d76ed9c5135cff3113efca8f32bb"
+      },
+      "configuration_fingerprint": "e30a4eaf321c7244c195d477aa2fa5192ecb1a1979067738926bf31bb1c0384e",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32.json",
+        "sha256": "1b9108499e1358c9934cfdbdc094899437a0723859a1d7eeb6d88082fcbf0524"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s29/record.json",
+        "sha256": "0e84d24282295a3970139827b27eed1cd177976f3e51c97059c6b93f917c9f38"
+      },
+      "development_ap": 0.7031490603896461,
+      "assessment_ap": 0.36889341500976813,
+      "assessment_minus_development": -0.33425564537987795,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s29-e30a4eaf32/validation_predictions.npz",
+          "sha256": "f17e3dab7e14d73d24a8a58c02f59cba45338fa22320ba4889f949d24c63a651"
+        },
+        "recomputed_ap": 0.7031490603896462,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s29/predictions.npz",
+          "sha256": "72747870102ee82d0e24d15f93e45cf341221ebaebaef9d28d715ef933e4ac29"
+        },
+        "recomputed_ap": 0.3688934150097682,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 88,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 108,
+        "training_seconds": 7.208349199965596
+      },
+      "threshold": 0.9390338063240051,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_real",
+      "seed": 42,
+      "development_experiment_id": "phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92",
+      "assessment_experiment_id": "phase25h-gcn_real-s42",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92/best_checkpoint.pt",
+        "sha256": "dec89834aff4a2de6a97564bdfb5d78d4f39d22938f8ae68e44109e27ff4a99c"
+      },
+      "configuration_fingerprint": "a820eb4f92ad7c3e5f10067ddef48422532a4c561ddf8d176acde5ed62bfb7d2",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92.json",
+        "sha256": "9e990bc67864f0e9fe3efca992b821e3b6629c08cf56c5fe306dd85c2ab376b1"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s42/record.json",
+        "sha256": "e6c8a9d2f2da34aad43703526a1529cf23fca0e49d294089a12275d2548d721b"
+      },
+      "development_ap": 0.6911116978901992,
+      "assessment_ap": 0.3502888545119819,
+      "assessment_minus_development": -0.34082284337821733,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s42-a820eb4f92/validation_predictions.npz",
+          "sha256": "0427e35992f331493d3f7dffef203547225e85c6457e4a6a516873adf5c601c9"
+        },
+        "recomputed_ap": 0.6911116978901992,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s42/predictions.npz",
+          "sha256": "ea686642ae77e0b6d3fe88ccbe8e0e9ba17c989887a58c795c55193d9be9f96b"
+        },
+        "recomputed_ap": 0.350288854511982,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 102,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 122,
+        "training_seconds": 8.088406599941663
+      },
+      "threshold": 0.9386543035507202,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_real",
+      "seed": 71,
+      "development_experiment_id": "phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40",
+      "assessment_experiment_id": "phase25h-gcn_real-s71",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40/best_checkpoint.pt",
+        "sha256": "0a88ce204ca74534b5c95d8864005de0af6e467898555e8fe3567284d71c72f5"
+      },
+      "configuration_fingerprint": "aeafe83f4060b5fce6de6ad6e59156c22f76765a8e04c25dcfbda7efc54518e2",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40.json",
+        "sha256": "702ae5ea1179a5cfcf34ec3e1ed987685ba647ec9e57de9a2485e2fad99c487e"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s71/record.json",
+        "sha256": "b82006c647ccd3c5deab9b1a6d908e7eb38cd10b872e9bb165457382b6ebd5f3"
+      },
+      "development_ap": 0.6796272014560605,
+      "assessment_ap": 0.3491856799864295,
+      "assessment_minus_development": -0.33044152146963096,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s71-aeafe83f40/validation_predictions.npz",
+          "sha256": "f951f43f6341e54ac0e258d8e517c1d59409a0f2e921de7ba9e997b44fa5a541"
+        },
+        "recomputed_ap": 0.6796272014560605,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s71/predictions.npz",
+          "sha256": "d4190e6ac53adfe2a427037018d7f64a63176dc55166139e0384dff3d5fe6e71"
+        },
+        "recomputed_ap": 0.3491856799864296,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 103,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 123,
+        "training_seconds": 8.14122510002926
+      },
+      "threshold": 0.936072826385498,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_real",
+      "seed": 101,
+      "development_experiment_id": "phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc",
+      "assessment_experiment_id": "phase25h-gcn_real-s101",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc/best_checkpoint.pt",
+        "sha256": "ec48191a6e79df9211a4634bcf6a65dfe909a12cf02a8eb7372788318d2c4339"
+      },
+      "configuration_fingerprint": "40c162e0dcb154a2a24a44c2fabb4430ecec597286ca4809c88cd6137a7a887b",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc.json",
+        "sha256": "e3db6997b530e0b9e84effc76e80c9016deeb59a44d146498bb7381b4555a3c1"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s101/record.json",
+        "sha256": "9fc064860b6ff5c754b3e3516313e702dcf03732d1570fbbfbd1f2123f4f934e"
+      },
+      "development_ap": 0.7263937460437,
+      "assessment_ap": 0.40019535913108834,
+      "assessment_minus_development": -0.32619838691261166,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-real-weighted_bce-s101-40c162e0dc/validation_predictions.npz",
+          "sha256": "56e8b7d9ae40c844c10f3adbfd2f31a7e84f4114bc2bf3bad71adb5a05d09872"
+        },
+        "recomputed_ap": 0.7263937460437,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_real-s101/predictions.npz",
+          "sha256": "4c72f860f7a90a2b4491e198b22827edab7cce4d0a89411a01b1fece8c0e4a4a"
+        },
+        "recomputed_ap": 0.40019535913108845,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 141,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 161,
+        "training_seconds": 10.696443699998781
+      },
+      "threshold": 0.9485090970993042,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_shuffled",
+      "seed": 13,
+      "development_experiment_id": "phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b",
+      "assessment_experiment_id": "phase25h-gcn_shuffled-s13",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b/best_checkpoint.pt",
+        "sha256": "fd28c7ee70f84f517fc2adf5acd83b17c86e409be0f162d3a2ea88fcaf16a67f"
+      },
+      "configuration_fingerprint": "08b469f08b0c0dfa55649c0328742d5f998b83435c1f9ba533d75bbb427d76d8",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b.json",
+        "sha256": "b662ddf62d0b42ba98f33b310e455e7af7c2cc71ce8dfc001e6427a4a7f9536b"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s13/record.json",
+        "sha256": "13cb5c70a92ec2279bdc9b44af4f4122bade967c513b8e2a51a51062292ae379"
+      },
+      "development_ap": 0.5445276030900367,
+      "assessment_ap": 0.13932678924872022,
+      "assessment_minus_development": -0.40520081384131645,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s13-08b469f08b/validation_predictions.npz",
+          "sha256": "58e1e3eb8710d9d899fff8f9f76487802c3a56f14c3624b49db720d195b6de32"
+        },
+        "recomputed_ap": 0.5445276030900367,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s13/predictions.npz",
+          "sha256": "7f450ac619180bf96290cf7ba3355b26b331b0a07d4cf0de6a8d83abffb7daa3"
+        },
+        "recomputed_ap": 0.13932678924872022,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 165,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 185,
+        "training_seconds": 12.27178539999295
+      },
+      "threshold": 0.8156226277351379,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_shuffled",
+      "seed": 29,
+      "development_experiment_id": "phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9",
+      "assessment_experiment_id": "phase25h-gcn_shuffled-s29",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9/best_checkpoint.pt",
+        "sha256": "8fe56d690d5aa8d38f298a52e12666b3d9eed98d54a197942113b09871b85e93"
+      },
+      "configuration_fingerprint": "7b4367eaa94aad6d288cc64a396798383bbfd2533c19ad4a053b2f1363979240",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9.json",
+        "sha256": "e48b3ff7267e3832d9a8cbb91aa6b79e8fd7121bb949283d223c346faa05d216"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s29/record.json",
+        "sha256": "87bad05d0e566722ec046bcd53462318e6675b7f35486cae99cecdfbace2db9a"
+      },
+      "development_ap": 0.5847072097015594,
+      "assessment_ap": 0.19120304435718513,
+      "assessment_minus_development": -0.39350416534437427,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s29-7b4367eaa9/validation_predictions.npz",
+          "sha256": "67f004f9b86a1efba0d69f4c99bbd54e96612b2ba1870561f09c33cdcf43e323"
+        },
+        "recomputed_ap": 0.5847072097015594,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s29/predictions.npz",
+          "sha256": "1a6f0492c36407fd4304592e7860315f188c3fe97d257a8a4b876cd721754a0a"
+        },
+        "recomputed_ap": 0.19120304435718513,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 132,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 152,
+        "training_seconds": 10.074999800068326
+      },
+      "threshold": 0.857721209526062,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_shuffled",
+      "seed": 42,
+      "development_experiment_id": "phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1",
+      "assessment_experiment_id": "phase25h-gcn_shuffled-s42",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1/best_checkpoint.pt",
+        "sha256": "2e7a451ba9a783550e00b450bfcac7f36ef9ea45114d8987c2352649194afca1"
+      },
+      "configuration_fingerprint": "9ade48d1a17c84f5f290333fc06541e0d8b75319b0e7ca012e71787eaae5f5c7",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1.json",
+        "sha256": "bf7962c097a055f1f7c7dda96e1f49b25754c4128c4af4bf5300020a8d3d87cf"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s42/record.json",
+        "sha256": "b4dc958680c0d85989b76fbe926b533ea97aad5286d7b5bb6199972743c1ba53"
+      },
+      "development_ap": 0.5579351976786553,
+      "assessment_ap": 0.1401474673210619,
+      "assessment_minus_development": -0.4177877303575934,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s42-9ade48d1a1/validation_predictions.npz",
+          "sha256": "d52e62b6da018fce041c0780593b9d88ee6717ab25bed13a989eb2512f5a04a4"
+        },
+        "recomputed_ap": 0.5579351976786552,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s42/predictions.npz",
+          "sha256": "fbbfbaccc00d78d9be51b30081cc38fb4e274c7d2d6d0e1006d9dfea6b43b8a4"
+        },
+        "recomputed_ap": 0.1401474673210619,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 142,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 162,
+        "training_seconds": 10.717959800036624
+      },
+      "threshold": 0.8295612335205078,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_shuffled",
+      "seed": 71,
+      "development_experiment_id": "phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616",
+      "assessment_experiment_id": "phase25h-gcn_shuffled-s71",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616/best_checkpoint.pt",
+        "sha256": "04d3e0c6231ab184716a3d1e7dbf76a98509cd955c21bda7f6a83441ebe37b89"
+      },
+      "configuration_fingerprint": "f35cc42616f0d121a90477a5a2ce89ea15d4b86f17ac7fd5892defe669136bf4",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616.json",
+        "sha256": "50ce73826dc58b0a241d09cc7e5bf8d6d8e944cd8607c86ca89a7928e66aa3c6"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s71/record.json",
+        "sha256": "97e780d613d44fb56b3bdc78f01090e2a58bc6c637edca9f2ded9f5176234f5c"
+      },
+      "development_ap": 0.5623179877850828,
+      "assessment_ap": 0.16422548345859628,
+      "assessment_minus_development": -0.3980925043264865,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s71-f35cc42616/validation_predictions.npz",
+          "sha256": "aa1dd0b129c0c045a737d3dbbb0eb2f5559821e3bccb701d616e141f944d89e7"
+        },
+        "recomputed_ap": 0.5623179877850828,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s71/predictions.npz",
+          "sha256": "0cf46372c9dbbfb7dd715d2a2ccb2de723c6b360012a7f71241237cfabd349d3"
+        },
+        "recomputed_ap": 0.16422548345859625,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 116,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 136,
+        "training_seconds": 9.090111600002274
+      },
+      "threshold": 0.81207674741745,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "gcn_shuffled",
+      "seed": 101,
+      "development_experiment_id": "phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7",
+      "assessment_experiment_id": "phase25h-gcn_shuffled-s101",
+      "checkpoint_generation": "PHASE25H_CORRECTED_STRICT_GCN",
+      "checkpoint": {
+        "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7/best_checkpoint.pt",
+        "sha256": "fda71e65152263f583e9be18da794acef1e6bdc36d241a59359539ce4b9eb725"
+      },
+      "configuration_fingerprint": "c9c4cfbfb7b2f730bdad028e76c1b7d9584f877d3a1696e4bfeddc8ede27e9b2",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "CORRECTED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/gcn_runs/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7.json",
+        "sha256": "d2574366115aba7cd222bc01fd94a09781bd3a4fcb0f8ae6ed235f25771b56b3"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s101/record.json",
+        "sha256": "efae271fed87e1e1c8815826ec3592e4a6331383128b6bbb2f10c60f33c32306"
+      },
+      "development_ap": 0.5754043468828552,
+      "assessment_ap": 0.15709054936249692,
+      "assessment_minus_development": -0.41831379752035835,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-shuffled-weighted_bce-s101-c9c4cfbfb7/validation_predictions.npz",
+          "sha256": "09b9d881062bc2425f472c103bb5b5a87b07e9f10c2cf05382d5ed3a142a1275"
+        },
+        "recomputed_ap": 0.5754043468828551,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-gcn_shuffled-s101/predictions.npz",
+          "sha256": "e773922425b0e24521141636a07426dcf471cceb903b5ab62fa38c0891148cf8"
+        },
+        "recomputed_ap": 0.15709054936249692,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 114,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 134,
+        "training_seconds": 8.879461099975742
+      },
+      "threshold": 0.8457515835762024,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_no_edge",
+      "seed": 13,
+      "development_experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z",
+      "assessment_experiment_id": "phase25h-graphsage_no_edge-s13",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/best_checkpoint.pt",
+        "sha256": "b5814a61799d3579f68d86a9f1e7c29758c444e647b3bb540eb3fa95552fdf43"
+      },
+      "configuration_fingerprint": "e92bfc3221c4625feedb4ae31daceb6b213d0a5d0535225cab6d200b8acda9ee",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+        "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s13/record.json",
+        "sha256": "2a0fb0311dca08b5ffd773dd0216b919926ba8e51543463589332030e7c85cb4"
+      },
+      "development_ap": 0.9112648846021034,
+      "assessment_ap": 0.48470768386040947,
+      "assessment_minus_development": -0.42655720074169395,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/validation_predictions.npz",
+          "sha256": "b239626b48c72d981c317381f16dba27d53e8df46daf42c59f109f80c9cb3665"
+        },
+        "recomputed_ap": 0.9112648846021036,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s13/predictions.npz",
+          "sha256": "a7e0f44fcfacc29b238e9f2ca2b6f77e9a670b41fcee4fcc47471621321a7a00"
+        },
+        "recomputed_ap": 0.4847076838604095,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 138,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 158,
+        "training_seconds": 6.41236130008474
+      },
+      "threshold": 0.9840546250343323,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_no_edge",
+      "seed": 29,
+      "development_experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z",
+      "assessment_experiment_id": "phase25h-graphsage_no_edge-s29",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/best_checkpoint.pt",
+        "sha256": "8f72d534543bfd47c8916322b3b59f497fab9c3234407e06663dc2ac8f066b4c"
+      },
+      "configuration_fingerprint": "a12ddfc1709ffdf5fbf90d71059a7cfded05c0781733b495ec7984ec49d4b84c",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+        "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s29/record.json",
+        "sha256": "69a1ada108bc40a91b5f078883e5ca248d0e797f4095dbe888a2dd1f4e440602"
+      },
+      "development_ap": 0.907567147923286,
+      "assessment_ap": 0.4899784192060377,
+      "assessment_minus_development": -0.4175887287172483,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/validation_predictions.npz",
+          "sha256": "0b9f7205afc54374f721b546653908f418607d6cbad49d4677e4336d7b2032f0"
+        },
+        "recomputed_ap": 0.907567147923286,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s29/predictions.npz",
+          "sha256": "6a53c57d95749effb17d3d73afb5bcd3ff71479ba38349a286ba2ad53a005b9b"
+        },
+        "recomputed_ap": 0.4899784192060378,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 128,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 148,
+        "training_seconds": 6.209801600081846
+      },
+      "threshold": 0.9790942072868347,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_no_edge",
+      "seed": 42,
+      "development_experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z",
+      "assessment_experiment_id": "phase25h-graphsage_no_edge-s42",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/best_checkpoint.pt",
+        "sha256": "357272e98d787b30e62b1e7e06f7ea576556c8d6bf9bf28d6488c929d78620ee"
+      },
+      "configuration_fingerprint": "a36b112ac01da1bcfc422d07eee059fcb72354469de1475effba09b508ffcc28",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+        "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s42/record.json",
+        "sha256": "40312f05f8319c57869731e5809b23fb1b6b96c3bac4b4aa5b1752b40648ee49"
+      },
+      "development_ap": 0.90788222198401,
+      "assessment_ap": 0.4892055655297719,
+      "assessment_minus_development": -0.4186766564542381,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/validation_predictions.npz",
+          "sha256": "d5e2604f0badb0622493023310b9d50e9f91cb848d0e7caffa93cabe1c13d60a"
+        },
+        "recomputed_ap": 0.90788222198401,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s42/predictions.npz",
+          "sha256": "f385a984480c35dda3be2ddd8e079920c326ce72d752bdbc88c5768839c95b18"
+        },
+        "recomputed_ap": 0.48920556552977185,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 91,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 111,
+        "training_seconds": 4.716213100007735
+      },
+      "threshold": 0.9756985306739807,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_no_edge",
+      "seed": 71,
+      "development_experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z",
+      "assessment_experiment_id": "phase25h-graphsage_no_edge-s71",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/best_checkpoint.pt",
+        "sha256": "32a67d34182851ffa5a77e5648878bfe98c12ac5915c84e0981dfc8c3f699cc0"
+      },
+      "configuration_fingerprint": "3e134530f670ccb69f04ff4b163de15ee356014c293fba2e6fa04e579c577085",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+        "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s71/record.json",
+        "sha256": "2a85ba4052bb5af647ada6361348da2c664b66d47bdd6f2e5d56d04f009a0f27"
+      },
+      "development_ap": 0.9132515536226878,
+      "assessment_ap": 0.4843665102518814,
+      "assessment_minus_development": -0.42888504337080646,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/validation_predictions.npz",
+          "sha256": "e4c44d146bb7a4fbbefa53eec19e2909bba2586267c4ddc7b0da43669b944bd6"
+        },
+        "recomputed_ap": 0.913251553622688,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s71/predictions.npz",
+          "sha256": "3eaeb46491ef3d943572b8001a303cfe6b5917e6f71e1c0d1bdec948d4ec0b35"
+        },
+        "recomputed_ap": 0.4843665102518814,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 152,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 172,
+        "training_seconds": 6.803396299947053
+      },
+      "threshold": 0.9839497208595276,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_no_edge",
+      "seed": 101,
+      "development_experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z",
+      "assessment_experiment_id": "phase25h-graphsage_no_edge-s101",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/best_checkpoint.pt",
+        "sha256": "2860682bbeca53278f42c48497b5895d540189dd315516694a77a0b447d3a99a"
+      },
+      "configuration_fingerprint": "f342bfa014c11138560763686e6c07b48f0fdb4953b7bc18353b8450a822ddd4",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+        "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s101/record.json",
+        "sha256": "50e61f0013ce17be083e6b602db66f622de82f4684a4e87961dffd6f4c582777"
+      },
+      "development_ap": 0.9048149232992212,
+      "assessment_ap": 0.5014393448119085,
+      "assessment_minus_development": -0.40337557848731265,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/validation_predictions.npz",
+          "sha256": "9a800c456b853db5be15a733def9db788f68a15d03c75f63dc034831816df20a"
+        },
+        "recomputed_ap": 0.9048149232992212,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_no_edge-s101/predictions.npz",
+          "sha256": "6957d57331f678af16a3edaa71d891366aca893938270d842791500e7caa61ec"
+        },
+        "recomputed_ap": 0.5014393448119087,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 63,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 100,
+        "training_seconds": 4.156452200026251
+      },
+      "threshold": 0.9686384201049805,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_real",
+      "seed": 13,
+      "development_experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z",
+      "assessment_experiment_id": "phase25h-graphsage_real-s13",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/best_checkpoint.pt",
+        "sha256": "abeb64c673baed33fc46f74a902952fcc47a39cc16cce7f8ab7990ed48bcb98e"
+      },
+      "configuration_fingerprint": "97031013bb86d96640410c6e474de10e50a9807f7bb1111fb680f47c9b925efe",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+        "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s13/record.json",
+        "sha256": "cf37c2728d020e4e58bd199eeb0813eba23720a986fb60f9218cceff077844aa"
+      },
+      "development_ap": 0.8472488036416642,
+      "assessment_ap": 0.5039013751492525,
+      "assessment_minus_development": -0.34334742849241173,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/validation_predictions.npz",
+          "sha256": "9922120176cdc45c9753b62e2a184519b31a9851658768981c2fc4535954a1de"
+        },
+        "recomputed_ap": 0.8472488036416641,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s13/predictions.npz",
+          "sha256": "190ef93494b5019a470d4bd9c3571a7dcd94c0af3c67a4bba0ca29c8a9926b00"
+        },
+        "recomputed_ap": 0.5039013751492526,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 120,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 13,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 140,
+        "training_seconds": 9.040231000049971
+      },
+      "threshold": 0.9754621982574463,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_real",
+      "seed": 29,
+      "development_experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z",
+      "assessment_experiment_id": "phase25h-graphsage_real-s29",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/best_checkpoint.pt",
+        "sha256": "af8b55f9462ec885aa3c3ad3748d087acb50a857a1a7b7e567d08b12cccb9230"
+      },
+      "configuration_fingerprint": "13762fbe7e94a36e0153657bac3204263d61cb9c6d3731f0e2e0d57e9d9ca8d4",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+        "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s29/record.json",
+        "sha256": "7d8d47b8239b7e87872315839ef36b9e6bceaa7e3747d98f6675445c50bdc1b8"
+      },
+      "development_ap": 0.816064750546105,
+      "assessment_ap": 0.5030314553993313,
+      "assessment_minus_development": -0.3130332951467738,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/validation_predictions.npz",
+          "sha256": "f45a95a6521876687aa8bb005d89cdeec8552fffb3d0ba5a416a7d6b667cc22e"
+        },
+        "recomputed_ap": 0.8160647505461049,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s29/predictions.npz",
+          "sha256": "a613ce1587d69fbd2ea94ed0dae7566dc8a5a9443d695f31b586413b97f5547b"
+        },
+        "recomputed_ap": 0.5030314553993313,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 106,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 29,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 126,
+        "training_seconds": 6.974224700010382
+      },
+      "threshold": 0.9378421902656555,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_real",
+      "seed": 42,
+      "development_experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z",
+      "assessment_experiment_id": "phase25h-graphsage_real-s42",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/best_checkpoint.pt",
+        "sha256": "3982c94a4bdfa92c4f4388c781a7a36390d3e3013fc67138366b22b82ab25c38"
+      },
+      "configuration_fingerprint": "0752d12e8dfd2481e3be67c06cf5a1274ce0db37dd4c309ae4f2aba5b1bf2c56",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+        "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s42/record.json",
+        "sha256": "97c1585e90cc9c833fae68e669d587f6d338cfca2b67bea3c740775cb1ff5be1"
+      },
+      "development_ap": 0.8219511305379003,
+      "assessment_ap": 0.4893280867446928,
+      "assessment_minus_development": -0.33262304379320745,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/validation_predictions.npz",
+          "sha256": "4be2c688002a6ec281a00220990d9d2cd04b2a31d9e231828f36c31e6df6b091"
+        },
+        "recomputed_ap": 0.8219511305379001,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s42/predictions.npz",
+          "sha256": "fa6bce36762d321bdfe4a837365d7f322005066e7c8d61dc0d140931904af173"
+        },
+        "recomputed_ap": 0.48932808674469275,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 126,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 42,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 146,
+        "training_seconds": 8.02930150006432
+      },
+      "threshold": 0.9778377413749695,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_real",
+      "seed": 71,
+      "development_experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z",
+      "assessment_experiment_id": "phase25h-graphsage_real-s71",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/best_checkpoint.pt",
+        "sha256": "f65148b6ef7927c5dba3536ae7e54a4fb26c1608d64cf28164d65a69a88eb14c"
+      },
+      "configuration_fingerprint": "c0a4ec46cd969ef3de479eb09c35578232a895a2b63b3002ec3d8a21113893ff",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+        "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s71/record.json",
+        "sha256": "b2e28db33266fd6b17dd1824966eab4b90d693ef1b5cb50e061f0ae3e8185318"
+      },
+      "development_ap": 0.8325702348243335,
+      "assessment_ap": 0.5132208054723706,
+      "assessment_minus_development": -0.31934942935196287,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/validation_predictions.npz",
+          "sha256": "e61a26aa80b63288ecc6917dc07f72b932688f8a404eec7a58ae23431f45d957"
+        },
+        "recomputed_ap": 0.8325702348243336,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s71/predictions.npz",
+          "sha256": "6b047468eaf63ea379ee027358c7045e6315fff90ccd7ac9c808a8f7bfcb718b"
+        },
+        "recomputed_ap": 0.5132208054723706,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 134,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 71,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 154,
+        "training_seconds": 8.740212300093845
+      },
+      "threshold": 0.9798377156257629,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "graphsage_real",
+      "seed": 101,
+      "development_experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+      "assessment_experiment_id": "phase25h-graphsage_real-s101",
+      "checkpoint_generation": "PHASE25C_STRICT_TENSOR_SCOPE",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+        "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+      },
+      "configuration_fingerprint": "e562beb619c939ea5ae38c31826dce62d1729825761222d2644702264aa790cb",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+        "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s101/record.json",
+        "sha256": "b5cd499b48a49d62d2512544e54e534922b6db4448eb36edf822f2b75246b3ec"
+      },
+      "development_ap": 0.8561167275097865,
+      "assessment_ap": 0.510555050642508,
+      "assessment_minus_development": -0.34556167686727857,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/validation_predictions.npz",
+          "sha256": "de01a1c54ee20d724034a324dcee9c54f492b98474b56d720e9cc27b367e21dc"
+        },
+        "recomputed_ap": 0.8561167275097865,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-graphsage_real-s101/predictions.npz",
+          "sha256": "090f42e8745a21a2985b5dac63f7f6d41dbd13b16b98e1bb9300f2fe9cec8def"
+        },
+        "recomputed_ap": 0.5105550506425081,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": {
+        "best_epoch": 106,
+        "early_stopping_patience": 20,
+        "loss": "weighted_bce",
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "positive_weight": 7.634893125361063,
+        "seed": 101,
+        "selection_metric": "validation_average_precision",
+        "stopped_epoch": 126,
+        "training_seconds": 7.004188199993223
+      },
+      "threshold": 0.961391270160675,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    },
+    {
+      "model_family": "histogram_gradient_boosting_none",
+      "seed": null,
+      "development_experiment_id": "mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969",
+      "assessment_experiment_id": "phase25h-histogram_gradient_boosting_none-sdeterministic",
+      "checkpoint_generation": "MDA_B_FROZEN_HGB_WITH_PHASE25H_VALIDATION_REPRODUCTION",
+      "checkpoint": {
+        "path": "artifacts/mda_b/mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99.pkl",
+        "sha256": "81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2"
+      },
+      "configuration_fingerprint": "4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2",
+      "dataset_id": "elliptic",
+      "feature_view_id": "STRICT_SOURCE_LOCAL_93",
+      "assessment_feature_fingerprint": "5e1b07474039d47540b898dc578f675aac166dc1b0202cde785855b1037ec629",
+      "split_id": "elliptic_temporal_v1",
+      "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+      "classification": "REGISTERED_PRIMARY",
+      "development_metric_source": {
+        "path": "evaluation_registry/phase25h/hgb_validation_reproduction.json",
+        "sha256": "302c41305e86681c640442c7889589a86f4b73993fe7a29c50a70df13b1593cb"
+      },
+      "assessment_metric_source": {
+        "path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/record.json",
+        "sha256": "d6665d499b481edc90e866c4d66875147899cd21e29e7c32405cfd4b0e1db1b5"
+      },
+      "development_ap": 0.9244146720564912,
+      "assessment_ap": 0.5369395943644613,
+      "assessment_minus_development": -0.38747507769202993,
+      "development_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/hgb_validation_reproduction.npz",
+          "sha256": "b061a966c88ac9c4eaa314a57af59381916582a8e8e5d3cc73eda766c5c86df6"
+        },
+        "recomputed_ap": 0.9244146720564912,
+        "rows": 7829,
+        "positives": 675,
+        "status": "PASS"
+      },
+      "assessment_prediction_verification": {
+        "source": {
+          "path": "artifacts/phase25h/assessment/runs/phase25h-histogram_gradient_boosting_none-sdeterministic/predictions.npz",
+          "sha256": "54341a2d17cc406be077c13c076797abfe084b33f6a8a3a3e366b593bd105c10"
+        },
+        "recomputed_ap": 0.5369395943644613,
+        "rows": 8841,
+        "positives": 408,
+        "status": "PASS"
+      },
+      "training": null,
+      "threshold": 0.5,
+      "interpretation": "Descriptive change for the identical frozen checkpoint; prevalence and period differ; not a causal drift estimate.",
+      "verification": "PASS"
+    }
+  ],
+  "aggregates": {
+    "feature_mlp_none": {
+      "development_mean": 0.9091897223636511,
+      "development_sd": 0.0018742979575973524,
+      "assessment_mean": 0.5128577602474995,
+      "assessment_sd": 0.009218195362473508,
+      "assessment_minus_development": -0.3963319621161516,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "gcn_no_edge": {
+      "development_mean": 0.9085856804987966,
+      "development_sd": 0.0019207447310870666,
+      "assessment_mean": 0.5027087558630886,
+      "assessment_sd": 0.010444227360046944,
+      "assessment_minus_development": -0.405876924635708,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "gcn_real": {
+      "development_mean": 0.695886632444939,
+      "development_sd": 0.019689223268135082,
+      "assessment_mean": 0.3723512006842767,
+      "assessment_sd": 0.0236907671121093,
+      "assessment_minus_development": -0.3235354317606623,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "gcn_shuffled": {
+      "development_mean": 0.5649784690276378,
+      "development_sd": 0.015595238752307401,
+      "assessment_mean": 0.15839866674961206,
+      "assessment_sd": 0.021264012710848736,
+      "assessment_minus_development": -0.40657980227802576,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "graphsage_no_edge": {
+      "development_mean": 0.9089561462862618,
+      "development_sd": 0.003317120531596939,
+      "assessment_mean": 0.4899395047320018,
+      "assessment_sd": 0.006914056697413084,
+      "assessment_minus_development": -0.41901664155425994,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "graphsage_real": {
+      "development_mean": 0.8347903294119579,
+      "development_sd": 0.016811082561261494,
+      "assessment_mean": 0.504007354681631,
+      "assessment_sd": 0.00927637477822509,
+      "assessment_minus_development": -0.3307829747303268,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "run_count": 5
+    },
+    "histogram_gradient_boosting_none": {
+      "development_mean": 0.9244146720564912,
+      "development_sd": null,
+      "assessment_mean": 0.5369395943644613,
+      "assessment_sd": null,
+      "assessment_minus_development": -0.38747507769202993,
+      "seeds": [
+        null
+      ],
+      "run_count": 1
+    }
+  },
+  "contrasts": [
+    {
+      "left": "gcn_real",
+      "right": "gcn_no_edge",
+      "development": {
+        "per_seed": {
+          "13": -0.23051160438560014,
+          "29": -0.2041057184586591,
+          "42": -0.21807359395717474,
+          "71": -0.2311734845696536,
+          "101": -0.17963083889820142
+        },
+        "mean": -0.2126990480538578,
+        "sample_sd": 0.02153386566323194,
+        "positive_count": 0,
+        "negative_count": 5
+      },
+      "assessment": {
+        "per_seed": {
+          "13": -0.10702003632610063,
+          "29": -0.13968321215649893,
+          "42": -0.15634847125174434,
+          "71": -0.13657655640136268,
+          "101": -0.11215949975835321
+        },
+        "mean": -0.13035755517881195,
+        "sample_sd": 0.020475476672525406,
+        "positive_count": 0,
+        "negative_count": 5
+      },
+      "interpretation": "Matched optimization seeds on one graph and split; no population confidence interval or causal effect."
+    },
+    {
+      "left": "gcn_real",
+      "right": "gcn_shuffled",
+      "development": {
+        "per_seed": {
+          "13": 0.134623853355052,
+          "29": 0.11844185068808666,
+          "42": 0.13317650021154392,
+          "71": 0.11730921367097769,
+          "101": 0.15098939916084475
+        },
+        "mean": 0.130908163417301,
+        "sample_sd": 0.013807136920620057,
+        "positive_count": 5,
+        "negative_count": 0
+      },
+      "assessment": {
+        "per_seed": {
+          "13": 0.25386590553339533,
+          "29": 0.177690370652583,
+          "42": 0.21014138719092,
+          "71": 0.18496019652783324,
+          "101": 0.24310480976859142
+        },
+        "mean": 0.21395253393466462,
+        "sample_sd": 0.03395937783729987,
+        "positive_count": 5,
+        "negative_count": 0
+      },
+      "interpretation": "Matched optimization seeds on one graph and split; no population confidence interval or causal effect."
+    },
+    {
+      "left": "graphsage_real",
+      "right": "graphsage_no_edge",
+      "development": {
+        "per_seed": {
+          "13": -0.0640160809604392,
+          "29": -0.09150239737718091,
+          "42": -0.08593109144610978,
+          "71": -0.08068131879835438,
+          "101": -0.048698195789434684
+        },
+        "mean": -0.07416581687430379,
+        "sample_sd": 0.01755738688877628,
+        "positive_count": 0,
+        "negative_count": 5
+      },
+      "assessment": {
+        "per_seed": {
+          "13": 0.019193691288843018,
+          "29": 0.013053036193293566,
+          "42": 0.00012252121492090096,
+          "71": 0.028854295220489212,
+          "101": 0.009115705830599397
+        },
+        "mean": 0.01406784994962922,
+        "sample_sd": 0.010781221927936811,
+        "positive_count": 5,
+        "negative_count": 0
+      },
+      "interpretation": "Matched optimization seeds on one graph and split; no population confidence interval or causal effect."
+    },
+    {
+      "left": "graphsage_real",
+      "right": "feature_mlp_none",
+      "development": {
+        "per_seed": {
+          "13": -0.06262908469425377,
+          "29": -0.09200116580394913,
+          "42": -0.08813679231726967,
+          "71": -0.07400056058932603,
+          "101": -0.05522936135366807
+        },
+        "mean": -0.07439939295169333,
+        "sample_sd": 0.0158487214316286,
+        "positive_count": 0,
+        "negative_count": 5
+      },
+      "assessment": {
+        "per_seed": {
+          "13": -0.016899356655287523,
+          "29": -5.051864592720001e-05,
+          "42": -0.013484688587006077,
+          "71": -0.003362155527902866,
+          "101": -0.0104553084132184
+        },
+        "mean": -0.008850405565868413,
+        "sample_sd": 0.0070070822064586796,
+        "positive_count": 0,
+        "negative_count": 5
+      },
+      "interpretation": "Matched optimization seeds on one graph and split; no population confidence interval or causal effect."
+    }
+  ]
+}

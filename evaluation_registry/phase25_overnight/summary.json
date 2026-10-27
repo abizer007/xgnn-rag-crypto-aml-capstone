@@ -1,0 +1,132 @@
+{
+  "completed_experiment_count": 6,
+  "evidence_classification": "exploratory_development_only",
+  "experiments": [
+    {
+      "best_epoch": 315,
+      "best_validation_average_precision": 0.6970136364259286,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373",
+      "final_epoch": 355,
+      "identity": {
+        "comparison": "motif_ablation",
+        "family": "full_native_inverse_frequency_bce",
+        "loss": "inverse_frequency_bce",
+        "priority": 10,
+        "seed": 13,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.041347993775343594
+    },
+    {
+      "best_epoch": 320,
+      "best_validation_average_precision": 0.7168333289717475,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38",
+      "final_epoch": 360,
+      "identity": {
+        "comparison": "motif_ablation",
+        "family": "full_native_inverse_frequency_bce",
+        "loss": "inverse_frequency_bce",
+        "priority": 10,
+        "seed": 29,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.026383533114862634
+    },
+    {
+      "best_epoch": 497,
+      "best_validation_average_precision": 0.79615173399859,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0",
+      "final_epoch": 537,
+      "identity": {
+        "comparison": "motif_ablation",
+        "family": "full_native_inverse_frequency_bce",
+        "loss": "inverse_frequency_bce",
+        "priority": 10,
+        "seed": 42,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.08649434286851032
+    },
+    {
+      "best_epoch": 194,
+      "best_validation_average_precision": 0.6412027331417253,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4",
+      "final_epoch": 234,
+      "identity": {
+        "comparison": "motif_ablation",
+        "family": "full_native_inverse_frequency_bce",
+        "loss": "inverse_frequency_bce",
+        "priority": 10,
+        "seed": 71,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.0
+    },
+    {
+      "best_epoch": 353,
+      "best_validation_average_precision": 0.7085585901511195,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4",
+      "final_epoch": 393,
+      "identity": {
+        "comparison": "motif_ablation",
+        "family": "full_native_inverse_frequency_bce",
+        "loss": "inverse_frequency_bce",
+        "priority": 10,
+        "seed": 101,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.06685539759490311
+    },
+    {
+      "best_epoch": 447,
+      "best_validation_average_precision": 0.8331472052014965,
+      "convergence_outcome": "EARLY_STOPPED_BY_VALIDATION_PATIENCE",
+      "experiment_id": "phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85",
+      "final_epoch": 487,
+      "identity": {
+        "comparison": "rare_benchmark",
+        "family": "full_native_bce",
+        "loss": "bce",
+        "priority": 20,
+        "seed": 13,
+        "variant": "full"
+      },
+      "status": "SUCCEEDED",
+      "validation_ap_improvement_over_source": 0.10320610582250034
+    }
+  ],
+  "failed_experiment_count": 0,
+  "gpu_telemetry_sample_count": 6543,
+  "limitations": [
+    "All results are exploratory development evidence selected on validation AP.",
+    "No locked Elliptic test partition or AMLSim test labels are accessed.",
+    "Phase 25C checkpoints were not exactly continued because optimizer/RNG state was absent.",
+    "Incomplete runs are reported as PARTIAL and never counted as completed evidence."
+  ],
+  "paired_comparisons": [
+    {
+      "left": "inverse_frequency_bce",
+      "left_ap": 0.6970136364259286,
+      "paired_ap_difference": -0.13613356877556793,
+      "right": "bce",
+      "right_ap": 0.8331472052014965,
+      "seed": 13
+    }
+  ],
+  "partial_experiment_count": 0,
+  "pending_experiment_count": 16,
+  "phase": "PHASE_25_OVERNIGHT",
+  "schema_version": "1.0.0",
+  "total_training_seconds_completed": 7010.905864400207,
+  "updated_at": "2026-10-24T20:34:01.486599+00:00"
+}

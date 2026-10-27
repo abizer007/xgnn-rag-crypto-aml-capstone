@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1200 720">
+<title id="title">Paired topology effects</title>
+<desc id="desc">Matched-seed validation AP differences; positive values favor the real-edge model.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#172033}
+.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#4b5563}
+.label{font-size:16px}.small{font-size:14px;fill:#4b5563}
+.value{font-size:16px;font-weight:700}.grid{stroke:#d1d5db;stroke-width:1}
+</style>
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="55" y="48" class="title">Paired topology effects</text>
+<text x="55" y="78" class="sub">Matched-seed validation AP differences; positive values favor the real-edge model.</text>
+<line x1="600" y1="120" x2="600" y2="610" stroke="#111827" stroke-width="2"/>
+<text x="55" y="155" class="label">GCN real - no-edge</text>
+<line x1="600" y1="181" x2="298.83653904686287" y2="181" stroke="#b91c1c" stroke-width="10"/>
+<circle cx="298.83653904686287" cy="181" r="10" fill="#b91c1c"/>
+<text x="198.83653904686287" y="187" class="value">-0.2008</text>
+<text x="55" y="285" class="label">GCN real - shuffled</text>
+<line x1="600" y1="311" x2="823.0227839246066" y2="311" stroke="#15803d" stroke-width="10"/>
+<circle cx="823.0227839246066" cy="311" r="10" fill="#15803d"/>
+<text x="837.0227839246066" y="317" class="value">+0.1487</text>
+<text x="55" y="415" class="label">GraphSAGE real - no-edge</text>
+<line x1="600" y1="441" x2="488.7512746885443" y2="441" stroke="#b91c1c" stroke-width="10"/>
+<circle cx="488.7512746885443" cy="441" r="10" fill="#b91c1c"/>
+<text x="388.7512746885443" y="447" class="value">-0.0742</text>
+<text x="55" y="545" class="label">GraphSAGE real - feature MLP</text>
+<line x1="600" y1="571" x2="488.40091057246" y2="571" stroke="#b91c1c" stroke-width="10"/>
+<circle cx="488.40091057246" cy="571" r="10" fill="#b91c1c"/>
+<text x="388.40091057246" y="577" class="value">-0.0744</text>
+</svg>

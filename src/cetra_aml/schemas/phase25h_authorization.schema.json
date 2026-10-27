@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_authorization.schema.json",
+  "title": "Phase 25H project-owner authorization",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "protocol_id",
+    "protocol_sha256",
+    "authorized_by_project_owner",
+    "project_owner_identifier",
+    "authorized_at",
+    "historical_test_exposure_acknowledgment",
+    "assessment_scope",
+    "no_retuning_acknowledgment"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authorized_by_project_owner": {"const": true},
+    "project_owner_identifier": {
+      "type": "string",
+      "minLength": 3,
+      "not": {"enum": ["PENDING", "PENDING_PROJECT_OWNER", "UNKNOWN"]}
+    },
+    "authorized_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "(Z|[+-][0-9]{2}:[0-9]{2})$"
+    },
+    "historical_test_exposure_acknowledgment": {
+      "const": "I AUTHORIZE THE PHASE 25H FROZEN RETROSPECTIVE ASSESSMENT AND ACKNOWLEDGE PERMANENT HISTORICAL TEST EXPOSURE"
+    },
+    "assessment_scope": {
+      "const": "ELLIPTIC_NATIVE_STEPS_42_49_FROZEN_RETROSPECTIVE_ASSESSMENT_ONLY"
+    },
+    "no_retuning_acknowledgment": {
+      "const": "I ACKNOWLEDGE THAT ASSESSMENT LABELS WILL NOT BE USED FOR RETUNING, MODEL REPLACEMENT, THRESHOLD SELECTION, OR SELECTIVE REPORTING"
+    }
+  }
+}

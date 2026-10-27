@@ -1,0 +1,2397 @@
+{
+  "artifact_type": "graph_explainability",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:19.972273+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "aggregate": {
+      "deletion_fidelity_advantage_over_random": 0.01394669858389535,
+      "deletion_fidelity_mean": 0.07490163939073682,
+      "insertion_fidelity_mean": 0.09544498778413982,
+      "leading_feature_occlusion_effect_mean": 0.21434093717252836,
+      "maximum_exactness_error": 1.1920928955078125e-07,
+      "mean_graph_context_edges": 3.75,
+      "mean_graph_context_nodes": 4.4,
+      "perturbation_top_k_jaccard_mean": 0.9,
+      "random_deletion_fidelity_mean": 0.060954940806841475,
+      "reported_edge_sparsity_fraction_mean": 0.8234375,
+      "runtime_seconds_mean": 0.15259874498005957,
+      "runtime_seconds_total": 3.0519748996011913,
+      "seed_top_k_jaccard_mean": 0.8547619047619047
+    },
+    "cases": [
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "true_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.13734978437423706,
+          "deletion_fidelity_signed_probability_drop": 0.13734978437423706,
+          "important_edges": [
+            {
+              "absolute_effect": 0.13734978437423706,
+              "destination_transaction_id": 40467500,
+              "probability_change_when_removed": 0.13734978437423706,
+              "rank": 1,
+              "source_transaction_id": 114509390
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.13734978437423706,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.13734978437423706,
+          "random_deletion_fidelity_mean": 0.13734978437423706,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.18109911680221558,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.18109911680221558,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.13132625818252563,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.13132625818252563,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.12273859977722168,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.12273859977722168,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.09225785732269287,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.09225785732269287,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.05573076009750366,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.05573076009750366,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.04756045341491699,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.04756045341491699,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.028261184692382812,
+              "anonymous_feature_id": "elliptic_local_085",
+              "probability_change_when_mean_occluded": -0.028261184692382812,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.023960471153259277,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": -0.023960471153259277,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.018749773502349854,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.018749773502349854,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.015490293502807617,
+              "anonymous_feature_id": "elliptic_local_091",
+              "probability_change_when_mean_occluded": -0.015490293502807617,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.961391270160675,
+        "runtime_seconds": 0.4271576999453828,
+        "stored_probability": 0.961391270160675,
+        "transaction_id": 40467500,
+        "validation_position": 3990
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "true_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0,
+          "deletion_fidelity_signed_probability_drop": 0.0,
+          "important_edges": [],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0,
+          "perturbation_top_k_jaccard": 0.0,
+          "random_deletion_fidelity_maximum": 0.0,
+          "random_deletion_fidelity_mean": 0.0,
+          "reported_top_k": 0,
+          "seed_101_vs_13_top_k_jaccard": 0.0,
+          "sparsity_fraction": 0.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.9169807508587837,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.9169807508587837,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.8083603382110596,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.8083603382110596,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.6261926293373108,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.6261926293373108,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.10463809967041016,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.10463809967041016,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.006866514682769775,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.006866514682769775,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.006212949752807617,
+              "anonymous_feature_id": "elliptic_local_089",
+              "probability_change_when_mean_occluded": 0.006212949752807617,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.005695760250091553,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.005695760250091553,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.005028665065765381,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.005028665065765381,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.003049910068511963,
+              "anonymous_feature_id": "elliptic_local_000",
+              "probability_change_when_mean_occluded": 0.003049910068511963,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0024506449699401855,
+              "anonymous_feature_id": "elliptic_local_016",
+              "probability_change_when_mean_occluded": 0.0024506449699401855,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 0,
+          "hops": 2,
+          "node_count": 1
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.9948052763938904,
+        "runtime_seconds": 0.07233849994372576,
+        "stored_probability": 0.9948052763938904,
+        "transaction_id": 96569547,
+        "validation_position": 6617
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "true_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0005082488059997559,
+          "deletion_fidelity_signed_probability_drop": 0.0005082488059997559,
+          "important_edges": [
+            {
+              "absolute_effect": 0.0005082488059997559,
+              "destination_transaction_id": 70361272,
+              "probability_change_when_removed": 0.0005082488059997559,
+              "rank": 1,
+              "source_transaction_id": 69302412
+            },
+            {
+              "absolute_effect": 0.0002135634422302246,
+              "destination_transaction_id": 69302412,
+              "probability_change_when_removed": 0.0002135634422302246,
+              "rank": 2,
+              "source_transaction_id": 54741318
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0005082488059997559,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.0005082488059997559,
+          "random_deletion_fidelity_mean": 0.0005082488059997559,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.03305017948150635,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.03305017948150635,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.022819578647613525,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.022819578647613525,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.014966070652008057,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.014966070652008057,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.010786175727844238,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.010786175727844238,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0029984712600708008,
+              "anonymous_feature_id": "elliptic_local_020",
+              "probability_change_when_mean_occluded": 0.0029984712600708008,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0019909143447875977,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.0019909143447875977,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0012090802192687988,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.0012090802192687988,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0010731816291809082,
+              "anonymous_feature_id": "elliptic_local_085",
+              "probability_change_when_mean_occluded": -0.0010731816291809082,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0010699629783630371,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.0010699629783630371,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0010142326354980469,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.0010142326354980469,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.9963480830192566,
+        "runtime_seconds": 0.1432791999541223,
+        "stored_probability": 0.9963480830192566,
+        "transaction_id": 70361272,
+        "validation_position": 870
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "true_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0015431642532348633,
+          "deletion_fidelity_signed_probability_drop": 0.0015431642532348633,
+          "important_edges": [
+            {
+              "absolute_effect": 0.0015431642532348633,
+              "destination_transaction_id": 70365718,
+              "probability_change_when_removed": 0.0015431642532348633,
+              "rank": 1,
+              "source_transaction_id": 70331761
+            },
+            {
+              "absolute_effect": 0.00013530254364013672,
+              "destination_transaction_id": 70331761,
+              "probability_change_when_removed": 0.00013530254364013672,
+              "rank": 2,
+              "source_transaction_id": 69353258
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0015431642532348633,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.0015431642532348633,
+          "random_deletion_fidelity_mean": 0.0015431642532348633,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.03445678949356079,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.03445678949356079,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.007966578006744385,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.007966578006744385,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.004050016403198242,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.004050016403198242,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0013115406036376953,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.0013115406036376953,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0003737807273864746,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.0003737807273864746,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0002753734588623047,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.0002753734588623047,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0002498030662536621,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.0002498030662536621,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00024956464767456055,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.00024956464767456055,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00024753808975219727,
+              "anonymous_feature_id": "elliptic_local_066",
+              "probability_change_when_mean_occluded": 0.00024753808975219727,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00024044513702392578,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.00024044513702392578,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.9973952770233154,
+        "runtime_seconds": 0.14530890004243702,
+        "stored_probability": 0.9973952770233154,
+        "transaction_id": 70365718,
+        "validation_position": 938
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "true_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.002433180809020996,
+          "deletion_fidelity_signed_probability_drop": 0.002433180809020996,
+          "important_edges": [
+            {
+              "absolute_effect": 0.002433180809020996,
+              "destination_transaction_id": 70374249,
+              "probability_change_when_removed": 0.002433180809020996,
+              "rank": 1,
+              "source_transaction_id": 43495188
+            },
+            {
+              "absolute_effect": 7.009506225585938e-05,
+              "destination_transaction_id": 43495188,
+              "probability_change_when_removed": 7.009506225585938e-05,
+              "rank": 2,
+              "source_transaction_id": 63061404
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.002433180809020996,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.002433180809020996,
+          "random_deletion_fidelity_mean": 0.002433180809020996,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.009556710720062256,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.009556710720062256,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.001819312572479248,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.001819312572479248,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0014337897300720215,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.0014337897300720215,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0012947916984558105,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.0012947916984558105,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0011300444602966309,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.0011300444602966309,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00024646520614624023,
+              "anonymous_feature_id": "elliptic_local_008",
+              "probability_change_when_mean_occluded": 0.00024646520614624023,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00020998716354370117,
+              "anonymous_feature_id": "elliptic_local_089",
+              "probability_change_when_mean_occluded": 0.00020998716354370117,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00020003318786621094,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.00020003318786621094,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00018966197967529297,
+              "anonymous_feature_id": "elliptic_local_000",
+              "probability_change_when_mean_occluded": 0.00018966197967529297,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00016891956329345703,
+              "anonymous_feature_id": "elliptic_local_010",
+              "probability_change_when_mean_occluded": 0.00016891956329345703,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.998289167881012,
+        "runtime_seconds": 0.14421030005905777,
+        "stored_probability": 0.998289167881012,
+        "transaction_id": 70374249,
+        "validation_position": 1191
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.12521237134933472,
+          "deletion_fidelity_signed_probability_drop": 0.12521237134933472,
+          "important_edges": [
+            {
+              "absolute_effect": 0.12521237134933472,
+              "destination_transaction_id": 97024534,
+              "probability_change_when_removed": 0.12521237134933472,
+              "rank": 1,
+              "source_transaction_id": 97933782
+            },
+            {
+              "absolute_effect": 0.008401691913604736,
+              "destination_transaction_id": 97933782,
+              "probability_change_when_removed": -0.008401691913604736,
+              "rank": 2,
+              "source_transaction_id": 97013839
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.12521237134933472,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.12521237134933472,
+          "random_deletion_fidelity_mean": 0.12521237134933472,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.34027838706970215,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.34027838706970215,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.23915833234786987,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.23915833234786987,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.21066737174987793,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.21066737174987793,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.14302098751068115,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.14302098751068115,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.07020127773284912,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.07020127773284912,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06646901369094849,
+              "anonymous_feature_id": "elliptic_local_068",
+              "probability_change_when_mean_occluded": 0.06646901369094849,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0514301061630249,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.0514301061630249,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.03187340497970581,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.03187340497970581,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.03145802021026611,
+              "anonymous_feature_id": "elliptic_local_085",
+              "probability_change_when_mean_occluded": -0.03145802021026611,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.029659748077392578,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.029659748077392578,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9619584083557129,
+        "runtime_seconds": 0.13487319997511804,
+        "stored_probability": 0.9619584083557129,
+        "transaction_id": 97024534,
+        "validation_position": 6536
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.01750868558883667,
+          "deletion_fidelity_signed_probability_drop": 0.01750868558883667,
+          "important_edges": [
+            {
+              "absolute_effect": 0.01750868558883667,
+              "destination_transaction_id": 98980159,
+              "probability_change_when_removed": 0.01750868558883667,
+              "rank": 1,
+              "source_transaction_id": 114731687
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.01750868558883667,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.01750868558883667,
+          "random_deletion_fidelity_mean": 0.01750868558883667,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.1305806040763855,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.1305806040763855,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.12455165386199951,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.12455165386199951,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.07395738363265991,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.07395738363265991,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.043977320194244385,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.043977320194244385,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.042253315448760986,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.042253315448760986,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.04104560613632202,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.04104560613632202,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.017721176147460938,
+              "anonymous_feature_id": "elliptic_local_085",
+              "probability_change_when_mean_occluded": -0.017721176147460938,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.014602124691009521,
+              "anonymous_feature_id": "elliptic_local_025",
+              "probability_change_when_mean_occluded": 0.014602124691009521,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.014591336250305176,
+              "anonymous_feature_id": "elliptic_local_061",
+              "probability_change_when_mean_occluded": -0.014591336250305176,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.013476371765136719,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.013476371765136719,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9717707633972168,
+        "runtime_seconds": 0.12317449995316565,
+        "stored_probability": 0.9717707633972168,
+        "transaction_id": 98980159,
+        "validation_position": 4142
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.16982460021972656,
+          "deletion_fidelity_signed_probability_drop": 0.16982460021972656,
+          "important_edges": [
+            {
+              "absolute_effect": 0.00597614049911499,
+              "destination_transaction_id": 59724636,
+              "probability_change_when_removed": 0.00597614049911499,
+              "rank": 1,
+              "source_transaction_id": 43743058
+            },
+            {
+              "absolute_effect": 0.0028092265129089355,
+              "destination_transaction_id": 59724636,
+              "probability_change_when_removed": -0.0028092265129089355,
+              "rank": 2,
+              "source_transaction_id": 63498194
+            },
+            {
+              "absolute_effect": 0.0009402036666870117,
+              "destination_transaction_id": 59724636,
+              "probability_change_when_removed": 0.0009402036666870117,
+              "rank": 3,
+              "source_transaction_id": 202093295
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.16982460021972656,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.16982460021972656,
+          "random_deletion_fidelity_mean": 0.16982460021972656,
+          "reported_top_k": 3,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.42467445135116577,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.42467445135116577,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.3817194700241089,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.3817194700241089,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.16866999864578247,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.16866999864578247,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1537034511566162,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.1537034511566162,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.08528447151184082,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.08528447151184082,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06202733516693115,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.06202733516693115,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.061678171157836914,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.061678171157836914,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.03194594383239746,
+              "anonymous_feature_id": "elliptic_local_025",
+              "probability_change_when_mean_occluded": 0.03194594383239746,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.01843547821044922,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.01843547821044922,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.01761949062347412,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.01761949062347412,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 3,
+          "hops": 2,
+          "node_count": 4
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9802423119544983,
+        "runtime_seconds": 0.12684230005834252,
+        "stored_probability": 0.9802423119544983,
+        "transaction_id": 59724636,
+        "validation_position": 1503
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.06441861391067505,
+          "deletion_fidelity_signed_probability_drop": 0.06441861391067505,
+          "important_edges": [
+            {
+              "absolute_effect": 0.06441861391067505,
+              "destination_transaction_id": 12781783,
+              "probability_change_when_removed": 0.06441861391067505,
+              "rank": 1,
+              "source_transaction_id": 11431040
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.06441861391067505,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.06441861391067505,
+          "random_deletion_fidelity_mean": 0.06441861391067505,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.24320340156555176,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.24320340156555176,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1436040997505188,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.1436040997505188,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.10555541515350342,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.10555541515350342,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.05403244495391846,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.05403244495391846,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.05234038829803467,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.05234038829803467,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.023643016815185547,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.023643016815185547,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.014214515686035156,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.014214515686035156,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.011590957641601562,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.011590957641601562,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.009900331497192383,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.009900331497192383,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.007812559604644775,
+              "anonymous_feature_id": "elliptic_local_061",
+              "probability_change_when_mean_occluded": -0.007812559604644775,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9868391156196594,
+        "runtime_seconds": 0.12069629994221032,
+        "stored_probability": 0.9868391156196594,
+        "transaction_id": 12781783,
+        "validation_position": 7388
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_positive",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0012441277503967285,
+          "deletion_fidelity_signed_probability_drop": 0.0012441277503967285,
+          "important_edges": [
+            {
+              "absolute_effect": 0.0012441277503967285,
+              "destination_transaction_id": 55109779,
+              "probability_change_when_removed": 0.0012441277503967285,
+              "rank": 1,
+              "source_transaction_id": 67557160
+            },
+            {
+              "absolute_effect": 0.00020676851272583008,
+              "destination_transaction_id": 67557160,
+              "probability_change_when_removed": -0.00020676851272583008,
+              "rank": 2,
+              "source_transaction_id": 67681867
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0012441277503967285,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.0012441277503967285,
+          "random_deletion_fidelity_mean": 0.0012441277503967285,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.05679595470428467,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.05679595470428467,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.014819860458374023,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.014819860458374023,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.008462786674499512,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.008462786674499512,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.004484593868255615,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.004484593868255615,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0038222074508666992,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.0038222074508666992,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0020467042922973633,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.0020467042922973633,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0013017654418945312,
+              "anonymous_feature_id": "elliptic_local_020",
+              "probability_change_when_mean_occluded": 0.0013017654418945312,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.001271367073059082,
+              "anonymous_feature_id": "elliptic_local_089",
+              "probability_change_when_mean_occluded": 0.001271367073059082,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0011400580406188965,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.0011400580406188965,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0009946227073669434,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": -0.0009946227073669434,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9960256814956665,
+        "runtime_seconds": 0.133371299947612,
+        "stored_probability": 0.9960256814956665,
+        "transaction_id": 55109779,
+        "validation_position": 1046
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.10673843370750546,
+          "deletion_fidelity_signed_probability_drop": -0.10673843370750546,
+          "important_edges": [
+            {
+              "absolute_effect": 0.32960571395233274,
+              "destination_transaction_id": 97011545,
+              "probability_change_when_removed": -0.32960571395233274,
+              "rank": 1,
+              "source_transaction_id": 847323
+            },
+            {
+              "absolute_effect": 0.0029046754352748394,
+              "destination_transaction_id": 97011545,
+              "probability_change_when_removed": 0.0029046754352748394,
+              "rank": 2,
+              "source_transaction_id": 96581586
+            },
+            {
+              "absolute_effect": 0.0026765624061226845,
+              "destination_transaction_id": 97011545,
+              "probability_change_when_removed": 0.0026765624061226845,
+              "rank": 3,
+              "source_transaction_id": 96580293
+            },
+            {
+              "absolute_effect": 0.0024786842986941338,
+              "destination_transaction_id": 97011545,
+              "probability_change_when_removed": 0.0024786842986941338,
+              "rank": 4,
+              "source_transaction_id": 96580219
+            },
+            {
+              "absolute_effect": 0.00015644682571291924,
+              "destination_transaction_id": 96580200,
+              "probability_change_when_removed": -0.00015644682571291924,
+              "rank": 5,
+              "source_transaction_id": 96580204
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.3137049926444888,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.43502913461998105,
+          "random_deletion_fidelity_mean": 0.0990330063039437,
+          "reported_top_k": 5,
+          "seed_101_vs_13_top_k_jaccard": 0.6666666666666666,
+          "sparsity_fraction": 0.3125
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.019274000544101,
+              "anonymous_feature_id": "elliptic_local_006",
+              "probability_change_when_mean_occluded": -0.019274000544101,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.011719404254108667,
+              "anonymous_feature_id": "elliptic_local_014",
+              "probability_change_when_mean_occluded": -0.011719404254108667,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.004144066944718361,
+              "anonymous_feature_id": "elliptic_local_001",
+              "probability_change_when_mean_occluded": 0.004144066944718361,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0022344132885336876,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.0022344132885336876,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0021044244058430195,
+              "anonymous_feature_id": "elliptic_local_013",
+              "probability_change_when_mean_occluded": -0.0021044244058430195,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0018795980140566826,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.0018795980140566826,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.001743424218147993,
+              "anonymous_feature_id": "elliptic_local_004",
+              "probability_change_when_mean_occluded": -0.001743424218147993,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0016355575062334538,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.0016355575062334538,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0015180306509137154,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.0015180306509137154,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0013219509273767471,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.0013219509273767471,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 16,
+          "hops": 2,
+          "node_count": 17
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.006926223170012236,
+        "runtime_seconds": 0.20871059992350638,
+        "stored_probability": 0.006926223170012236,
+        "transaction_id": 97011545,
+        "validation_position": 5515
+      },
+      {
+        "bounded_receptive_field_exactness_error": 7.450580596923828e-08,
+        "cohort": "false_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0,
+          "deletion_fidelity_signed_probability_drop": 0.0,
+          "important_edges": [],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0,
+          "perturbation_top_k_jaccard": 0.0,
+          "random_deletion_fidelity_maximum": 0.0,
+          "random_deletion_fidelity_mean": 0.0,
+          "reported_top_k": 0,
+          "seed_101_vs_13_top_k_jaccard": 0.0,
+          "sparsity_fraction": 0.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.272046223282814,
+              "anonymous_feature_id": "elliptic_local_050",
+              "probability_change_when_mean_occluded": -0.272046223282814,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.15434305369853973,
+              "anonymous_feature_id": "elliptic_local_061",
+              "probability_change_when_mean_occluded": -0.15434305369853973,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.14750047028064728,
+              "anonymous_feature_id": "elliptic_local_011",
+              "probability_change_when_mean_occluded": -0.14750047028064728,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.11498846113681793,
+              "anonymous_feature_id": "elliptic_local_026",
+              "probability_change_when_mean_occluded": -0.11498846113681793,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.11075577884912491,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.11075577884912491,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.09845121204853058,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": -0.09845121204853058,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.08935930579900742,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.08935930579900742,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.08042872697114944,
+              "anonymous_feature_id": "elliptic_local_001",
+              "probability_change_when_mean_occluded": 0.08042872697114944,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.07646103948354721,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.07646103948354721,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.07582266628742218,
+              "anonymous_feature_id": "elliptic_local_049",
+              "probability_change_when_mean_occluded": -0.07582266628742218,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 0,
+          "hops": 2,
+          "node_count": 1
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.18814410269260406,
+        "runtime_seconds": 0.0986385999713093,
+        "stored_probability": 0.1881440281867981,
+        "transaction_id": 2393072,
+        "validation_position": 6498
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.06609058380126953,
+          "deletion_fidelity_signed_probability_drop": -0.06609058380126953,
+          "important_edges": [
+            {
+              "absolute_effect": 0.06609058380126953,
+              "destination_transaction_id": 98066484,
+              "probability_change_when_removed": -0.06609058380126953,
+              "rank": 1,
+              "source_transaction_id": 97729704
+            },
+            {
+              "absolute_effect": 0.04792594909667969,
+              "destination_transaction_id": 97729704,
+              "probability_change_when_removed": -0.04792594909667969,
+              "rank": 2,
+              "source_transaction_id": 97020021
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.06609058380126953,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.06609058380126953,
+          "random_deletion_fidelity_mean": 0.06609058380126953,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.22196218371391296,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.22196218371391296,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.2132701873779297,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.2132701873779297,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.15144318342208862,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.15144318342208862,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.12892687320709229,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": -0.12892687320709229,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1213410496711731,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.1213410496711731,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1119876503944397,
+              "anonymous_feature_id": "elliptic_local_044",
+              "probability_change_when_mean_occluded": -0.1119876503944397,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.11038905382156372,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": -0.11038905382156372,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.11005717515945435,
+              "anonymous_feature_id": "elliptic_local_062",
+              "probability_change_when_mean_occluded": -0.11005717515945435,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.10633054375648499,
+              "anonymous_feature_id": "elliptic_local_019",
+              "probability_change_when_mean_occluded": 0.10633054375648499,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.10599157214164734,
+              "anonymous_feature_id": "elliptic_local_012",
+              "probability_change_when_mean_occluded": 0.10599157214164734,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.5689871311187744,
+        "runtime_seconds": 0.14073979994282126,
+        "stored_probability": 0.5689871311187744,
+        "transaction_id": 98066484,
+        "validation_position": 6519
+      },
+      {
+        "bounded_receptive_field_exactness_error": 0.0,
+        "cohort": "false_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.3622826337814331,
+          "deletion_fidelity_signed_probability_drop": 0.3622826337814331,
+          "important_edges": [
+            {
+              "absolute_effect": 0.3622826337814331,
+              "destination_transaction_id": 96990197,
+              "probability_change_when_removed": 0.3622826337814331,
+              "rank": 1,
+              "source_transaction_id": 96990199
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.3622826337814331,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.3622826337814331,
+          "random_deletion_fidelity_mean": 0.3622826337814331,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.44273141026496887,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.44273141026496887,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.3460004925727844,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.3460004925727844,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.2709704041481018,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.2709704041481018,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.25709259510040283,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.25709259510040283,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.23849624395370483,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.23849624395370483,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.15337401628494263,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.15337401628494263,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.13234150409698486,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.13234150409698486,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.08434975147247314,
+              "anonymous_feature_id": "elliptic_local_085",
+              "probability_change_when_mean_occluded": -0.08434975147247314,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06720858812332153,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": -0.06720858812332153,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06439423561096191,
+              "anonymous_feature_id": "elliptic_local_061",
+              "probability_change_when_mean_occluded": -0.06439423561096191,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.8838328719139099,
+        "runtime_seconds": 0.13523000001441687,
+        "stored_probability": 0.8838328719139099,
+        "transaction_id": 96990197,
+        "validation_position": 6160
+      },
+      {
+        "bounded_receptive_field_exactness_error": 5.960464477539063e-08,
+        "cohort": "false_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.04890543222427368,
+          "deletion_fidelity_signed_probability_drop": 0.04890543222427368,
+          "important_edges": [
+            {
+              "absolute_effect": 0.04890543222427368,
+              "destination_transaction_id": 70046276,
+              "probability_change_when_removed": 0.04890543222427368,
+              "rank": 1,
+              "source_transaction_id": 56944199
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.04890543222427368,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.04890543222427368,
+          "random_deletion_fidelity_mean": 0.04890543222427368,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.23422765731811523,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": 0.23422765731811523,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1490611433982849,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.1490611433982849,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1373234987258911,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.1373234987258911,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.12381154298782349,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.12381154298782349,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.07554566860198975,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.07554566860198975,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0656936764717102,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": 0.0656936764717102,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06504464149475098,
+              "anonymous_feature_id": "elliptic_local_068",
+              "probability_change_when_mean_occluded": 0.06504464149475098,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.06124025583267212,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.06124025583267212,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.05025303363800049,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.05025303363800049,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.040140509605407715,
+              "anonymous_feature_id": "elliptic_local_011",
+              "probability_change_when_mean_occluded": 0.040140509605407715,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 1,
+        "recomputed_local_probability": 0.9574970006942749,
+        "runtime_seconds": 0.11624950007535517,
+        "stored_probability": 0.9574970602989197,
+        "transaction_id": 70046276,
+        "validation_position": 737
+      },
+      {
+        "bounded_receptive_field_exactness_error": 1.1641532182693481e-09,
+        "cohort": "true_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.00038333493284881115,
+          "deletion_fidelity_signed_probability_drop": -0.00038333493284881115,
+          "important_edges": [
+            {
+              "absolute_effect": 7.321778684854507e-05,
+              "destination_transaction_id": 7952929,
+              "probability_change_when_removed": -7.321778684854507e-05,
+              "rank": 1,
+              "source_transaction_id": 38821430
+            },
+            {
+              "absolute_effect": 6.8831373937428e-05,
+              "destination_transaction_id": 7952929,
+              "probability_change_when_removed": -6.8831373937428e-05,
+              "rank": 2,
+              "source_transaction_id": 4823515
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.00038333493284881115,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.00038333493284881115,
+          "random_deletion_fidelity_mean": 0.00038333493284881115,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 9.147892706096172e-05,
+              "anonymous_feature_id": "elliptic_local_040",
+              "probability_change_when_mean_occluded": -9.147892706096172e-05,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 2.7051777578890324e-05,
+              "anonymous_feature_id": "elliptic_local_083",
+              "probability_change_when_mean_occluded": -2.7051777578890324e-05,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 2.7050613425672054e-05,
+              "anonymous_feature_id": "elliptic_local_042",
+              "probability_change_when_mean_occluded": -2.7050613425672054e-05,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 1.5686731785535812e-05,
+              "anonymous_feature_id": "elliptic_local_047",
+              "probability_change_when_mean_occluded": -1.5686731785535812e-05,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 1.425156369805336e-05,
+              "anonymous_feature_id": "elliptic_local_082",
+              "probability_change_when_mean_occluded": -1.425156369805336e-05,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 1.1782394722104073e-05,
+              "anonymous_feature_id": "elliptic_local_041",
+              "probability_change_when_mean_occluded": 1.1782394722104073e-05,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 1.0360963642597198e-05,
+              "anonymous_feature_id": "elliptic_local_039",
+              "probability_change_when_mean_occluded": -1.0360963642597198e-05,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 8.999253623187542e-06,
+              "anonymous_feature_id": "elliptic_local_049",
+              "probability_change_when_mean_occluded": 8.999253623187542e-06,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 8.729984983801842e-06,
+              "anonymous_feature_id": "elliptic_local_077",
+              "probability_change_when_mean_occluded": -8.729984983801842e-06,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 8.718576282262802e-06,
+              "anonymous_feature_id": "elliptic_local_048",
+              "probability_change_when_mean_occluded": 8.718576282262802e-06,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.0013179283123463392,
+        "runtime_seconds": 0.13810079998802394,
+        "stored_probability": 0.001317927148193121,
+        "transaction_id": 7952929,
+        "validation_position": 6224
+      },
+      {
+        "bounded_receptive_field_exactness_error": 9.313225746154785e-10,
+        "cohort": "true_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.05465456913225353,
+          "deletion_fidelity_signed_probability_drop": -0.05465456913225353,
+          "important_edges": [
+            {
+              "absolute_effect": 0.05465456913225353,
+              "destination_transaction_id": 96578735,
+              "probability_change_when_removed": -0.05465456913225353,
+              "rank": 1,
+              "source_transaction_id": 95047190
+            },
+            {
+              "absolute_effect": 0.0003067636862397194,
+              "destination_transaction_id": 95047190,
+              "probability_change_when_removed": -0.0003067636862397194,
+              "rank": 2,
+              "source_transaction_id": 97051909
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.05465456913225353,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.05465456913225353,
+          "random_deletion_fidelity_mean": 0.05465456913225353,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.0006800121627748013,
+              "anonymous_feature_id": "elliptic_local_074",
+              "probability_change_when_mean_occluded": -0.0006800121627748013,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0003441970329731703,
+              "anonymous_feature_id": "elliptic_local_083",
+              "probability_change_when_mean_occluded": -0.0003441970329731703,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00029960228130221367,
+              "anonymous_feature_id": "elliptic_local_040",
+              "probability_change_when_mean_occluded": -0.00029960228130221367,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00022251717746257782,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": -0.00022251717746257782,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00019149843137711287,
+              "anonymous_feature_id": "elliptic_local_062",
+              "probability_change_when_mean_occluded": 0.00019149843137711287,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0001641331473365426,
+              "anonymous_feature_id": "elliptic_local_067",
+              "probability_change_when_mean_occluded": 0.0001641331473365426,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00016237515956163406,
+              "anonymous_feature_id": "elliptic_local_086",
+              "probability_change_when_mean_occluded": 0.00016237515956163406,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00015902891755104065,
+              "anonymous_feature_id": "elliptic_local_008",
+              "probability_change_when_mean_occluded": -0.00015902891755104065,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00015873159281909466,
+              "anonymous_feature_id": "elliptic_local_042",
+              "probability_change_when_mean_occluded": -0.00015873159281909466,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00015830982010811567,
+              "anonymous_feature_id": "elliptic_local_068",
+              "probability_change_when_mean_occluded": 0.00015830982010811567,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.002034700708463788,
+        "runtime_seconds": 0.12602460000198334,
+        "stored_probability": 0.0020347016397863626,
+        "transaction_id": 96578735,
+        "validation_position": 6432
+      },
+      {
+        "bounded_receptive_field_exactness_error": 2.421438694000244e-08,
+        "cohort": "true_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.28286570869386196,
+          "deletion_fidelity_signed_probability_drop": -0.28286570869386196,
+          "important_edges": [
+            {
+              "absolute_effect": 0.011848660185933113,
+              "destination_transaction_id": 98610045,
+              "probability_change_when_removed": -0.011848660185933113,
+              "rank": 1,
+              "source_transaction_id": 1574896
+            },
+            {
+              "absolute_effect": 0.011497261002659798,
+              "destination_transaction_id": 98610045,
+              "probability_change_when_removed": -0.011497261002659798,
+              "rank": 2,
+              "source_transaction_id": 65253
+            },
+            {
+              "absolute_effect": 0.00953700952231884,
+              "destination_transaction_id": 98610045,
+              "probability_change_when_removed": -0.00953700952231884,
+              "rank": 3,
+              "source_transaction_id": 847323
+            },
+            {
+              "absolute_effect": 0.006316209211945534,
+              "destination_transaction_id": 98610045,
+              "probability_change_when_removed": -0.006316209211945534,
+              "rank": 4,
+              "source_transaction_id": 708454
+            },
+            {
+              "absolute_effect": 0.004937205463647842,
+              "destination_transaction_id": 98610045,
+              "probability_change_when_removed": -0.004937205463647842,
+              "rank": 5,
+              "source_transaction_id": 96617637
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.4867661176249385,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.047581104561686516,
+          "random_deletion_fidelity_mean": 0.011637164419516921,
+          "reported_top_k": 5,
+          "seed_101_vs_13_top_k_jaccard": 0.42857142857142855,
+          "sparsity_fraction": 0.15625
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.05614546500146389,
+              "anonymous_feature_id": "elliptic_local_014",
+              "probability_change_when_mean_occluded": -0.05614546500146389,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.029924089089035988,
+              "anonymous_feature_id": "elliptic_local_013",
+              "probability_change_when_mean_occluded": -0.029924089089035988,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.026534361764788628,
+              "anonymous_feature_id": "elliptic_local_004",
+              "probability_change_when_mean_occluded": -0.026534361764788628,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.023378375684842467,
+              "anonymous_feature_id": "elliptic_local_001",
+              "probability_change_when_mean_occluded": 0.023378375684842467,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.012552323751151562,
+              "anonymous_feature_id": "elliptic_local_005",
+              "probability_change_when_mean_occluded": 0.012552323751151562,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.006964804604649544,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.006964804604649544,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0065063536167144775,
+              "anonymous_feature_id": "elliptic_local_087",
+              "probability_change_when_mean_occluded": 0.0065063536167144775,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.00547976978123188,
+              "anonymous_feature_id": "elliptic_local_006",
+              "probability_change_when_mean_occluded": -0.00547976978123188,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.004028573632240295,
+              "anonymous_feature_id": "elliptic_local_051",
+              "probability_change_when_mean_occluded": 0.004028573632240295,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0033983103930950165,
+              "anonymous_feature_id": "elliptic_local_048",
+              "probability_change_when_mean_occluded": -0.0033983103930950165,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 32,
+          "hops": 2,
+          "node_count": 26
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.025310063734650612,
+        "runtime_seconds": 0.2418886999366805,
+        "stored_probability": 0.025310039520263672,
+        "transaction_id": 98610045,
+        "validation_position": 5557
+      },
+      {
+        "bounded_receptive_field_exactness_error": 1.1920928955078125e-07,
+        "cohort": "true_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.05024451017379761,
+          "deletion_fidelity_signed_probability_drop": -0.05024451017379761,
+          "important_edges": [
+            {
+              "absolute_effect": 0.05024451017379761,
+              "destination_transaction_id": 97027788,
+              "probability_change_when_removed": -0.05024451017379761,
+              "rank": 1,
+              "source_transaction_id": 87189041
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.05024451017379761,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.05024451017379761,
+          "random_deletion_fidelity_mean": 0.05024451017379761,
+          "reported_top_k": 1,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.5581949651241302,
+              "anonymous_feature_id": "elliptic_local_079",
+              "probability_change_when_mean_occluded": -0.5581949651241302,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.4889847934246063,
+              "anonymous_feature_id": "elliptic_local_080",
+              "probability_change_when_mean_occluded": -0.4889847934246063,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.21278735995292664,
+              "anonymous_feature_id": "elliptic_local_048",
+              "probability_change_when_mean_occluded": -0.21278735995292664,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.18590238690376282,
+              "anonymous_feature_id": "elliptic_local_019",
+              "probability_change_when_mean_occluded": -0.18590238690376282,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.1747201383113861,
+              "anonymous_feature_id": "elliptic_local_073",
+              "probability_change_when_mean_occluded": -0.1747201383113861,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.15402698516845703,
+              "anonymous_feature_id": "elliptic_local_046",
+              "probability_change_when_mean_occluded": -0.15402698516845703,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.15000289678573608,
+              "anonymous_feature_id": "elliptic_local_083",
+              "probability_change_when_mean_occluded": -0.15000289678573608,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.14446929097175598,
+              "anonymous_feature_id": "elliptic_local_087",
+              "probability_change_when_mean_occluded": -0.14446929097175598,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.14150574803352356,
+              "anonymous_feature_id": "elliptic_local_020",
+              "probability_change_when_mean_occluded": -0.14150574803352356,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.13643990084528923,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.13643990084528923,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 1,
+          "hops": 2,
+          "node_count": 2
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.17928382754325867,
+        "runtime_seconds": 0.1283066999167204,
+        "stored_probability": 0.17928394675254822,
+        "transaction_id": 97027788,
+        "validation_position": 6305
+      },
+      {
+        "bounded_receptive_field_exactness_error": 5.960464477539063e-08,
+        "cohort": "true_negative",
+        "edge_occlusion": {
+          "deletion_fidelity_absolute_probability_change": 0.0058248043060302734,
+          "deletion_fidelity_signed_probability_drop": -0.0058248043060302734,
+          "important_edges": [
+            {
+              "absolute_effect": 0.06398254632949829,
+              "destination_transaction_id": 11658154,
+              "probability_change_when_removed": 0.06398254632949829,
+              "rank": 1,
+              "source_transaction_id": 12999570
+            },
+            {
+              "absolute_effect": 0.0058248043060302734,
+              "destination_transaction_id": 39124482,
+              "probability_change_when_removed": -0.0058248043060302734,
+              "rank": 2,
+              "source_transaction_id": 11658154
+            }
+          ],
+          "insertion_fidelity_absolute_probability_change_from_no_edges": 0.0058248043060302734,
+          "perturbation_top_k_jaccard": 1.0,
+          "random_deletion_fidelity_maximum": 0.0058248043060302734,
+          "random_deletion_fidelity_mean": 0.0058248043060302734,
+          "reported_top_k": 2,
+          "seed_101_vs_13_top_k_jaccard": 1.0,
+          "sparsity_fraction": 1.0
+        },
+        "feature_occlusion": {
+          "baseline": "zero_in_train_standardized_space",
+          "important_features": [
+            {
+              "absolute_effect": 0.11078900098800659,
+              "anonymous_feature_id": "elliptic_local_075",
+              "probability_change_when_mean_occluded": 0.11078900098800659,
+              "rank": 1,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.05058795213699341,
+              "anonymous_feature_id": "elliptic_local_090",
+              "probability_change_when_mean_occluded": 0.05058795213699341,
+              "rank": 2,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.04428911209106445,
+              "anonymous_feature_id": "elliptic_local_052",
+              "probability_change_when_mean_occluded": 0.04428911209106445,
+              "rank": 3,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.039840102195739746,
+              "anonymous_feature_id": "elliptic_local_032",
+              "probability_change_when_mean_occluded": 0.039840102195739746,
+              "rank": 4,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.03734755516052246,
+              "anonymous_feature_id": "elliptic_local_054",
+              "probability_change_when_mean_occluded": 0.03734755516052246,
+              "rank": 5,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.031289100646972656,
+              "anonymous_feature_id": "elliptic_local_002",
+              "probability_change_when_mean_occluded": 0.031289100646972656,
+              "rank": 6,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.026942670345306396,
+              "anonymous_feature_id": "elliptic_local_018",
+              "probability_change_when_mean_occluded": 0.026942670345306396,
+              "rank": 7,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.026507973670959473,
+              "anonymous_feature_id": "elliptic_local_001",
+              "probability_change_when_mean_occluded": -0.026507973670959473,
+              "rank": 8,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.0234529972076416,
+              "anonymous_feature_id": "elliptic_local_088",
+              "probability_change_when_mean_occluded": 0.0234529972076416,
+              "rank": 9,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            },
+            {
+              "absolute_effect": 0.023132920265197754,
+              "anonymous_feature_id": "elliptic_local_017",
+              "probability_change_when_mean_occluded": 0.023132920265197754,
+              "rank": 10,
+              "semantic_status": "ANONYMOUS_SOURCE_FEATURE"
+            }
+          ]
+        },
+        "graph_context": {
+          "edge_count": 2,
+          "hops": 2,
+          "node_count": 3
+        },
+        "label": 0,
+        "recomputed_local_probability": 0.9603403210639954,
+        "runtime_seconds": 0.14683340000919998,
+        "stored_probability": 0.9603403806686401,
+        "transaction_id": 39124482,
+        "validation_position": 7152
+      }
+    ],
+    "comparison_seed_model": {
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/best_checkpoint.pt",
+        "sha256": "abeb64c673baed33fc46f74a902952fcc47a39cc16cce7f8ab7990ed48bcb98e"
+      },
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z",
+      "seed": 13
+    },
+    "executed_case_count": 20,
+    "explainee": {
+      "architecture": "SparseNodeClassifier(GraphSAGE)",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+        "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+      },
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+      "genuine_inter_node_message_passing": true,
+      "seed": 101,
+      "test_partition_accessed": false,
+      "topology": "real",
+      "validation_average_precision": 0.8561167275097865
+    },
+    "methods": [
+      "bounded_exact_two_hop_receptive_field",
+      "individual_edge_occlusion",
+      "top_k_edge_deletion_and_insertion",
+      "anonymous_feature_dimension_mean_occlusion",
+      "random_same_size_edge_baseline",
+      "small_feature_perturbation_stability",
+      "matched_architecture_seed_stability"
+    ],
+    "not_implemented": {
+      "gnnexplainer_style_sparse_mask": "Existing sparse layers do not accept differentiable edge weights; no unvalidated surrogate was introduced.",
+      "integrated_gradients": "Feature occlusion was prioritized as the validated bounded method in this pass."
+    },
+    "selection": {
+      "cases_per_cohort": 5,
+      "cohorts": [
+        "true_positive",
+        "false_positive",
+        "false_negative",
+        "true_negative"
+      ],
+      "policy": "deterministic_even_probability_quantiles_within_confusion_cohort",
+      "threshold": 0.961391270160675
+    }
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS_BOUNDED_OCCLUSION",
+  "test_partition_accessed": false
+}

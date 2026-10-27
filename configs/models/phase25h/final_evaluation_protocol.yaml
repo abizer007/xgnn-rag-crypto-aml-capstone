@@ -1,0 +1,139 @@
+schema_version: 2.0.0
+phase: PHASE_25H
+protocol_id: phase25h_elliptic_retrospective_v2
+supersedes_protocol_for_future_execution: phase25f_elliptic_frozen_retrospective_v1
+assessment_classification: FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE
+status: FROZEN_AWAITING_PROJECT_OWNER_AUTHORIZATION
+
+dataset:
+  dataset_id: elliptic
+  view_id: transaction_node
+  prepared_manifest: data/prepared/elliptic/manifest.json
+  prepared_artifact: data/prepared/elliptic/transaction_view.npz
+  prepared_artifact_sha256: 7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1
+  raw_source_sha256:
+    elliptic_txs_features.csv: fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0
+    elliptic_txs_classes.csv: 93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493
+    elliptic_txs_edgelist.csv: a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e
+  label_policy:
+    positive: source_class_1_illicit_annotation
+    negative: source_class_2_licit_annotation
+    unknown: context_only_and_excluded_from_supervision_and_metrics
+    unknown_mapped_to_benign: false
+
+feature_view:
+  id: STRICT_SOURCE_LOCAL_93
+  dimension: 93
+  transaction_identifier_is_feature: false
+  native_time_step_is_feature: false
+  source_aggregate_feature_count_in_model: 0
+  preprocessing_fit_partition: labeled_training_rows_only
+  preprocessing_artifact: data/prepared/elliptic/elliptic_temporal_v1.preprocessing.npz
+  preprocessing_sha256: 3ff4b0f94d68504c075377a6fb05249c273091dc525866cdedfa2ef00e3fef35
+
+split:
+  split_id: elliptic_temporal_v1
+  manifest: data_registry/split_indices/elliptic/elliptic_temporal_v1.json
+  manifest_fingerprint: e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04
+  indices_artifact: data_registry/split_indices/elliptic/elliptic_temporal_v1.indices.npz
+  indices_sha256: 716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3
+  training: {partition: train, time_steps_inclusive: [1, 34], labeled_rows: 29894, positives: 3462}
+  validation: {partition: validation, time_steps_inclusive: [35, 41], labeled_rows: 7829, positives: 675}
+  evaluation:
+    partition: locked_test
+    array_partition_name: test
+    time_steps_inclusive: [42, 49]
+    labeled_rows: 8841
+    positives: 408
+    access_before_owner_authorization: forbidden
+
+temporal_access_contract:
+  fitting:
+    node_features: decode_and_tensorize_only_nodes_at_or_before_step_34
+    edges: retain_only_causal_edges_whose_endpoints_are_visible_by_step_34
+    labels: known_training_labels_only_unknowns_context_only
+    preprocessing: fit_on_known_training_rows_only
+  validation:
+    node_features: decode_and_tensorize_only_nodes_at_or_before_step_41
+    edges: retain_only_causal_edges_whose_endpoints_are_visible_by_step_41
+    labels: known_steps_35_41_labels_only_for_metrics_and_selection
+    gradients: forbidden
+  assessment:
+    authorization_precedes_any_protected_loader: true
+    inference: recompute_each_native_step_with_only_nodes_features_and_causal_edges_visible_by_that_step
+    labels: authorized_step_labels_only_for_prespecified_metrics
+  stable_node_remapping: raw_feature_row_order_preserved_then_compacted_per_cutoff
+  future_feature_access: forbidden
+  future_label_access: forbidden
+  future_edge_access: forbidden
+
+model_inventory:
+  deterministic_hgb:
+    source_freeze_id: mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969
+    source_registry: evaluation_registry/mda_b_frozen_configs.yaml
+    validation_reproduction: evaluation_registry/phase25h/hgb_validation_reproduction.json
+  feature_mlp_and_graphsage:
+    source_protocol: phase25f_elliptic_frozen_retrospective_v1
+    allowed_model_keys: [feature_mlp_none, graphsage_real, graphsage_no_edge]
+    required_temporal_firewall: strict_phase25c_training_and_development_tensor_scope
+  strict_gcn:
+    source_registry: evaluation_registry/phase25h/gcn_runs
+    required_model_keys: [gcn_real, gcn_no_edge, gcn_shuffled]
+    required_seeds: [13, 29, 42, 71, 101]
+    historical_phase25a_b_checkpoints_primary: false
+    historical_checkpoints_use: supporting_equivalence_evidence_only
+
+threshold_policy:
+  selection_partition: validation
+  neural_rule: preserve_each_selected_checkpoint_validation_f1_threshold
+  deterministic_hgb_rule: preserve_registered_fixed_0_5_threshold
+  assessment_retuning: forbidden
+
+metrics:
+  primary: average_precision
+  per_run: [evaluated_rows, positives, prevalence, average_precision, roc_auc_where_defined, precision, recall, f1, f2, confusion_matrix, precision_at_100, recall_at_100, precision_at_500, recall_at_500, inference_seconds]
+  temporal:
+    native_steps: [42, 43, 44, 45, 46, 47, 48, 49]
+    same_fields_as_per_run: true
+    pooled_ap_is_arithmetic_mean_of_step_ap: false
+    single_class_metrics: explicit_null_with_reason
+
+paired_comparisons:
+  - {id: H1_GCN_REAL_VS_NO_EDGE, left: gcn_real, right: gcn_no_edge, development_direction: NEGATIVE}
+  - {id: H2_GCN_REAL_VS_SHUFFLED, left: gcn_real, right: gcn_shuffled, development_direction: POSITIVE}
+  - {id: H3_GRAPHSAGE_REAL_VS_NO_EDGE, left: graphsage_real, right: graphsage_no_edge, development_direction: NEGATIVE}
+  - {id: SUPPORT_GRAPHSAGE_REAL_VS_FEATURE_MLP, left: graphsage_real, right: feature_mlp_none, development_direction: NEGATIVE}
+paired_uncertainty:
+  unit: matched_random_initialization_seed
+  independent_dataset_replications: 1
+  interpretation: descriptive_optimization_variability_not_population_inference
+
+hypothesis_disposition:
+  allowed_statuses: [SUPPORTED_IN_RETROSPECTIVE_ASSESSMENT, PARTIALLY_SUPPORTED, NOT_SUPPORTED, DIRECTION_REVERSED, INCONCLUSIVE, NOT_EXECUTED]
+  H1_H3_rule: all_nonzero_seed_differences_same_registered_direction_is_supported_mixed_sign_is_partial_opposite_is_direction_reversed
+  H4_rule: changed_complete_family_ranking_across_two_or_more_eligible_steps_is_supported
+
+authorization:
+  required: true
+  authorized_at_freeze: false
+  schema: src/cetra_aml/schemas/phase25h_authorization.schema.json
+  exact_historical_acknowledgment: I AUTHORIZE THE PHASE 25H FROZEN RETROSPECTIVE ASSESSMENT AND ACKNOWLEDGE PERMANENT HISTORICAL TEST EXPOSURE
+  exact_scope: ELLIPTIC_NATIVE_STEPS_42_49_FROZEN_RETROSPECTIVE_ASSESSMENT_ONLY
+  exact_no_retuning_acknowledgment: I ACKNOWLEDGE THAT ASSESSMENT LABELS WILL NOT BE USED FOR RETUNING, MODEL REPLACEMENT, THRESHOLD SELECTION, OR SELECTIVE REPORTING
+
+transactional_execution:
+  per_run: isolated_staging_schema_and_hash_validation_then_atomic_directory_promotion
+  aggregate: isolated_staging_schema_and_hash_validation_then_atomic_directory_promotion
+  completed_run_reuse: checksum_and_schema_verified_only
+  incomplete_staging: preserved_and_never_counted_complete
+  lock: owner_token_pid_hostname_and_stale_process_verification
+
+expected_outputs:
+  - artifacts/phase25h/assessment/runs/<experiment_id>/record.json
+  - artifacts/phase25h/assessment/runs/<experiment_id>/predictions.npz
+  - artifacts/phase25h/assessment/runs/<experiment_id>/completion.json
+  - artifacts/phase25h/assessment/final/summary.json
+  - artifacts/phase25h/assessment/final/temporal_metrics.json
+  - artifacts/phase25h/assessment/final/paired_comparisons.json
+  - artifacts/phase25h/assessment/final/execution_manifest.json
+

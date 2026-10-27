@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "checks": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "format",
+        "--check",
+        "."
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_01.log",
+      "output": "785 files already formatted"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_02.log",
+      "output": "All checks passed!"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "mypy",
+        "src"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_03.log",
+      "output": "Success: no issues found in 200 source files"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_dataset_registry.py"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_04.log",
+      "output": "Dataset registry valid: all 11 sources, access/licence states, dedicated adapters and cards are explicit; no acquisition is claimed."
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_dataset_cards.py"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_05.log",
+      "output": "Dataset cards valid: 11/11 contain provenance, lifecycle, semantics, leakage, validation, checksums and responsible-use fields."
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_evidence_matrix.py"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_06.log",
+      "output": "Evidence matrix valid: P1-P26 and S1 present; third-party PDF exclusion policy verified; local source and duplicate hashes verified where files are lawfully present."
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/validate_master_plan.py"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_07.log",
+      "output": "Master plan valid: P001-P200 exactly once; 24 phases; references and artifacts resolve."
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/render_master_plan.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_08.log",
+      "output": "Generated master documentation matches the YAML ledger."
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "tests/test_smoke_graph.py",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_09.log",
+      "output": "...                                                                      [100%]\n3 passed in 0.20s"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/verify_phase25h_post_assessment.py",
+        "--no-write"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_10.log",
+      "output": "{\n  \"completed_run_count\": 31,\n  \"inference_rerun\": false,\n  \"status\": \"PASS\",\n  \"unverified_count\": 0\n}"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "tests",
+        "paper/springer_final/tests"
+      ],
+      "exit_code": 0,
+      "log": "paper/springer_final/audits/gate_11.log",
+      "output": ".......................................................s.s.............. [  8%]\n........................................................................ [ 17%]\n........................................................................ [ 26%]\n........................................................................ [ 35%]\n........................................................................ [ 44%]\n........................................................................ [ 53%]\n.................................................sss.................... [ 61%]\n........................................................................ [ 70%]\n........................................................................ [ 79%]\n........................................................................ [ 88%]\n........................................................................ [ 97%]\n.......................                                                  [100%]\n============================== warnings summary ===============================\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[temporal_transformer]\ntests/test_phase6.py::test_temporal_models_forward_backward_sparse_contract[wavelet_temporal]\ntests/test_phase6.py::test_event_batches_are_causally_isolated\n  D:\\Capstone\\.venv\\Lib\\site-packages\\torch\\nn\\modules\\transformer.py:392: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n    warnings.warn(\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ===========================\nSKIPPED [1] tests\\test_final_release.py:159: Pre-commit worktree receipt; a later commit needs a new snapshot audit\nSKIPPED [1] tests\\test_final_release.py:176: Pre-commit worktree receipt; not a claim about a later checkout\nSKIPPED [2] tests\\test_phase20_app.py:60: could not import 'plotly': No module named 'plotly'\nSKIPPED [1] tests\\test_phase20_app.py:170: could not import 'plotly': No module named 'plotly'\n810 passed, 5 skipped, 3 warnings in 129.02s (0:02:09)"
+    }
+  ]
+}

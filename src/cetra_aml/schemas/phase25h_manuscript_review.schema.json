@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_manuscript_review.schema.json",
+  "title": "Phase 25H independent manuscript review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "status",
+    "decision",
+    "assessment_classification",
+    "manuscript",
+    "preserved_pre_assessment_manuscript",
+    "checks",
+    "remaining_limitations"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25H_POST_ASSESSMENT"},
+    "status": {"enum": ["PASS", "FAIL"]},
+    "decision": {
+      "enum": [
+        "READY_WITH_MANDATORY_RETROSPECTIVE_QUALIFICATION",
+        "NOT_READY_SCIENTIFIC_REVIEW_FAILED"
+      ]
+    },
+    "assessment_classification": {
+      "const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"
+    },
+    "manuscript": {"type": "object", "required": ["path", "sha256", "bytes"]},
+    "preserved_pre_assessment_manuscript": {"type": "object", "required": ["path", "sha256", "bytes"]},
+    "checks": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status", "detail"],
+        "properties": {
+          "id": {"type": "string"},
+          "status": {"const": "PASS"},
+          "detail": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "remaining_limitations": {"type": "array", "minItems": 5, "items": {"type": "string"}}
+  }
+}

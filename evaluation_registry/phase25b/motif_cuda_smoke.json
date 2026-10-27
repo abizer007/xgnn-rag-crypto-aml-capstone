@@ -1,0 +1,83 @@
+{
+  "device": {
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "peak_allocated_mib": 24.3974609375,
+    "requested": "cuda",
+    "resolved": "cuda:0"
+  },
+  "phase": "PHASE_25B",
+  "schema_version": "1.0.0",
+  "scientific_result": false,
+  "source_sha256": "6789850551093a5d6d0f8079c562624f4555c8701cb8e453ed35dac0e611b735",
+  "status": "PASS",
+  "test_partition_accessed": false,
+  "torch": {
+    "cuda_runtime": "12.8",
+    "version": "2.8.0+cu128"
+  },
+  "variants": [
+    {
+      "active_channels": [
+        "temporal",
+        "subgraph",
+        "motif",
+        "relation"
+      ],
+      "active_gate_sum_maximum_delta": 0.0,
+      "finite_forward": true,
+      "finite_objective": true,
+      "inactive_gate_maximum": 0.0,
+      "inactive_nonzero_gradient_tensor_count": 0,
+      "variant": "full"
+    },
+    {
+      "active_channels": [
+        "temporal",
+        "subgraph",
+        "relation"
+      ],
+      "active_gate_sum_maximum_delta": 1.1920928955078125e-07,
+      "finite_forward": true,
+      "finite_objective": true,
+      "inactive_gate_maximum": 0.0,
+      "inactive_nonzero_gradient_tensor_count": 0,
+      "variant": "without_motif"
+    },
+    {
+      "active_channels": [
+        "temporal",
+        "subgraph",
+        "motif"
+      ],
+      "active_gate_sum_maximum_delta": 1.1920928955078125e-07,
+      "finite_forward": true,
+      "finite_objective": true,
+      "inactive_gate_maximum": 0.0,
+      "inactive_nonzero_gradient_tensor_count": 0,
+      "variant": "without_relation"
+    },
+    {
+      "active_channels": [
+        "temporal"
+      ],
+      "active_gate_sum_maximum_delta": 0.0,
+      "finite_forward": true,
+      "finite_objective": true,
+      "inactive_gate_maximum": 0.0,
+      "inactive_nonzero_gradient_tensor_count": 0,
+      "variant": "temporal_only"
+    },
+    {
+      "active_channels": [
+        "temporal",
+        "subgraph"
+      ],
+      "active_gate_sum_maximum_delta": 5.960464477539063e-08,
+      "finite_forward": true,
+      "finite_objective": true,
+      "inactive_gate_maximum": 0.0,
+      "inactive_nonzero_gradient_tensor_count": 0,
+      "variant": "temporal_subgraph"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25f_assessment.schema.json",
+  "title": "Phase 25F frozen retrospective assessment run",
+  "type": "object",
+  "required": [
+    "schema_version", "phase", "experiment_id", "status", "assessment_classification",
+    "protocol_sha256", "authorization", "dataset_id", "split_id", "evaluation_time_steps",
+    "configuration_fingerprint", "checkpoint", "architecture", "topology", "seed", "score_kind",
+    "threshold", "metrics", "temporal_metrics", "runtime", "artifacts", "environment",
+    "test_partition_accessed", "failure_state"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25F"},
+    "experiment_id": {"type": "string", "minLength": 1},
+    "status": {"const": "SUCCEEDED"},
+    "assessment_classification": {"const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authorization": {"type": "object"},
+    "dataset_id": {"const": "elliptic"},
+    "split_id": {"const": "elliptic_temporal_v1"},
+    "evaluation_time_steps": {"const": [42, 49]},
+    "configuration_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "checkpoint": {"type": "object"},
+    "architecture": {"type": "string"},
+    "topology": {"type": "string"},
+    "seed": {"type": ["integer", "null"]},
+    "score_kind": {"type": "string"},
+    "threshold": {"type": "number"},
+    "metrics": {"type": "object"},
+    "temporal_metrics": {"type": "array"},
+    "runtime": {"type": "object"},
+    "artifacts": {"type": "object"},
+    "environment": {"type": "object"},
+    "test_partition_accessed": {"const": true},
+    "failure_state": {"type": "null"}
+  }
+}
+

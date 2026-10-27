@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_25A",
+  "observed_at": "2026-10-24",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "vram_mib": 6141,
+    "driver_version": "592.82",
+    "driver_reported_cuda_compatibility": "13.1",
+    "driver_model": "WDDM",
+    "idle_observation": {
+      "temperature_celsius": 45,
+      "power_watts": 4,
+      "memory_used_mib": 567,
+      "utilization_percent": 0
+    }
+  },
+  "python_environment": {
+    "path": ".venv/Scripts/python.exe",
+    "python": "3.12.14",
+    "torch": "2.8.0+cu128",
+    "torch_cuda_runtime": "12.8",
+    "cudnn": 91002,
+    "torch_cuda_available": true,
+    "torch_geometric_installed": false,
+    "nvcc_available": false,
+    "status": "CUDA_RUNTIME_READY_PYTHON_VERSION_CONVENTION_MISMATCH"
+  },
+  "engineering_smoke": {
+    "script": "scripts/benchmark_cuda_smoke.py",
+    "fixture": "sparse_gcn_8192_nodes_65536_edges_20_inference_iterations",
+    "cpu_seconds": 0.45506309997290373,
+    "gpu_seconds": 0.057257099892012775,
+    "speedup": 7.947714795739836,
+    "peak_allocated_mib": 33.699,
+    "peak_reserved_mib": 48.0,
+    "scientific_result": false
+  },
+  "convergence_pilot_replay": {
+    "first_experiment_id": "phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z",
+    "replay_experiment_id": "phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z",
+    "configuration_fingerprint": "f603b8cd98677972e2f35f69942225d016df23fe729565a803245d39c87b731f",
+    "checkpoint_sha256_equal": true,
+    "prediction_sha256_equal": true,
+    "selected_epoch_equal": true,
+    "validation_average_precision_equal": true,
+    "replay_gpu": {
+      "utilization_mean_percent": 53.5,
+      "utilization_p95_percent": 92.75,
+      "utilization_maximum_percent": 94.0,
+      "peak_torch_allocated_mib": 806.336,
+      "peak_torch_reserved_mib": 844.0,
+      "device_memory_maximum_mib": 1522.0,
+      "temperature_maximum_celsius": 54.0,
+      "power_maximum_watts": 51.3
+    }
+  },
+  "cpu_only_causes": [
+    "Phase 5 through Phase 8 canonical configurations explicitly selected CPU and used very small epoch budgets.",
+    "MDA-B constructed models and graph tensors on CPU and never transferred them to CUDA.",
+    "Later Phase 21 and Phase 22 paths proved CUDA execution but did not measure live utilization, power, or temperature."
+  ],
+  "status": "READY_FAIL_CLOSED_CUDA_PREFERRED"
+}

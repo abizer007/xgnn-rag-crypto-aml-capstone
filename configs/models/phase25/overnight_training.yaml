@@ -1,0 +1,128 @@
+schema_version: 1.0.0
+phase: PHASE_25_OVERNIGHT
+profile: native_amlsim_resumable_gpu_development_v1
+source_phase: PHASE_25C
+dataset_id: amlsim
+split_id: amlsim_temporal_v1
+base_training_config: configs/models/phase25c/native_motif_and_rare.yaml
+selection_metric: validation_average_precision
+seeds: [13, 29, 42, 71, 101]
+
+runtime:
+  default_hours: 8.0
+  deadline_guard_seconds: 30
+  start_when_estimate_exceeds_remaining: true
+  finish_epoch_before_stop: true
+  maximum_retries_per_experiment: 1
+
+training:
+  device: cuda
+  allow_cpu_fallback: false
+  default_maximum_epochs: 1000
+  configurable_maximum_epochs: 2000
+  minimum_diagnostic_epochs: 30
+  early_stopping_patience: 40
+  minimum_meaningful_improvement: 0.0001
+  checkpoint_interval_epochs: 5
+  progress_interval_epochs: 1
+  test_partition_access: forbidden
+  best_checkpoint_restored: true
+  save_optimizer_state: true
+  save_rng_state: true
+  finite_loss_required: true
+  finite_gradient_required: true
+
+eligibility:
+  source_registry: evaluation_registry/phase25c/runs
+  source_artifact_root: artifacts/phase25c
+  require_source_status: SUCCEEDED
+  require_ceiling_hit: true
+  promising_best_epoch_tail: 20
+  trailing_window_epochs: 20
+  minimum_trailing_ap_gain: 0.0001
+  matched_full_loss_opportunities: true
+  never_use_test_metrics: true
+
+queue:
+  # Lower values run first.  A matched full-model seed is admitted when at least one
+  # full loss arm has unresolved Phase 25C convergence; all available full loss arms
+  # then receive the same overnight convergence policy.
+  - priority: 10
+    family: full_native_inverse_frequency_bce
+    comparison: motif_ablation
+    variant: full
+    loss: inverse_frequency_bce
+    matched_group: full_native_loss_comparison
+  - priority: 20
+    family: full_native_bce
+    comparison: rare_benchmark
+    variant: full
+    loss: bce
+    matched_group: full_native_loss_comparison
+  - priority: 30
+    family: full_native_cetra_rare
+    comparison: rare_benchmark
+    variant: full
+    loss: cetra_rare
+    matched_group: full_native_loss_comparison
+  - priority: 40
+    family: ablation_without_relation
+    comparison: motif_ablation
+    variant: without_relation
+    loss: inverse_frequency_bce
+    matched_group: motif_ablation
+  - priority: 50
+    family: ablation_without_motif
+    comparison: motif_ablation
+    variant: without_motif
+    loss: inverse_frequency_bce
+    matched_group: motif_ablation
+  - priority: 60
+    family: ablation_without_auxiliary_losses
+    comparison: motif_ablation
+    variant: without_auxiliary_losses
+    loss: inverse_frequency_bce
+    matched_group: motif_ablation
+  - priority: 70
+    family: ablation_temporal_only
+    comparison: motif_ablation
+    variant: temporal_only
+    loss: inverse_frequency_bce
+    matched_group: motif_ablation
+
+monitoring:
+  nvidia_smi_interval_seconds: 1.0
+  calibration_bins: 10
+  alert_budgets: [25, 100, 500]
+  console_progress: true
+  jsonl_progress: true
+
+execution:
+  single_gpu_queue: true
+  artifact_root: artifacts/phase25_overnight
+  registry_root: evaluation_registry/phase25_overnight
+  summary_path: docs/phase25/overnight_training_summary.md
+  log_path: artifacts/phase25_overnight/overnight_training.log
+  progress_path: artifacts/phase25_overnight/progress.jsonl
+  pid_path: artifacts/phase25_overnight/overnight_training.pid
+  source_preservation_manifest: evaluation_registry/phase25_overnight/source_preservation_manifest.json
+  resume_partial_runs: true
+  reuse_only_identical_completed_runs: true
+  oom_recovery:
+    maximum_attempts: 1
+    clear_cuda_cache: true
+    change_batch_size: false
+
+scientific_contract:
+  evidence_classification: exploratory_development_only
+  phase25c_results_are_immutable: true
+  exact_continuation_from_phase25c_claimed: false
+  fresh_run_when_source_optimizer_or_rng_state_missing: true
+  class_weights: training_labels_only
+  validation_selection_only: true
+  elliptic_locked_test_partition_access: forbidden
+  amlsim_test_features_tensorized: false
+  amlsim_test_labels_used: false
+  temporal_encoder: causal_predict_before_update_gru_history_encoder_not_temporal_graph_message_passing
+  split_assignments_mutable: false
+  best_seed_reporting_as_overall_result: forbidden

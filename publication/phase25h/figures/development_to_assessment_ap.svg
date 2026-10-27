@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1080 620">
+<title id="title">Development validation versus retrospective assessment AP</title>
+<desc id="desc">Grouped horizontal bars for seven model families. Every assessment AP is lower than development validation AP.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:22px;font-weight:700}.subtitle{font-size:13px;fill:#4b5563}.label{font-size:13px}.value{font-size:12px;font-weight:700}.axis{stroke:#64748b;stroke-width:1}.grid{stroke:#d7dde5;stroke-width:1}.dev{fill:#64748b}.assessment{fill:#0f766e}.negative{fill:#b91c1c}.positive{fill:#047857}.prevalence{fill:#d97706}.line1{stroke:#111827}.line2{stroke:#2563eb}.line3{stroke:#7c3aed}.line4{stroke:#be123c}.line5{stroke:#0f766e}.line6{stroke:#c2410c}.line7{stroke:#64748b}.series{fill:none;stroke-width:2}.point{stroke-width:1;stroke:#fff}</style>
+<text x="24" y="34" class="title">Development validation versus retrospective assessment AP</text>
+<text x="24" y="60" class="subtitle">All seven families degrade; bars are source-bound to registered Phase 25F and verified Phase 25H evidence.</text>
+<line x1="265.0" y1="82" x2="265.0" y2="570" class="grid"/>
+<text x="265.0" y="592" text-anchor="middle" class="label">0.00</text>
+<line x1="445.0" y1="82" x2="445.0" y2="570" class="grid"/>
+<text x="445.0" y="592" text-anchor="middle" class="label">0.25</text>
+<line x1="625.0" y1="82" x2="625.0" y2="570" class="grid"/>
+<text x="625.0" y="592" text-anchor="middle" class="label">0.50</text>
+<line x1="805.0" y1="82" x2="805.0" y2="570" class="grid"/>
+<text x="805.0" y="592" text-anchor="middle" class="label">0.75</text>
+<line x1="985.0" y1="82" x2="985.0" y2="570" class="grid"/>
+<text x="985.0" y="592" text-anchor="middle" class="label">1.00</text>
+<text x="24" y="123" class="label">Histogram gradient boosting</text>
+<rect x="265" y="100" width="665.58" height="18" class="dev"/>
+<rect x="265" y="124" width="386.60" height="18" class="assessment"/>
+<text x="937.58" y="114" class="value">0.924</text>
+<text x="658.60" y="138" class="value">0.537</text>
+<text x="24" y="189" class="label">Feature-only MLP</text>
+<rect x="265" y="166" width="654.62" height="18" class="dev"/>
+<rect x="265" y="190" width="369.26" height="18" class="assessment"/>
+<text x="926.62" y="180" class="value">0.909</text>
+<text x="641.26" y="204" class="value">0.513</text>
+<text x="24" y="255" class="label">GCN — no edge</text>
+<rect x="265" y="232" width="655.04" height="18" class="dev"/>
+<rect x="265" y="256" width="361.95" height="18" class="assessment"/>
+<text x="927.04" y="246" class="value">0.910</text>
+<text x="633.95" y="270" class="value">0.503</text>
+<text x="24" y="321" class="label">GCN — real edge</text>
+<rect x="265" y="298" width="510.48" height="18" class="dev"/>
+<rect x="265" y="322" width="268.09" height="18" class="assessment"/>
+<text x="782.48" y="312" class="value">0.709</text>
+<text x="540.09" y="336" class="value">0.372</text>
+<text x="24" y="387" class="label">GCN — shuffled edge</text>
+<rect x="265" y="364" width="403.43" height="18" class="dev"/>
+<rect x="265" y="388" width="114.05" height="18" class="assessment"/>
+<text x="675.43" y="378" class="value">0.560</text>
+<text x="386.05" y="402" class="value">0.158</text>
+<text x="24" y="453" class="label">GraphSAGE — no edge</text>
+<rect x="265" y="430" width="654.45" height="18" class="dev"/>
+<rect x="265" y="454" width="352.76" height="18" class="assessment"/>
+<text x="926.45" y="444" class="value">0.909</text>
+<text x="624.76" y="468" class="value">0.490</text>
+<text x="24" y="519" class="label">GraphSAGE — real edge</text>
+<rect x="265" y="496" width="601.05" height="18" class="dev"/>
+<rect x="265" y="520" width="362.89" height="18" class="assessment"/>
+<text x="873.05" y="510" class="value">0.835</text>
+<text x="634.89" y="534" class="value">0.504</text>
+<rect x="760" y="20" width="14" height="14" class="dev"/><text x="780" y="32" class="label">Development</text>
+<rect x="885" y="20" width="14" height="14" class="assessment"/><text x="905" y="32" class="label">Assessment</text>
+<text x="625" y="612" text-anchor="middle" class="label">Average precision</text>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1200 720">
+<title id="title">Development model comparison</title>
+<desc id="desc">Mean validation average precision; HGB is one deterministic fit and neural families use five seeds.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#172033}
+.title{font-size:30px;font-weight:700}.sub{font-size:17px;fill:#4b5563}
+.label{font-size:16px}.small{font-size:14px;fill:#4b5563}
+.value{font-size:16px;font-weight:700}.grid{stroke:#d1d5db;stroke-width:1}
+</style>
+<rect width="1200" height="720" fill="#ffffff"/>
+<text x="55" y="48" class="title">Development model comparison</text>
+<text x="55" y="78" class="sub">Mean validation average precision; HGB is one deterministic fit and neural families use five seeds.</text>
+<line x1="370.0" y1="115" x2="370.0" y2="650" class="grid"/>
+<text x="355.0" y="680" class="small">0.5</text>
+<line x1="525.5555555555555" y1="115" x2="525.5555555555555" y2="650" class="grid"/>
+<text x="510.55555555555554" y="680" class="small">0.6</text>
+<line x1="681.1111111111111" y1="115" x2="681.1111111111111" y2="650" class="grid"/>
+<text x="666.1111111111111" y="680" class="small">0.7</text>
+<line x1="836.6666666666667" y1="115" x2="836.6666666666667" y2="650" class="grid"/>
+<text x="821.6666666666667" y="680" class="small">0.8</text>
+<line x1="992.2222222222224" y1="115" x2="992.2222222222224" y2="650" class="grid"/>
+<text x="977.2222222222224" y="680" class="small">0.9</text>
+<text x="55" y="161" class="label">Histogram gradient boosting</text>
+<rect x="370" y="135" width="660.20" height="36" rx="5" fill="#6b7280"/>
+<text x="1040.2006009767642" y="160" class="value">0.9244</text>
+<text x="55" y="231" class="label">Feature-only MLP</text>
+<rect x="370" y="205" width="636.52" height="36" rx="5" fill="#0f766e"/>
+<text x="1016.5173458990131" y="230" class="value">0.9092</text>
+<text x="55" y="301" class="label">GCN — real edges</text>
+<rect x="370" y="275" width="325.12" height="36" rx="5" fill="#2563eb"/>
+<text x="705.1208281938145" y="300" class="value">0.7090</text>
+<text x="55" y="371" class="label">GCN — no edges</text>
+<rect x="370" y="345" width="637.44" height="36" rx="5" fill="#16a34a"/>
+<text x="1017.4384914044754" y="370" class="value">0.9098</text>
+<text x="55" y="441" class="label">GCN — shuffled edges</text>
+<rect x="370" y="415" width="93.84" height="36" rx="5" fill="#dc2626"/>
+<text x="473.8379411608893" y="440" class="value">0.5603</text>
+<text x="55" y="511" class="label">GraphSAGE — real edges</text>
+<rect x="370" y="485" width="520.78" height="36" rx="5" fill="#7c3aed"/>
+<text x="900.7849568630456" y="510" class="value">0.8348</text>
+<text x="55" y="581" class="label">GraphSAGE — no edges</text>
+<rect x="370" y="555" width="636.15" height="36" rx="5" fill="#d97706"/>
+<text x="1016.1540053341848" y="580" class="value">0.9090</text>
+</svg>

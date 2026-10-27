@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25f_authorization.schema.json",
+  "title": "Phase 25F project-owner authorization",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "protocol_id",
+    "protocol_sha256",
+    "authorized_by_project_owner",
+    "owner_identity",
+    "authorized_at_utc",
+    "acknowledgment"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "protocol_id": {"const": "phase25f_elliptic_frozen_retrospective_v1"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authorized_by_project_owner": {"const": true},
+    "owner_identity": {"type": "string", "minLength": 1, "not": {"const": "PENDING_PROJECT_OWNER"}},
+    "authorized_at_utc": {"type": "string", "format": "date-time"},
+    "acknowledgment": {
+      "const": "I AUTHORIZE THE PHASE 25F FROZEN RETROSPECTIVE TEST ASSESSMENT AND ACKNOWLEDGE HISTORICAL TEST EXPOSURE"
+    }
+  }
+}
+

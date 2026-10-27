@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import hashlib
+import json
 from pathlib import Path
 
 import yaml
@@ -75,6 +77,28 @@ def test_no_raw_or_proprietary_dataset_files_are_present(tmp_path: Path) -> None
             actual = ROOT / relative
             assert actual.read_bytes() == content
             public_summaries.add(actual)
+    post_manifest = json.loads(
+        (
+            registry.parent
+            / "evaluation_registry/phase25h_post_assessment/publication_manifest.json"
+        ).read_text(encoding="utf-8")
+    )
+    for relative, entry in post_manifest["outputs"].items():
+        if relative.startswith("publication/phase25h/tables/") and relative.endswith(".csv"):
+            actual = ROOT / relative
+            assert actual.stat().st_size == entry["bytes"]
+            assert hashlib.sha256(actual.read_bytes()).hexdigest() == entry["sha256"]
+            public_summaries.add(actual)
+    # New Springer projections are individually checksum-bound; no path subtree is exempted.
+    springer_manifest = json.loads((ROOT / "publication_registry/springer_final.json").read_text())
+    for entry in springer_manifest["public_csv_outputs"]:
+        relative = entry["path"]
+        assert relative.startswith("paper/springer_final/") and relative.endswith(".csv")
+        actual = ROOT / relative
+        assert actual.resolve().is_relative_to((ROOT / "paper/springer_final").resolve())
+        assert actual.stat().st_size == entry["bytes"]
+        assert hashlib.sha256(actual.read_bytes()).hexdigest() == entry["sha256"]
+        public_summaries.add(actual)
     forbidden_suffixes = {
         ".csv",
         ".tsv",

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "theme_version",
+    "page_title",
+    "presentation_mode_default",
+    "technical_mode_default",
+    "debug_mode_default",
+    "operational_event_logging",
+    "max_evidence_preview_chars",
+    "status_sources"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "theme_version": {
+      "const": "console-1"
+    },
+    "page_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "presentation_mode_default": {
+      "type": "boolean"
+    },
+    "technical_mode_default": {
+      "type": "boolean"
+    },
+    "debug_mode_default": {
+      "type": "boolean"
+    },
+    "operational_event_logging": {
+      "type": "boolean"
+    },
+    "max_evidence_preview_chars": {
+      "type": "integer",
+      "minimum": 80,
+      "maximum": 2000
+    },
+    "status_sources": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "enum": [
+              "evaluation_registry/phase23_evidence.json",
+              "evaluation_registry/phase24_readiness.json"
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

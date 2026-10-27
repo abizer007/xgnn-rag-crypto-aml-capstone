@@ -1,0 +1,19 @@
+schema_version: "1.0.0"
+phase: PHASE_25B
+policy: reuse_scientifically_identical_cuda_run_without_retraining
+references:
+  - reference_id: P25A-CANONICAL-REPLAY-S13
+    experiment_id: phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z
+    record: evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json
+    checkpoint_sha256: 611360a812e456fcbe97b6f4d3293bc2e4adbea20e4d17f22c14571ce9ce9d62
+    prediction_sha256: ecb1153c0dbeff72e354269c3a603ad03d61f0131e62ed95ce9a0b14f7e75b0b
+    dataset: elliptic
+    split: elliptic_temporal_v1
+    model: gcn
+    topology: real
+    loss: weighted_bce
+    seed: 13
+    device: cuda:0
+    reuse_scope: [phase25b_loss_matrix, phase25b_topology_real_arm]
+    limitation: per_epoch_roc_auc_was_not_recorded_in_phase25a
+

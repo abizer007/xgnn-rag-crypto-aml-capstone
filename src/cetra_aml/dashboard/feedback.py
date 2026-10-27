@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import tempfile
 import uuid
 from datetime import UTC, datetime
 from pathlib import Path
@@ -36,6 +37,7 @@ def append_event(
     comment: str = "",
     analyst_pseudonym: str = "",
     workflow_action: str = "UNREVIEWED",
+    note_category: str | None = None,
 ) -> dict[str, Any]:
     """Atomically publish one unique immutable event; fixture and real stores are separate."""
     event: dict[str, Any] = {
@@ -56,23 +58,37 @@ def append_event(
         "dashboard_version": VERSION,
         "purpose": "WORKFLOW_FEEDBACK_NOT_SCIENTIFIC_LABEL",
     }
-    validate_record(event, "phase20_feedback")
+    if event_type == "ANALYST_NOTE_SUBMITTED":
+        event["schema_version"] = "1.1.0"
+        event["note_category"] = note_category
+    validate_event(event)
     base = (root / "data/dashboard/phase20_feedback").resolve()
     require(root.resolve() in base.parents, "FEEDBACK_PATH_ESCAPE")
     directory = base / ("fixture" if view.fixture_only else "real")
     directory.mkdir(parents=True, exist_ok=True)
     require(base in directory.resolve().parents, "FEEDBACK_PATH_ESCAPE")
-    temporary = directory / (event["event_id"] + ".tmp")
     final = directory / (event["event_id"] + ".json")
+    # Exclusive per-ID reservation prevents replacement even if UUIDs collide.
+    # A stale reservation fails closed; it never permits an existing event overwrite.
+    lock = directory / (event["event_id"] + ".lock")
+    temporary: Path | None = None
+    reservation = lock.open("x")
     try:
-        with temporary.open("x", encoding="utf-8", newline="\n") as stream:
+        require(not final.exists(), "EVENT_ID_ALREADY_EXISTS")
+        with tempfile.NamedTemporaryFile(
+            mode="w", encoding="utf-8", newline="\n", suffix=".tmp", dir=directory, delete=False
+        ) as stream:
+            temporary = Path(stream.name)
             stream.write(json.dumps(event, ensure_ascii=False, sort_keys=True) + "\n")
             stream.flush()
             os.fsync(stream.fileno())
-        # A hard link publishes the flushed record atomically and refuses overwrite.
-        os.link(temporary, final)
+        # Close the handle before Windows atomic replacement.
+        os.replace(temporary, final)
     finally:
-        temporary.unlink(missing_ok=True)
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+        reservation.close()
+        lock.unlink(missing_ok=True)
     return event
 
 
@@ -86,7 +102,7 @@ def history(root: Path, view: DashboardCaseView) -> list[dict[str, Any]]:
     for path in directory.glob("*.json"):
         require(directory.resolve() in path.resolve().parents, "FEEDBACK_PATH_ESCAPE")
         event = json.loads(path.read_text(encoding="utf-8"))
-        validate_record(event, "phase20_feedback")
+        validate_event(event)
         if event["package_id"] == view.package_id and event["package_hash"] == view.package_hash:
             events.append(event)
     return sorted(events, key=lambda e: (e["timestamp"], e["event_id"]))
@@ -100,3 +116,11 @@ def review_state(root: Path, view: DashboardCaseView) -> str:
         if e["event_type"] == "REVIEW_STATE_CHANGED"
     ]
     return states[-1] if states else "UNREVIEWED"
+
+
+def validate_event(event: dict[str, Any]) -> None:
+    """Accept the immutable legacy format and versioned analyst-note extension."""
+    require(event.get("schema_version") in ("1.0.0", "1.1.0"), "FEEDBACK_SCHEMA_UNSUPPORTED")
+    validate_record(
+        event, "phase20_feedback_v1_1" if event["schema_version"] == "1.1.0" else "phase20_feedback"
+    )

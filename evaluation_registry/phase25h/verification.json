@@ -1,0 +1,159 @@
+{
+  "checkpoint_sha256": [
+    "c0d1b1674c6d9c01349293254b06ff1526c1e7fc08ce19219fb1bf50cbcada74",
+    "e10b49f2060536c05fb1586b0eb7d17cb46726356c6d6cec70d0e6c734a46097",
+    "d98ab44a2c53d84ecdb03c2178c9884d0eb922e9856771f4b9bfd84b510a8ea4",
+    "c23e97bf280052c86421839dd5ad6b81c0207e410ee3387e913e8a041aef6752",
+    "f5f1911db9e91ca51b0c266bed26b61612c9668ff38808e53070a28005025019",
+    "ec48191a6e79df9211a4634bcf6a65dfe909a12cf02a8eb7372788318d2c4339",
+    "2431becf94e8debc14d43e70357bf9b994aec0355058e8edfbda1f1754224cba",
+    "f54aa182a828d8127a5a5192e85c2675d618d76ed9c5135cff3113efca8f32bb",
+    "dec89834aff4a2de6a97564bdfb5d78d4f39d22938f8ae68e44109e27ff4a99c",
+    "0a88ce204ca74534b5c95d8864005de0af6e467898555e8fe3567284d71c72f5",
+    "fda71e65152263f583e9be18da794acef1e6bdc36d241a59359539ce4b9eb725",
+    "fd28c7ee70f84f517fc2adf5acd83b17c86e409be0f162d3a2ea88fcaf16a67f",
+    "8fe56d690d5aa8d38f298a52e12666b3d9eed98d54a197942113b09871b85e93",
+    "2e7a451ba9a783550e00b450bfcac7f36ef9ea45114d8987c2352649194afca1",
+    "04d3e0c6231ab184716a3d1e7dbf76a98509cd955c21bda7f6a83441ebe37b89"
+  ],
+  "dependency_closure": {
+    "count": 47,
+    "sha256": "bf1a1847a3d0f94a06a61da80fb9b7d92fcf614f038768b7d4291a02a65f3398"
+  },
+  "final_assessment_status": "NOT_EXECUTED",
+  "findings": [
+    {
+      "id": "P25G-F01",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F02",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F03",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F04",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F05",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F06",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F07",
+      "status": "RESOLVED"
+    },
+    {
+      "id": "P25G-F08",
+      "status": "RESOLVED"
+    }
+  ],
+  "generated_at": "2026-10-26T03:49:32.735193+00:00",
+  "hgb_prediction_sha256": "b061a966c88ac9c4eaa314a57af59381916582a8e8e5d3cc73eda766c5c86df6",
+  "phase": "PHASE_25H",
+  "protocol_id": "phase25h_elliptic_retrospective_v2",
+  "protocol_sha256": "1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc",
+  "quality_gates": {
+    "generated_at": "2026-10-26T03:48:54.7608183Z",
+    "results": [
+      {
+        "command": ".venv\\Scripts\\ruff.exe format --check .",
+        "result": "748 files already formatted",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\ruff.exe check .",
+        "result": "All checks passed",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe -m mypy",
+        "result": "Success: no issues found in 202 source files",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe -m pytest -q",
+        "result": "792 passed, 5 skipped, 3 warnings in 111.29s",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe -m pytest tests/test_phase25h.py -q",
+        "result": "24 passed in 7.94s",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe -m pytest tests/test_smoke_graph.py -q",
+        "result": "3 passed in 0.26s",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_dataset_registry.py",
+        "result": "11 sources validated; no acquisition claimed",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_dataset_cards.py",
+        "result": "11/11 dataset cards validated",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_evidence_matrix.py",
+        "result": "P1-P26 and S1 validated with exclusion and hash policies",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_master_plan.py",
+        "result": "P001-P200 exactly once across 24 phases; references and artifacts resolve",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_phase25f.py",
+        "result": "PASS_PENDING_OWNER_AUTHORIZATION; test_partition_accessed=false",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/validate_phase25g.py",
+        "result": "Historical audit reproduced PREPARATION_BLOCKED_PROTOCOL_INCONSISTENCY without modifying Phase 25G",
+        "status": "PASS"
+      },
+      {
+        "command": ".venv\\Scripts\\python.exe scripts/freeze_phase25h.py --check",
+        "result": "47 dependencies and 31 selected models validated; test_partition_accessed=false",
+        "status": "PASS"
+      },
+      {
+        "command": "git diff --check",
+        "result": "No whitespace errors; only line-ending conversion warnings on pre-existing modified files",
+        "status": "PASS"
+      }
+    ]
+  },
+  "readiness_classification": "ASSESSMENT_READY_PENDING_OWNER_AUTHORIZATION",
+  "schema_version": "2.0.0",
+  "status": "PASS",
+  "synthetic_rehearsal": {
+    "completed_run_count": 13,
+    "incomplete_staging_preserved": 0,
+    "model_keys": [
+      "feature_mlp_none",
+      "gcn_no_edge",
+      "gcn_real",
+      "gcn_shuffled",
+      "graphsage_no_edge",
+      "graphsage_real",
+      "histogram_gradient_boosting_none"
+    ],
+    "paired_comparison_count": 4,
+    "status": "PASS",
+    "test_partition_accessed": false,
+    "undefined_metric_cases_present": true
+  },
+  "test_partition_accessed": false
+}

@@ -1,0 +1,406 @@
+% Springer Nature template Version 3.1, December 2024. Official class unchanged.
+% One complete manuscript; no external TeX input fragments.
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[title]{appendix}
+\providecommand{\burl}[1]{\url{#1}}
+\raggedbottom
+\begin{document}
+\title[Topology-controlled cryptocurrency AML]{Architecture-dependent value of graph message passing in cryptocurrency AML: a topology-controlled temporal study}
+\author*[1]{\fnm{Author details} \sur{pending approval}}
+\affil*[1]{\orgname{Affiliation pending author confirmation}}
+\abstract{Transaction graphs motivate graph neural networks for cryptocurrency anti-money laundering, but informative connectivity need not make neighbor aggregation beneficial. We distinguish topology-information value, measured against randomized edges, from net message-passing utility, measured against the same architecture without inter-node edges. On the Elliptic Bitcoin transaction graph, we compare seven model families using 93 source-local features, chronological training and validation, five matched neural seeds, and a deterministic histogram-gradient-boosting baseline. Frozen assessment covers 8,841 labeled transactions at native steps 42--49, including 408 illicit annotations. Corrected strict-scope GCN development checkpoints are reconciled with their assessment predictions. Gradient boosting has the highest pooled average precision (AP), 0.536940. Real-edge GCN reaches 0.372351 AP: its matched mean difference is negative against no-edge GCN ($-0.130358$) but positive against shuffled-edge GCN ($+0.213953$), consistently across seeds. GraphSAGE instead has a mean real-edge gain of 0.014068 AP, positive in all five assessment seeds, reversing its negative development contrast. Temporal rankings vary, with some steps containing only two or five positives. All assessment metrics are independently reproducible from preserved predictions. These contrasts support architecture- and period-dependent predictive utility, rather than universal graph superiority. One graph, one retrospective interval, historical test exposure, and an imperfect shuffled control limit generalization and preclude causal interpretation.}
+\keywords{cryptocurrency anti-money laundering, graph neural networks, topology controls, temporal evaluation, average precision, reproducibility}
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+Cryptocurrency anti-money-laundering (AML) research combines a relational observation system with a sparse and incomplete annotation problem. A transaction can be linked to earlier and later transactions through the movement of funds, while its illicit status is often unknown. The Elliptic dataset made this combination accessible as a transaction-node benchmark with directed connectivity, numerical features, and native time steps \cite{weber2019elliptic}. The availability of edges creates an opportunity for relational learning. It does not establish that passing messages along those edges improves the ranking of illicit transactions beyond what their own attributes already provide.
+
+This distinction matters because a graph model changes more than its information source. Neighborhood aggregation also changes how attributes are combined, normalized, and transformed. An improvement over a randomized graph can coexist with a loss against an otherwise matched model that processes each node independently. The first comparison asks whether genuine transaction pairings are preferable to a particular false connectivity pattern. The second asks whether using neighbor messages yields a net predictive benefit. Conflating these questions can support opposing, equally incomplete conclusions: either that relational information is useless because a local model wins, or that message passing is useful because real edges beat shuffled edges.
+
+A related problem concerns time. Randomly mixed observations and chronological evaluation answer different questions about generalization. Graph context can also change as new nodes and edges become visible. Temporal benchmark work makes the evaluation protocol part of the scientific question rather than a secondary implementation choice \cite{huang2023tgb}. For AML, class prevalence and annotation coverage further complicate interpretation. An AP reduction between periods is an observed ranking outcome under different class composition; it does not by itself identify a particular form of distribution shift or a causal financial event.
+
+We study these issues through a controlled empirical comparison on the original Elliptic transaction task. The design holds the feature view and chronological split fixed while comparing a feature-only multilayer perceptron (MLP), histogram gradient boosting (HGB), directed GCN, and mean-aggregation GraphSAGE. The graph architectures are established methods \cite{kipf2017gcn,hamilton2017graphsage}; our contribution concerns their evaluation, not a new encoder. Literal no-edge variants remove inter-node messages while preserving each architecture's self or root transformation. A registered GCN shuffle preserves directed degrees and destination-time strata while changing endpoint pairings. It is an imperfect reference, including possible artificial self-edges, rather than a universal null model.
+
+The evidence has a specific provenance. Earlier experiments had already exposed information from the later test period. Subsequent checkpoint freezing prevents additional selection from that period but cannot recreate a prospectively untouched test set. Throughout this article, ``assessment'' therefore means a frozen retrospective assessment with historical exposure. Corrected GCN development runs replace historical GCN generations in matched comparisons; earlier MLP and GraphSAGE checkpoints remain the registered families. This distinction is essential to interpreting the numerical changes and the chronological access guarantees.
+
+The study offers three bounded contributions. First, it operationalizes separate contrasts for topology identity and net neighbor-message utility under matched initialization seeds. Second, it documents a GCN ordering in which no-edge prediction exceeds real-edge prediction, which in turn exceeds the registered shuffled control, alongside a GraphSAGE contrast that reverses direction between development and assessment. Third, it provides checkpoint-bound predictions, temporal support, source reconciliation, and independent metric recomputation for evaluating these observations. These contributions extend established concerns about fair comparisons and strong baselines \cite{errica2020fair,shchur2018pitfalls}; they do not establish priority for topology ablation or general superiority of a particular AML architecture.
+
+\section{Related work}\label{sec:related}
+\subsection{Transaction and subgraph learning for cryptocurrency AML}
+Weber et al. introduced the Elliptic Bitcoin transaction dataset and investigated GCN-based financial forensics \cite{weber2019elliptic}. They evaluate the first 34 steps for training and the final 15 for testing, and report a strong Random Forest reference. Their work establishes both the domain setting and the importance of comparing graph learning with non-graph methods. Our experiment uses the same kind of prediction unit, a transaction node, but a deliberately restricted source-local feature view and an explicit matched topology-control design. Published performance obtained with different feature inventories, partitions, or supervision rules cannot serve as a directly comparable leaderboard entry.
+
+Elliptic2 studies a different prediction unit. Bellei et al. formulate laundering detection through subgraph representation learning and introduce a corresponding dataset \cite{bellei2024elliptic2}. A transaction-node rank and a subgraph label are not interchangeable targets. Elliptic2 motivates further investigation of relational context, but its reported scores are neither pooled with our results nor treated as an independent replication of this transaction-node experiment. The distinction also prevents a broad AML system narrative from obscuring what the present evidence actually measures.
+
+Recent approaches address richer relational and temporal representations. Lu and Wang's graph contrastive pre-training work combines graph views and feature-based comparisons on AML datasets \cite{lu2024gcpal}. It establishes that topology perturbation and contrastive structure are already active ideas in this domain. Our study instead measures the behavior of frozen supervised families under literal empty-edge and degree-and-time-controlled interventions. Lin et al. propose a wavelet-temporal graph approach \cite{lin2026chronowave}. Their article describes more than one split setting; its stratified dataset description and later chronological comparison wording should not be collapsed into one verified common protocol. Neither paper's accuracy or F1 is transferred into our AP comparison. The useful connection is methodological: temporal context, feature availability, and task definition must be established before comparing architectures.
+
+\subsection{Architectures, baselines, and comparison fairness}
+GCN and GraphSAGE differ in how they combine a node with its neighborhood \cite{kipf2017gcn,hamilton2017graphsage}. Our directed GCN implementation uses source out-degree and destination in-degree normalization; it should not be confused with an undirected adjacency operator. GraphSAGE combines a separate learned root transformation with an incoming-neighbor mean. These implemented differences motivate architecture-specific controls, but observing different contrasts does not isolate the root pathway as their cause.
+
+Fair-comparison studies show why splits, hyperparameter selection, stopping criteria, and non-graph controls belong in the experimental design \cite{errica2020fair,shchur2018pitfalls}. Errica et al. concern graph classification, whereas the present target is node ranking; we use their comparison principles without claiming identical experimental scope. Benchmarking and design-space studies similarly motivate explicit model configurations and controlled evaluation rather than a loosely defined ``GNN'' category \cite{dwivedi2023benchmarking,you2020designspace}. Open Graph Benchmark standardizes tasks and evaluation protocols across graph learning \cite{hu2020ogb}; a private protocol ledger adds traceability here, but is not a replacement for independent benchmark replication.
+
+Strong tabular methods are especially relevant when node-local numerical attributes are predictive. Grinsztajn et al. demonstrate the continuing competitiveness of tree methods on typical tabular datasets \cite{grinsztajn2022trees}. That result is not a theorem about cryptocurrency graphs, but it provides a concrete reason to include HGB alongside a neural feature model. We use the scikit-learn implementation for the registered baseline and ranking computations \cite{pedregosa2011sklearn}. The main question is whether graph-dependent computation earns its additional complexity on this task, not whether a neural graph model can exceed a weak reference.
+
+\subsection{Topology, temporal generalization, and explanation}
+Heterophily research shows that standard aggregation can perform differently when neighborhood labels or attributes do not align with the prediction target \cite{zhu2020heterophily,platonov2023characterizing}. GraphWorld demonstrates the value of varying graph characteristics to understand model behavior \cite{palowitch2022graphworld}. These studies motivate examining topology rather than assuming that every available edge is helpful. We do not measure a causal heterophily mechanism, estimate a population graph generator, or diagnose oversmoothing from a performance ordering alone.
+
+Temporal Graph Networks explicitly model evolving interactions \cite{rossi2020tgn}; our encoders are static operators evaluated on chronological prefixes. The Temporal Graph Benchmark addresses rigorous evaluation of dynamic graph tasks \cite{huang2023tgb}, and GOOD organizes graph out-of-distribution evaluation \cite{gui2022good}. They establish that temporal availability and distributional variation deserve separate attention. Our contiguous later interval is narrower evidence: it tests frozen models on one observed graph history, without establishing a general out-of-distribution guarantee.
+
+Precision--recall research explains why ranking quality should be examined with the positive-class composition \cite{davis2006pr,saito2015pr}. We distinguish registered non-interpolated AP from trapezoidal area under a plotted PR curve. For explanation, SHAP supplies a framework for feature attribution \cite{lundberg2017shap}, while graph-explanation studies emphasize evaluation definitions and the limitations of assumed ground truth \cite{agarwal2023evaluating,faber2021groundtruth}. Our supporting explanation evidence is a bounded perturbation diagnostic, not a validated semantic account of laundering. Finally, experimental-variance research motivates reporting multiple sources of variation \cite{bouthillier2021variance}; our five seeds capture only optimization variation conditional on one graph and split.
+
+\section{Problem formulation}\label{sec:formulation}
+\subsection{Chronological transaction ranking}
+Let $G_{\leq c}=(V_{\leq c},E_{\leq c},X_{\leq c})$ denote the visible transaction graph at native cutoff $c$. Node $i$ has time $\tau_i$, a retained source-local vector $x_i\in\mathbb{R}^{93}$, and label $y_i\in\{0,1,\bot\}$, where $1$ denotes an illicit annotation, $0$ a licit annotation, and $\bot$ an unknown label. A directed edge $(j,i)$ carries information from transaction $j$ into transaction $i$. The retained prefix requires both endpoints to be visible and $\tau_j\leq\tau_i$. Native steps are dataset indices; we do not assign them external event dates.
+
+The labeled training, validation, and assessment sets are disjoint sets $L_{\rm tr}$, $L_{\rm val}$, and $L_{\rm as}$ at native steps 1--34, 35--41, and 42--49, respectively. Unknown nodes can supply permitted graph context but never contribute a supervised target or evaluation label. A fitted neural model produces $p_i=\sigma(f_{\theta}(x_i,E))$, where $\sigma$ is the logistic sigmoid. During assessment, the score for a transaction at step $k$ is computed using its own visible prefix:
+\begin{equation}
+ p_i^{(m,s,z)}=\sigma\!\left(f_{\theta_{m,s,z}}(X_{\leq k},E_{\leq k}^{(z)})_i\right),\qquad \tau_i=k.\label{eq:prefix}
+\end{equation}
+Here $m$ is the model architecture, $s$ the registered seed, and $z$ a topology condition. Feature-only methods ignore $E$; HGB supplies its positive-class probability directly rather than using a neural sigmoid head. The parameters, preprocessing, and decision thresholds are fixed before authorized assessment. Recomputing inference on a growing prefix is not parameter adaptation.
+
+\subsection{Ranking metric and paired contrasts}
+AP evaluates the concentration of illicit labels near the top of a score ranking. For successive distinct score thresholds, let $P_r$ and $R_r$ be precision and recall after including threshold group $r$, with $R_0=0$. The registered calculation is
+\begin{equation}
+ \operatorname{AP}=\sum_r (R_r-R_{r-1})P_r.\label{eq:ap}
+\end{equation}
+Tied scores are processed as groups. This definition matches non-interpolated average precision rather than trapezoidal interpolation of a PR curve. Accuracy is not a selection metric. ROC-AUC and fixed-threshold diagnostics remain supporting measures. A prevalence line is a useful PR reference, but it is not a claim that every finite random ordering has AP exactly equal to prevalence.
+
+For period $t$, define $A(m,t,s,z)$ as AP on its labeled rows. The two principal within-architecture contrasts are
+\begin{align}
+ \Delta_{\rm topology}(m,t,s)&=A(m,t,s,\mathrm{real})-A(m,t,s,\mathrm{shuffled}),\label{eq:topology}\\
+ \Delta_{\rm message}(m,t,s)&=A(m,t,s,\mathrm{real})-A(m,t,s,\mathrm{noedge}).\label{eq:message}
+\end{align}
+Equation~\ref{eq:topology} is evaluated only for GCN, because no shuffled GraphSAGE family exists. Equation~\ref{eq:message} is evaluated for both graph architectures. Each condition has its own fitted checkpoint, selected on validation under the same family budget. These are contrasts between fitted learning procedures, not a post hoc removal of edges from one unchanged real-edge checkpoint and not causal effects of real-world transaction relationships.
+
+For the five registered seeds, we report the arithmetic mean of these matched differences and their sample standard deviation. We also report sign consistency. A positive mean from five initializations does not yield five independent transaction networks. For a period comprising several native steps, pooled AP is computed by concatenating each run's preserved step scores and labels. The mean over neural seeds is subsequently taken over these pooled AP values. Neither mean step AP nor AP of seed-averaged probabilities is substituted for that quantity.
+
+\section{Data, models, and experimental protocol}\label{sec:methods}
+\subsection{Dataset, annotations, and preprocessing}
+The study uses the original Elliptic transaction-node view. Table~\ref{tab:partitions} gives the immutable labeled partitions. Source class 1 maps to illicit, source class 2 maps to licit, and all unknown labels remain excluded from loss and metrics. These are dataset annotations rather than adjudicated findings about every transaction. Annotation incompleteness may affect both apparent negatives and the unobserved population; the study evaluates the registered labels without relabeling unknowns.
+
+\begin{table}[t]
+\caption{Immutable chronological partitions. Prevalence is the illicit count divided by labeled rows. Context nodes are additional to these supervised counts.}\label{tab:partitions}
+\centering\begin{tabular}{lrrrr}
+\toprule
+Partition & Steps & Labeled & Illicit & Prevalence (\%)\\
+\midrule
+Training & 1--34 & 29,894 & 3,462 & 11.581\\
+Validation & 35--41 & 7,829 & 675 & 8.622\\
+Assessment & 42--49 & 8,841 & 408 & 4.615\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The feature view contains 93 source-local attributes. Transaction identifiers, the native time-step field, and the 72 source-provided aggregate attributes are excluded. This removes a precomputed neighborhood feature channel from the feature-only comparison. It does not prove that anonymous local attributes are statistically independent of graph position. Because their detailed meanings are undisclosed, we refer to the registered view rather than assigning economic semantics to individual columns.
+
+Preprocessing uses labeled training rows only. For each field, the implementation estimates the finite-value mean and population standard deviation from those rows, imputes non-finite values with that mean, and retains only fields with available training observations and positive training variance. It then standardizes the retained fields and converts model inputs to floating-point tensors. Validation and assessment statistics do not enter these estimates. The registered checkpoints use the common retained source-local representation. No semantic nearest-neighbor view, oversampling, or synthetic anchor construction enters this primary comparison.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_01_research_design.pdf}
+\caption{The evaluated research design. Feature-only and graph-dependent families share the source-local view and immutable chronological labels. Checkpoint selection uses validation; frozen assessment is followed by read-only verification. The chronological computational firewall restricts fitting and inference tensors. Corrected GCN additionally restricts raw feature and class decoding by cutoff; earlier checkpoint preparation has a narrower access guarantee, described in the text. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:design}
+\end{figure}
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_02_dataset_timeline.pdf}
+\caption{Labeled support and illicit prevalence in the native temporal partition. The plot uses registered data rather than interpolated class counts. Training, validation, and assessment regions identify their distinct roles. Changes in labeled prevalence affect the interpretation of AP across periods. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:timeline}
+\end{figure}
+
+\subsection{Chronological computation and its access boundary}
+Corrected GCN fitting uses only the graph prefix through step 34: 136,265 nodes and 156,843 directed edges, including permitted unknown context. Validation uses a separate prefix through step 41: 166,945 nodes and 192,203 directed edges. Both require temporally ordered, visible endpoints. Validation has no gradient path. At each assessment step, the authorized evaluator constructs the corresponding prefix independently and records predictions only for that step's labeled transactions, as in Eq.~\ref{eq:prefix}.
+
+There is an important difference between computational scope and earlier source preparation. The corrected GCN loader skips post-cutoff numerical feature and class decoding. Earlier MLP and GraphSAGE development code loads the prepared source before restricting the actual fitting tensors to step 34 and validation tensors to step 41. Their graph computations use the registered prefixes and their preprocessing uses training labels, but they do not share the stronger raw-decoding guarantee. The frozen HGB also originates from an earlier feature-baseline pipeline; its later validation reproduction confirms checkpoint and preprocessing fingerprints without retroactively changing its original preparation. We therefore avoid describing every checkpoint's entire history as categorically free of future-data materialization.
+
+Historical GCN fitting materialized a full graph before masking supervision. The corrected runs are separately versioned fits under the stronger scope. A historical checkpoint equivalence check found numerically close permitted outputs on this particular graph, but that finding cannot repair a violated access contract. Accordingly, historical GCN validation numbers are supporting context only and are excluded from the present matched result table. This separation also prevents a later assessment metric from being paired with an earlier, differently prepared development checkpoint.
+
+\subsection{Implemented neural operators}
+Let $h_i^{(0)}$ be the standardized input. In the directed GCN layer, the implementation appends one self-edge per node to the supplied edge multiset, producing $\widetilde E$. Let $\widetilde d_j^{\rm out}$ and $\widetilde d_i^{\rm in}$ be the corresponding source out-degree and destination in-degree, counting multiplicities. The layer computes
+\begin{equation}
+ u_i^{(\ell+1)}=\sum_{(j,i)\in\widetilde E}
+ \frac{W^{(\ell)}h_j^{(\ell)}}{\sqrt{\widetilde d_j^{\rm out}\widetilde d_i^{\rm in}}}+b^{(\ell)}.\label{eq:gcn}
+\end{equation}
+This is the exact directed operator, rather than an undirected normalization imported from the original GCN exposition. Under an empty supplied edge tensor, only the appended self-edges remain, so Eq.~\ref{eq:gcn} reduces to a node-local affine transformation. If the shuffled input already contains a self-edge, the appended self-edge is not deduplicated. The resulting multiplicity is part of the registered intervention and limits its null-model interpretation.
+
+The GraphSAGE layer instead computes
+\begin{equation}
+ u_i^{(\ell+1)}=W_{\rm root}^{(\ell)}h_i^{(\ell)}+b^{(\ell)}+
+ W_{\rm nbr}^{(\ell)}\frac{\sum_{(j,i)\in E}h_j^{(\ell)}}{\max(1,d_i^{\rm in})}.\label{eq:sage}
+\end{equation}
+The sum is zero for an empty incoming neighborhood. No automatic GCN-style self-edge is added. The no-edge condition therefore retains the root pathway and eliminates the neighbor contribution. Historical metadata copied a GCN self-loop description into GraphSAGE records; a versioned descriptive addendum corrects that wording without modifying computation or checkpoints.
+
+Both graph models apply LayerNorm, ReLU, and dropout after each of two hidden layers of width 64, then a linear node-level output head and sigmoid. There is no added residual pathway. The MLP uses two 64-unit affine hidden layers with the same normalization, activation, and dropout, followed by a linear output. Its input is the same local feature vector. GCN and MLP each contain 10,497 trainable parameters; GraphSAGE contains 20,545 because its root and neighbor transforms are separate. Thus the study matches within-architecture interventions more tightly than cross-architecture capacity. A GraphSAGE--GCN difference is not an isolated operator experiment with identical parameter count.
+
+\subsection{Optimization, topology controls, and freezing}
+All neural families use AdamW, learning rate 0.003, weight decay 0.0001, dropout 0.2, gradient clipping at 5, and no automatic mixed precision. The diagnostic budget is at least 100 epochs, with a ceiling of 200 and early-stopping patience of 20. Checkpoints maximize validation AP. The weighted binary cross-entropy objective on known training labels is
+\begin{equation}
+ \mathcal{L}=-\frac{1}{|L_{\rm tr}|}\sum_{i\in L_{\rm tr}}
+ \left[w_+ y_i\log p_i+(1-y_i)\log(1-p_i)\right],\quad
+ w_+=\frac{N_{\rm tr}^{-}}{N_{\rm tr}^{+}}.\label{eq:loss}
+\end{equation}
+Here $N_{\rm tr}^{+}$ and $N_{\rm tr}^{-}$ count known illicit and licit training labels. The implementation uses logits for numerical stability. No validation or assessment prevalence is used to set $w_+$. The same optimization policy is applied within the topology matrix; equal budgets improve comparability but do not prove that each model reaches a global optimum.
+
+Real edges preserve the registered directed temporally ordered graph. Literal no-edge models are trained and selected with an empty inter-node tensor, rather than evaluated after an unregistered post-training graph removal. For shuffled GCN, a seeded permutation reassigns destination endpoints only among edges having the same destination native step. The multiset of sources and destinations is unchanged, preserving exact directed degrees, edge count, and destination-time strata. Since reassigned destinations retain the same time as their originals, the temporal endpoint order is preserved. The operation does not preserve every motif or semantic relationship, and it is not a simple-graph degree-preserving rewiring algorithm.
+
+The shuffle can create artificial self-edges. Their presence, together with the GCN's additional architecture self-edges, changes the neighborhood operator beyond a pure removal of useful pair identity. Real-minus-shuffled AP is consequently evidence relative to this particular controlled alternative. It cannot uniquely quantify the intrinsic information content of all transaction topology. No shuffled GraphSAGE experiment or alternative self-edge-free null is inferred from the available inventory.
+
+The frozen neural seeds are 13, 29, 42, 71, and 101. Each topology has a separately selected checkpoint for every seed. HGB is one registered deterministic fit rather than a five-seed neural family. Neural decision thresholds maximize validation F1 and are reused unchanged; HGB retains its registered fixed threshold of 0.5. Ranking metrics do not depend on those decision thresholds. Their threshold-dependent results therefore describe transfer of a fixed policy, not an assessment-optimized operating point.
+
+\subsection{Evidence verification and statistical interpretation}
+The assessment inventory contains 31 runs: six five-seed neural families and the single HGB run. Frozen dependencies bind protocol, configuration, split indices, checkpoint identity, and thresholds. The committed evaluator preserves per-run prediction arrays, result records, and completion receipts. A separate post-assessment verifier checks their schema and hashes, aligns indices and labels, and recomputes pooled, temporal, threshold, budget, and paired summaries. The publication reconciliation additionally matches each development vector to its actual assessment checkpoint generation and independently recomputes AP from both preserved vectors. No model is restored, retrained, or queried during manuscript production.
+
+These checks protect numerical traceability; they do not confer prospective validity or provide a second dataset. All neural seeds share a graph, labels, features, and split. Their sample standard deviations describe optimization variability. Paired seed differences remove one source of mismatch but remain conditional on this setting. We report neither graph-population confidence intervals nor post hoc significance tests. Time steps are also dependent parts of one history, not independent financial-network replications. Their support and prevalence are displayed so that descriptive changes are not mistaken for precise mechanism estimates.
+
+\begin{table}[t]
+\caption{Registered model configurations. All families use the same source-local inputs. Neural checkpoints are selected by validation AP. Equal training policy does not mean equal parameter count or exhaustive tuning.}\label{tab:models}
+\centering\small\begin{tabular}{p{0.22\textwidth}p{0.37\textwidth}p{0.31\textwidth}}
+\toprule
+Family & Computation & Fit and selection policy\\
+\midrule
+HGB & Histogram tree ensemble; learning rate 0.08; maximum 100 iterations; 31 leaf nodes & One registered fit, seed 42; selected from two candidate configurations; fixed threshold 0.5\\
+Feature MLP & Two width-64 layers; 10,497 parameters & Five seeds; AdamW; weighted BCE\\
+GCN & Two width-64 directed layers; 10,497 parameters; real, no-edge, shuffled & Five seeds per topology; corrected strict-scope generation\\
+GraphSAGE & Two width-64 mean-neighbor layers; 20,545 parameters; real, no-edge & Five seeds per topology; registered earlier strict tensor scope\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The HGB configuration uses learning rate 0.08, maximum 100 iterations, and at most 31 leaf nodes. Two candidate baseline configurations were considered in its earlier registered development procedure. Other estimator settings follow the preserved scikit-learn object; we do not invent an equal epoch interpretation for boosting and neural training. Its estimator fitting is restricted to labeled training rows. This provides a strong practical reference, although the search spaces and computational costs are not identical across model families. Table~\ref{tab:models} therefore describes a controlled within-architecture topology comparison and a bounded cross-family benchmark, rather than perfectly equalized global optimization.
+
+\subsection{Frozen questions and comparison boundaries}
+The registered questions distinguish the topology matrix from the overall model ordering. H1 compares real-edge with no-edge GCN; H2 compares real-edge with shuffled-edge GCN; H3 compares real-edge with no-edge GraphSAGE. Their development directions are negative, positive, and negative, respectively. The frozen disposition rule treats unanimously opposite nonzero matched signs as a direction reversal, while mixed signs require a weaker interpretation. H4 asks whether complete family rankings change across eligible native assessment steps. These rules organize descriptive reporting. They are not null-hypothesis tests and do not attach a probability of generalization to an observed sign pattern.
+
+Reporting the full inventory is part of this boundary. A favorable GraphSAGE assessment contrast cannot replace the real-edge GCN deficit, and an unfavorable GCN comparison cannot erase its advantage over the registered shuffle. We retain the feature MLP comparison even when its gap is small. Neither the pooled winner nor a temporal leader becomes a newly selected deployment model during publication. The family ordering is an assessment outcome, whereas checkpoints and thresholds are earlier development selections.
+
+Matching seed identifiers makes each topology contrast reproducible, but does not make all stochastic computations identical after learning begins. Different operators process different neighborhoods, and their optimization trajectories can diverge. A shuffled GCN seed also identifies its registered graph randomization. The resulting variation therefore belongs to the full prescribed fitted procedure, rather than exclusively to one independently isolated initialization variable. We preserve those identities instead of replacing a difficult seed or selecting a particularly favorable topology draw.
+
+The review-budget population is the same known-label population used for AP. Unknown transactions remain eligible graph context but are absent from the ranked evaluation denominator. Consequently, a budget of 100 means 100 labeled evaluation records, not 100 alerts from every observed transaction in a production stream. This distinction prevents a benchmark precision estimate from being interpreted as an independently validated live-investigation yield. A deployment study would need to define the candidate stream, missing-label handling, review timing, and adjudication process explicitly.
+
+Finally, neural sigmoid outputs are treated as scores for ranking and frozen-threshold evaluation. The positive-class weight is determined from the training annotation ratio, and the F1 threshold is selected on a particular validation period. Neither operation establishes that the resulting numerical score is a calibrated probability in the later period. We therefore separate ranking evidence from threshold transfer, probability calibration, and investigation policy. Reporting precision and recall at fixed budgets provides a useful additional view without using assessment labels to choose a threshold or an operating point.
+\section{Results}\label{sec:results}
+\subsection{Corrected development-to-assessment comparison}
+Table~\ref{tab:performance} and Fig.~\ref{fig:comparison} align each assessment family with the development predictions of the actual frozen checkpoint generation. Corrected GCN validation means are 0.908586 without inter-node edges, 0.695887 with real edges, and 0.564978 with shuffled edges. These values replace the historical corresponding GCN development results only for this comparison; earlier experiment records remain intact. The corrected comparison matters quantitatively even though the GCN ordering is unchanged.
+
+% BEGIN GENERATED PERFORMANCE TABLE
+\begin{table}[t]
+\caption{Corrected development and frozen assessment AP. SD is sample standard deviation over five optimization seeds; HGB has one observation and no estimated SD. Delta is assessment minus development for the same registered checkpoint generation.}\label{tab:performance}
+\centering\small\begin{tabular}{lrrrrr}
+\toprule
+Family & Dev. AP & Dev. SD & Assess. AP & Assess. SD & Delta\\
+\midrule
+HGB & 0.924415 & --- & 0.536940 & --- & -0.387475\\
+Feature MLP & 0.909190 & 0.001874 & 0.512858 & 0.009218 & -0.396332\\
+GCN no-edge & 0.908586 & 0.001921 & 0.502709 & 0.010444 & -0.405877\\
+GCN real & 0.695887 & 0.019689 & 0.372351 & 0.023691 & -0.323535\\
+GCN shuffled & 0.564978 & 0.015595 & 0.158399 & 0.021264 & -0.406580\\
+GraphSAGE no-edge & 0.908956 & 0.003317 & 0.489940 & 0.006914 & -0.419017\\
+GraphSAGE real & 0.834790 & 0.016811 & 0.504007 & 0.009276 & -0.330783\\
+\bottomrule
+\end{tabular}
+\end{table}
+% END GENERATED PERFORMANCE TABLE
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_03_model_comparison.pdf}
+\caption{Development and retrospective assessment AP for all seven families. Neural observations show the registered five seeds; summaries refer to the mean AP over those runs. HGB is one deterministic observation. Corrected GCN development records are used. The separation between periods includes changes in prevalence and graph context, and cannot be interpreted as a causal drift estimate. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:comparison}
+\end{figure}
+
+Every family has lower pooled assessment AP than validation AP. With the corrected GCN development generation, the smallest absolute decline is 0.323535 for real-edge GCN. The large reductions establish a development-to-later-period discrepancy in this setting. They do not identify how much is due to class composition, changes in attribute ranking, graph context, label selection, or another temporal factor. Assessment prevalence is 4.614863\%, compared with 8.621791\% in validation.
+
+HGB has the highest observed pooled assessment AP, 0.536940, followed by the MLP at 0.512858. Real-edge GraphSAGE reaches 0.504007, no-edge GCN 0.502709, no-edge GraphSAGE 0.489940, real-edge GCN 0.372351, and shuffled-edge GCN 0.158399. ``Highest'' here describes the registered inventory on one interval. It does not imply that HGB is uniformly preferable across all time steps, all operating budgets, or all possible graph architectures. The close pooled ordering of real-edge GraphSAGE and no-edge GCN also discourages treating every leaderboard position as a distinct scientific effect.
+
+The results answer two different baseline questions. HGB and the MLP show that a strong transaction-local predictor can remain competitive without inter-node messages. The within-architecture controls show whether neighbor computation improves a particular fitted family. Neither comparison alone supports a universal conclusion about topology. The mean AP of a family is also not the AP of an ensemble: predictions were not averaged across seeds to create an additional evaluated detector.
+
+\subsection{Topology identity and net message-passing utility}
+The paired contrasts in Table~\ref{tab:contrasts} are the central result. In development, real-edge GCN underperforms no-edge GCN by 0.212699 AP on average but exceeds shuffled-edge GCN by 0.130908. During assessment, the corresponding means are $-0.130358$ and $+0.213953$. Both assessment signs are consistent in every registered seed. The two comparisons therefore disagree in sign without contradicting each other: real transaction pairings are better than the evaluated randomized alternative, while the real-edge learning procedure remains worse than the same architecture trained without inter-node aggregation.
+
+% BEGIN GENERATED CONTRAST TABLE
+\begin{table}[t]
+\caption{Matched-seed AP differences. All development contrasts are negative in five seeds except GCN real minus shuffled, which is positive in five. Assessment retains these directions except GraphSAGE real minus no-edge, positive in all five. SD measures optimization variability only.}\label{tab:contrasts}
+\centering\small\begin{tabular}{p{0.39\textwidth}rrrr}
+\toprule
+Contrast & Dev. mean & SD & Assess. mean & SD\\
+\midrule
+GCN real $-$ GCN no-edge & -0.212699 & 0.021534 & -0.130358 & 0.020475\\
+GCN real $-$ GCN shuffled & +0.130908 & 0.013807 & +0.213953 & 0.033959\\
+GraphSAGE real $-$ GraphSAGE no-edge & -0.074166 & 0.017557 & +0.014068 & 0.010781\\
+GraphSAGE real $-$ Feature MLP & -0.074399 & 0.015849 & -0.008850 & 0.007007\\
+\bottomrule
+\end{tabular}
+\end{table}
+% END GENERATED CONTRAST TABLE
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_04_topology_effects.pdf}
+\caption{Matched-seed topology contrasts in development and assessment. Each point is an AP difference between independently trained, validation-selected conditions sharing a seed. Zero separates positive from negative net comparison. GCN retains opposite signs for real-minus-no-edge and real-minus-shuffled, while GraphSAGE real-minus-no-edge reverses direction. Variation is descriptive optimization variability. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:contrasts}
+\end{figure}
+
+GraphSAGE exhibits a different period-specific pattern. Its development real-minus-no-edge effect is $-0.074166$ AP. On assessment, the effect is $+0.014068$ with sample standard deviation 0.010781, and all five matched differences are positive. The smallest assessment difference is approximately 0.000123, so unanimous direction does not imply that every seed has a large gain. The observed reversal satisfies the frozen direction rule; it is not evidence that GraphSAGE will reliably gain from edges on an independent graph or future period.
+
+A useful further reference is real-edge GraphSAGE against the MLP. Its mean matched difference is $-0.008850$ AP, negative in every seed. Thus a modest benefit over GraphSAGE's own root-only control coexists with a small deficit against another feature-only architecture. Likewise, a positive real-minus-shuffled GCN contrast does not rehabilitate the lower real-edge GCN pooled score. Figure~\ref{fig:contrasts} makes these distinct questions visible rather than selecting the comparison that best supports a preferred architecture.
+
+The registered shuffle preserves exact degrees but introduces possible artificial self-edges and may substantially alter local neighborhoods. The positive GCN topology contrast is compatible with useful genuine pair identity conditional on those preserved properties. It is also sensitive to the inadequacy of the false graph as a reference. Accordingly, we describe it as topology-information value relative to the registered intervention, not a causal decomposition of relational signal into an architecture-independent scalar.
+
+\subsection{Temporal ranking and class support}
+Pooled AP hides substantial variation within the assessment interval. Table~\ref{tab:temporal} reports every native step with its labeled denominator, positive support, prevalence, and leading family. Figure~\ref{fig:temporal} retains the full family trajectories. The eight steps are not equal-sized evaluation units, and their ranking metrics are not averaged to obtain the pooled result.
+
+\begin{table}[t]
+\caption{Assessment composition and highest family-mean AP by native step. HGB is one fit; neural AP is the five-seed mean within the step. Rankings are descriptive.}\label{tab:temporal}
+\centering\small\begin{tabular}{rrrrlr}
+\toprule
+Step & Rows & Illicit & Prevalence (\%) & Leading family & AP\\
+\midrule
+42 & 2,154 & 239 & 11.096 & HGB & 0.884776\\
+43 & 1,370 & 24 & 1.752 & GCN real & 0.031556\\
+44 & 1,591 & 24 & 1.508 & HGB & 0.058877\\
+45 & 1,221 & 5 & 0.410 & HGB & 0.024200\\
+46 & 712 & 2 & 0.281 & HGB & 0.181373\\
+47 & 846 & 22 & 2.600 & HGB & 0.040352\\
+48 & 471 & 36 & 7.643 & GraphSAGE real & 0.187019\\
+49 & 476 & 56 & 11.765 & GraphSAGE real & 0.243536\\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_05_temporal_robustness.pdf}
+\caption{Temporal AP with illicit support and prevalence across steps 42--49. Family means summarize neural seeds; HGB is a single fit. Low-support steps require particular caution: step 45 has five illicit labels and step 46 has two. The prevalence reference describes each step's class composition and does not convert its AP into a prevalence-adjusted causal effect. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:temporal}
+\end{figure}
+
+Step 42 contains 239 of the interval's 408 illicit annotations and supports high AP for the leading models. The remaining steps contain much smaller positive sets. Real-edge GCN leads at step 43 with mean AP 0.031556 and 24 positives. This is a low absolute ranking score, despite being first within the evaluated inventory. It cannot establish that a market event favored GCN, that the architecture adapted, or that it learned a specific laundering mechanism.
+
+Real-edge GraphSAGE leads at steps 48 and 49 with mean AP 0.187019 and 0.243536, supported by 36 and 56 illicit labels. These later observations complement the pooled positive GraphSAGE contrast, but they are neither independent replications nor proof of an emerging temporal mechanism. At step 46, HGB AP is 0.181373 despite only two positives. Such a score can be strongly affected by the placement of individual positives; a seemingly favorable metric does not resolve the scarcity of evidence.
+
+Prevalence changes markedly across the interval. AP comparisons between steps therefore combine score-ordering behavior with different positive-class composition. The trajectories still demonstrate that a single pooled ranking is an incomplete account of model behavior. Their appropriate interpretation is a joint description of rankings, absolute AP, support, and prevalence. A new prospective evaluation would be needed to distinguish systematic temporal effects from peculiarities of this one labeled history.
+
+\subsection{Ranking curves and review budgets}
+Figure~\ref{fig:pr} shows precision--recall curves from preserved assessment probabilities. Neural curves use the fixed illustrative seed 42, selected by identifier rather than performance; HGB uses its deterministic fit. This avoids presenting seed-averaged probabilities as though they were an evaluated model or selecting the best seed after assessment. The plotted curve is a descriptive view of one run per selected family; the full comparison remains the five-seed summaries in Table~\ref{tab:performance}. AP annotations use Eq.~\ref{eq:ap}, independently of the geometric area readers might infer from the displayed lines.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_06_precision_recall.pdf}
+\caption{Preserved assessment precision--recall curves for explicitly labeled representative runs: seed 42 for neural models and the registered deterministic HGB. The prevalence reference uses the actual assessment labels. Displayed AP is non-interpolated average precision; no trapezoidal PR-AUC is substituted. These curves are not five-seed ensemble predictions. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:pr}
+\end{figure}
+
+A review budget answers another practical ranking question. For $k$ highest-scoring labeled records, precision is the positive count divided by the effective budget, and recall is the same positive count divided by all illicit labels in the evaluation set. The effective budget is $\min(k,n)$ when only $n$ labeled records exist. Table~\ref{tab:budgets} gives pooled summaries for the strongest local references and the two GraphSAGE conditions. These counts describe prioritization within a retrospective annotated set, without establishing workload, costs, or investigator success on a live stream.
+
+% BEGIN GENERATED BUDGET TABLE
+\begin{table}[t]
+\caption{Pooled assessment precision (P) and recall (R) at fixed review budgets. Neural entries are five-seed means. Each run has 408 positives. Ranking budgets are distinct from frozen decision thresholds.}\label{tab:budgets}
+\centering\small\begin{tabular}{lrrrr}
+\toprule
+Family & P@100 & R@100 & P@500 & R@500\\
+\midrule
+HGB & 1.0000 & 0.2451 & 0.4140 & 0.5074\\
+Feature MLP & 0.9760 & 0.2392 & 0.3912 & 0.4794\\
+GraphSAGE no-edge & 0.9580 & 0.2348 & 0.3900 & 0.4779\\
+GraphSAGE real & 0.9620 & 0.2358 & 0.3852 & 0.4721\\
+\bottomrule
+\end{tabular}
+\end{table}
+% END GENERATED BUDGET TABLE
+
+The positive GraphSAGE AP contrast does not imply a gain at every operating budget. In particular, real-edge GraphSAGE's pooled mean precision at 500 reviews is 0.3852, below the no-edge value of 0.3900. HGB reaches precision 1.0 at 100 reviews, but recall is only 0.2451. A high top-of-list precision can therefore coexist with many missed positives. These examples show why a claim of useful message passing must specify the metric and operating rule.
+
+Native-step budgets require further care. At steps 48 and 49, a budget of 500 exceeds the 471 and 476 labeled rows, respectively. Reviewing the whole step yields recall one by construction and precision equal to prevalence. That is coverage, not selective-ranking success. Frozen-threshold confusion matrices and related diagnostics remain available in the evidence package, but thresholds are not reselected here and do not establish calibrated probabilities or a deployable decision policy.
+
+\subsection{Optimization and bounded explanation evidence}
+Recorded learning traces provide a check against comparing an obviously unfinished real-edge fit with a better-developed local control. Figure~\ref{fig:convergence} shows corrected GCN seed-42 traces. Its selected epochs are 102 for real edges, 72 for no edges, and 142 for shuffled edges; the corresponding stop epochs are 122, 100, and 162. A selected checkpoint can precede the minimum diagnostic epoch because monitoring continues before the early-stop condition is eligible. Across the registered neural inventory, runs stop below the 200-epoch ceiling. This establishes compliance with the registered stopping policy, not mathematical convergence or exhaustion of alternative learning-rate schedules.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_07_convergence.pdf}
+\caption{Actual corrected GCN development optimization traces for registered seed 42 under real, literal no-edge, and shuffled inputs. Circles identify validation-selected checkpoints; each trace ends at its recorded stopping epoch. The selected validation checkpoint can precede the minimum diagnostic budget. Later epochs are not extrapolated, and early stopping is not a proof of global convergence. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:convergence}
+\end{figure}
+
+The supporting explanation study concerns a separately bounded validation-case audit. It is not an explanation of every assessment prediction and does not create an additional benchmark family. Its 20 GraphSAGE cases have mean deletion fidelity 0.074902, versus 0.060955 for a same-size randomized deletion. The mean advantage, 0.013947, is concentrated in two cases; the remaining eighteen have exactly zero advantage. Appendix~\ref{app:explanation} shows the distribution and explains why a positive mean is insufficient evidence for reliable case-level explanations. The result limits investigator-facing interpretation even where predictive ranking is useful.
+
+\section{Discussion}\label{sec:discussion}
+\subsection{Two distinct meanings of graph utility}
+The clearest finding is not a single winning architecture but the coexistence of positive topology information and negative net message utility for GCN. An informative relational structure can be used inefficiently by a particular aggregation rule, or can be less useful than an already strong local representation under a fixed learning budget. The comparison does not need a contradiction to be scientifically interesting: its two reference conditions remove different parts of the learning problem.
+
+A shuffled graph retains structural constraints while changing who exchanges messages. A no-edge graph removes inter-node exchange and the associated degree normalization altogether. Real-minus-shuffled therefore asks whether genuine pairings are preferable within a constrained false topology. Real-minus-no-edge asks whether the learned real-topology procedure improves the task ranking against a root or self-only procedure. Degree preservation does not make these contrasts equivalent. Nor does it remove all artifacts of the shuffle, particularly when artificial self-edges can be counted alongside the architecture's appended self-edges.
+
+This distinction constrains language about ``relational information.'' Our evidence supports an advantage of real GCN connectivity over one registered control. It does not establish an information-theoretic quantity or the causal value of an observed payment edge. The negative net utility likewise does not imply that no alternative graph operator could improve ranking. Stronger claims would require alternative null constructions, additional architectures, and independent temporal replications rather than reinterpretation of the current differences.
+
+\subsection{Architecture dependence and the GraphSAGE reversal}
+GraphSAGE provides a counterexample to extending the GCN result across all neighbor aggregation. Its assessment real-edge gain is modest, positive in every matched seed, and opposite to its development direction. The most informative interpretation is conditional: the relative value of this fitted real-edge family changes with the evaluation period. Neither its validation deficit nor its assessment gain alone adequately characterizes the observed behavior.
+
+The root--neighbor separation in Eq.~\ref{eq:sage} is a plausible contributor to architecture dependence. In contrast, GCN's self and neighbor messages share its normalized operator. Yet the experiment does not independently manipulate that separation, equalize every parameter, or hold all learned representations fixed. GraphSAGE also has more parameters. Attributing the reversal specifically to the root transform would therefore exceed the evidence. A future study could intervene on the pathway and normalization while controlling capacity, but it would be a new experiment rather than a result of the present assessment.
+
+The small magnitude also matters. Real-edge GraphSAGE remains below the MLP in every matched assessment seed and below HGB in pooled AP. Its AP advantage over its own no-edge control does not improve every alert budget. These observations make the reversal useful for evaluation science without turning it into a deployment recommendation. An architecture can gain from neighbors relative to one reference and still fail to justify its additional complexity relative to another.
+
+\subsection{Temporal evidence and what AP decline cannot identify}
+All families deteriorate between development and assessment, including methods without graph input. That observation rules out an account in which every observed decline is simply the penalty of using neighbor messages. It does not determine whether feature shift, changing annotation coverage, prevalence, or another process dominates. AP depends on the ordered label sequence and its composition, so the reduced positive fraction complicates a direct comparison of absolute values across periods.
+
+The later-step trajectories add detail but not a causal explanation. A lead at a low-support step is an ordering of evaluated scores on that step's labels. It does not show adaptation because the checkpoints are frozen, and it does not identify an external intervention. Similarly, the large contribution of step 42 to the positive set helps explain why pooled AP should be considered alongside native-step behavior, but it is not an algebraic decomposition of pooled AP into independent step contributions. Cross-step score ordering also affects the concatenated ranking.
+
+A practical implication is to report both aggregate and temporally localized evidence. Pooled AP answers a common-ranking question over the assessment set; per-step AP evaluates discrimination within each step; budget metrics expose particular parts of the ranked list. They can disagree without a calculation error. Treating one as a replacement for the others would obscure the very instability that the evaluation is intended to expose.
+
+\subsection{Reproducibility as a condition for interpretation}
+The frozen inventory and preserved probabilities make several errors detectable: mixing GCN generations, reversing a contrast, averaging step AP instead of pooling, or silently changing a threshold. Independent recomputation confirms numerical consistency without reopening model selection. It also exposes the limits of verification. Recomputing 31 runs on one graph does not transform them into 31 independent experiments, and preserving an authorization receipt does not remove earlier test exposure.
+
+The most reusable methodological lesson is to bind each scientific comparison to its exact model generation and evaluation population. A correct assessment score can still appear in an incorrect comparison if its development reference comes from a different checkpoint history. The publication reconciliation corrects that problem while retaining historical records. It also distinguishes a source-loading access limitation from the narrower question of whether permitted fitting tensors or statistics were affected, so a numerical equivalence observation is not mistaken for full access-contract compliance.
+
+\section{Limitations and threats to validity}\label{sec:limitations}
+The principal external-validity limitation is one transaction graph and one contiguous retrospective interval. Five initialization seeds describe optimization variability and do not support financial-network population inference. The native steps are dependent portions of a single history. This scope prevents universal claims about cryptocurrencies, cross-chain activity, independent institutions, or later periods.
+
+Historical exposure is permanent. Earlier project stages observed information from the later interval. Freezing checkpoints, hypotheses, and thresholds limits additional assessment-driven selection, but does not undo the influence of earlier knowledge on research choices. The assessment must therefore remain explicitly retrospective with historical exposure. A genuinely untouched future interval or independent dataset is needed for prospective confirmation.
+
+The access guarantees also differ across checkpoint generations. Corrected GCN restricts raw numerical decoding and fitting computation by cutoff. Earlier feature and GraphSAGE preparation has a weaker materialization history even though the registered gradient-bearing tensors are chronologically scoped. We do not equate an absence of detected functional influence with complete compliance with the stronger data-access rule.
+
+The shuffle is imperfect. It preserves the registered directed degree and destination-time constraints, but can introduce artificial self-edges, duplicate interactions, and unrealistic neighborhoods. Its result depends on the chosen randomization procedure. A negative real-minus-no-edge contrast and a positive real-minus-shuffled contrast do not isolate a unique representation mechanism, and no alternative shuffle or GraphSAGE randomized-edge family is available to complete that analysis.
+
+Architecture scope is limited to the registered MLP, GCN, GraphSAGE, and HGB families. The encoders are not learned continuous-time graph models. A common neural budget and feature view do not ensure equal capacity, equally optimal hyperparameters, or equal computation. Early stopping below the ceiling establishes the prescribed policy was followed; it does not prove optimality. Feature semantics remain anonymous, limiting substantive attribution even where numerical fields are source-local.
+
+Class prevalence and positive support vary sharply. Steps containing two or five illicit annotations permit volatile AP and recall. Incomplete source labels and unknown transactions also limit conclusions about the full underlying financial network. Restricting metrics to known labels is necessary for the stated task, but may not represent the cases investigators would encounter. Score ranking is distinct from calibrated risk, and validation-selected thresholds may transfer poorly as composition changes.
+
+Explanation evidence is narrow and concentrated. The audited cases come from validation cohorts and may share context. Perturbation fidelity measures response of a checkpoint to modified inputs, not the truth of a money-laundering narrative. The wider CETRA program includes motif, rare-event, uncertainty, retrieval, and investigator-interface work, but those subsystems are not evaluated contributions of this benchmark. Inconclusive extended rare-event comparisons, synthetic-label shortcuts, unfinished human retrieval adjudication, and unvalidated generated reports cannot strengthen this paper's ranking claims.
+
+Finally, there is no real-world operational validation. Dataset illicit annotations and model scores are not legal findings. Review-budget summaries do not establish analyst benefit, fairness, acceptable error costs, or authorization for intervention. Any operational translation would require separate evaluation with lawful access, human review, calibrated decision policy, and appropriate institutional oversight.
+
+\section{Conclusion}\label{sec:conclusion}
+Graph message passing has a conditional predictive value in this Elliptic study. Correctly matched frozen checkpoints show that real-edge GCN is worse than literal no-edge GCN but substantially better than its degree-and-time-controlled shuffled counterpart. Real-edge GraphSAGE changes from a development deficit to a modest assessment advantage over its own no-edge control. Strong transaction-local methods remain competitive, with HGB leading pooled AP, while temporal rankings and review-budget outcomes provide a more uneven picture.
+
+The scientific insight is the separation of informative topology from useful neighbor computation. Their measured contrasts can differ in sign, and the sign of net utility can change with architecture and period. This evidence is reproducible but remains conditional on one graph, one retrospectively examined history, and imperfect controls. Future graph-learning evaluation should pair strong local references with explicit topology interventions, chronological availability, and independent untouched replications before making broader claims.
+
+\backmatter
+\bmhead{Acknowledgements}
+Author confirmation required. No unverified supervisor endorsement or institutional acknowledgement is asserted.
+\section*{Declarations}
+\bmhead{Funding}
+Pending author confirmation. No funding source or grant identifier has been supplied as verified manuscript metadata.
+\bmhead{Competing interests}
+Pending declaration by all human authors; absence of a verified declaration must not be interpreted as a statement of no competing interests.
+\bmhead{Ethics approval and consent}
+The study analyzes an existing transaction benchmark. Any institutional determination, exemption, consent statement, and journal-specific wording must be confirmed by the authors. No ethics approval number is asserted.
+\bmhead{Data availability}
+The original Elliptic dataset is described by Weber et al.~\cite{weber2019elliptic}. Dataset access and redistribution remain subject to source terms. The accompanying publication evidence records relative artifact paths and checksums; raw data, checkpoint binaries, and restricted inputs are not included in the LaTeX package. Reproduction of scientific verification requires the lawfully held matching evidence bundle.
+\bmhead{Code availability}
+The project software repository is \url{https://github.com/abizer007/xgnn-rag-crypto-aml-capstone}. The publication audit records the local commit and working-tree scope; public availability of every local manuscript-production change must be confirmed before submission. Plotting and reconciliation scripts accompany the local publication evidence separately from the minimal upload archive.
+\bmhead{Author contributions}
+Human author names, order, corresponding author, affiliations, contributions, and approval remain to be confirmed. The displayed author block is a conspicuous completion placeholder and is not an assertion of authorship.
+\bmhead{AI assistance disclosure: draft for author approval}
+During preparation, OpenAI Codex assisted with literature discovery, evidence reconciliation, manuscript drafting, mathematical presentation, code for data-derived plots, and LaTeX production. Plots were produced by deterministic code from recorded research data rather than generative imagery. All cited sources, numerical results, figure meanings, and interpretations require review and approval by the human authors, who retain responsibility for the final work. This disclosure must be completed with the actual tool/model details and use dates and adapted to the selected journal's current policy. This draft does not assert that human review has already occurred.
+
+\renewcommand{\theHfigure}{appendix.\arabic{figure}}
+\begin{appendices}
+\section{Bounded graph explanation diagnostic}\label{app:explanation}
+Graph explanation methods such as GNNExplainer seek compact graph and feature subsets associated with a prediction \cite{ying2019gnnexplainer}. Fidelity and evaluation studies caution that plausible-looking structures and perturbation scores need not establish correct explanations \cite{agarwal2023evaluating,faber2021groundtruth}. The registered supporting study here is a checkpoint-bound GraphSAGE occlusion diagnostic on 20 validation cases selected by confusion cohort. It is reported to bound interpretation, not as a new explanation algorithm or a final-assessment attribution study.
+
+Mean deletion fidelity is 0.074902, the same-size random comparator is 0.060955, and their mean difference is 0.013947. Eighteen differences are exactly zero and only two are positive. Small contexts can make the randomized deletion identical to the selected deletion. A positive mean over these cases therefore does not imply case-stable superiority, and shared context precludes independent-case significance claims. The figure shows the actual concentration rather than only the favorable mean. Anonymous numerical features further prevent a defensible semantic narrative that a particular attributed field proves laundering.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{figures/figure_08_explanation_diagnostics.pdf}
+\caption{Supporting validation-case explanation diagnostic. Actual per-case deletion and same-size random comparisons show that the mean advantage is concentrated in two of 20 cases; eighteen have zero advantage. This is bounded model-sensitivity evidence on selected cases, not causal financial evidence or explanation validation for the assessment population. AI-assisted figure preparation is disclosed in Declarations.}\label{fig:explanation}
+\end{figure}
+
+\section{Publication evidence and reproduction boundary}\label{app:evidence}
+The publication evidence package preserves a run-level reconciliation, claim-to-evidence ledger, bibliography verification, figure source tables and script hashes, template hashes, compiler logs, and a clean-extraction package test. Numerical checks operate on saved predictions and labels; they do not require new inference. The primary checkpoint sources are the corrected strict-scope GCN generation, the registered earlier MLP/GraphSAGE generation, and the deterministic HGB source trial with a separately identified validation reproduction.
+
+A clean clone does not contain every scientific input because raw datasets and large model artifacts are excluded. Scientific verification requires restoring the authorized checksum-matching evidence under its registered relative paths. In contrast, the Overleaf source archive contains all files required to typeset the article with pdfLaTeX and BibTeX. Successful typesetting confirms source portability, not external validity, human approval, institutional similarity screening, or acceptance by a particular journal.
+\end{appendices}
+\bibliography{references}
+\end{document}
+
+
+
+
+
+

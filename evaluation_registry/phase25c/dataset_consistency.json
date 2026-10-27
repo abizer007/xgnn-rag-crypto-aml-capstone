@@ -1,0 +1,281 @@
+{
+  "elliptic2": {
+    "experiment_identity_reconciliation": {
+      "f0_checkpoint_reuse": {
+        "checkpoint_sha256": "cca9d73e26ef044cd08e5092d3c0c94feb24f7ac1cdc716c38029ee1146fb5fc",
+        "classification": "MDA_F_F0_REUSES_MDA_E_FEATURE_ONLY_CHECKPOINT"
+      },
+      "identical_mda_f_prediction_score_arrays": [],
+      "reused_mda_e_node_edge_trials": [
+        {
+          "average_precision": 0.7956009926761332,
+          "canonical_source_identity": "mda_e:node_edge:none:s42",
+          "classification": "REUSED_MDA_E_TRIAL_NOT_INDEPENDENT_EXPERIMENT",
+          "mda_f_reference": "mda_f_edge_isolation:node_edge:s42"
+        },
+        {
+          "average_precision": 0.7898351871258876,
+          "canonical_source_identity": "mda_e:node_edge:none:s123",
+          "classification": "REUSED_MDA_E_TRIAL_NOT_INDEPENDENT_EXPERIMENT",
+          "mda_f_reference": "mda_f_edge_isolation:node_edge:s123"
+        },
+        {
+          "average_precision": 0.8152947995979022,
+          "canonical_source_identity": "mda_e:node_edge:none:s3407",
+          "classification": "REUSED_MDA_E_TRIAL_NOT_INDEPENDENT_EXPERIMENT",
+          "mda_f_reference": "mda_f_edge_isolation:node_edge:s3407"
+        }
+      ]
+    },
+    "limitations": [
+      "native field meanings remain SEMANTICS_UNVERIFIED",
+      "MDA-E/MDA-F use a random component split, not a chronological split",
+      "neural development training used three epochs",
+      "MDA-F F0/F1 canonical test results are single-seed model-protocol-held-out evidence",
+      "topology-free is not graph-free because context membership and source incidence are graph-derived"
+    ],
+    "mda_e_decision": "E-PATH-2_FEATURE_VALUE_SUPPORTED_GRAPH_VALUE_NOT_SUPPORTED",
+    "mda_e_metric_recomputation_status": "UNAVAILABLE_NO_ARCHIVED_PREDICTION_ARRAYS",
+    "mda_e_metrics": {
+      "feature_only:none:s42": {
+        "average_precision": 0.47862753595073126,
+        "epochs": 200,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:none:s123": {
+        "average_precision": 0.7898351871258876,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:none:s3407": {
+        "average_precision": 0.8152947995979022,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:none:s42": {
+        "average_precision": 0.7956009926761332,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:real:s123": {
+        "average_precision": 0.7353116074977827,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:real:s3407": {
+        "average_precision": 0.7759990681612594,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:real:s42": {
+        "average_precision": 0.7469854235914515,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:shuffled:s123": {
+        "average_precision": 0.6979397878039492,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:shuffled:s3407": {
+        "average_precision": 0.716378523540802,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_edge:shuffled:s42": {
+        "average_precision": 0.7286492279296506,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      },
+      "node_only:real:s42": {
+        "average_precision": 0.6161245069200341,
+        "epochs": 3,
+        "split": "elliptic2_subgraph_random_v1:validation",
+        "test_accessed": false
+      }
+    },
+    "mda_e_prediction_arrays_available": false,
+    "mda_e_status": "COMPLETE",
+    "mda_e_test_accessed": false,
+    "mda_f_edge_attribute_decision": "EDGE_ATTRIBUTE_VALUE_NOT_SUPPORTED",
+    "mda_f_graph_utility_conclusion": "GRAPH_VALUE_NOT_SUPPORTED",
+    "mda_f_prediction_recomputation": {
+      "f0-test": {
+        "average_precision_recomputed": 0.4906545392062183,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "2a0943b36e150e2ee847e771e0ee678684004eab4b6891243e7a4b9d7299eaa2",
+        "identifier_unique_count": 18273,
+        "label_checksum": "02227c263536a26ee0a8ecd0bba36da816abc2b2a3d7e1439758b3038b074c96",
+        "path": "artifacts/mda_f/predictions/f0-test.npz",
+        "positive_count": 415,
+        "positive_prevalence": 0.022711103814370928,
+        "probability_checksum": "ded23673874cf023e620be40cb5bfbad20080d8c304bcedc3c909eb9a3adc8a7",
+        "roc_auc_recomputed": 0.9365059296430879,
+        "rows": 18273,
+        "sha256": "ec9d4b7f4f901805f132d1f0f8b0dae040f0991b564af9aa67a04313f95beaac"
+      },
+      "f0-train": {
+        "average_precision_recomputed": 0.6796505430614636,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "46e66f686ce51811d17d940d325f67f9a2947167a4cb119bc52615f845c853c4",
+        "identifier_unique_count": 85266,
+        "label_checksum": "3357fc53a172ea574a4d26392a78b6e7f21eb10c38bf5dd6c1244cdc59b71cce",
+        "path": "artifacts/mda_f/predictions/f0-train.npz",
+        "positive_count": 1934,
+        "positive_prevalence": 0.022681959984049916,
+        "probability_checksum": "da7b3e558f4dde75bfeec9da88d08c643556dae14424a7aaa8bfa4695f5bd0bb",
+        "roc_auc_recomputed": 0.9800777143354666,
+        "rows": 85266,
+        "sha256": "b2dfd51a48ea06ea2e14b09118ac8e10c838b8967b86344c0ae242409768cc6c"
+      },
+      "f0-validation": {
+        "average_precision_recomputed": 0.47862753595073126,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "ea11bccf4dbde25dc0e843278e8f885a96b7d1bd15e775021fa7810ed42e1458",
+        "identifier_unique_count": 18271,
+        "label_checksum": "6b495bddd2022905f486904882de15586b8a4777aa664b81ecc370a8c4648057",
+        "path": "artifacts/mda_f/predictions/f0-validation.npz",
+        "positive_count": 414,
+        "positive_prevalence": 0.02265885830003831,
+        "probability_checksum": "3fd825844b783c48e32d96dd0c184159dea76ab4b60bb2cc5027d02b14c2b19a",
+        "roc_auc_recomputed": 0.9364814242185435,
+        "rows": 18271,
+        "sha256": "c9f203818c8e46f13b686baeba01eecaa613c300d390ece6dfa802cfc48d9a20"
+      },
+      "f1-test": {
+        "average_precision_recomputed": 0.7684957597248665,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "2a0943b36e150e2ee847e771e0ee678684004eab4b6891243e7a4b9d7299eaa2",
+        "identifier_unique_count": 18273,
+        "label_checksum": "02227c263536a26ee0a8ecd0bba36da816abc2b2a3d7e1439758b3038b074c96",
+        "path": "artifacts/mda_f/predictions/f1-test.npz",
+        "positive_count": 415,
+        "positive_prevalence": 0.022711103814370928,
+        "probability_checksum": "9040a423a829dc6cba4b737c09ca02145ec8a623699b6512bfafafccfa649f7e",
+        "roc_auc_recomputed": 0.9888442559576417,
+        "rows": 18273,
+        "sha256": "0da69c0dc1b863d998daa97485f32eae0a0e840c7a7d3fac7f95b1e1ad36f114"
+      },
+      "f1-train": {
+        "average_precision_recomputed": 0.7705783511634952,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "46e66f686ce51811d17d940d325f67f9a2947167a4cb119bc52615f845c853c4",
+        "identifier_unique_count": 85266,
+        "label_checksum": "3357fc53a172ea574a4d26392a78b6e7f21eb10c38bf5dd6c1244cdc59b71cce",
+        "path": "artifacts/mda_f/predictions/f1-train.npz",
+        "positive_count": 1934,
+        "positive_prevalence": 0.022681959984049916,
+        "probability_checksum": "89f8daf8efe6de3be402df7784929a02374896689104403728ede94f105cdea3",
+        "roc_auc_recomputed": 0.9921691239303883,
+        "rows": 85266,
+        "sha256": "a8ca796e4852cb55abbb8bd349784dd3112a224a8abcb1fe3fcfebc25709651a"
+      },
+      "f1-validation": {
+        "average_precision_recomputed": 0.7669673292200149,
+        "fixed_0_5_prediction_parity": true,
+        "identifier_checksum": "ea11bccf4dbde25dc0e843278e8f885a96b7d1bd15e775021fa7810ed42e1458",
+        "identifier_unique_count": 18271,
+        "label_checksum": "6b495bddd2022905f486904882de15586b8a4777aa664b81ecc370a8c4648057",
+        "path": "artifacts/mda_f/predictions/f1-validation.npz",
+        "positive_count": 414,
+        "positive_prevalence": 0.02265885830003831,
+        "probability_checksum": "6b624cae875a3de430abe0e75660bfdaccb7b6905281239d90d1e09501981153",
+        "roc_auc_recomputed": 0.9897214829892552,
+        "rows": 18271,
+        "sha256": "773760afe2daeb97b8a006f14913e27099d8aef8de2ab2a146ae82e93a9089c7"
+      }
+    },
+    "mda_f_representation_semantics": "TOPOLOGY_FREE_NOT_GRAPH_FREE",
+    "representation_audit_fingerprint": "76bdb5c03a5ac111bc0b05570f23156fe76ffd60494a9a70fbc942a94bdd77df",
+    "split_id": "elliptic2_subgraph_random_v1",
+    "split_strategy": "random_connected_component_subgraph",
+    "terminology": {
+      "feature_only": "HGB over per-component mean/std/min/max summaries of native node and edge attributes; no learned message passing",
+      "mean_pooling": "Per-component node representations are pooled by registered component aggregation; MDA-F semantics record mean/standard-deviation pooling for the edge-aware encoder",
+      "message_passing": "Cross-node propagation occurs only when controlled edges retain distinct source and destination nodes",
+      "no_edge": "Source-self messages with declared destination connectivity removed; source incidence, edge multiplicity, edge attributes, and graph-derived bounded context remain",
+      "node_only": "Sparse GraphSAGE subgraph encoder consuming native node attributes; MDA-E real uses native bounded connectivity, while MDA-F none uses source-self edges and no cross-node propagation",
+      "node_plus_edge": "EdgeAwareSubgraphClassifier consuming native node and edge attributes with the selected topology control",
+      "subgraph_encoder": "A bounded one-hop connected-component context classifier, not transaction-node classification"
+    }
+  },
+  "ethereum_fraud": {
+    "counts": {
+      "test": {
+        "ambiguous": 0,
+        "negative": 375,
+        "positive": 328,
+        "positive_prevalence": 0.4665718349928876,
+        "rows": 703,
+        "unknown": 0
+      },
+      "train": {
+        "ambiguous": 0,
+        "negative": 1745,
+        "positive": 1524,
+        "positive_prevalence": 0.46619761394921994,
+        "rows": 3269,
+        "unknown": 0
+      },
+      "validation": {
+        "ambiguous": 0,
+        "negative": 373,
+        "positive": 326,
+        "positive_prevalence": 0.4663805436337625,
+        "rows": 699,
+        "unknown": 0
+      }
+    },
+    "indices_sha256": "190eeb4743c24f3fd08d184171b3715aeaa8f5c3a3c9bfeeb51b249bdc9baedc",
+    "limitations": [
+      "source-constructed selected population",
+      "global-history aggregate features",
+      "no native transaction edge table in the selected release",
+      "duplicate/conflicting addresses quarantined",
+      "high positive prevalence precludes a rare-event interpretation"
+    ],
+    "phase9a_frozen_hgb": {
+      "average_precision": 0.9976123240665082,
+      "confusion_matrix": {
+        "fn": 6,
+        "fp": 5,
+        "tn": 370,
+        "tp": 322
+      },
+      "explanation_scope": "FEATURE_ONLY_TREE_SHAP_NO_GRAPH_EXPLANATION",
+      "f1": 0.983206106870229,
+      "prediction_parity": "EXACT_PREDICTION_PARITY",
+      "roc_auc": 0.9978943089430895
+    },
+    "provenance": {
+      "doi": "10.34894/GKAQYN",
+      "label": "source community FLAG; not a legal finding",
+      "license": "PENDING_VERIFICATION",
+      "reference": "Farrugia, Ellul and Azzopardi (2020)",
+      "unit": "Ethereum address with account-history aggregate fields"
+    },
+    "split_fingerprint": "dead8de6bb63e8e4598eb86cb5689868f9ff37157608765f93e92381f5e1ea91",
+    "split_id": "ethereum_fraud_stratified_address_v1",
+    "test_is_rare_event_benchmark": false,
+    "test_positive_prevalence_percent": 46.65718349928876
+  },
+  "generated_at": "2026-10-24T17:59:16.044780+00:00",
+  "phase": "PHASE_25C",
+  "schema_version": "1.0.0",
+  "scope": "FROZEN_ARTIFACT_RECOMPUTATION_NO_NEW_MODEL_FITTING",
+  "test_access": {
+    "historical_frozen_test_predictions_read": true,
+    "model_selection_performed": false,
+    "new_test_inference_performed": false
+  }
+}

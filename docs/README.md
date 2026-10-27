@@ -1,42 +1,41 @@
-> Current checkpoint: **Phase 21 — `EVAL-PATH-2 — PARTIAL_PREDICTIVE_EVALUATION_COMPUTE_OR_DATA_BLOCKED`**. 46 saved prediction/checkpoint pairs replayed, seven five-seed studies completed, and full scientific readiness remains false. [Authoritative handoff](phase_21_report.md). [Verification record](../evaluation_registry/phase21_verification.json).
+# CETRA-AML documentation
 
-# CETRA-AML Documentation Hub
+Current checkpoint: **Phase 25H frozen retrospective assessment independently verified; focused manuscript technically compiled and awaiting human review.**
 
-**Current checkpoint:** [Phase 21](phase_21_report.md) / Partial predictive evaluation.<br>
-The validated machine-readable authority is
-[`planning/master_work_breakdown.yaml`](../planning/master_work_breakdown.yaml); this repository
-currently records 99 complete, 4 `PARTIAL`, 44 `partial`, and 53 planned tasks across P001–P200.
+Permanent classification: `FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE`.
 
-## Project
+## Start here
 
 - [Repository overview](../README.md)
 - [Current project status](../PROJECT_STATUS.md)
-- [Architecture and 24-phase roadmap](architecture_and_roadmap.md)
-- [Generated master execution plan](master_execution_plan.md)
-- [Canonical 200-point plan](canonical_200_point_plan.md)
-- [Reproducibility](reproducibility.md)
-- [Responsible use](responsible_use.md)
-- [Research contract](research_contract.md)
-- [Non-goals](non_goals.md)
+- [Verified research results](research/RESEARCH_RESULTS.md)
+- [Dataset guide](research/DATASET_GUIDE.md)
+- [Reproducibility guide](research/REPRODUCIBILITY.md)
+- [Project evolution](PROJECT_EVOLUTION.md)
+- [Current system architecture](architecture/SYSTEM_OVERVIEW.md)
+- [CETRA component guide](components/CETRA_COMPONENTS.md)
+- [Investigator dashboard](components/INVESTIGATOR_DASHBOARD.md)
+- [Publications and academic artifacts](publications/README.md)
+- [GitHub publication report](GITHUB_PUBLICATION_REPORT.md)
 
-`master_execution_plan.md` is generated from the YAML ledger and must not be edited manually.
-Historical reports remain immutable handoffs; later readiness changes are documented in current
-status and MDA reports rather than backdated into old phases.
+## Scientific evidence
 
-Phase 21 is the current evidence gate. It records predictive replay, five-seed studies, bootstrap
-intervals, paired significance tests, robustness, resource receipts, and explicit unavailable lanes.
-P160 and P161 remain dependency-blocked; no Phase 22 execution is authorized. MDA-E's graph-value
-decision remains unchanged and graph explainers remain evidence-gated.
+- [Phase 25 documentation index](phase25/README.md)
+- [Post-assessment verification](phase25/phase25h_post_assessment_verification.md)
+- [Post-assessment closure](phase25/phase25h_post_assessment_closure.md)
+- [Corrected GCN benchmark](phase25/phase25h_corrected_gcn_benchmark.md)
+- [Final scientific results](../publication/phase25h/scientific_results.md)
+- [Paired topology analysis](../publication/phase25h/paired_topology_analysis.md)
+- [Temporal analysis](../publication/phase25h/temporal_analysis.md)
+- [Evidence matrix](../research_registry/evidence_matrix.yaml)
+- [Source audit](../research_registry/source_audit.yaml)
 
-## Data
+## Data and leakage controls
 
 - [Dataset catalog](dataset_catalog.md)
-- [Dataset status](dataset_status.md)
-- [Dataset acquisition and lawful-use guidance](dataset_acquisition.md)
+- [Dataset acquisition](dataset_acquisition.md)
 - [Dataset provenance](dataset_provenance.md)
-- [Raw-data integrity](raw_data_integrity.md)
 - [Dataset role analysis](dataset_role_analysis.md)
-- [Multi-dataset task contracts](multi_dataset_task_contracts.md)
 - [Split methodology](split_methodology.md)
 - [Leakage controls](leakage_controls.md)
 - [Graph construction](graph_construction.md)
@@ -46,84 +45,35 @@ decision remains unchanged and graph explainers remain evidence-gated.
 - [Machine-readable dataset registry](../data_registry/datasets.yaml)
 - [Dataset cards](../data_registry/dataset_cards/)
 
-Raw presence is not redistribution authority or model readiness. Unknown labels remain distinct
-from benign labels, and source conflicts remain explicit.
+Raw presence is not redistribution authority or scientific readiness. Unknown labels remain distinct from benign labels.
 
-## Modeling
+## Modeling and components
 
-- [Phase 4 baseline specification](phase_4_baselines.md)
-- [Phase 4 model readiness](phase_4_model_readiness.md)
-- [Phase 5 static GNN report](phase_5_report.md)
-- [Phase 6 temporal report](phase_6_report.md)
 - [CETRA-MoTIF architecture](cetra_motif_architecture.md)
-- [Phase 7 report](phase_7_report.md)
 - [CETRA-RARE architecture](cetra_rare_architecture.md)
-- [Phase 8 report](phase_8_report.md)
-- [CETRA portability contract](cetra_portability_contract.md)
 - [CETRA-GUARD architecture](cetra_guard_architecture.md)
-- [Granularity-aware AML contract](granularity_aware_aml_contract.md)
-- [Compute environment](compute_environment.md)
-
-### Multi-Dataset Activation
-
-- [MDA-A — local readiness](multi_dataset_activation_a_report.md)
-- [MDA-B — Elliptic portability](multi_dataset_activation_b_report.md)
-- [MDA-C — forward graph-utility study](multi_dataset_activation_c_report.md)
-- [MDA-D — Ethereum/Elliptic2 granularity study](multi_dataset_activation_d_report.md)
-- [MDA-E — Elliptic2 native-feature graph-utility report](mda_e_report.md)
-- [MDA-E prediction contract](mda_e_elliptic2_contract.md)
-- [MDA-E frozen graph-utility protocol](mda_e_graph_utility_protocol.md)
-- [MDA-E compute optimization](mda_e_compute_optimization.md)
-
-## Explainability
-
-- [Phase 9A authoritative report](phase_9a_report.md)
 - [Feature explanation contract](feature_explanation_contract.md)
-- [Phase 9A evidence](../evaluation_registry/phase9a_evidence.json)
-- [Global SHAP registry](../evaluation_registry/phase9a_global_shap.json)
-- [Privacy-preserving local explanations](../evaluation_registry/phase9a_local_explanations.json)
-- [Explanation firewall](../evaluation_registry/phase9a_explanation_firewall.yaml)
-- [Phase 9A hypotheses](../evaluation_registry/phase9a_hypotheses.yaml)
-- [Phase 9A research claims](../evaluation_registry/research_claims_phase9a.yaml)
+- [Retrieval contract](retrieval_contract.md)
+- [RAG strategy](rag_strategy.md)
+- [Dashboard contract](investigator_dashboard_contract.md)
 
-Phase 9A supports feature-level TreeSHAP for the frozen Ethereum HGB only. Graph, attention, node,
-edge, and subgraph explanation remain evidence-gated.
+## Canonical plan and historical handoffs
 
-## Evaluation and provenance
+- [Canonical 200-point plan](canonical_200_point_plan.md)
+- [Generated master execution plan](master_execution_plan.md)
+- [Planning ledger](../planning/master_work_breakdown.yaml)
+- [Historical phase landing pages](phases/README.md)
+- [Phase reports](./)
 
-- [Results summary](results_summary.md)
-- [Evaluation protocol](evaluation_protocol.md)
-- [Metrics registry](../evaluation_registry/metrics.yaml)
-- [Evaluation registry](../evaluation_registry/)
-- [Evidence matrix](../research_registry/evidence_matrix.yaml)
-- [Source audit](../research_registry/source_audit.yaml)
-- [Phase 7 hypotheses](../evaluation_registry/research_hypotheses_phase7.yaml)
-- [Phase 8 hypotheses](../evaluation_registry/research_hypotheses_phase8.yaml)
-- [Multi-dataset hypotheses](../evaluation_registry/multi_dataset_hypotheses.yaml)
-- [Model/readiness registry](../evaluation_registry/multi_dataset_model_readiness.yaml)
+The canonical ledger currently contains 117 `complete`, 4 `PARTIAL`, 58 `partial`, and 21 `planned` tasks. `master_execution_plan.md` is generated from the YAML ledger and must not be edited manually. Phase 25 is a later corrective/publication program and does not alter P001–P200 state.
 
-Machine-readable evidence overrides prose if an accidental discrepancy is found. Failed or
-invalidated attempts remain in their registered firewall/audit trail.
+Historical reports retain the conclusions and limitations valid at their handoff. They may describe an earlier checkpoint and must be read with the current status and later evidence.
 
-## Historical handoffs
+## Responsible use
 
-1. [Phase 1 foundation landing page](phases/phase_01/README.md)
-2. [Phase 2 implementation report](phase_2_report.md)
-3. [Phase 3 completion report](phase_3_report.md)
-4. [Phase 4 completion report](phase_4_report.md)
-5. [Phase 5 completion report](phase_5_report.md)
-6. [Phase 6 completion report](phase_6_report.md)
-7. [Phase 7 completion report](phase_7_report.md)
-8. [Phase 8 completion report](phase_8_report.md)
-9. [Phase 9A feature-first explainability report](phase_9a_report.md)
+- [Responsible-use contract](responsible_use.md)
+- [Research contract](research_contract.md)
+- [Non-goals](non_goals.md)
+- [Public authorization summary](research/AUTHORIZATION_SUMMARY.md)
 
-The [phase landing-page index](phases/README.md) provides shorter summaries. MDA-A through MDA-D
-are intervening bounded research sprints and are linked in the Modeling section above.
-
-## Responsible-use boundary
-
-Outputs are research risk scores, model classifications, and explanations of model behavior. They
-are not proof of criminal conduct, legal or sanctions determinations, beneficial-ownership
-evidence, or substitutes for investigator judgment.
-
-Phase 21: [unified evaluation report](phase_21_report.md), [verification](../evaluation_registry/phase21_verification.json), and [research claims](../evaluation_registry/research_claims_phase21.yaml). Historical Phase 11–20 handoffs remain linked above and are not backdated.
+Outputs are research risk scores and model-behavior evidence. They are not proof of criminal conduct, beneficial ownership, sanctions status, or legal liability.

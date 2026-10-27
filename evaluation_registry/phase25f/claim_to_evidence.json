@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "claim_id": "P25F-VALIDATION-FEATURE-RANKING",
+      "classification": "SUPPORTED_ON_FROZEN_DEVELOPMENT_VALIDATION",
+      "evidence": [
+        "development_evidence.json#/aggregates"
+      ],
+      "limitations": [
+        "not final test evidence",
+        "architecture and dataset specific"
+      ],
+      "statement": "The evaluated feature-only families rank above both real-edge GNN families in mean validation AP."
+    },
+    {
+      "claim_id": "P25F-GCN-TOPOLOGY-MIXED",
+      "classification": "SUPPORTED_MIXED_TOPOLOGY_EFFECT",
+      "evidence": [
+        "development_evidence.json#/paired_effects/0",
+        "development_evidence.json#/paired_effects/1"
+      ],
+      "limitations": [
+        "descriptive five-seed effects"
+      ],
+      "statement": "Real GCN edges improve on shuffled edges but reduce AP relative to literal no-edge GCN under matched seeds."
+    },
+    {
+      "claim_id": "P25F-GRAPHSAGE-TOPOLOGY-HARM",
+      "classification": "SUPPORTED_ON_FROZEN_DEVELOPMENT_VALIDATION",
+      "evidence": [
+        "development_evidence.json#/paired_effects/2"
+      ],
+      "limitations": [
+        "one graph and one split"
+      ],
+      "statement": "Real-edge GraphSAGE underperforms its matched no-edge control in mean validation AP."
+    },
+    {
+      "claim_id": "P25F-CONVERGENCE",
+      "classification": "AUDITED_NOT_UNIFORMLY_FULLY_CONVERGED",
+      "evidence": [
+        "development_evidence.json#/runs"
+      ],
+      "limitations": [
+        "early stopping is validation coupled"
+      ],
+      "statement": "All neural runs used a 200-epoch ceiling and patience policy; several best epochs occur near the ceiling, so convergence remains a limitation rather than an assumed fact."
+    },
+    {
+      "claim_id": "P25F-EXPLANATION",
+      "classification": "BOUNDED_MODEL_SENSITIVITY_EVIDENCE",
+      "evidence": [
+        "../phase25e/explainability_evidence.json#/payload"
+      ],
+      "limitations": [
+        "not causal",
+        "not investigator validated"
+      ],
+      "statement": "The registered graph occlusion advantage is small and concentrated in two of twenty cases."
+    },
+    {
+      "claim_id": "P25F-FINAL-ASSESSMENT",
+      "classification": "PENDING_PROJECT_OWNER_AUTHORIZATION",
+      "evidence": [
+        "freeze_receipt.json#/authorization"
+      ],
+      "limitations": [
+        "historical test exposure disclosed"
+      ],
+      "statement": "No Phase 25F test metrics or final temporal results exist."
+    }
+  ],
+  "phase": "PHASE_25F",
+  "schema_version": "1.0.0",
+  "test_partition_accessed": false
+}

@@ -1,0 +1,114 @@
+{
+  "artifact_type": "SOURCE_BOUND_PUBLICATION_PACKAGE",
+  "assessment_classification": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE",
+  "inference_rerun": false,
+  "limitations": [
+    "One public transaction graph and one retrospective assessment period.",
+    "Five seeds measure initialization variability, not dataset-level uncertainty.",
+    "Historical test exposure prevents a pristine prospective-confirmation claim.",
+    "No model inference, retraining, retuning, or checkpoint replacement was performed.",
+    "Step-level AP is interpreted with step-specific prevalence and support; no causal claim is made for step 43."
+  ],
+  "outputs": {
+    "docs/phase25/phase25h_post_assessment_verification.md": {
+      "bytes": 2677,
+      "path": "docs/phase25/phase25h_post_assessment_verification.md",
+      "sha256": "0dc0d797e513a3e409100262e09b41f763148cc6c725ebe84a70d3e322955abb"
+    },
+    "paper/manuscript.md": {
+      "bytes": 19957,
+      "path": "paper/manuscript.md",
+      "sha256": "8e571c402d2fe536945f24a11df83d169d61e0ff894f66dcc50a351b8d8e858f"
+    },
+    "publication/phase25h/figures/development_to_assessment_ap.svg": {
+      "bytes": 4289,
+      "path": "publication/phase25h/figures/development_to_assessment_ap.svg",
+      "sha256": "87dfce8fd55bd1c31fb48dda46b7a86c10a2f4209a41cf5f58e20c3913b9fbfa"
+    },
+    "publication/phase25h/figures/paired_topology_effects.svg": {
+      "bytes": 3227,
+      "path": "publication/phase25h/figures/paired_topology_effects.svg",
+      "sha256": "5e0b230a378a10bf4597cc6d2ca6ba807eb4a62c3e776ef1df0aad6a78f42930"
+    },
+    "publication/phase25h/figures/temporal_ap_and_prevalence.svg": {
+      "bytes": 8961,
+      "path": "publication/phase25h/figures/temporal_ap_and_prevalence.svg",
+      "sha256": "b580a57744fd3e3a2faa22f65a44a786cdc1a1cf2a812942715a31b6d7d8c1b7"
+    },
+    "publication/phase25h/paired_topology_analysis.md": {
+      "bytes": 1399,
+      "path": "publication/phase25h/paired_topology_analysis.md",
+      "sha256": "618321bc8b202c17bb91795de2b172fc4a5bf24bab28212a727fdd4986540aae"
+    },
+    "publication/phase25h/publication_readiness.md": {
+      "bytes": 912,
+      "path": "publication/phase25h/publication_readiness.md",
+      "sha256": "11eb9ecd96ca47071966b984b290218de357b3c99dd765b5ab9b0864ce451da6"
+    },
+    "publication/phase25h/scientific_results.md": {
+      "bytes": 2679,
+      "path": "publication/phase25h/scientific_results.md",
+      "sha256": "9c9f7a9763a208f4a393b4bf30aacf01863b6c9aacd2d7aec78b2040c91674e8"
+    },
+    "publication/phase25h/tables/model_family_results.csv": {
+      "bytes": 951,
+      "path": "publication/phase25h/tables/model_family_results.csv",
+      "sha256": "9714c77460648506b54a2491a6a84a8e4c05303c1f95af5890e2652eb98f5873"
+    },
+    "publication/phase25h/tables/paired_topology_effects.csv": {
+      "bytes": 994,
+      "path": "publication/phase25h/tables/paired_topology_effects.csv",
+      "sha256": "d6bc298e3d55b5e18eb346b08e0b220fcf207f91547f923ce2d98bcf104c1275"
+    },
+    "publication/phase25h/tables/per_seed_results.csv": {
+      "bytes": 1201,
+      "path": "publication/phase25h/tables/per_seed_results.csv",
+      "sha256": "123e8b3ccfe6a5106e81fdfbbbb6efcee084c841c452ab28339e7122571bec83"
+    },
+    "publication/phase25h/tables/temporal_alert_budgets.csv": {
+      "bytes": 4309,
+      "path": "publication/phase25h/tables/temporal_alert_budgets.csv",
+      "sha256": "692472a1d30d6bcf66233082d2f500fb4fa129acb60e8bf7f5b5610566ce7f9c"
+    },
+    "publication/phase25h/tables/temporal_results.csv": {
+      "bytes": 1571,
+      "path": "publication/phase25h/tables/temporal_results.csv",
+      "sha256": "330248b6ea5ae0544d204410d547753e3a3d97b335996afa73eb8c716e70ac1c"
+    },
+    "publication/phase25h/temporal_analysis.md": {
+      "bytes": 2171,
+      "path": "publication/phase25h/temporal_analysis.md",
+      "sha256": "56e1829be9ce76e5ae934defcff7f32cf37786601e3c3f05b241a75b76896fe2"
+    }
+  },
+  "phase": "PHASE_25H_POST_ASSESSMENT",
+  "schema_version": "1.0.0",
+  "sources": {
+    "artifacts/phase25h/assessment/final/paired_comparisons.json": {
+      "bytes": 3877,
+      "path": "artifacts/phase25h/assessment/final/paired_comparisons.json",
+      "sha256": "405bd7d61a44d5297a814af5e332905bd1e89468270e36edba4f46f27a3bc7cb"
+    },
+    "artifacts/phase25h/assessment/final/summary.json": {
+      "bytes": 8836,
+      "path": "artifacts/phase25h/assessment/final/summary.json",
+      "sha256": "14662bdf1b1f3d3084f05f6f410cbaabcc776f28206797ef521939dbf34bd9aa"
+    },
+    "artifacts/phase25h/assessment/final/temporal_metrics.json": {
+      "bytes": 306687,
+      "path": "artifacts/phase25h/assessment/final/temporal_metrics.json",
+      "sha256": "f4522310699aaafc8e678dca593b4e907c690f0e9c505644798d4f7671b8b4d2"
+    },
+    "evaluation_registry/phase25h_post_assessment/verification.json": {
+      "bytes": 32053,
+      "path": "evaluation_registry/phase25h_post_assessment/verification.json",
+      "sha256": "c656df7b060701ad982e758cff7fcc9a5e84fab9fa4c6194b5dcfcd75608b610"
+    },
+    "paper/archive/manuscript_pre_phase25h_assessment.md": {
+      "bytes": 37545,
+      "path": "paper/archive/manuscript_pre_phase25h_assessment.md",
+      "sha256": "92b5c772a9ca375b4a934bf93f54199bd84ac1059e4279417fe44d539eae4834"
+    }
+  },
+  "status": "PASS"
+}

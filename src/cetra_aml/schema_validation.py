@@ -6,7 +6,7 @@ import json
 from importlib.resources import files
 from typing import cast
 
-from jsonschema import Draft202012Validator  # type: ignore[import-untyped]
+from jsonschema import Draft202012Validator, FormatChecker  # type: ignore[import-untyped]
 
 
 def load_schema(name: str) -> dict[str, object]:
@@ -18,4 +18,6 @@ def load_schema(name: str) -> dict[str, object]:
 
 def validate_record(instance: object, schema_name: str) -> None:
     """Raise ``jsonschema.ValidationError`` for an invalid record."""
-    Draft202012Validator(load_schema(schema_name)).validate(instance)
+    Draft202012Validator(load_schema(schema_name), format_checker=FormatChecker()).validate(
+        instance
+    )

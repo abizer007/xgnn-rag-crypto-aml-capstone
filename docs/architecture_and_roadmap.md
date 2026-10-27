@@ -1,5 +1,7 @@
 # CETRA-AML Architecture and Research Roadmap
 
+> **Historical snapshot:** This page records the Phase 9A-era roadmap and is retained for provenance. It is not the current implementation status. Use the [current system overview](architecture/SYSTEM_OVERVIEW.md), [project status](../PROJECT_STATUS.md), and [project evolution](PROJECT_EVOLUTION.md) for the Phase 25 release state.
+
 ## Current implemented architecture
 
 ```mermaid

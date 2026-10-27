@@ -1,174 +1,215 @@
-# Cryptocurrency AML Evaluation Under Temporal Shift: Feature Baselines, Graph Controls and Evidence Boundaries
+# Does Graph Message Passing Add Predictive Value to Cryptocurrency AML?
 
-Technical conference-paper draft. Venue neutral; neither submitted nor peer reviewed.
+## A topology-controlled study of temporal generalization
+
+Technical-paper draft. Venue neutral; not submitted or peer reviewed. Permanent evidence classification: `FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE`.
 
 ## Abstract
 
-Cryptocurrency anti-money-laundering research must distinguish useful predictive rankings from evidence that can support an investigation. This study examines a frozen research record spanning Bitcoin transaction classification, Bitcoin component classification, Ethereum account classification, and controlled synthetic transaction experiments. CETRA-AML combines dataset-specific predictive pipelines with temporal evaluation, topology controls, imbalance interventions, calibration interfaces, and traceable investigation packages. The final analysis is constrained by an independent codepath audit of split membership, saved predictions, publication values, and claim provenance. On the registered temporal Elliptic comparison, the feature baseline exceeds the registered graph convolutional model in mean average precision; neural variation remains only partially supported because seed and execution device are not fully separated. Historical matched graph controls do not establish universal topology value. A positive weighted-loss component effect in AMLSim is descriptive evidence conditional on a shared pretrained backbone, while contrastive initialization remains inconclusive. These observations motivate evaluating model complexity against explicit controls and separating ranking from decision policy. The investigation architecture preserves source and citation lineage, but human retrieval judgments remain incomplete and real generated reports are absent. Historical test exposure, unresolved feature semantics and rights, incomplete leakage-audit coverage, and blocked offline dependency reproduction limit the conclusions. The contribution is a scoped empirical comparison and auditable research workflow, not a validated autonomous AML system.
+Cryptocurrency transaction graphs make message passing an appealing mechanism for anti-money-laundering (AML) prediction, but topology may help or hurt depending on architecture and temporal conditions. We study this variation on the public Elliptic Bitcoin transaction graph. The frozen protocol fixes a 93-feature source-local view, chronological training steps 1–34, development-validation steps 35–41, retrospective assessment steps 42–49, five matched neural seeds, a deterministic histogram-gradient-boosting (HGB) baseline, and real-edge, literal no-edge, and degree-and-time-controlled shuffled-edge interventions. All 31 checkpoints and thresholds were frozen before authorized assessment.
 
-Keywords: cryptocurrency; temporal evaluation; average precision; graph utility; class imbalance; evidence provenance.
+Performance degrades sharply from development validation to assessment for every family. Pooled assessment average precision (AP) is 0.536940 for HGB, 0.512858 for a feature-only multilayer perceptron (MLP), 0.504007 for real-edge GraphSAGE, 0.502709 for no-edge GCN, 0.489940 for no-edge GraphSAGE, 0.372351 for real-edge GCN, and 0.158399 for shuffled-edge GCN. Real-edge GCN trails no-edge GCN by 0.130358 AP in matched-seed mean, with a negative difference in all five seeds, but exceeds shuffled-edge GCN by 0.213953 AP in all five seeds. In contrast, real-edge GraphSAGE exceeds no-edge GraphSAGE by 0.014068 AP in all five seeds, reversing the negative development effect. Rankings vary temporally: real-edge GCN ranks first at step 43, and real-edge GraphSAGE ranks first at steps 48 and 49. These observations must be read with step-specific illicit prevalence from 0.281% to 11.765% and positive support from 2 to 239 transactions.
+
+The evidence rejects a uniform account of message passing. Genuine connectivity remains informative for GCN relative to shuffled connectivity, but its net effect remains negative relative to no-edge GCN. GraphSAGE shows a modest assessment-period benefit from real edges, while feature-only methods remain competitive overall. One graph, one retrospective period, five initialization seeds, and historical test exposure limit inference; this is not pristine prospective confirmation.
+
+**Keywords:** cryptocurrency AML; graph neural networks; topology intervention; temporal generalization; average precision; retrospective assessment
 
 ## 1. Introduction
 
-An AML model produces a statistical output about the target defined in its training data. That target may be a transaction label, an account label, a component label, or a simulator alert. These are different observation units with different error costs and different relationships to an actual investigation. Treating them as interchangeable obscures the question being evaluated. It also makes an apparently strong aggregate result difficult to interpret: success on a simulator does not establish operational performance, and a transaction ranking does not establish criminality.
+Public cryptocurrency ledgers expose transaction relationships at unusual scale. The Elliptic dataset combines transaction nodes, directed payment-flow edges, attributes, labels, and native time steps [1]. The existence of a graph, however, does not establish that neighborhood aggregation improves prediction. Local attributes may dominate; messages may add relational signal; or aggregation may mix dissimilar transactions and erase useful distinctions.
 
-CETRA-AML began with an architectural programme involving graph structure, temporal context, rare-event learning, and investigator support. The final paper takes the narrower scope justified by the frozen evidence. Its principal empirical statement concerns the registered feature-baseline and GCN comparison on temporal Elliptic. Its topology and component analyses preserve negative, descriptive, and inconclusive outcomes. Its retrieval and report interfaces are presented as engineering work with incomplete scientific evaluation. No final-phase model fitting, predictive inference, retrieval, statistical testing, or provider generation was used to fill missing evidence.
+The scientific question is therefore:
 
-The paper makes three bounded contributions. First, it presents comparisons with dataset, target, split, and evidence class attached to each result. Second, it examines topology and component value through the controls actually executed, keeping their historical and synthetic boundaries visible. Third, it describes a provenance architecture that prevents missing retrieval judgments or report generation from being silently replaced by an apparent end-to-end success. The paper does not claim a new best-performing universal AML detector. The empirical conclusions below use the audited claim identifiers so that the reader can distinguish an observation from a confirmed hypothesis.
+> How does the predictive value of graph message passing vary across architectures and temporal conditions in cryptocurrency illicit-transaction classification?
+
+A real-versus-shuffled contrast tests whether genuine edge identity is more useful than a structurally controlled false topology. A real-versus-no-edge contrast tests whether propagating neighbor information improves on the same architecture's node-local transformation. The effects need not have the same sign.
+
+We evaluate HGB, a feature-only MLP, GCN [5], and GraphSAGE [6] under a chronological split, matched seeds, a common feature view, and literal topology interventions. AP is primary because illicit transactions are rare and ranking is more informative than accuracy [11]. Thresholds selected on validation are reused unchanged.
+
+The study contributes: (1) separation of topology identity from net message-passing value; (2) frozen development-to-assessment comparison without retraining or assessment-driven selection; (3) architecture-specific topology conclusions; and (4) claim-to-source binding through read-only recomputation from preserved predictions and authorized labels.
 
 ## 2. Related work
 
-Lawal and colleagues examine instability and imbalance in an explainable Elliptic GCN study. Their abstract explicitly frames model limitations as a central finding and describes GNNExplainer-based examples [@P1]. This supports treating class imbalance and explanation availability as research questions rather than assuming that high apparent classification performance resolves them. CETRA-AML does not equate its own structural displays with that paper's explanation method.
+Weber et al. introduced the Elliptic transaction graph and emphasized temporal evaluation [1]. Elliptic2 later shifted attention toward connected components and subgraph representation learning [2]. This study remains a transaction-node task and does not pool unmatched component-level or synthetic evidence.
 
-Lin and colleagues introduce ChronoWave-GNN, combining wavelet representations with temporal encoding [@P6]. That design illustrates a distinct way of representing nonstationary transaction patterns. The present study does not reproduce its published performance or establish a cross-paper ranking: compatible targets, feature visibility, partition rules, and metric definitions would be required before making that comparison. Temporal language alone does not establish a prospective evaluation contract.
+GCN propagates transformed features through a normalized neighborhood operator [5]. GraphSAGE combines neighbor aggregation with an explicit root contribution [6]. Removing inter-node edges retains architecture-specific self or root transforms, so “no edge” is an architecture control rather than a claim that all graph inductive bias disappears. Fair-comparison research shows that baselines, splits, budgets, and early stopping materially affect apparent graph rankings [3], and strong tabular models are essential when node attributes are informative [4].
 
-Lu and Wang's GCPAL constructs perturbed graph views and a KNN view for contrastive pretraining under label scarcity [@P7]. Its method motivates examining augmentation and initialization separately. CETRA-AML's registered contrastive lane must not be described as an exact reproduction of GCPAL, especially because no canonical KNN semantic channel was available for the final semantic-view ablation. An inconclusive local initialization comparison does not contradict every configuration of the published method.
+## 3. Questions and frozen comparisons
 
-Raseswaran and colleagues study timestamp-related features on Elliptic++ and use SHAP to examine model attribution [@P8]. Their work motivates explicit attention to time information and feature interpretation. It does not justify assigning semantic names to anonymous fields in another dataset, or treating an attribution as a causal explanation. These methodological distinctions inform the present protocol. No literature result is transcribed into the CETRA-AML result tables, and no novelty priority is inferred from this limited source set.
+- **H1:** real-edge GCN differs from literal no-edge GCN under matched seeds.
+- **H2:** real-edge GCN differs from degree-and-time-controlled shuffled-edge GCN.
+- **H3:** real-edge GraphSAGE differs from literal no-edge GraphSAGE.
+- **H4:** complete model-family rankings vary across assessment time steps.
 
-## 3. Problem formulation and research questions
+Development directions were negative for H1, positive for H2, and negative for H3. The frozen rule classifies an unanimous opposite sign as `DIRECTION_REVERSED`. Step 43 is a historically motivated inspection boundary, not a causal intervention.
 
-For each registered task, an observation has an identifier, permitted features, a target state, and partition membership. Supervised learning uses known targets only; unknown labels remain unknown. A score ranks observations within that task. A decision policy may subsequently allocate review capacity or abstain. Neither the score nor the policy creates a legal determination.
+## 4. Data and methods
 
-The empirical questions are deliberately limited. RQ1 asks how the registered feature baseline and graph model compare on the temporal Elliptic task. RQ2 asks whether the available matched topology controls establish a general benefit from explicit graph structure. RQ3 asks what the frozen AMLSim component comparisons reveal about initialization, temporal fusion, and imbalance handling. An engineering question asks how prediction, explanation, and source evidence can be connected without treating unvalidated downstream services as scientific results.
+### 4.1 Data, labels, and temporal split
 
-These questions have different evidence strengths. RQ1 has a supported registered claim. RQ2 remains inconclusive about universal topology value. RQ3 includes descriptive effects and inconclusive hypotheses. The engineering question is addressed through contracts and saved artifacts, not through investigator performance or report-quality measurements.
+The prediction unit is a labeled Bitcoin transaction. Source class 1 is illicit and source class 2 is licit. Unknown nodes may provide permitted context but are excluded from supervision and metrics; unknown labels are never mapped to benign.
 
-## 4. Datasets and experimental protocol
+The feature view contains 93 source-local attributes. Transaction identifier, native time step, and 72 source-provided aggregate features are excluded. Preprocessing is fit on labeled training rows only.
 
-The evaluated record includes Elliptic and an Elliptic++ transaction view, Ethereum account features, Elliptic2 components, and AMLSim transactions. The dataset matrix distinguishes evaluated core and supporting uses from registered but scientifically unused resources. Ethereum account data lack a source edge table and native timeline suitable for the same graph/temporal claims. Elliptic2 component classification is not transaction-node classification. AMLSim is controlled synthetic evidence; its source alerts are not real criminal ground truth.
+| Partition | Steps | Labeled rows | Illicit rows | Prevalence | Role |
+|---|---:|---:|---:|---:|---|
+| Training | 1–34 | 29,894 | 3,462 | 11.581% | Fit preprocessing and models |
+| Development validation | 35–41 | 7,829 | 675 | 8.622% | Select checkpoints and thresholds |
+| Retrospective assessment | 42–49 | 8,841 | 408 | 4.615% | Frozen authorized evaluation |
 
-| dataset | evidence_class | prediction_unit | rights |
-| --- | --- | --- | --- |
-| elliptic | REAL_BITCOIN | transaction node | PENDING_VERIFICATION |
-| elliptic_plus_plus | REAL_BITCOIN | transaction or wallet address by selected view | PENDING_VERIFICATION |
-| amlsim | CONTROLLED_SYNTHETIC | transaction edge | Apache-2.0 software; generated-data terms PENDING_VERIFICATION |
-| elliptic2 | REAL_BITCOIN | subgraph | Apache-2.0 repository; dataset terms PENDING_VERIFICATION |
-| ethereum_fraud | REAL_ETHEREUM | account row | PENDING_VERIFICATION |
+### 4.2 Models and topology controls
 
-Source: `publication/data/dataset_matrix.json`. AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. Pending terms do not permit redistribution. Auxiliary fraud/spam benchmarks are not cryptocurrency AML ground truth.
+The inventory contains one deterministic HGB checkpoint and six five-seed neural families: feature MLP, real/no-edge/shuffled GCN, and real/no-edge GraphSAGE. Seeds are 13, 29, 42, 71, and 101. Neural models use two 64-unit hidden layers, dropout 0.2, AdamW, weighted binary cross-entropy, a 200-epoch ceiling, registered early stopping, and validation-AP checkpoint selection.
 
-Random, temporal, address, and component partitions answer different questions. The temporal Elliptic view uses local source features and excludes source aggregates whose temporal safety is unverified. Registered splits are immutable. Normalization and imputation provenance identify the allowed training partition; calibration uses validation predictions under its separate policy. Future-label access is prohibited. Transductive visibility is not described as inductive generalization, and component separation is not expanded into an unsupported claim about the full background graph.
+The real condition uses directed edges visible under the temporal cutoff. No-edge supplies an empty inter-node tensor while retaining the architecture's self/root transformation. Shuffled GCN permutes destinations within destination-time strata and preserves exact directed degrees; possible artificial self-edges remain a limitation.
 
-The final audit independently checked the saved target-index partitions and reproduced AP from saved predictions. It did not reconstruct every feature transformation, causal graph view, augmentation, or historical selection decision. That coverage gap is explicit, so the paper does not claim that every leakage risk has been eliminated. Historical test exposure predates the final protocol and limits confirmatory independence. The reused test data cannot be described as a pristine prospective holdout.
+### 4.3 Authorized assessment and independent verification
 
-## 5. Methods and implemented framework
+Owner authorization binds protocol `phase25h_elliptic_retrospective_v2` and SHA-256 `1f6ae3a1f558cf1f7d7541c843baa5f171a721fa6ab6537cc7d4aa1cbbd0cfbc`. The manifest reports 31/31 completed models, `synthetic: false`, `test_partition_accessed: true`, and recovery count 0.
 
-The predictive layer uses task-specific pipelines. Classical feature baselines provide a comparison against additional architectural complexity. Static graph models use registered graph representations where such representations exist. Temporal models operate on a declared event order and visibility policy. The presence of a graph in the source data does not imply that every model consumes it, and an account-level tabular task is not made into a graph task merely to share an architecture name.
+Post-assessment verification is separate from the frozen 47-file dependency closure. It validates the owner receipt, protocol and dependency hashes, model identities, checkpoint bindings, thresholds, 31 prediction hashes, 31 record hashes, 31 completion receipts, aggregate hashes, and versioned schemas. Prediction archives are aligned to immutable split indices and prepared labels. Pooled, threshold, alert-budget, native-step, family, paired, and ranking results are recomputed from preserved probabilities. No checkpoint is restored and no inference is rerun.
 
-CETRA-MoTIF extends a causal event encoder with local-subgraph, motif, and relation channels, followed by gated fusion and task-specific heads. Its source definitions distinguish transaction supervision, subgraph supervision, typology supervision, and consistency terms. A structural motif is a contextual pattern, not evidence of intent. Architecture documentation and frozen configurations govern what was actually implemented; component names are not expanded into new unverified acronyms.
+The historical `scripts/validate_phase25h.py` remains a non-assessment validator. Its rejection of a present authorization receipt is expected after the lifecycle transition and is not a post-assessment failure.
 
-CETRA-RARE changes rare-event objectives while retaining the registered backbone. The existing research includes weighted objectives, focal variants, frozen-embedding sampling, and a structure-constrained adaptation. Such methods must generate or select synthetic training examples only within permitted training anchors. The final-phase paper reports only the component conclusions included in the audited claim set; it does not promote earlier exploratory gains into new validated findings.
+### 4.4 Statistical interpretation
 
-Graph-utility controls compare topology conditions within their own matched settings. Removing or shuffling connectivity asks a different question from comparing unrelated model families. CETRA-GUARD and the historical control records are consequently discussed as bounded checks on incremental topology value. Their interpretation must retain the original task, feature set, and development status.
+Neural means and sample standard deviations summarize five initializations. Paired effects subtract matched seeds. These are descriptive optimization summaries on one graph and split, not confidence intervals over independent graphs. HGB is one deterministic fit. Per-step results are interpreted with their actual support and prevalence.
 
-## 6. Evaluation methodology
+## 5. Results
 
-Average precision is the primary ranking endpoint in the presented comparisons. It summarizes precision across recall increments and is sensitive to the concentration of rare positive examples near the top of a ranking. Accuracy alone can conceal failure to retrieve positive cases. Thresholded precision, recall, and F1 answer a different question from ranking performance; a strong ranking does not guarantee that a fixed decision threshold produces useful review candidates.
+### 5.1 Severe development-to-assessment degradation
 
-Registered seed summaries retain every specified run. Dispersion is reported descriptively, without turning a small collection of runs into population uncertainty. Some neural runs use different CPU and CUDA execution histories, and CuBLAS warnings prevent a claim of bitwise determinism. The AMLSim fine-tuning comparisons also share a frozen pretrained backbone, so they do not measure variation across independently pretrained models.
+| Model family | Development AP | Assessment AP | Assessment SD | Assessment - development |
+|---|---:|---:|---:|---:|
+| HGB | 0.924415 | 0.536940 | — | -0.387475 |
+| Feature MLP | 0.909190 | 0.512858 | 0.009218 | -0.396332 |
+| GCN no edge | 0.909782 | 0.502709 | 0.010444 | -0.407073 |
+| GCN real edge | 0.709006 | 0.372351 | 0.023691 | -0.336655 |
+| GCN shuffled edge | 0.560324 | 0.158399 | 0.021264 | -0.401926 |
+| GraphSAGE no edge | 0.908956 | 0.489940 | 0.006914 | -0.419017 |
+| GraphSAGE real edge | 0.834790 | 0.504007 | 0.009276 | -0.330783 |
 
-Existing bootstrap and test results retain their own scope. When a confidence interval and a multiplicity-adjusted test point in different directions, the evidence remains mixed. Absence of statistical significance is not equivalence, and statistical significance is not practical importance. Phase 24 performs no new bootstrap, significance test, threshold optimization, or calibration fit. Recomputed AP is solely a read-only check of the frozen numerical record.
+Every family loses at least 0.331 AP. The decline is severe, but it cannot be attributed solely to temporal distribution shift: prevalence changes, and covariates, graph context, and label processes may also differ.
 
-## 7. Results
+![Development validation and retrospective assessment AP](../publication/phase25h/figures/development_to_assessment_ap.svg)
 
-**[C21-1; SUPPORTED]** The registered feature baseline exceeds the registered GCN in mean AP on the registered temporal Elliptic comparison.
+### 5.2 Per-seed and family-level assessment results
 
-| model | mean_AP | SD | minimum | maximum |
-| --- | --- | --- | --- | --- |
-| feature_baseline | 0.537159 | 0.001494 | 0.534861 | 0.538542 |
-| gcn | 0.091332 | 0.051502 | 0.047058 | 0.151946 |
-| temporal_gnn | 0.222064 | 0.154080 | 0.067927 | 0.391319 |
-| cetra_motif_elliptic | 0.263868 | 0.205622 | 0.041306 | 0.444686 |
-| cetra_rare_adapted | 0.234342 | 0.071965 | 0.133099 | 0.335574 |
+| Family | Seed 13 | Seed 29 | Seed 42 | Seed 71 | Seed 101 | Mean |
+|---|---:|---:|---:|---:|---:|---:|
+| Feature MLP | 0.520801 | 0.503082 | 0.502813 | 0.516583 | 0.521010 | 0.512858 |
+| GCN no edge | 0.500213 | 0.508577 | 0.506637 | 0.485762 | 0.512355 | 0.502709 |
+| GCN real edge | 0.393193 | 0.368893 | 0.350289 | 0.349186 | 0.400195 | 0.372351 |
+| GCN shuffled edge | 0.139327 | 0.191203 | 0.140147 | 0.164225 | 0.157091 | 0.158399 |
+| GraphSAGE no edge | 0.484708 | 0.489978 | 0.489206 | 0.484367 | 0.501439 | 0.489940 |
+| GraphSAGE real edge | 0.503901 | 0.503031 | 0.489328 | 0.513221 | 0.510555 | 0.504007 |
+| HGB | — | — | deterministic | — | — | 0.536940 |
 
-Source: `publication/data/five_seed.json`. AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed.
+HGB ranks first pooled. The feature MLP is second, followed closely by real-edge GraphSAGE and no-edge GCN. The best graph-dependent family does not exceed the strongest feature-only baseline.
 
-![fig_five_seed_elliptic](../publication/figures/fig_five_seed_elliptic.png)
+### 5.3 Paired topology effects
 
-Generated Phase 23 figure; scope and provenance: `publication/provenance/fig_five_seed_elliptic.json`.
+| Contrast | Mean AP difference | Sample SD | Seed directions | Disposition |
+|---|---:|---:|---|---|
+| GCN real - no edge | -0.130358 | 0.020475 | Negative 5/5 | Development direction persists |
+| GCN real - shuffled | +0.213953 | 0.033959 | Positive 5/5 | Development direction persists |
+| GraphSAGE real - no edge | +0.014068 | 0.010781 | Positive 5/5 | `DIRECTION_REVERSED` |
+| GraphSAGE real - feature MLP | -0.008850 | 0.007007 | Negative 5/5 | Feature MLP remains stronger |
 
-The comparison is confined to the specified models, split, and runs. It does not show that every feature model exceeds every graph model, and it does not establish transfer to an unseen chain or institution. The registered means and dispersion are imported from the publication projection; they are not independently typed values.
+Genuine GCN connectivity is far better than shuffled connectivity, so edge identity carries information beyond the preserved degree-and-time structure. Yet real GCN remains worse than no-edge GCN: the evaluated operator does not convert topology into a net gain over node-local processing.
 
-**[C21-2; PARTIALLY_SUPPORTED]** Some registered neural models show between-run variation on temporal Elliptic; seed and execution device are not fully separated.
+GraphSAGE differs. Its real-edge model exceeds no-edge GraphSAGE in every seed, but only by 0.014068 AP on average, reversing the -0.074166 development effect. This shows architecture- and period-dependent value; it does not establish a general temporal mechanism.
 
-Variation makes a single run an inadequate basis for a broad architecture claim. Device history and seed effects are not fully separated, so the data do not identify a single cause of the observed spread. The finding motivates retaining individual runs and their configuration/device bindings in the research record.
+![Development and assessment paired topology effects](../publication/phase25h/figures/paired_topology_effects.svg)
 
-**[C21-3; INCONCLUSIVE]** The available matched controls do not establish universal incremental topology value. Graph utility remains specific to the evaluated setting.
+### 5.4 Feature-only versus graph-dependent models
 
-| comparison | mean | minimum | maximum |
-| --- | --- | --- | --- |
-| real_minus_no_edge | -0.047478 | -0.054524 | -0.039296 |
-| real_minus_shuffled | 0.038443 | 0.018336 | 0.059621 |
+HGB exceeds real-edge GraphSAGE by 0.032932 AP and real-edge GCN by 0.164588 at the family level. Matched-seed MLP exceeds real-edge GraphSAGE by 0.008850 and real-edge GCN by 0.140507. The GraphSAGE gap is small—seed 29 differs by 0.000051—but the MLP is higher in all five seeds. Feature models therefore remain competitive even though GraphSAGE gains modestly from real edges relative to its own control.
 
-Source: `publication/data/graph_utility.json`. Historical development matched controls only; not new final-test topology estimates. Real/no-edge/shuffled controls do not establish universal graph value.
+## 6. Temporal analysis
 
-The matched topology evidence is historical development evidence. Its directions differ across the specified controls, making a blanket interpretation particularly inappropriate. An unfavorable no-edge comparison in one setting is not proof that graph structure is universally useless. Conversely, a favorable shuffled-edge comparison is not evidence that topology always helps. The engineering implication is to justify graph complexity with a matched control relevant to the intended task.
+| Step | Rows | Illicit | Prevalence | Highest mean AP | Runner-up |
+|---:|---:|---:|---:|---|---|
+| 42 | 2,154 | 239 | 11.096% | HGB 0.884776 | Feature MLP 0.879018 |
+| 43 | 1,370 | 24 | 1.752% | GCN real 0.031556 | HGB 0.025638 |
+| 44 | 1,591 | 24 | 1.508% | HGB 0.058877 | GraphSAGE real 0.034043 |
+| 45 | 1,221 | 5 | 0.410% | HGB 0.024200 | GraphSAGE real 0.013727 |
+| 46 | 712 | 2 | 0.281% | HGB 0.181373 | GraphSAGE real 0.033949 |
+| 47 | 846 | 22 | 2.600% | HGB 0.040352 | GCN real 0.037418 |
+| 48 | 471 | 36 | 7.643% | GraphSAGE real 0.187019 | HGB 0.168798 |
+| 49 | 476 | 56 | 11.765% | GraphSAGE real 0.243536 | HGB 0.233659 |
 
-## 8. Ablation and component analysis
+Rankings vary, supporting H4. Step 42 supplies 239 of 408 positives. Steps 45 and 46 contain only five and two positives, so AP and recall are unstable. Real GCN's step-43 lead occurs at AP 0.031556 with 24 positives and does not identify a causal event. Real GraphSAGE leads at steps 48 and 49 with stronger positive support.
 
-**[C22-P173-weighted_bce; DESCRIPTIVE_ONLY]** A positive weighted BCE component effect is observed in controlled synthetic AMLSim; the claim remains descriptive under the frozen shared backbone.
+Alert-budget precision and recall at 100 and 500 reviews were recomputed for every run and step. When a step has fewer than 500 rows, the effective budget is the whole step; its recall is coverage rather than selective-ranking evidence. Full values and effective budgets are source-bound in `publication/phase25h/tables/temporal_alert_budgets.csv`.
 
-| task | variant | AP_delta | SD | classification |
-| --- | --- | --- | --- | --- |
-| P170 | no_temporal_channel | -0.069472 | 0.139965 | UNSTABLE |
-| P171 | pretrained | -0.017199 | 0.019336 | UNSTABLE |
-| P173 | weighted_bce | 0.111535 | 0.000781 | MATERIAL_POSITIVE |
+![Temporal AP and illicit prevalence](../publication/phase25h/figures/temporal_ap_and_prevalence.svg)
 
-Source: `publication/data/component_value.json`. AP = average precision (PR-AUC). N/A means unavailable, never zero-filled. Historical test exposure preexists. Evidence classes and target units cannot be pooled. SD is descriptive across registered seeds, not a confidence interval. Historical neural seed42 CPU versus later CUDA runs confounds device and seed. CUDA is seed-controlled, not bitwise guaranteed. No subjective ranking; ordered by task ID.
+## 7. Discussion
 
-![fig_imbalance](../publication/figures/fig_imbalance.png)
+The assessment replaces the earlier cross-architecture “message passing hurts” narrative with a conditional result. GCN continues to lose substantially to no-edge GCN. GraphSAGE changes sign and gains modestly from real edges. Both findings support architecture- and period-specific interpretation.
 
-Generated Phase 23 figure; scope and provenance: `publication/provenance/fig_imbalance.json`.
+The design does not establish why GraphSAGE reverses. Its explicit root contribution is a plausible architectural consideration, but it is not manipulated here. Replication is required before treating the reversal as a general mechanism.
 
-The weighted BCE observation is conditional on AMLSim, its temporal split, the frozen historical backbone, and the registered fine-tuning runs. It is retained as DESCRIPTIVE_ONLY. The observed ranking effect does not establish that weighted BCE resolves AML imbalance, nor does it turn a shared-backbone comparison into independent pretraining replication.
+The GCN ordering—no edge above real edge above shuffled edge—is compatible with genuine relational signal plus aggregation cost. It does not prove oversmoothing or contamination. The shuffled control's artificial-self-edge possibility also limits null-model interpretation.
 
-**[C22-P171-pretrained; INCONCLUSIVE]** The frozen AMLSim comparison does not establish a reliable benefit from contrastive encoder initialization.
+Strong feature baselines remain essential. Without HGB and MLP, the real-edge GraphSAGE result could obscure that feature-only prediction remains slightly stronger overall. Conversely, feature superiority over real GCN does not imply topology is uninformative; real GCN's large advantage over shuffled GCN demonstrates otherwise.
 
-Contrastive initialization is therefore not advertised as a demonstrated successful contribution. The local evidence is compatible with instability or a setting-specific failure to establish incremental benefit; it cannot decide the value of all contrastive learning methods.
+Temporal results show why pooled AP is incomplete. High-prevalence steps support stronger absolute AP, while low-support middle steps produce volatile rankings. Prevalence does not explain every reversal, but it materially changes difficulty and uncertainty.
 
-**[C22-P170-no_temporal_channel; INCONCLUSIVE]** The direct temporal fusion-channel ablation remains inconclusive and retains indirect causal context.
+## 8. Limitations
 
-The temporal intervention removes the direct fusion channel while retaining other causal history information. P174 masks relation values rather than deleting raw graph edges. P175 removes a subgraph BCE coefficient while retaining typology and cross-scale supervision. These distinctions define the actual interventions and prevent stronger causal claims than the ablations support. The semantic KNN channel, intrinsic explanation comparison, explanation-stability loss, and motif-consistency contract remain unavailable or unresolved.
+**Historical exposure.** Earlier phases observed test information. Freezing prevents new assessment-driven selection but cannot recreate an unseen test set. The result remains `FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE`.
 
-## 9. Investigator support, explainability and governance
+**One graph and one period.** Dataset-level generalization is not established. Five seeds measure optimization variability, not independent graph uncertainty.
 
-The integration architecture assembles frozen predictive evidence, a governance decision, model-appropriate context, and retrieved source metadata into an investigation package. Ethereum's HGB lane has a TreeSHAP interface; Elliptic2 and AMLSim provide structural or motif context under their own limitations. The existence of an attribution interface is not a finding about causal laundering factors. Intrinsic graph explanation remains unavailable in the relevant blocked comparison.
+**Changing support.** Assessment prevalence is lower than development prevalence and ranges widely by step. Steps with two or five positives cannot support mechanistic claims.
 
-Calibration and review governance are separated from model ranking. The frozen calibration protocol uses validation partitions, records its selected mapping, and keeps decision capacity and abstention policies explicit. The paper does not add a calibration-effect claim outside the audited claim set. A calibrated score still refers to the dataset-specific target, not guilt; abstention does not mean safety, and deprioritization does not mean benignity.
+**Architecture scope.** No conclusion extends automatically to temporal, edge-aware, heterogeneous, motif, or transformer graph models.
 
-**[C21-4; BLOCKED_UPSTREAM]** Final retrieval and real generated-report quality remain blocked: human qrels are incomplete and real generated reports are absent.
+**Topology control.** Shuffling preserves registered degree and destination-time structure but can create self-edges; it is not a perfect null.
 
-The corpus has mechanically resolvable source and chunk lineage, but that property is not semantic entailment. Human qrels are incomplete, no canonical retriever is selected, real generated reports are absent, and real blinded report assessments are unavailable. Saved retrieval scores cannot substitute for relevance judgments. The local dashboard demonstrates package inspection and explicit unavailable states; no investigator usability or time-saving study is claimed.
+**Threshold transfer.** Validation-selected thresholds are reused. Threshold-dependent degradation may reflect calibration and prevalence change as well as ranking change.
 
-## 10. Discussion
+**No causality or deployment claim.** Step-43 ranking does not identify an intervention. Scores are not proof of laundering and are not autonomous enforcement decisions.
 
-The strongest supported comparison favors the registered feature baseline over the registered GCN in a particular temporal task. That result shifts attention from adding complexity to establishing its incremental value. The appropriate response is to preserve the counterexample and examine task-compatible controls, not to declare an architecture family obsolete. Results from distinct target units and evidence classes must remain separate.
+## 9. Reproducibility and ethics
 
-Temporal evaluation is a question about information availability as well as calendar order. A chronological partition cannot repair features that were computed from future observations. This is why the publication distinguishes the verified split intersections from the incomplete end-to-end audit of every derived feature. The final audit strengthens traceability but does not retroactively make historical experimentation confirmatory.
+Each of 31 run directories preserves a prediction archive, schema-valid record, and completion receipt. The final manifest binds these and the summary, temporal, and paired outputs. Independent verification binds them to authorization, immutable indices, prepared labels, protocol, 47 dependencies, checkpoints, and thresholds.
 
-The investigator-support layer illustrates a second separation: valid software integration is not evidence of improved investigations. Citation hashes can establish which source was used; they cannot establish that a passage supports a conclusion, that the source applies to a jurisdiction, or that an investigator finds the output useful. Keeping these missing evaluations visible is part of the research result rather than a formatting caveat.
+```powershell
+.venv\Scripts\python.exe scripts\verify_phase25h_post_assessment.py
+.venv\Scripts\python.exe scripts\build_phase25h_post_assessment_publication.py
+.venv\Scripts\python.exe scripts\review_phase25h_manuscript.py
+```
 
-## 11. Limitations, reproducibility and responsible use
+These commands do not restore checkpoints or rerun inference. The previous manuscript is preserved byte-identically at `paper/archive/manuscript_pre_phase25h_assessment.md` with SHA-256 `92b5c772a9ca375b4a934bf93f54199bd84ac1059e4279417fe44d539eae4834`.
 
-The evidence is limited by historical test exposure, a small registered run set, mixed CPU/CUDA execution, and non-bitwise GPU determinism. Target semantics differ across datasets. AMLSim supplies controlled synthetic evidence only. Anonymous feature semantics and some source aggregate temporal properties remain unresolved. There is no demonstrated inductive, cross-dataset, or Bitcoin-to-Ethereum transfer result. Intrinsic explanation and several loss/channel ablations remain incomplete. Human retrieval qrels, real generated reports, and blinded report assessments are unavailable.
+Unknown labels are never assumed benign. Public ledger data do not remove privacy or fairness concerns. Operational use would require lawful authority, calibrated review policy, human oversight, and contestability.
 
-Dataset cards retain pending or unresolved licence states. Public accessibility and local possession do not establish redistribution permission. This manuscript distributes aggregates and source-bound figures, not restricted raw inputs or private annotations. Bibliographic observations are recorded separately without rewriting the frozen source audit. The technical manuscript is separate from any literature-review manuscript.
+## 10. Conclusion
 
-Publication artifacts are bound to the reviewed worktree overlay; Git HEAD alone does not contain the complete project. Python 3.12 was observed while the project contract specifies 3.11. A fresh environment was created without system-site packages, but its no-index installation failed on an unavailable dependency. Clean publication regeneration was therefore not established. The original environment's successful checks are not described as a clean reproduction. Scientific reruns additionally require lawful datasets, predictions, and checkpoints.
+Graph message passing has no uniform predictive value in this frozen Elliptic study. Real-edge GCN remains worse than no-edge GCN but better than shuffled GCN. Real-edge GraphSAGE reverses its development effect and modestly exceeds no-edge GraphSAGE in all five assessment seeds. Rankings vary temporally, while HGB remains strongest pooled and feature-only models remain competitive.
 
-CETRA-AML is research and investigation support. Risk score is not guilt, SHAP is not causality, and motif is not criminal proof. Retrieved evidence is not a legal conclusion. Human review is required. No autonomous criminality or sanctions determination, account closure, SAR filing, or legal decision is authorized. Neither production readiness nor regulatory compliance is claimed.
-
-## 12. Conclusion
-
-The audited record supports a specific temporal Elliptic feature-baseline comparison, while graph universality and several component hypotheses remain inconclusive. The AMLSim weighted-loss effect is descriptive and synthetic. The engineering contribution connects evidence to claims and keeps missing science visible. Completing the delivery artifacts does not complete all planned scientific work. Subsequent scientific work would need independent human qrels, a frozen retriever, feasible real report generation and blinded assessment, verified transfer semantics, stronger leakage coverage, resolved rights, and an actually reproducible clean environment. None of those missing results is manufactured by this final phase.
+The defensible conclusion is conditional: genuine topology carries information, but converting it into better illicit-transaction ranking depends on architecture and temporal conditions. The GraphSAGE reversal rejects the earlier cross-architecture negative generalization; it does not provide broad confirmation. Independent-graph and prospectively untouched replications are required.
 
 ## References
 
-[P1] Oluwatosin Lawal; Awele Okolie; Callistus Obunadike. *An Explainable Graph Neural Network Framework for Anti-Money Laundering in Cryptocurrency Transactions Using the Elliptic Dataset*. International Journal of Network Security & Its Applications, 2025. DOI: 10.5121/ijnsa.2025.17602.
+1. Weber, M. et al. (2019). *Anti-Money Laundering in Bitcoin: Experimenting with Graph Convolutional Networks for Financial Forensics*. arXiv:1908.02591.
+2. Bellei, C. et al. (2024). *The Shape of Money Laundering: Subgraph Representation Learning on the Blockchain with the Elliptic2 Dataset*. arXiv:2404.19109.
+3. Errica, F. et al. (2020). “A Fair Comparison of Graph Neural Networks for Graph Classification.” ICLR.
+4. Grinsztajn, L., Oyallon, E., and Varoquaux, G. (2022). “Why do tree-based models still outperform deep learning on typical tabular data?” NeurIPS.
+5. Kipf, T. N. and Welling, M. (2017). “Semi-Supervised Classification with Graph Convolutional Networks.” ICLR.
+6. Hamilton, W. L., Ying, R., and Leskovec, J. (2017). “Inductive Representation Learning on Large Graphs.” NeurIPS.
+7. Davis, J. and Goadrich, M. (2006). “The Relationship Between Precision-Recall and ROC Curves.” ICML.
 
-[P6] Ziqian Lin; Qining Luo; Dongze Wu; Jie Shen; Lingying Li; Xunyi Nong; Zhenkai Qin. *Detecting Illicit Transactions in Bitcoin: A Wavelet-Temporal Graph Transformer Approach for Anti-Money Laundering*. Scientific Reports, 2026. DOI: 10.1038/s41598-025-23901-3.
+## Appendix. Evidence and source map
 
-[P7] Hanbin Lu; Haosen Wang. *Graph Contrastive Pre-training for Anti-money Laundering*. International Journal of Computational Intelligence Systems, 2024. DOI: 10.1007/s44196-024-00720-4.
-
-[P8] Kanistan Raseswaran; Jeyakumar Samantha Tharani; Vallipuram Muthukkumarasamy. *Behavioural Analysis for Money Laundering Activity in the Bitcoin Network*. 2025 IEEE International Conference on Blockchain and Cryptocurrency, 2025. DOI: 10.1109/ICBC64466.2025.11185094.
+- Verification record: `evaluation_registry/phase25h_post_assessment/verification.json`.
+- Verification report: `docs/phase25/phase25h_post_assessment_verification.md`.
+- Scientific results: `publication/phase25h/scientific_results.md`.
+- Temporal analysis: `publication/phase25h/temporal_analysis.md`.
+- Paired analysis: `publication/phase25h/paired_topology_analysis.md`.
+- Figures: `publication/phase25h/figures/`.
+- Source tables, including per-seed and alert budgets: `publication/phase25h/tables/`.
+- Publication decision: ready only with mandatory retrospective qualification.

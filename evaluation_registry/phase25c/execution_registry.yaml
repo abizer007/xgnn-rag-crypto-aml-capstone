@@ -1,0 +1,60 @@
+schema_version: 1.0.0
+phase: PHASE_25C
+scientific_budget: shared_phase25_25_hour_cap
+gpu_queue_policy: single_exclusive_process
+primary_metric: validation_average_precision
+target_seeds:
+- 13
+- 29
+- 42
+- 71
+- 101
+test_partition_access: forbidden
+experiments:
+- queue_id: P25C-P0-PRESERVATION
+  title: Phase 25A/25B evidence preservation
+  status: SUCCEEDED
+  evidence: evaluation_registry/phase25c/phase25ab_preservation_manifest.json
+- queue_id: P25C-P0-GRAPH-AUDIT
+  title: Elliptic no-edge scientific safety audit and minimal controls
+  status: SUCCEEDED
+  evidence: evaluation_registry/phase25c/elliptic_graph_audit.json
+- queue_id: P25C-P0-NATIVE-ADAPTER
+  title: Native AMLSim CUDA adapter and temporal subgraph correction
+  status: IMPLEMENTED_AND_VALIDATED
+  implementation: src/cetra_aml/evaluation/phase25c.py
+- queue_id: P25C-P0-MOTIF-PRIMARY
+  title: Full versus without-relation versus temporal-only
+  status: SUCCEEDED
+  seeds:
+  - 13
+  - 29
+  - 42
+  - 71
+  - 101
+  evidence: evaluation_registry/phase25c/benchmark_summary.json
+- queue_id: P25C-P1-MOTIF-SECONDARY
+  title: Without-motif and without-auxiliary-loss ablations
+  status: SUCCEEDED
+  seeds:
+  - 13
+  - 29
+  - 42
+  - 71
+  - 101
+  evidence: evaluation_registry/phase25c/benchmark_summary.json
+- queue_id: P25C-P1-RARE
+  title: Matched BCE, inverse-frequency BCE, and CETRA-RARE benchmark
+  status: SUCCEEDED
+  seeds:
+  - 13
+  - 29
+  - 42
+  - 71
+  - 101
+  inverse_frequency_policy: reuse_identical_full_motif_arm
+  evidence: evaluation_registry/phase25c/benchmark_summary.json
+- queue_id: P25C-P1-DATASET-CONSISTENCY
+  title: Elliptic2 identity and Ethereum prevalence audit
+  status: SUCCEEDED
+  evidence: evaluation_registry/phase25c/dataset_consistency.json

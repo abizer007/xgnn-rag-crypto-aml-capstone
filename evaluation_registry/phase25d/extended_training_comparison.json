@@ -1,0 +1,291 @@
+{
+  "artifact_type": "extended_training_comparison",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:11.403036+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "bce_extended_completed_seed_count": 1,
+    "cetra_rare_descriptive_against_extended_baseline": [
+      {
+        "extended_inverse_frequency_bce_ap": 0.6970136364259286,
+        "matched_extended_protocol": false,
+        "phase25c_cetra_rare_ap": 0.7174336924001676,
+        "rare_minus_extended_baseline": 0.020420055974239015,
+        "seed": 13
+      },
+      {
+        "extended_inverse_frequency_bce_ap": 0.7168333289717475,
+        "matched_extended_protocol": false,
+        "phase25c_cetra_rare_ap": 0.7362785031826992,
+        "rare_minus_extended_baseline": 0.01944517421095171,
+        "seed": 29
+      },
+      {
+        "extended_inverse_frequency_bce_ap": 0.79615173399859,
+        "matched_extended_protocol": false,
+        "phase25c_cetra_rare_ap": 0.7202920594080989,
+        "rare_minus_extended_baseline": -0.07585967459049103,
+        "seed": 42
+      },
+      {
+        "extended_inverse_frequency_bce_ap": 0.6412027331417253,
+        "matched_extended_protocol": false,
+        "phase25c_cetra_rare_ap": 0.7480629880918364,
+        "rare_minus_extended_baseline": 0.10686025495011109,
+        "seed": 71
+      },
+      {
+        "extended_inverse_frequency_bce_ap": 0.7085585901511195,
+        "matched_extended_protocol": false,
+        "phase25c_cetra_rare_ap": 0.7131515087512382,
+        "rare_minus_extended_baseline": 0.004592918600118678,
+        "seed": 101
+      }
+    ],
+    "cetra_rare_extended_completed_seed_count": 0,
+    "cetra_rare_extended_conclusion": "INCONCLUSIVE_DUE_TO_NO_MATCHED_EXTENDED_CETRA_RARE_RUNS",
+    "comparison_rows": [
+      {
+        "average_precision_difference": 0.10320610582250034,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.8331472052014965,
+        "extended_best_epoch": 447,
+        "extended_experiment_id": "phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85",
+        "extended_stopped_epoch": 487,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "bce",
+        "phase25c_average_precision": 0.7299410993789962,
+        "phase25c_best_epoch": 199,
+        "phase25c_stopped_epoch": 200,
+        "seed": 13,
+        "source_experiment_id": "phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z"
+      },
+      {
+        "average_precision_difference": 0.041347993775343594,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.6970136364259286,
+        "extended_best_epoch": 315,
+        "extended_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373",
+        "extended_stopped_epoch": 355,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "inverse_frequency_bce",
+        "phase25c_average_precision": 0.655665642650585,
+        "phase25c_best_epoch": 137,
+        "phase25c_stopped_epoch": 157,
+        "seed": 13,
+        "source_experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z"
+      },
+      {
+        "average_precision_difference": 0.026383533114862634,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.7168333289717475,
+        "extended_best_epoch": 320,
+        "extended_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38",
+        "extended_stopped_epoch": 360,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "inverse_frequency_bce",
+        "phase25c_average_precision": 0.6904497958568848,
+        "phase25c_best_epoch": 188,
+        "phase25c_stopped_epoch": 200,
+        "seed": 29,
+        "source_experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z"
+      },
+      {
+        "average_precision_difference": 0.08649434286851032,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.79615173399859,
+        "extended_best_epoch": 497,
+        "extended_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0",
+        "extended_stopped_epoch": 537,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "inverse_frequency_bce",
+        "phase25c_average_precision": 0.7096573911300796,
+        "phase25c_best_epoch": 200,
+        "phase25c_stopped_epoch": 200,
+        "seed": 42,
+        "source_experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z"
+      },
+      {
+        "average_precision_difference": 0.0,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.6412027331417253,
+        "extended_best_epoch": 194,
+        "extended_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4",
+        "extended_stopped_epoch": 234,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "inverse_frequency_bce",
+        "phase25c_average_precision": 0.6412027331417253,
+        "phase25c_best_epoch": 194,
+        "phase25c_stopped_epoch": 200,
+        "seed": 71,
+        "source_experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z"
+      },
+      {
+        "average_precision_difference": 0.06685539759490311,
+        "comparability": {
+          "changed_early_stopping_patience": [
+            20,
+            40
+          ],
+          "changed_maximum_epochs": [
+            200,
+            1000
+          ],
+          "continuation_mode": "fresh_versioned_run",
+          "exact_training_continuation": false,
+          "phase25c_checkpoint_used": false,
+          "same_architecture_and_variant": true,
+          "same_dataset": true,
+          "same_feature_representation": true,
+          "same_initialization_seed": true,
+          "same_loss": true,
+          "same_optimizer_family": true,
+          "same_selection_metric": true,
+          "same_split": true
+        },
+        "extended_average_precision": 0.7085585901511195,
+        "extended_best_epoch": 353,
+        "extended_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4",
+        "extended_stopped_epoch": 393,
+        "first_200_epoch_maximum_ap_delta": 0.0,
+        "loss": "inverse_frequency_bce",
+        "phase25c_average_precision": 0.6417031925562164,
+        "phase25c_best_epoch": 189,
+        "phase25c_stopped_epoch": 200,
+        "seed": 101,
+        "source_experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z"
+      }
+    ],
+    "configuration_interpretation": "Fresh deterministic restarts reproduced overlapping trajectories but changed maximum epochs and patience; they are not exact checkpoint continuations.",
+    "inverse_frequency_five_seed": {
+      "all_extended_runs_patience_stopped": true,
+      "extended_mean_ap": 0.7119520045378221,
+      "extended_sample_sd": 0.055573265325200696,
+      "mean_ap_change": 0.04421625347072389,
+      "phase25c_mean_ap": 0.6677357510670983,
+      "phase25c_sample_sd": 0.030825048241323278,
+      "seed_sensitivity_change": "INCREASED"
+    },
+    "scientific_conclusions": {
+      "additional_training_justified": "ONLY_BY_STANDALONE_RESUME_FOR_THE_INTERRUPTED_MATCHED_QUEUE_NOT_REQUIRED_FOR_PHASE25D",
+      "cetra_rare_advantage": "INCONCLUSIVE_EXTENDED_MATCHING_INCOMPLETE",
+      "longer_training_improved_cetra_motif_mean_ap": true,
+      "longer_training_improved_inverse_frequency_bce": true,
+      "longer_training_improved_standard_bce": "SUPPORTED_FOR_SEED_13_ONLY",
+      "longer_training_reduced_seed_sensitivity": false,
+      "model_ranking_changed": "INCONCLUSIVE_INCOMPLETE_MATCHED_LOSS_MATRIX",
+      "phase25c_ablation_conclusions": "UNCHANGED_NO_EXTENDED_ABLATION_COMPLETIONS",
+      "synthetic_development_limitations_remain": true,
+      "two_hundred_epoch_ceiling_disadvantaged_comparators": "YES_FOR_FOUR_OF_FIVE_INVERSE_FREQUENCY_SEEDS_AND_BCE_SEED_13"
+    }
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS_WITH_INCOMPLETE_MATCHED_LOSS_MATRIX",
+  "test_partition_accessed": false
+}

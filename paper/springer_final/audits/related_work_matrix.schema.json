@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/springer_related_work_matrix-1.0.0.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "verified_on",
+    "unknown_policy",
+    "studies"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "verified_on": {
+      "type": "string"
+    },
+    "unknown_policy": {
+      "type": "string"
+    },
+    "studies": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "citation_key",
+          "dataset",
+          "prediction_unit",
+          "models",
+          "temporal_evaluation",
+          "feature_only_baseline",
+          "topology_intervention",
+          "multiple_seeds",
+          "explainability",
+          "relevant_limitation",
+          "evidence_url",
+          "evidence_locator"
+        ],
+        "properties": {
+          "citation_key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dataset": {
+            "type": "string",
+            "minLength": 1
+          },
+          "prediction_unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "models": {
+            "type": "string",
+            "minLength": 1
+          },
+          "temporal_evaluation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "feature_only_baseline": {
+            "type": "string",
+            "minLength": 1
+          },
+          "topology_intervention": {
+            "type": "string",
+            "minLength": 1
+          },
+          "multiple_seeds": {
+            "type": "string",
+            "minLength": 1
+          },
+          "explainability": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relevant_limitation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_url": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_locator": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

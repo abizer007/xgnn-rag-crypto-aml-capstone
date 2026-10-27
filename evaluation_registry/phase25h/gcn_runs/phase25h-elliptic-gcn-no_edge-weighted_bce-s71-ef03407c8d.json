@@ -1,0 +1,405 @@
+{
+  "artifacts": {
+    "checkpoint": {
+      "bytes": 46725,
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d/best_checkpoint.pt",
+      "sha256": "f5f1911db9e91ca51b0c266bed26b61612c9668ff38808e53070a28005025019"
+    },
+    "learning_curve": {
+      "bytes": 42140,
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d/learning_curve.json",
+      "sha256": "ff1ba3298cf57cc1fd857573f6d2e54282d7e9e4dbddf6d81488b91c9a598a29"
+    },
+    "validation_predictions": {
+      "bytes": 63550,
+      "path": "artifacts/phase25h/gcn/phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d/validation_predictions.npz",
+      "sha256": "5d3d73a2d4c7da79f78240878dd34d53c9b700fbf52ea741045a0bb9abb0cfd7"
+    }
+  },
+  "configuration_fingerprint": "ef03407c8d6985b3f031de2eb58ccb6a5e7e2c9e11160055b828ffdc8886c41d",
+  "dataset": {
+    "dataset_id": "elliptic",
+    "development_scope": {
+      "cutoff_inclusive": 41,
+      "edge_count": 192203,
+      "fingerprint": "8b7ec06f4236ea84a1ce42e40c025eca52573c0796e9d7258bee17fb76747009",
+      "node_count": 166945
+    },
+    "feature_view": "STRICT_SOURCE_LOCAL_93",
+    "firewall": {
+      "assessment_features_decoded": false,
+      "assessment_labels_decoded": false,
+      "post_training_features_decoded_during_fit": false,
+      "post_validation_features_decoded": false
+    },
+    "raw_source_sha256": {
+      "elliptic_txs_classes.csv": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+      "elliptic_txs_edgelist.csv": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+      "elliptic_txs_features.csv": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+    },
+    "training_scope": {
+      "cutoff_inclusive": 34,
+      "edge_count": 156843,
+      "fingerprint": "4ed1ff11c377fd6c855666095dd6557e6d9e10197d7de36417a2cc747601a999",
+      "node_count": 136265
+    }
+  },
+  "experiment_id": "phase25h-elliptic-gcn-no_edge-weighted_bce-s71-ef03407c8d",
+  "failure_state": null,
+  "metrics": {
+    "validation": {
+      "alert_budgets": [
+        {
+          "effective_budget": 25,
+          "population_fraction": 0.003193255843658194,
+          "precision": 1.0,
+          "recall": 0.037037037037037035,
+          "requested_budget": 25,
+          "true_positives": 25
+        },
+        {
+          "effective_budget": 100,
+          "population_fraction": 0.012773023374632776,
+          "precision": 1.0,
+          "recall": 0.14814814814814814,
+          "requested_budget": 100,
+          "true_positives": 100
+        },
+        {
+          "effective_budget": 500,
+          "population_fraction": 0.06386511687316387,
+          "precision": 0.988,
+          "recall": 0.7318518518518519,
+          "requested_budget": 500,
+          "true_positives": 494
+        }
+      ],
+      "average_precision": 0.9108006860257141,
+      "calibration": {
+        "bins": [
+          {
+            "bin": 0,
+            "confidence": 0.022619354509108035,
+            "count": 4355,
+            "prevalence": 0.0039035591274397246
+          },
+          {
+            "bin": 1,
+            "confidence": 0.1462182638778371,
+            "count": 801,
+            "prevalence": 0.008739076154806492
+          },
+          {
+            "bin": 2,
+            "confidence": 0.24576404205325877,
+            "count": 528,
+            "prevalence": 0.011363636363636364
+          },
+          {
+            "bin": 3,
+            "confidence": 0.34757830819455526,
+            "count": 372,
+            "prevalence": 0.026881720430107527
+          },
+          {
+            "bin": 4,
+            "confidence": 0.44626976502236543,
+            "count": 283,
+            "prevalence": 0.053003533568904596
+          },
+          {
+            "bin": 5,
+            "confidence": 0.547933827215266,
+            "count": 214,
+            "prevalence": 0.02336448598130841
+          },
+          {
+            "bin": 6,
+            "confidence": 0.6505458365530657,
+            "count": 169,
+            "prevalence": 0.05325443786982249
+          },
+          {
+            "bin": 7,
+            "confidence": 0.753534061404375,
+            "count": 156,
+            "prevalence": 0.0641025641025641
+          },
+          {
+            "bin": 8,
+            "confidence": 0.8511378737454561,
+            "count": 194,
+            "prevalence": 0.041237113402061855
+          },
+          {
+            "bin": 9,
+            "confidence": 0.9796574084257985,
+            "count": 757,
+            "prevalence": 0.7767503302509907
+          }
+        ],
+        "brier": 0.08759757719005609,
+        "calibration_status": "UNCALIBRATED_DIAGNOSTIC",
+        "ece": 0.15039696146030182
+      },
+      "confusion_matrix": {
+        "false_negative": 133,
+        "false_positive": 18,
+        "true_negative": 7136,
+        "true_positive": 542
+      },
+      "decision_metrics": {
+        "historical_fixed_0_5": {
+          "confusion_matrix": {
+            "false_negative": 55,
+            "false_positive": 870,
+            "true_negative": 6284,
+            "true_positive": 620
+          },
+          "f1": 0.5727482678983834,
+          "f2": 0.7398568019093079,
+          "precision": 0.4161073825503356,
+          "predicted_positive_count": 1490,
+          "recall": 0.9185185185185185,
+          "threshold": 0.5
+        },
+        "validation_selected_f1": {
+          "confusion_matrix": {
+            "false_negative": 133,
+            "false_positive": 18,
+            "true_negative": 7136,
+            "true_positive": 542
+          },
+          "f1": 0.8777327935222672,
+          "f2": 0.8312883435582822,
+          "precision": 0.9678571428571429,
+          "predicted_positive_count": 560,
+          "recall": 0.802962962962963,
+          "threshold": 0.9774577617645264
+        }
+      },
+      "f1": 0.8777327935222672,
+      "f2": 0.8312883435582822,
+      "precision": 0.9678571428571429,
+      "predicted_positive_count": 560,
+      "primary_metric": "average_precision",
+      "recall": 0.802962962962963,
+      "roc_auc": 0.9706292258151358,
+      "support": {
+        "negative": 7154,
+        "positive": 675
+      },
+      "threshold": 0.9774577617645264,
+      "threshold_policy": "validation_f1_maximum"
+    }
+  },
+  "model": {
+    "architecture": "gcn",
+    "configuration": {
+      "dropout": 0.2,
+      "hidden_dim": 64,
+      "layers": 2
+    },
+    "parameter_count": 10497,
+    "topology": "no_edge",
+    "topology_audit": {
+      "development": {
+        "architecture_root_behavior": "SparseGCNLayer adds one self-loop per node after receiving the empty transaction edge tensor; no inter-node messages remain.",
+        "controlled_edge_count": 0,
+        "controlled_self_loop_count": 0,
+        "destination_changed_fraction": null,
+        "edge_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+        "in_degree_preserved": false,
+        "label_free": true,
+        "literal_no_inter_node_edges": true,
+        "out_degree_preserved": false,
+        "policy": "no_edge",
+        "randomization": "none",
+        "real_edge_count": 192203,
+        "temporal_order_violation_count": 0
+      },
+      "training": {
+        "architecture_root_behavior": "SparseGCNLayer adds one self-loop per node after receiving the empty transaction edge tensor; no inter-node messages remain.",
+        "controlled_edge_count": 0,
+        "controlled_self_loop_count": 0,
+        "destination_changed_fraction": null,
+        "edge_sha256": "643d5437104296e21d906ecb15b2c96ad278f20cfc4af53b12bb6069bd853726",
+        "in_degree_preserved": false,
+        "label_free": true,
+        "literal_no_inter_node_edges": true,
+        "out_degree_preserved": false,
+        "policy": "no_edge",
+        "randomization": "none",
+        "real_edge_count": 156843,
+        "temporal_order_violation_count": 0
+      }
+    }
+  },
+  "phase": "PHASE_25H",
+  "provenance": {
+    "determinism": {
+      "bitwise_cuda_reproducibility_claimed": false,
+      "seed_controlled": true,
+      "torch_deterministic_algorithms": true
+    },
+    "ended_at": "2026-10-25T14:10:54.423387+00:00",
+    "numpy": "1.26.4",
+    "preprocessing": {
+      "available_feature_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "fit_partition": "train_labeled_steps_1_34_only",
+      "input_dimension": 93,
+      "mean_checksum": "6b7a2b3362c3c733b34bb53df8cd6914f61a797cc73a1667a3346037120a05ca",
+      "output_dimension": 93,
+      "scale_checksum": "ed642025198b1d6cacc71792bde7f1eaf8d3fe38e126f460dda178a453b4e999",
+      "validation_or_assessment_statistics_used": false
+    },
+    "protocol_id": "phase25h_elliptic_retrospective_v2",
+    "python": "3.12.14",
+    "source_files": {
+      "phase25h": "dcae8d8da050404b29f13880e66ab723d40509e077f23699becc7663f22c27b0",
+      "phase25h_data": "d5fa59ef36c2a5f6a7d3d0b434c9a07578fc085378e7c379bc5ee06949e10013",
+      "sparse_gnn": "117092cacdce0baa99a408c7e7b2727e4ff84b2f531fcb8ca0ecde5bc85ca374"
+    },
+    "started_at": "2026-10-25T14:10:46.330522+00:00"
+  },
+  "runtime": {
+    "cuda_runtime": "12.8",
+    "requested_device": "cuda:0",
+    "resolved_device": "cuda:0",
+    "torch_version": "2.8.0+cu128"
+  },
+  "schema_version": "2.0.0",
+  "selection": {
+    "best_validation_average_precision": 0.9108006860257141,
+    "checkpoint_restore_maximum_score_delta": 0.0,
+    "test_labels_used": false,
+    "threshold": {
+      "f1": 0.8777327935222672,
+      "precision": 0.9678571428571429,
+      "recall": 0.802962962962963,
+      "threshold": 0.9774577617645264
+    }
+  },
+  "split": {
+    "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+    "split_id": "elliptic_temporal_v1",
+    "train_count": 29894,
+    "training_time_steps": [
+      1,
+      34
+    ],
+    "validation_count": 7829,
+    "validation_time_steps": [
+      35,
+      41
+    ]
+  },
+  "status": "SUCCEEDED",
+  "test_partition_accessed": false,
+  "training": {
+    "best_epoch": 110,
+    "early_stopping_patience": 20,
+    "loss": "weighted_bce",
+    "maximum_epochs": 200,
+    "minimum_diagnostic_epochs": 100,
+    "positive_weight": 7.634893125361063,
+    "seed": 71,
+    "selection_metric": "validation_average_precision",
+    "stopped_epoch": 130,
+    "training_seconds": 7.1156096999766305
+  }
+}

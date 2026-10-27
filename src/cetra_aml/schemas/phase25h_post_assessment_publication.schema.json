@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_post_assessment_publication.schema.json",
+  "title": "Phase 25H source-bound publication package",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "artifact_type",
+    "status",
+    "inference_rerun",
+    "assessment_classification",
+    "sources",
+    "outputs",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25H_POST_ASSESSMENT"},
+    "artifact_type": {"const": "SOURCE_BOUND_PUBLICATION_PACKAGE"},
+    "status": {"const": "PASS"},
+    "inference_rerun": {"const": false},
+    "assessment_classification": {
+      "const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"
+    },
+    "sources": {
+      "type": "object",
+      "minProperties": 5,
+      "additionalProperties": {"$ref": "#/$defs/fileEntry"}
+    },
+    "outputs": {
+      "type": "object",
+      "minProperties": 14,
+      "additionalProperties": {"$ref": "#/$defs/fileEntry"}
+    },
+    "limitations": {"type": "array", "minItems": 5, "items": {"type": "string"}}
+  },
+  "$defs": {
+    "fileEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

@@ -1,0 +1,609 @@
+{
+  "artifacts": {
+    "checkpoint": {
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/best_checkpoint.pt",
+      "sha256": "f8923df97a16dc4fddd9435ea357d66be817bbbabb203d0dd18b0917b4141e3e"
+    },
+    "gpu_samples": {
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/gpu_samples.json",
+      "sha256": "04739fb916ed0378f31f46bca172d4cb4346990b746458e045a4c6b0238a6500"
+    },
+    "learning_curve": {
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/learning_curve.json",
+      "sha256": "027dc8a46bf721dbd3e2e388efbcfd62d4976ce51420d41f199675ca24c59c0c"
+    },
+    "validation_predictions": {
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/validation_predictions.npz",
+      "sha256": "3d1ac54eb92cb618cac0c70718dbce733011b71b8ba841a9c4cc80c3b50cfdd6"
+    }
+  },
+  "configuration_fingerprint": "981c09949f4042afbeb967b8f9e8b893353160ea927b980fed6201ba5b7b21a3",
+  "dataset": {
+    "dataset_id": "elliptic",
+    "feature_fingerprint": "5692546f8d4183e5852b94d0d50a499c0d7a6d451a1780202fd16028e5228b32",
+    "feature_view": "STRICT_SOURCE_LOCAL_93",
+    "native_time_step_used_as_feature": false,
+    "prepared_checksum": "7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1",
+    "source_aggregate_features_used": false,
+    "source_local_feature_count": 93,
+    "temporal_tensor_firewall": {
+      "development_edges": 192203,
+      "development_tensor_rows": 166945,
+      "original_prepared_rows": 203769,
+      "post_training_feature_rows_tensorized_during_fit": false,
+      "post_validation_edges_excluded": 42152,
+      "post_validation_feature_rows_tensorized": false,
+      "post_validation_labels_supervised": false,
+      "post_validation_rows_excluded_from_tensors": 36824,
+      "test_split_indices_loaded": false,
+      "training_edges": 156843,
+      "training_end_inclusive": 34,
+      "training_tensor_rows": 136265,
+      "validation_end_inclusive": 41
+    },
+    "transaction_identifier_used_as_feature": false
+  },
+  "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z",
+  "experiment_kind": "elliptic_graph_control",
+  "git_revision": "fb018bb6b441985be71555c69267c7eedba48b61-dirty",
+  "gpu": {
+    "monitor": {
+      "errors": [],
+      "memory_used_mib": {
+        "maximum": 1578.0,
+        "mean": 1578.0,
+        "median": 1578.0,
+        "p95": 1578.0
+      },
+      "power_watts": {
+        "maximum": 59.73,
+        "mean": 47.18666666666668,
+        "median": 53.76,
+        "p95": 59.73
+      },
+      "sample_count": 15,
+      "status": "MEASURED_DEVICE_WIDE",
+      "temperature_celsius": {
+        "maximum": 59.0,
+        "mean": 56.6,
+        "median": 58.0,
+        "p95": 59.0
+      },
+      "utilization_percent": {
+        "maximum": 77.0,
+        "mean": 64.6,
+        "median": 74.0,
+        "p95": 77.0
+      }
+    },
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "peak_allocated_mib": 431.269,
+    "peak_reserved_mib": 900.0,
+    "requested": "cuda",
+    "resolved": "cuda:0",
+    "torch_cuda_runtime": "12.8",
+    "torch_version": "2.8.0+cu128"
+  },
+  "metrics": {
+    "score_distribution": {
+      "negative": {
+        "count": 7154.0,
+        "mean": 0.19899655705046945,
+        "median": 0.05045943893492222,
+        "p05": 0.0012183577578980475,
+        "p95": 0.8523500472307204,
+        "sd": 0.2725539951151375
+      },
+      "positive": {
+        "count": 675.0,
+        "mean": 0.929517448566578,
+        "median": 0.9983410835266113,
+        "p05": 0.48557555973529815,
+        "p95": 0.999010419845581,
+        "sd": 0.19707321613049328
+      }
+    },
+    "validation": {
+      "alert_budgets": [
+        {
+          "effective_budget": 25,
+          "population_fraction": 0.003193255843658194,
+          "precision": 1.0,
+          "recall": 0.037037037037037035,
+          "requested_budget": 25,
+          "true_positives": 25
+        },
+        {
+          "effective_budget": 100,
+          "population_fraction": 0.012773023374632776,
+          "precision": 1.0,
+          "recall": 0.14814814814814814,
+          "requested_budget": 100,
+          "true_positives": 100
+        },
+        {
+          "effective_budget": 500,
+          "population_fraction": 0.06386511687316387,
+          "precision": 0.996,
+          "recall": 0.7377777777777778,
+          "requested_budget": 500,
+          "true_positives": 498
+        }
+      ],
+      "average_precision": 0.9100879228551699,
+      "calibration": {
+        "bins": [
+          {
+            "bin": 0,
+            "confidence": 0.020735857658177568,
+            "count": 4148,
+            "prevalence": 0.0033751205400192863
+          },
+          {
+            "bin": 1,
+            "confidence": 0.14504034152900894,
+            "count": 729,
+            "prevalence": 0.00823045267489712
+          },
+          {
+            "bin": 2,
+            "confidence": 0.2472920242910084,
+            "count": 507,
+            "prevalence": 0.011834319526627219
+          },
+          {
+            "bin": 3,
+            "confidence": 0.34768323769826376,
+            "count": 334,
+            "prevalence": 0.008982035928143712
+          },
+          {
+            "bin": 4,
+            "confidence": 0.44839307132704165,
+            "count": 341,
+            "prevalence": 0.026392961876832845
+          },
+          {
+            "bin": 5,
+            "confidence": 0.5452141779182601,
+            "count": 274,
+            "prevalence": 0.04744525547445255
+          },
+          {
+            "bin": 6,
+            "confidence": 0.6490142628344523,
+            "count": 217,
+            "prevalence": 0.041474654377880185
+          },
+          {
+            "bin": 7,
+            "confidence": 0.7480967286974192,
+            "count": 192,
+            "prevalence": 0.0625
+          },
+          {
+            "bin": 8,
+            "confidence": 0.8489355186701786,
+            "count": 247,
+            "prevalence": 0.048582995951417005
+          },
+          {
+            "bin": 9,
+            "confidence": 0.9777942625539643,
+            "count": 840,
+            "prevalence": 0.7035714285714286
+          }
+        ],
+        "brier": 0.10784318767022526,
+        "calibration_status": "UNCALIBRATED_DIAGNOSTIC",
+        "ece": 0.1757626321268998
+      },
+      "confusion_matrix": {
+        "false_negative": 135,
+        "false_positive": 11,
+        "true_negative": 7143,
+        "true_positive": 540
+      },
+      "decision_metrics": {
+        "historical_fixed_0_5": {
+          "confusion_matrix": {
+            "false_negative": 38,
+            "false_positive": 1133,
+            "true_negative": 6021,
+            "true_positive": 637
+          },
+          "f1": 0.5210633946830265,
+          "f2": 0.7125279642058165,
+          "precision": 0.35988700564971754,
+          "predicted_positive_count": 1770,
+          "recall": 0.9437037037037037,
+          "threshold": 0.5
+        },
+        "validation_selected_f1": {
+          "confusion_matrix": {
+            "false_negative": 135,
+            "false_positive": 11,
+            "true_negative": 7143,
+            "true_positive": 540
+          },
+          "f1": 0.8809135399673735,
+          "f2": 0.8305136880959705,
+          "precision": 0.9800362976406534,
+          "predicted_positive_count": 551,
+          "recall": 0.8,
+          "threshold": 0.9898868203163147
+        }
+      },
+      "f1": 0.8809135399673735,
+      "f2": 0.8305136880959705,
+      "precision": 0.9800362976406534,
+      "predicted_positive_count": 551,
+      "primary_metric": "average_precision",
+      "recall": 0.8,
+      "roc_auc": 0.9719922550450927,
+      "support": {
+        "negative": 7154,
+        "positive": 675
+      },
+      "threshold": 0.9898868203163147,
+      "threshold_policy": "validation_f1_maximum"
+    }
+  },
+  "model": {
+    "configuration": {
+      "dropout": 0.2,
+      "hidden_dims": [
+        64,
+        64
+      ],
+      "topologies": [
+        "none"
+      ]
+    },
+    "explicit_root_transform": false,
+    "initialization_fingerprint": "8df3283dbb84583a12f160dfb46a37f32bd67a45993205c06bf21bbbfa888b2f",
+    "name": "feature_mlp",
+    "parameter_count": 10497,
+    "topology": "none",
+    "topology_audit": {
+      "controlled_edge_count": 0,
+      "development_real_edge_count": 192203,
+      "model_uses_topology": false,
+      "policy": "not_applicable_feature_mlp",
+      "training_real_edge_count": 156843
+    }
+  },
+  "phase": "PHASE_25C",
+  "provenance": {
+    "configuration": {
+      "architecture": "feature_mlp",
+      "controls": {
+        "feature_mlp": {
+          "dropout": 0.2,
+          "hidden_dims": [
+            64,
+            64
+          ],
+          "topologies": [
+            "none"
+          ]
+        },
+        "graphsage": {
+          "dropout": 0.2,
+          "hidden_dim": 64,
+          "layers": 2,
+          "topologies": [
+            "real",
+            "no_edge"
+          ]
+        }
+      },
+      "dataset_id": "elliptic",
+      "execution": {
+        "single_gpu_queue": true
+      },
+      "loss": "weighted_bce",
+      "monitoring": {
+        "alert_budgets": [
+          25,
+          100,
+          500
+        ],
+        "calibration_bins": 10,
+        "nvidia_smi_interval_seconds": 0.2
+      },
+      "phase": "PHASE_25C",
+      "profile": "elliptic_no_edge_safety_and_controls_v1",
+      "schema_version": "1.0.0",
+      "scientific_contract": {
+        "feature_view": "STRICT_SOURCE_LOCAL_93",
+        "fitting_tensor_scope": "nodes_and_edges_at_or_before_training_cutoff_only",
+        "native_time_step_is_model_feature": false,
+        "post_validation_feature_tensorization": "forbidden",
+        "preprocessing_fit_partition": "train_only",
+        "source_aggregate_features_in_model_input": false,
+        "test_partition_access": "forbidden",
+        "transaction_identifier_is_model_feature": false,
+        "unknown_labels_are_benign": false,
+        "validation_tensor_scope": "nodes_and_edges_at_or_before_validation_cutoff_only"
+      },
+      "seed": 42,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "selection_metric": "validation_average_precision",
+      "split_id": "elliptic_temporal_v1",
+      "topology": "none",
+      "training": {
+        "allow_cpu_fallback": false,
+        "amp": false,
+        "device": "cuda",
+        "early_stopping_patience": 20,
+        "gradient_clip": 5.0,
+        "learning_rate": 0.003,
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "test_partition_access": "forbidden",
+        "weight_decay": 0.0001
+      }
+    },
+    "elapsed_seconds": 6.158284,
+    "end_time": "2026-10-24T15:46:30.511485+00:00",
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "preprocessing": {
+      "local_context": {
+        "available_feature_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "fit_partition": "train_only",
+        "input_dimension": 93,
+        "mean_checksum": "6b7a2b3362c3c733b34bb53df8cd6914f61a797cc73a1667a3346037120a05ca",
+        "output_dimension": 93,
+        "scale_checksum": "ed642025198b1d6cacc71792bde7f1eaf8d3fe38e126f460dda178a453b4e999",
+        "validation_or_test_statistics_used": false
+      },
+      "native": {
+        "available_feature_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "fit_partition": "train_only",
+        "input_dimension": 93,
+        "mean_checksum": "6b7a2b3362c3c733b34bb53df8cd6914f61a797cc73a1667a3346037120a05ca",
+        "output_dimension": 93,
+        "scale_checksum": "ed642025198b1d6cacc71792bde7f1eaf8d3fe38e126f460dda178a453b4e999",
+        "validation_or_test_statistics_used": false
+      }
+    },
+    "python": "3.12.14",
+    "source_checksums": {
+      "mda_b": "31601a99672badb35f13b80f39cbee71f0fb7baafff25b130b775bb1b3da7019",
+      "phase25c_graph_trainer": "a6ba606f95720b8bf28aa4b74a77453a4f78380c95d4fe278f087b40bc2514cd",
+      "phase25c_native": "782a179b64f3924d29385fb1fad49859fceea7d7a29d267d919b30e0daa25d78",
+      "portable_models": "f276c60fd328cc5ad4fdd2d2a8859075e24f019528c25d8e361d1504a6d55cbe"
+    },
+    "start_time": "2026-10-24T15:46:24.353201+00:00"
+  },
+  "schema_version": "1.0.0",
+  "selection": {
+    "best_validation_average_precision": 0.9100879228551699,
+    "checkpoint_restore_maximum_score_delta": 0.0,
+    "test_labels_used": false,
+    "threshold": {
+      "f1": 0.8809135399673736,
+      "precision": 0.9800362976406534,
+      "recall": 0.8,
+      "threshold": 0.9898868203163147
+    }
+  },
+  "split": {
+    "split_checksum": "716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3",
+    "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+    "split_id": "elliptic_temporal_v1",
+    "test_partition_loaded": false,
+    "train_count": 29894,
+    "validation_count": 7829
+  },
+  "status": "SUCCEEDED",
+  "test_partition_accessed": false,
+  "training": {
+    "best_epoch": 135,
+    "early_stopping_patience": 20,
+    "loss": "weighted_bce",
+    "maximum_epochs": 200,
+    "minimum_diagnostic_epochs": 100,
+    "positive_weight": 7.634893125361063,
+    "seed": 42,
+    "selection_metric": "validation_average_precision",
+    "stopped_epoch": 155,
+    "training_seconds": 3.9959496000083163
+  }
+}

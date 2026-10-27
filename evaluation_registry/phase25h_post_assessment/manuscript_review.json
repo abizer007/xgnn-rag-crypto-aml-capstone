@@ -1,0 +1,76 @@
+{
+  "assessment_classification": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE",
+  "checks": [
+    {
+      "detail": "The research question reflects mixed architecture- and time-dependent effects.",
+      "id": "REVIEW-001",
+      "status": "PASS"
+    },
+    {
+      "detail": "The permanent retrospective historical-exposure classification is prominent.",
+      "id": "REVIEW-002",
+      "status": "PASS"
+    },
+    {
+      "detail": "The pooled HGB result is reported from verified evidence.",
+      "id": "REVIEW-003",
+      "status": "PASS"
+    },
+    {
+      "detail": "The negative GCN message-passing effect is retained.",
+      "id": "REVIEW-004",
+      "status": "PASS"
+    },
+    {
+      "detail": "The positive real-over-shuffled GCN result is retained.",
+      "id": "REVIEW-005",
+      "status": "PASS"
+    },
+    {
+      "detail": "The GraphSAGE direction reversal is not suppressed.",
+      "id": "REVIEW-006",
+      "status": "PASS"
+    },
+    {
+      "detail": "Temporal claims are framed with actual positive support.",
+      "id": "REVIEW-007",
+      "status": "PASS"
+    },
+    {
+      "detail": "Step 43 is not presented causally.",
+      "id": "REVIEW-008",
+      "status": "PASS"
+    },
+    {
+      "detail": "The post-assessment workflow is accurately described as read-only.",
+      "id": "REVIEW-009",
+      "status": "PASS"
+    },
+    {
+      "detail": "The feature-only baseline conclusion is retained.",
+      "id": "REVIEW-010",
+      "status": "PASS"
+    }
+  ],
+  "decision": "READY_WITH_MANDATORY_RETROSPECTIVE_QUALIFICATION",
+  "manuscript": {
+    "bytes": 19957,
+    "path": "paper/manuscript.md",
+    "sha256": "8e571c402d2fe536945f24a11df83d169d61e0ff894f66dcc50a351b8d8e858f"
+  },
+  "phase": "PHASE_25H_POST_ASSESSMENT",
+  "preserved_pre_assessment_manuscript": {
+    "bytes": 37545,
+    "path": "paper/archive/manuscript_pre_phase25h_assessment.md",
+    "sha256": "92b5c772a9ca375b4a934bf93f54199bd84ac1059e4279417fe44d539eae4834"
+  },
+  "remaining_limitations": [
+    "One public transaction graph and one retrospective assessment interval.",
+    "Historical test exposure prevents pristine prospective confirmation.",
+    "Five initialization seeds do not quantify dataset-level uncertainty.",
+    "Sparse positive support limits several native-step comparisons.",
+    "No causal mechanism, deployment validity, or universal GNN conclusion is established."
+  ],
+  "schema_version": "1.0.0",
+  "status": "PASS"
+}

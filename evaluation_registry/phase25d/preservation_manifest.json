@@ -1,0 +1,2574 @@
+{
+  "artifact_type": "preservation_manifest",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:13.003235+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "entries": [
+      {
+        "bytes": 345,
+        "path": "artifacts/phase25_overnight/launcher.pid",
+        "sha256": "6bfa6cfc323f126d963100bf46b50d0bc420559177738c6c79b1132b695ebb2d"
+      },
+      {
+        "bytes": 504957,
+        "path": "artifacts/phase25_overnight/overnight_training.log",
+        "sha256": "6d847e88673b853d1802ac5401698a1a6b9f73794d1076f561f4ea9a0e1a20b2"
+      },
+      {
+        "bytes": 236,
+        "path": "artifacts/phase25_overnight/overnight_training.pid",
+        "sha256": "8731d7222faf3a3b4646006037deaaaae1b9cffca1f116c445c766e149ba6017"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/best_checkpoint.pt",
+        "sha256": "9e16825c3ae24c564d98e12d901358428950ec3276af6a7a86399e46f4378290"
+      },
+      {
+        "bytes": 191013,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/gpu_samples.json",
+        "sha256": "55fcb125636930d7ca00a3ee96df49e82310526ea11ac0d6efb30e930ffa24e5"
+      },
+      {
+        "bytes": 312965,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/latest_checkpoint.pt",
+        "sha256": "188a8b9d18aea51e41cb2aaae6742b448f31f0e0900f06370759ea0dcb2636ae"
+      },
+      {
+        "bytes": 352622,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/learning_curve.json",
+        "sha256": "eb864e6210f51262ed3966503263535b19568a2eb14c9ce5b3350ceb190ed62d"
+      },
+      {
+        "bytes": 1192512,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/validation_predictions.npz",
+        "sha256": "0b53cbe21c0125bb8f6220ef4eac2d3b7626c772658ea4bbf134502a8818fba1"
+      },
+      {
+        "bytes": 2162,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4/validation_subgraph_predictions.npz",
+        "sha256": "2fe7fef301eb094f9ad805343921ab4fda10f76bc69529a2c82fdedc2a9a0f5a"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/best_checkpoint.pt",
+        "sha256": "9e8caef7d58b037654236edfb9832edfeceecc166040252c0d22ca16f527ca73"
+      },
+      {
+        "bytes": 184306,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/gpu_samples.json",
+        "sha256": "81bf874a7f7c97f4bf5ced538965fcd5c5d6a151c7282bdaadc83def5c0a836b"
+      },
+      {
+        "bytes": 302725,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/latest_checkpoint.pt",
+        "sha256": "b88201a7bf43ba152d27af591f82fa68ac5fe3d8b0c00760bd5ec3c7c9db6b60"
+      },
+      {
+        "bytes": 318798,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/learning_curve.json",
+        "sha256": "2352d1c1955d833d7b7f332dd23b1914f8397ce0050d9bd0276b3cd7fba09e85"
+      },
+      {
+        "bytes": 1182050,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/validation_predictions.npz",
+        "sha256": "6c70c8b87f9b5ca17edff921e3f60cce70cd774e66482d55ab82d2ea6f64d390"
+      },
+      {
+        "bytes": 2138,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373/validation_subgraph_predictions.npz",
+        "sha256": "0b6dff29319d753269855728c7c79be991e80b10dda76dcf64e17b65faf7e342"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/best_checkpoint.pt",
+        "sha256": "ad3f3a50d42cabbef2e497f9f1c92553d6517c21a3b2698342c81e7ccfdbec4a"
+      },
+      {
+        "bytes": 171403,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/gpu_samples.json",
+        "sha256": "58de92ce9ff992e22d9c26eaa4f1032f03db63a5d8a8571a602270d51e116f59"
+      },
+      {
+        "bytes": 304069,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/latest_checkpoint.pt",
+        "sha256": "9b65344dee883119c77f6fccc4f52bb2674a1a62055568e89d4f2e9e5b767c71"
+      },
+      {
+        "bytes": 322775,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/learning_curve.json",
+        "sha256": "0d693668c45367f7aed5c493986cf3e940905835c8aba88b0c20415ce9a75786"
+      },
+      {
+        "bytes": 1141752,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/validation_predictions.npz",
+        "sha256": "92c09001be7e4d201f884942c232e9073037d7c02864beb991c821265f643e8f"
+      },
+      {
+        "bytes": 2178,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38/validation_subgraph_predictions.npz",
+        "sha256": "709c3906943b99972bbf0647c4bcc449b473a4d17827696c4b32492bc0969f64"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/best_checkpoint.pt",
+        "sha256": "9f114ab1fa936a1c710b78a6943a44b26350e1478b08cd90984ebef6240d3502"
+      },
+      {
+        "bytes": 255857,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/gpu_samples.json",
+        "sha256": "3fcaec6c7fe4ee2c89295dee9de4cae14d4b395e0f1f23cf98029f2b5cb1fcba"
+      },
+      {
+        "bytes": 351685,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/latest_checkpoint.pt",
+        "sha256": "d054434b11e6737ea7a6aceeecbe2859687d3d34748de625e6fee80830c1526b"
+      },
+      {
+        "bytes": 482917,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/learning_curve.json",
+        "sha256": "7a9a2d67e04173dc8fe63027237a4b49160b8d0c5929b938e888fe617b135968"
+      },
+      {
+        "bytes": 1199493,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/validation_predictions.npz",
+        "sha256": "10b22ff5d8ecc4fde48400f2a57968bfa90596c199124c0d072c724a502267e9"
+      },
+      {
+        "bytes": 2141,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0/validation_subgraph_predictions.npz",
+        "sha256": "ac5703f6255c7019a4ef78b1cf8c50248fc841732d6422b882e072af469cef1c"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/best_checkpoint.pt",
+        "sha256": "da26000331693a26f2c40010fb8d93a41d63d13f32f1ac58cd572d5f34b40b5a"
+      },
+      {
+        "bytes": 112231,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/gpu_samples.json",
+        "sha256": "114acf4283ae2de1ec9065d84c3f359599884166468b324dd49f2addd56f705c"
+      },
+      {
+        "bytes": 270213,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/latest_checkpoint.pt",
+        "sha256": "5baaeee4b5fa02387791bd52b1fa64d0c46d0cb241e9cb7ee4b1dc71384c3867"
+      },
+      {
+        "bytes": 211467,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/learning_curve.json",
+        "sha256": "13331c14af8ca1af5b9721265724996e0defb1bd1ba3c1777b183fb454b630e7"
+      },
+      {
+        "bytes": 1168418,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/validation_predictions.npz",
+        "sha256": "a5f934667931fdd149a46086733f02cf823a5ae79a7f1e896afe956412d1c18b"
+      },
+      {
+        "bytes": 2168,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4/validation_subgraph_predictions.npz",
+        "sha256": "1e2a51c71b6f5bcbf6d4e7297ad64a705de6e43bcf8736cd390f74d3a2a9263d"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/best_checkpoint.pt",
+        "sha256": "62a716c956491bb484b332a896d9adef9eef12c84498fae31e1abc347923aca1"
+      },
+      {
+        "bytes": 234083,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/gpu_samples.json",
+        "sha256": "0dab1185f99f7893c64376224c8c829229ec605b57ce6e89cda7b0dfab56ef1b"
+      },
+      {
+        "bytes": 338245,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/latest_checkpoint.pt",
+        "sha256": "db67d39634943bd0578f740f7327edc38da0d3a277cdc6075281791710bb4184"
+      },
+      {
+        "bytes": 438103,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/learning_curve.json",
+        "sha256": "a062e31c57fc610f101439a950308addbe9f93211469e74bd486ec45c9c9b86d"
+      },
+      {
+        "bytes": 1159223,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/validation_predictions.npz",
+        "sha256": "dfa2ba198773fc41163f4035ae497a3103ee323ee35413553fe12d1fe47ee0f7"
+      },
+      {
+        "bytes": 2131,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85/validation_subgraph_predictions.npz",
+        "sha256": "7c4578e05d397e335adde784f3a79ba335eef2fa1dd5296afc8c83179ef9c7ad"
+      },
+      {
+        "bytes": 218181,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s29-cb4a8887c0af/latest_checkpoint.pt",
+        "sha256": "9934705519940fa3b2ae5005294aa1fb9cf14e3e773f64dd397fb5ee2edaea8f"
+      },
+      {
+        "bytes": 36384,
+        "path": "artifacts/phase25_overnight/phase25o-amlsim-rare_benchmark-full-bce-s29-cb4a8887c0af/learning_curve.json",
+        "sha256": "14f3078f4910a374e5dde31815c8f72c35ac1e159b59020dc0faa3d52e532c88"
+      },
+      {
+        "bytes": 1492009,
+        "path": "artifacts/phase25_overnight/progress.jsonl",
+        "sha256": "bb56d46cdad732d8a983c9752dfaa5b635defe5d1e5bfbd8de8a70ec3ae38f7c"
+      },
+      {
+        "bytes": 49408,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/best_checkpoint.pt",
+        "sha256": "a4d757fe32f19882fbfbc2533fa6d48c3cd03004e7b14e0fcdb862dc98e1db8a"
+      },
+      {
+        "bytes": 529,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/gpu_samples.json",
+        "sha256": "aca2a7af17fd36c4ce8ed2993c1d5167b4b083014165d7f611393b764d9d50ca"
+      },
+      {
+        "bytes": 208581,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/latest_checkpoint.pt",
+        "sha256": "dd8aff6e18c484e56e369c33e6cdc907698605652c23df0afde276abd0555ec8"
+      },
+      {
+        "bytes": 1794,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/learning_curve.json",
+        "sha256": "b9e02cccfd6f8361380a1d5dc7ee20aa262f3f1899cf6f47c13483fc94a07151"
+      },
+      {
+        "bytes": 1064317,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/validation_predictions.npz",
+        "sha256": "f578ad342347df14940d0254be3e955c4f7e92901ad7fcb54057a7769d3611d3"
+      },
+      {
+        "bytes": 2080,
+        "path": "artifacts/phase25_overnight/smoke/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90/validation_subgraph_predictions.npz",
+        "sha256": "6d8d9000c691e514c3e1da4e01edb39f55852ad477eae613bd9e5ae1c635f855"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z/best_checkpoint.pt",
+        "sha256": "611360a812e456fcbe97b6f4d3293bc2e4adbea20e4d17f22c14571ce9ce9d62"
+      },
+      {
+        "bytes": 13630,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z/gpu_samples.json",
+        "sha256": "e3876e58a5aebb5f30761d99a89aad85d8b2d6d218b1fd0051bea1d4b20efccd"
+      },
+      {
+        "bytes": 38132,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z/learning_curve.json",
+        "sha256": "aab6bbc5d666075819b58fa95fced512c8a646de3af520e52281a253db983b6c"
+      },
+      {
+        "bytes": 63595,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z/validation_predictions.npz",
+        "sha256": "ecb1153c0dbeff72e354269c3a603ad03d61f0131e62ed95ce9a0b14f7e75b0b"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/best_checkpoint.pt",
+        "sha256": "611360a812e456fcbe97b6f4d3293bc2e4adbea20e4d17f22c14571ce9ce9d62"
+      },
+      {
+        "bytes": 11541,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/gpu_samples.json",
+        "sha256": "2fe3cb8ab852ea963a5059e941a29d2a09de2b3bef20387b49d187edbfd77687"
+      },
+      {
+        "bytes": 38127,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/learning_curve.json",
+        "sha256": "91185dd93c1fee926bbca96824b7fb4712026cc79e5148fe02acafd032e093ba"
+      },
+      {
+        "bytes": 63595,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/validation_predictions.npz",
+        "sha256": "ecb1153c0dbeff72e354269c3a603ad03d61f0131e62ed95ce9a0b14f7e75b0b"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/best_checkpoint.pt",
+        "sha256": "812faaab8df423e792357cebaedc134f045fbefd118a1b5e563efc8450afe345"
+      },
+      {
+        "bytes": 5448,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/gpu_samples.json",
+        "sha256": "527f654d461941db131ed3a5ae043d07e3707655788c327c9fc9f887ffbe6182"
+      },
+      {
+        "bytes": 39341,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/learning_curve.json",
+        "sha256": "2a383d1e41c930b2596e713fb295ab9ec2c460a0bfcc5f2098d5973ef6facc46"
+      },
+      {
+        "bytes": 63329,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/validation_predictions.npz",
+        "sha256": "f104a704ce1f6641918f791d4560067815ddaeb229b8ee489e47ded708838096"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/best_checkpoint.pt",
+        "sha256": "5614f6e39f3536a059dc08200c6809a1a5191ef9426b7dd5b68ab43a09f0dc7c"
+      },
+      {
+        "bytes": 4928,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/gpu_samples.json",
+        "sha256": "d4fba99430e2c5945df86424d229dcecbc455dd17ecd3b1de39f2321be4218cb"
+      },
+      {
+        "bytes": 35445,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/learning_curve.json",
+        "sha256": "decdaa1d00ee32ff0d9a79f80767bb5802a892ac0a8d66d033d80613dc8a8f67"
+      },
+      {
+        "bytes": 63129,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/validation_predictions.npz",
+        "sha256": "cad1779915c2727acb895513014213c87756c37781d7d5266bf59196439ef31e"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/best_checkpoint.pt",
+        "sha256": "1d68f10a06becd6c751b55618d4f461f963e412f5e228cec969898753a4aaf3e"
+      },
+      {
+        "bytes": 4918,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/gpu_samples.json",
+        "sha256": "accc6286a3b3cf21f8c68d4b3f78d4a2be6bd6d6ccfa7363606c1f06ef16113b"
+      },
+      {
+        "bytes": 35105,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/learning_curve.json",
+        "sha256": "a0f703324299cdb6c6821084e015802f5ffc20e65291a47e1c43fbf9853b9cd0"
+      },
+      {
+        "bytes": 63092,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/validation_predictions.npz",
+        "sha256": "2b5ebe27021a92736cf3062b17328403081611082d8ecec7024155c1af102ee8"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/best_checkpoint.pt",
+        "sha256": "6bab3386c203c997a49c8557d90b2f9badd04aaa0745cfb8cd216b828da7b53f"
+      },
+      {
+        "bytes": 6848,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/gpu_samples.json",
+        "sha256": "ea1699921a20d16bf8b8b3e85381ee6680c0e05c3e23283342f8f7398a4f9629"
+      },
+      {
+        "bytes": 50647,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/learning_curve.json",
+        "sha256": "22ccbb3f9bb5809a3077a83378b7c8ab1725e2784f9a0cf22c0d847af734e88c"
+      },
+      {
+        "bytes": 63550,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/validation_predictions.npz",
+        "sha256": "865c962b49b26aeff81663244fa4b3e13710b43159e45a6e813c5a71a91941df"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/best_checkpoint.pt",
+        "sha256": "910f7989cb1cf2e9b3bdff0495374dc5b08d3652e050c540314dedacb186a581"
+      },
+      {
+        "bytes": 5446,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/gpu_samples.json",
+        "sha256": "8e6af96e00f850460ba3f285f761b91e8487ec6e4e850cc3e528e40fa8081f50"
+      },
+      {
+        "bytes": 40752,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/learning_curve.json",
+        "sha256": "0520ed5218c4880fe77cfbadfe9e691a94ad3af30c8d67841310f657e63c9ac0"
+      },
+      {
+        "bytes": 63255,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/validation_predictions.npz",
+        "sha256": "61a5321baf1334b73a6866b08924b61f4bce54551cdd0b36b4fe8cb5a6138057"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s101-f9da228d99-20261024T094503895077Z/best_checkpoint.pt",
+        "sha256": "15733774ca44b1031347e2caec845a3b2559689624a31674ca75728d57c59479"
+      },
+      {
+        "bytes": 7201,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s101-f9da228d99-20261024T094503895077Z/gpu_samples.json",
+        "sha256": "1e786894db83eb38aee266324fbcca0f1244449a536e4e115c841e1e4e685b72"
+      },
+      {
+        "bytes": 44808,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s101-f9da228d99-20261024T094503895077Z/learning_curve.json",
+        "sha256": "19e75a90c356ec011f9ea07605f45d019a363f210f82efc3ae9f35d6cdc00de1"
+      },
+      {
+        "bytes": 63255,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s101-f9da228d99-20261024T094503895077Z/validation_predictions.npz",
+        "sha256": "57f0f3f5f5a0b51cef8b8af6a61426953f488e4ce1c9e00e593bd00146d336fe"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s13-dd85f8e628-20261024T094411237367Z/best_checkpoint.pt",
+        "sha256": "c41efe21b3f33f05beaf94339f928da198ba2885d1c34f8d1333d470f40395d5"
+      },
+      {
+        "bytes": 5622,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s13-dd85f8e628-20261024T094411237367Z/gpu_samples.json",
+        "sha256": "89d691d807317bf208bf1018bfb55e28cdc80b5499000452f707ea4418fbe99d"
+      },
+      {
+        "bytes": 35241,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s13-dd85f8e628-20261024T094411237367Z/learning_curve.json",
+        "sha256": "b84307c0ed5f5237ff711a5c452c884db2b54c18d1213d795107c03136f8d4ad"
+      },
+      {
+        "bytes": 63308,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s13-dd85f8e628-20261024T094411237367Z/validation_predictions.npz",
+        "sha256": "afda8bff2a4ffb258b4a34c7d5097c14821465f20b0eb46838a482edf4c64437"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s29-f037501738-20261024T094423655431Z/best_checkpoint.pt",
+        "sha256": "fa0c57b65fd88d6f1d0a6170376a980a83b797580c8fef3c08c6af246ef3f912"
+      },
+      {
+        "bytes": 6666,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s29-f037501738-20261024T094423655431Z/gpu_samples.json",
+        "sha256": "88be00aa1cbd47a62aee58913653907ec2d02e9f6a5b5638a7063861f73200cf"
+      },
+      {
+        "bytes": 39115,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s29-f037501738-20261024T094423655431Z/learning_curve.json",
+        "sha256": "a95338a68c63829c29142ce02af123319d114293de631329d604e1f27e5316a7"
+      },
+      {
+        "bytes": 63288,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s29-f037501738-20261024T094423655431Z/validation_predictions.npz",
+        "sha256": "adcf8868709256f74b849b6606c4fab53cdc017bd03f4fe27abfe220f4097300"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s42-72ee66a11a-20261024T094437314894Z/best_checkpoint.pt",
+        "sha256": "7acf636b9d946802dbbf2366d1f6450e66db89ac598a5901fa6215984a4d78f9"
+      },
+      {
+        "bytes": 6499,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s42-72ee66a11a-20261024T094437314894Z/gpu_samples.json",
+        "sha256": "97995d57e8a83179748882484f5372830fda3641d486c4acbebc18c173b53e58"
+      },
+      {
+        "bytes": 39866,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s42-72ee66a11a-20261024T094437314894Z/learning_curve.json",
+        "sha256": "c7c4319e5b4f9571b0e04bae525344af4c6c2d42a84048e09a5e29be29904ef9"
+      },
+      {
+        "bytes": 63676,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s42-72ee66a11a-20261024T094437314894Z/validation_predictions.npz",
+        "sha256": "7dec1c75eefe16de961ab8698ee38a9668d6e13ebd2166d6d52cc298d4871a40"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s71-0a89ef6368-20261024T094450915844Z/best_checkpoint.pt",
+        "sha256": "2b2eccff05235fe8b76b12fb3d132262bf108295825c23602b13b272cf5dac20"
+      },
+      {
+        "bytes": 5976,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s71-0a89ef6368-20261024T094450915844Z/gpu_samples.json",
+        "sha256": "71222a2f1165524f2c0e7b8572c3625c6b99c3662b62efc92a64d80bf10ac7fc"
+      },
+      {
+        "bytes": 35929,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s71-0a89ef6368-20261024T094450915844Z/learning_curve.json",
+        "sha256": "e903b0a11035c68921008255fd6ffe142633617bd6da3e25d99c719c8f89d6d6"
+      },
+      {
+        "bytes": 63186,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-bce-s71-0a89ef6368-20261024T094450915844Z/validation_predictions.npz",
+        "sha256": "0841ca5d83aff90efc0ec6326e8e9bce0b99e42acf744052feb42da4bb17df75"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s101-a794714e36-20261024T094611607568Z/best_checkpoint.pt",
+        "sha256": "56914373ba703b1a951ff58c652890b3c50fba1b0444f9b51f992e3c020e609a"
+      },
+      {
+        "bytes": 6852,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s101-a794714e36-20261024T094611607568Z/gpu_samples.json",
+        "sha256": "52767a090e12b8fcc12b1ce13f65a3999311c741810f86649e13ed4f5b4fe21f"
+      },
+      {
+        "bytes": 42195,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s101-a794714e36-20261024T094611607568Z/learning_curve.json",
+        "sha256": "4b3397bb79ff4e0ae9f4549a71020b5acb42d774ee4b7c634d378f6e97318b9a"
+      },
+      {
+        "bytes": 63565,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s101-a794714e36-20261024T094611607568Z/validation_predictions.npz",
+        "sha256": "991d1b896e0634b4047489362f6d41c51be90fc2e220f3adf88fd16115093a6d"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s13-20c8240404-20261024T094518859416Z/best_checkpoint.pt",
+        "sha256": "d89d8efddfb090b6ff3fc3599aec2d4244769222b21d734094e35da2e77de33a"
+      },
+      {
+        "bytes": 6678,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s13-20c8240404-20261024T094518859416Z/gpu_samples.json",
+        "sha256": "8b9a1048f6cbf18164cbe1644e2db869991b5f7d0308825f284297b3c81c4377"
+      },
+      {
+        "bytes": 40801,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s13-20c8240404-20261024T094518859416Z/learning_curve.json",
+        "sha256": "42d00a0268142ebdca19b16ea336bf8972d15252d58d2b75477a318c0b569c72"
+      },
+      {
+        "bytes": 63679,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s13-20c8240404-20261024T094518859416Z/validation_predictions.npz",
+        "sha256": "7a0bd340b8d145bdacafe223116dba103d833e4c3b1a2af6edc344429c1f16a7"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s29-33bd0436f3-20261024T094532849849Z/best_checkpoint.pt",
+        "sha256": "caebe1c71999a7213d0428f8c859b7cae03a1f8294f255c95d4a105be7cc49b9"
+      },
+      {
+        "bytes": 5798,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s29-33bd0436f3-20261024T094532849849Z/gpu_samples.json",
+        "sha256": "6bc146e60d02bf067e10e5b47f617c47171cf4141f05c625e591e7d565519a3a"
+      },
+      {
+        "bytes": 35121,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s29-33bd0436f3-20261024T094532849849Z/learning_curve.json",
+        "sha256": "3e44f381e3fa47236ad30be775c9b07cbfd11f8422ca804386dd6bea65fac5f0"
+      },
+      {
+        "bytes": 63421,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s29-33bd0436f3-20261024T094532849849Z/validation_predictions.npz",
+        "sha256": "c343d36dc1af277cde4f3e7433462b25699e5ff96c9b8b11283858477d879590"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s42-540b4b8978-20261024T094545463576Z/best_checkpoint.pt",
+        "sha256": "3c0d123ab1733bb65e78940a7a07f312726393da592b23b073bc88d82131d6a0"
+      },
+      {
+        "bytes": 5612,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s42-540b4b8978-20261024T094545463576Z/gpu_samples.json",
+        "sha256": "0e4939e385ed00fea419cd9aad07bc201ba4d24f163895c3d797f11e3e4fa907"
+      },
+      {
+        "bytes": 35152,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s42-540b4b8978-20261024T094545463576Z/learning_curve.json",
+        "sha256": "cdabea64353e503ecf17a425c22473991c9e3dae7249a7e3dd595742de5f4b67"
+      },
+      {
+        "bytes": 63540,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s42-540b4b8978-20261024T094545463576Z/validation_predictions.npz",
+        "sha256": "52d15bfd4d8e1c489070f4c3c627a7189ff8a3a9dc21c1880161aff44511744b"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s71-3730776b39-20261024T094558028785Z/best_checkpoint.pt",
+        "sha256": "34e4efb43df5c05ff922b56bdda1c50a70caab68b0cda06e8feef6b1242d19e6"
+      },
+      {
+        "bytes": 6496,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s71-3730776b39-20261024T094558028785Z/gpu_samples.json",
+        "sha256": "de11009e89631c24db8be09c2e4c63ed59031252010eb55c731ecd6789ba46d9"
+      },
+      {
+        "bytes": 40410,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s71-3730776b39-20261024T094558028785Z/learning_curve.json",
+        "sha256": "14fe2d80df2d802a9c0740622e1f25c6f330e46e728fb620a0ff267a06df7f75"
+      },
+      {
+        "bytes": 63571,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-effective_number_bce-s71-3730776b39-20261024T094558028785Z/validation_predictions.npz",
+        "sha256": "dc2c286fde806879428994e44951871be69f476da69d31aac2232820dd516fd5"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/best_checkpoint.pt",
+        "sha256": "b16167f97417c6b9177ff8fd807477b60733d89672273eafdbb51a8eadd7d356"
+      },
+      {
+        "bytes": 10544,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/gpu_samples.json",
+        "sha256": "e805facff43921d55ad05caa66921567a2df6a80124674cfeefcf0f5203ee46c"
+      },
+      {
+        "bytes": 67105,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/learning_curve.json",
+        "sha256": "02e34956eb6ee6436061607161d0505e2463e3c3a982d9e001db0adf7bc367e3"
+      },
+      {
+        "bytes": 64122,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/validation_predictions.npz",
+        "sha256": "e807c424b67d2c6f7ee8f2e04bf05d81d3dc090c44c53a417d86ce71bdf0693e"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/best_checkpoint.pt",
+        "sha256": "588f2136626dca1b884a0e89090ac7ea534ace80af0be81076e7252765e3bf3e"
+      },
+      {
+        "bytes": 11721,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/gpu_samples.json",
+        "sha256": "2a0a5928e054f0d3b07f0010e0f1bcd4f766c51b6d10a5d564b6b0d5db68dcce"
+      },
+      {
+        "bytes": 43503,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/learning_curve.json",
+        "sha256": "caa7ce482afe4582e897c6dc74519a0733cf6b87750900a715f863a70a952caf"
+      },
+      {
+        "bytes": 63530,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/validation_predictions.npz",
+        "sha256": "0ba6d01bde076288dfa36e4b82cadd415a7419ccb5ac642746683d0781df2901"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/best_checkpoint.pt",
+        "sha256": "0f4dd857a756f1e998bd9ecad98f4c0d0fa66d370a222f01179eb22225c1ad77"
+      },
+      {
+        "bytes": 6676,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/gpu_samples.json",
+        "sha256": "f527caa45a20c6553a3e797ff91623005e59ec00b31bb2c5ae70eeb6bc33b41b"
+      },
+      {
+        "bytes": 38586,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/learning_curve.json",
+        "sha256": "d07884ca9ce9ce59357903f33556d66a6fc9339c5efc61a13664ed96c996444c"
+      },
+      {
+        "bytes": 63361,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/validation_predictions.npz",
+        "sha256": "37b61b68c4ba301923c0c6f34b599aefe1378a37793f31ce17a570c857efada5"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/best_checkpoint.pt",
+        "sha256": "3d5fa36a441bfe76d152e839a8ab13786b9b71bd289c00aabc668842386f8680"
+      },
+      {
+        "bytes": 9488,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/gpu_samples.json",
+        "sha256": "9e631001609b23825b7f0cd7d87133af73d6cc59a9a36b8c1074945bf6813b6b"
+      },
+      {
+        "bytes": 59688,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/learning_curve.json",
+        "sha256": "5fca244edbd5608a26a854a956740b6a0bf366f4a72d37a029bf4680c7c676c9"
+      },
+      {
+        "bytes": 63870,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/validation_predictions.npz",
+        "sha256": "e0a5068244023a9e1c6a87d494e0987098ab19a5938395ebe3067d586aab18c8"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/best_checkpoint.pt",
+        "sha256": "138571078656e7a5e219ab72465c4cb0abe14f1161c91bc6001ba7be065d3ceb"
+      },
+      {
+        "bytes": 7207,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/gpu_samples.json",
+        "sha256": "5ba8d0f51e59dc31533cb0721996d256f1a53300b166a59ebbb775a112580ee3"
+      },
+      {
+        "bytes": 45582,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/learning_curve.json",
+        "sha256": "c89a41a4aaefb1634711b46bcbb9c31ffb6d200662793f3778e2d5f5352014bc"
+      },
+      {
+        "bytes": 62796,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/validation_predictions.npz",
+        "sha256": "0e0e90f661e70c52460b2c0974d2b7e0d8370f656bc01f98f2fb94d5e562f750"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/best_checkpoint.pt",
+        "sha256": "0aa6a609d75b27eb984c288d08e5195501e4fceba91fbd78d3787d39d9150bde"
+      },
+      {
+        "bytes": 9137,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/gpu_samples.json",
+        "sha256": "fb3150119a12a83ec51c238e99531391921c000131741d67589e5501e0a6b1a2"
+      },
+      {
+        "bytes": 55440,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/learning_curve.json",
+        "sha256": "561de61b78a89154ad92dfb727bc0a2ef1f9b19445a5cbc4c9181f97c4c9cf48"
+      },
+      {
+        "bytes": 62733,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/validation_predictions.npz",
+        "sha256": "cd45c4cf9317bb066d2fb78cc3915b760d688b33c50cde18f4daa463a7848920"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/best_checkpoint.pt",
+        "sha256": "47e9d053206e97c62f4428f7b34f1f76b1b2842e3c2b3e9dcc8e0fe09bc2e5a7"
+      },
+      {
+        "bytes": 8788,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/gpu_samples.json",
+        "sha256": "771fc80f4ba98380891b004f5d33bba2b8c76e27c83a46660cbe7b1cd3e3ecb5"
+      },
+      {
+        "bytes": 54719,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/learning_curve.json",
+        "sha256": "1a1e6dd479721c784bdaa587f8df2281a46ad91517695243644079d260d5ab39"
+      },
+      {
+        "bytes": 62870,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/validation_predictions.npz",
+        "sha256": "412f010f9c63df6fe926312566475ab8faaeae38e8dd6b91da9d035756eaef3d"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/best_checkpoint.pt",
+        "sha256": "2175be1674d8d2397e4a7b6f4f7fc79812af6789c7aeda09fe9947e7b3e1c55f"
+      },
+      {
+        "bytes": 8431,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/gpu_samples.json",
+        "sha256": "8b898901a8166d85641f8782478588445540a2c43706fbef187155e0f68c15c8"
+      },
+      {
+        "bytes": 51551,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/learning_curve.json",
+        "sha256": "1d8d6933131d378aba28a27094674276d886c9952438cf107a8f778d00d49b6d"
+      },
+      {
+        "bytes": 62820,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/validation_predictions.npz",
+        "sha256": "c7cac4b7bde4752c6ed7651c1266483af63811ddb2583e5cbc1bc3f71c51cf59"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/best_checkpoint.pt",
+        "sha256": "b244636f513bb351ea63763b15e2316d6217a09a697a4347161d081af90a242b"
+      },
+      {
+        "bytes": 7376,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/gpu_samples.json",
+        "sha256": "3d9d3046a6bc080e272d84894f3abbdf1db95c1383d25c3571a9bfeea83659d6"
+      },
+      {
+        "bytes": 45206,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/learning_curve.json",
+        "sha256": "316abb2bd7c5b46c2018bfb7a769712701cd281d5dd545df074e44dd9445567e"
+      },
+      {
+        "bytes": 62689,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/validation_predictions.npz",
+        "sha256": "46cc58d49f78e5a69eb6f3fe080c237aeb4a2b81b16751d40eb256d0aca2aaf8"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/best_checkpoint.pt",
+        "sha256": "d0a0fa0d9ec49ad09c574170f6f45f26a4a13770ba375e4d383c375315198f07"
+      },
+      {
+        "bytes": 427184,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/gpu_samples.json",
+        "sha256": "cbf17b6bd71df705d9e48bf4d40af4af0bbd6f5c1e1e420e2c6439bbbe3a07a8"
+      },
+      {
+        "bytes": 157684,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/learning_curve.json",
+        "sha256": "274f0783b391be3750b6a22ba7779de343d56de8840940ca6466ece991b29cd3"
+      },
+      {
+        "bytes": 1170340,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/validation_predictions.npz",
+        "sha256": "ce61bdf66394cd8fef90e55ddf1ef0e4f5b478bee2d878b77c4660d39b9b4ae6"
+      },
+      {
+        "bytes": 2145,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/validation_subgraph_predictions.npz",
+        "sha256": "76fe552b566ed6c1a233315b5e26cc0094f3ccd23f660cccd3899b587c5cb190"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z/best_checkpoint.pt",
+        "sha256": "8ce9dc9bd8f03abecde8cb20598274f5d76bdc81ce380eca0660d9b22db8cc5f"
+      },
+      {
+        "bytes": 356017,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z/gpu_samples.json",
+        "sha256": "448f4e0f5be4fb3125e76b843edcf2ac92b8b51de012f08c6399b62309e97b2c"
+      },
+      {
+        "bytes": 124251,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z/learning_curve.json",
+        "sha256": "7d509b42a3c5d1e0f5dcb764317bf1a50719f8d933748c179c60a172ab0b575a"
+      },
+      {
+        "bytes": 1152929,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z/validation_predictions.npz",
+        "sha256": "50e7107e2ee0afb5cee736f08543b051d9a2f1db50a0972325fc795eac2fdccc"
+      },
+      {
+        "bytes": 2150,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z/validation_subgraph_predictions.npz",
+        "sha256": "41f521412922d1c3ea568d153a0f0a23811d92b87618f4b501497bfca1563ab8"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z/best_checkpoint.pt",
+        "sha256": "89a9e0d5dd8da751098eeafdbf3033a4cd59b50c232275e40a9582daedbaea37"
+      },
+      {
+        "bytes": 649880,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z/gpu_samples.json",
+        "sha256": "fd77a66ec757d516cc8401410eb551f1f1ea5d06b166a8c10cc9cf82dd724a91"
+      },
+      {
+        "bytes": 157439,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z/learning_curve.json",
+        "sha256": "08922e754aa4ab1c57fdb8f7a4c71d8bd0f0c588315e8dbf05ed3e34138fc55b"
+      },
+      {
+        "bytes": 1153610,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z/validation_predictions.npz",
+        "sha256": "e189f9c5e6a9f87d929a7552df2b55a36d98edbb892c72224cbd191a76cd38de"
+      },
+      {
+        "bytes": 2183,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z/validation_subgraph_predictions.npz",
+        "sha256": "1ddb72c49c3f20bbbdf93b678f5df36e21fa5eb33df01abd2c3506df19048b39"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z/best_checkpoint.pt",
+        "sha256": "06c40fbeca1f5a62ddad13928949e9415cbfec6c6f7caa255392d8b44bfb2e97"
+      },
+      {
+        "bytes": 530062,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z/gpu_samples.json",
+        "sha256": "914eb6f00ce8a797b7845a572cb56022df416d5eb2a4d97865f85e0eb9b4a0b0"
+      },
+      {
+        "bytes": 157258,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z/learning_curve.json",
+        "sha256": "9467e05aae73327b860adcbd10d1c48ecf8daf743e1d4c5e308c8f0fce285e1d"
+      },
+      {
+        "bytes": 1162337,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z/validation_predictions.npz",
+        "sha256": "ccd9053788fc38c01a1fb4e7529653b9bdf6f7ad00d5e5a21c2084ff01ee671f"
+      },
+      {
+        "bytes": 2158,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z/validation_subgraph_predictions.npz",
+        "sha256": "a8d789b4d318d6cd079a5e121dbc52e743ed7390ee4086fd2f19ef56f4d2abea"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z/best_checkpoint.pt",
+        "sha256": "e53bec1ff89e76a07d2832e39bd78d0c2ac591083a38f64ebc5bfb89bd351755"
+      },
+      {
+        "bytes": 621444,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z/gpu_samples.json",
+        "sha256": "cba8b20f9bb02af18b39e4d41a67e3b1a58a83484862b0f5261439dfba3b0d29"
+      },
+      {
+        "bytes": 158795,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z/learning_curve.json",
+        "sha256": "0b0adbed4bf3ebc292dec4849d0f064aed1d7a73d7700cca2f6bb72120529466"
+      },
+      {
+        "bytes": 1168418,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z/validation_predictions.npz",
+        "sha256": "a5f934667931fdd149a46086733f02cf823a5ae79a7f1e896afe956412d1c18b"
+      },
+      {
+        "bytes": 2168,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z/validation_subgraph_predictions.npz",
+        "sha256": "1e2a51c71b6f5bcbf6d4e7297ad64a705de6e43bcf8736cd390f74d3a2a9263d"
+      },
+      {
+        "bytes": 48590,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z/best_checkpoint.pt",
+        "sha256": "abb8a432cb4b96bd873da2ed66756aa46d29db48f89d81ce32d586312fb670ec"
+      },
+      {
+        "bytes": 29679,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z/gpu_samples.json",
+        "sha256": "b1156b229642b34635c8b249736794367664b0416f66dc0c93bc67935c5e60d2"
+      },
+      {
+        "bytes": 18380,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z/learning_curve.json",
+        "sha256": "5b21f08f57adee4318a6c28d5accf2c9943293958044af02f9667cc5ad68ca36"
+      },
+      {
+        "bytes": 1046857,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z/validation_predictions.npz",
+        "sha256": "e20c97e04568f40bfa2ece4c4d5173beaac55890fbf5a057c768da7a75801ffd"
+      },
+      {
+        "bytes": 2095,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z/validation_subgraph_predictions.npz",
+        "sha256": "2691a67f0ee2d95ad57277eb8763528d93f79a0ecbf30e9d848218c9345635b9"
+      },
+      {
+        "bytes": 48590,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z/best_checkpoint.pt",
+        "sha256": "936d54ec47f566bf9ad6fb34a6669c992ab8391ccfdd6daebf45ec46a6c16153"
+      },
+      {
+        "bytes": 32501,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z/gpu_samples.json",
+        "sha256": "71db8ae786ddac80acf31370c4b9d4834951e38ced52c31225ca8e2902ce8eeb"
+      },
+      {
+        "bytes": 19981,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z/learning_curve.json",
+        "sha256": "5192ceb5303d51c1e87d7a76613f59a57cb8f246a192389c4b80746278c19939"
+      },
+      {
+        "bytes": 1072901,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z/validation_predictions.npz",
+        "sha256": "f15cbd150bd54faa6ad644f145685305ecfeb7f72141c742f10dc086745aeb52"
+      },
+      {
+        "bytes": 2082,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z/validation_subgraph_predictions.npz",
+        "sha256": "fd4118a1f814dbe89a189263d6546965835d78d0fd3a113f6cc883b5d4e36898"
+      },
+      {
+        "bytes": 48590,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z/best_checkpoint.pt",
+        "sha256": "8b8148f12b8dda026ce49622abbcb800337351f13154e3f28c33e83d737190da"
+      },
+      {
+        "bytes": 214072,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z/gpu_samples.json",
+        "sha256": "b5f36971d03237e711937ef25c36421e70619b8fa9160d34e71466889b08c879"
+      },
+      {
+        "bytes": 134439,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z/learning_curve.json",
+        "sha256": "51e1b699c837accdc920292a4e91ec197f49296404d67ba7a297fea255702513"
+      },
+      {
+        "bytes": 1170983,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z/validation_predictions.npz",
+        "sha256": "a3ad758ad25e07d3eb0b4e1ae90e034fd2e413cf7b39f2df6d68b46da81082f5"
+      },
+      {
+        "bytes": 2136,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z/validation_subgraph_predictions.npz",
+        "sha256": "89b3dd34231d550a94589c7fc1d29cfd9e79edc5ea4b78242d136acda038051d"
+      },
+      {
+        "bytes": 48590,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z/best_checkpoint.pt",
+        "sha256": "df0f4b4d70e31a42c68f59532f33ed480a40bb87beb70a1fdcc4438b244a6662"
+      },
+      {
+        "bytes": 173631,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z/gpu_samples.json",
+        "sha256": "94c072032d410303ea1647998117b65d09857bcc7402aa291ab2651b2597859c"
+      },
+      {
+        "bytes": 107724,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z/learning_curve.json",
+        "sha256": "337179a7d1ebe054e10772d4b368e5b7fffad9162716918fdf0920f6b4bc3f3c"
+      },
+      {
+        "bytes": 1163012,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z/validation_predictions.npz",
+        "sha256": "4371d216eb4744e750e8f145729f417b608f398e8cf4624c6b1901a3005c33e7"
+      },
+      {
+        "bytes": 2122,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z/validation_subgraph_predictions.npz",
+        "sha256": "130b67f0da36ace46070dcb8bfce4e826bc2cc781b2f184669f64741ff162e9f"
+      },
+      {
+        "bytes": 48590,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z/best_checkpoint.pt",
+        "sha256": "5e02cd3b205406c87f0ee28f4de4e3437f5ad9bb800ec051b81fbd338d2347d4"
+      },
+      {
+        "bytes": 29519,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z/gpu_samples.json",
+        "sha256": "057fd43f0553e9dda14418d6bcd3a2fba82e085bac73c19e6644631415d06575"
+      },
+      {
+        "bytes": 18378,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z/learning_curve.json",
+        "sha256": "4edc198d13c64250452cadd082afc769803e6a5587f9218243853e50cc99b79b"
+      },
+      {
+        "bytes": 1040709,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z/validation_predictions.npz",
+        "sha256": "9f611e3be2ead2fb405c847b053b4a432bc4b098ecee8943ca05b55755eb6405"
+      },
+      {
+        "bytes": 2090,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z/validation_subgraph_predictions.npz",
+        "sha256": "7e0adf89a1feac0a13b3ada3d3277e4ef04798682a465b4e421490170839c0a4"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z/best_checkpoint.pt",
+        "sha256": "5d66abddb7cf18ed3d6a2b31a74fc6a32000948849f18157c9b05a2a519738ec"
+      },
+      {
+        "bytes": 99914,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z/gpu_samples.json",
+        "sha256": "27cec03f701226983e4b62b44bde0b81642b5c1403fe8ed1103f9712d30db90d"
+      },
+      {
+        "bytes": 55242,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z/learning_curve.json",
+        "sha256": "721159a408165080617836726daa7df0f460a8b9d903d00075544050fd82a8d1"
+      },
+      {
+        "bytes": 1139095,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z/validation_predictions.npz",
+        "sha256": "d9c99ff43976d2a0f659056bd7ec083adb866ab06daa498ba38cd68f097742f8"
+      },
+      {
+        "bytes": 2104,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z/validation_subgraph_predictions.npz",
+        "sha256": "8ea7f30c078a042a307b57384e7a5c5352f6584db90198142ec1b59fc551b415"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z/best_checkpoint.pt",
+        "sha256": "639a1b724d4dbb6d090edad99fe59d78cca6f9aea8c20aae46db6d21a4e7e8c8"
+      },
+      {
+        "bytes": 290293,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z/gpu_samples.json",
+        "sha256": "cbdebacbf189d328fb948f46afac4a7daaccbadb3427ce733c1d13a24cfe55c1"
+      },
+      {
+        "bytes": 159912,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z/learning_curve.json",
+        "sha256": "69ea416ec82ff7f97b21224b00c4f9b6086d36dfd3522e652f6276f12483959e"
+      },
+      {
+        "bytes": 1158776,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z/validation_predictions.npz",
+        "sha256": "9cbfcee8e1fa24575c2e5fd8a11ca8e3e8959b4190100b2056f011d0245d9252"
+      },
+      {
+        "bytes": 2164,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z/validation_subgraph_predictions.npz",
+        "sha256": "fd6a9a9d1dc982896faf37cb8734d228127705de7887c501bfe8a1db4bc6ad6f"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z/best_checkpoint.pt",
+        "sha256": "9997ba930b04fec581aa2185e0b8543729756ff2da56c9676a0370a5fd6a8c29"
+      },
+      {
+        "bytes": 290299,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z/gpu_samples.json",
+        "sha256": "6725996534c6c6d8eddfc8267eac751f5a8444e6d0bd6db11ff6086128589ac9"
+      },
+      {
+        "bytes": 159556,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z/learning_curve.json",
+        "sha256": "c05518a27f4d316c4f75cf40e82c0cff851f5701b6ca70a71b40a71615f522ba"
+      },
+      {
+        "bytes": 1157310,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z/validation_predictions.npz",
+        "sha256": "6eefca64119045914676dcad25f078e184b2f399313b43e5d3d166ae1d7ee0c6"
+      },
+      {
+        "bytes": 2157,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z/validation_subgraph_predictions.npz",
+        "sha256": "f8b750895ce9bf12f2255d249b18795a331f3b5d67cfa075fe9c014cf58fa989"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z/best_checkpoint.pt",
+        "sha256": "c5cc86e2d8c02102734e50edffb3548c8e27eb559ed7f6bd07148fb0f616835e"
+      },
+      {
+        "bytes": 290137,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z/gpu_samples.json",
+        "sha256": "b5a34649820b9c5eb9e9c6d0ff61d8cbd99c12de6e771cb111bc3df1709ed4e1"
+      },
+      {
+        "bytes": 159811,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z/learning_curve.json",
+        "sha256": "42828776a46b9dc4ee0952e52759810bbf7e3e295fbf5e08c5732571e9409f03"
+      },
+      {
+        "bytes": 1163268,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z/validation_predictions.npz",
+        "sha256": "7117d51c76d5f9afa1482c75ce16c85ece8933114a1c1adada2b315a1f20582f"
+      },
+      {
+        "bytes": 2120,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z/validation_subgraph_predictions.npz",
+        "sha256": "894320f2101db4541a09674a3b68ca38017434f40aaa8e4536885cd40a89bfc3"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z/best_checkpoint.pt",
+        "sha256": "ad77c35b7641bbeec81977f437362c256c965df58cde630296e706c7713ee3bb"
+      },
+      {
+        "bytes": 289779,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z/gpu_samples.json",
+        "sha256": "0e9997fa944e2fa9fedaee73cb4aeb33b82a16be58ec8ca2302cce310efac096"
+      },
+      {
+        "bytes": 157193,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z/learning_curve.json",
+        "sha256": "e5241090b1c708d332886ab47ade2b4a0d3cac65ab2c2a1b758bc34b7f51f156"
+      },
+      {
+        "bytes": 1165795,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z/validation_predictions.npz",
+        "sha256": "1a0140290c56f07dd36e215279f38686d06b60cbd11f3c65f6196ab857cfa949"
+      },
+      {
+        "bytes": 2138,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z/validation_subgraph_predictions.npz",
+        "sha256": "a2d775b35651e0335f98ff3f4a5af5bcb81bb6e6fa631ba6ff2c0aaba36857ca"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z/best_checkpoint.pt",
+        "sha256": "3831b44a0953d2a3ca7f6b5432873bbdd1c8a39694f7542da95865ee4ecb714d"
+      },
+      {
+        "bytes": 196873,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z/gpu_samples.json",
+        "sha256": "009699d4ff38749fd4f89be32fc106865408f0a2d4aed9d8525bdcc79fa743ba"
+      },
+      {
+        "bytes": 84752,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z/learning_curve.json",
+        "sha256": "482ff34c2448fc24fc3da6baf0a8b419f09a2c9c0302a6f1404b6b8a9db397fd"
+      },
+      {
+        "bytes": 1157284,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z/validation_predictions.npz",
+        "sha256": "895e613728abea7e9571b08f00e6cddc1fccf4252fd6ac45fa27a1725f08564d"
+      },
+      {
+        "bytes": 2145,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z/validation_subgraph_predictions.npz",
+        "sha256": "c3dc53733fbc8af672b90cfeba7cb921812dac5eb3c43ff8cdd1605a8d3b36ca"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z/best_checkpoint.pt",
+        "sha256": "463ebb070be8bd7760573700cdf68fe3bfcdc5e089063fff49fafb404ee1cf8a"
+      },
+      {
+        "bytes": 306566,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z/gpu_samples.json",
+        "sha256": "bb2379b39802a02b8e5868fcba81ffa861180ba77a3a7bcc947f97f185e1c4a1"
+      },
+      {
+        "bytes": 129037,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z/learning_curve.json",
+        "sha256": "eec6978fe71862e08a02183b9aa8cba16ebafc5d55d78a10fee7d92b41f46619"
+      },
+      {
+        "bytes": 1159746,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z/validation_predictions.npz",
+        "sha256": "f53d8f478496c974e86f21b65c9cb22d8b14108eaf679870f1d6c1bc8201e513"
+      },
+      {
+        "bytes": 2171,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z/validation_subgraph_predictions.npz",
+        "sha256": "dae9c176c49eb4d57b8fc7d7937ba483b61c905200a75806fe3d9b89bcf8a937"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z/best_checkpoint.pt",
+        "sha256": "123b804be41bdfde1a316427cadc52737dad0aa732a8d30bbecba35beb65ecbf"
+      },
+      {
+        "bytes": 108711,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z/gpu_samples.json",
+        "sha256": "431b614f82d9be721695cf83110bdbfaf1831459ee2cf25dc79a217450fe83f8"
+      },
+      {
+        "bytes": 46642,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z/learning_curve.json",
+        "sha256": "945b01ca8283d6cf54f508dbc59d354161d91fa07630950fdf29fdddf88aff61"
+      },
+      {
+        "bytes": 1133274,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z/validation_predictions.npz",
+        "sha256": "166c0e818305f5c9852b44edc9e567bb3bb24d2c2b33ef88bd231444c5c6a3b4"
+      },
+      {
+        "bytes": 2125,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z/validation_subgraph_predictions.npz",
+        "sha256": "8109cb647f9646cfd224715957fc707b1440ce4918193ba795012622acbae808"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z/best_checkpoint.pt",
+        "sha256": "4451fd7d07344f142ab60d1a804b02d0a96ee58e1357e869e2829d6804c25f75"
+      },
+      {
+        "bytes": 369846,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z/gpu_samples.json",
+        "sha256": "110c5287e1ecea1c4ca296f96ec6677298a17906de2132bb1e3cdbabb48cfb50"
+      },
+      {
+        "bytes": 157332,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z/learning_curve.json",
+        "sha256": "62082e8549f1a02f844e392e7f902d812baf13827c2d202fcd893128953f4db9"
+      },
+      {
+        "bytes": 1184755,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z/validation_predictions.npz",
+        "sha256": "cfe6c3d7d86aed09d98880d9c74c6180f6aad608d4264f288c439c365a7b6802"
+      },
+      {
+        "bytes": 2161,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z/validation_subgraph_predictions.npz",
+        "sha256": "376f84214b6fffd7321c4799a5aabedd7c008d73495cd9ac81fb8d99835289a6"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z/best_checkpoint.pt",
+        "sha256": "e464268ca5235880225c728618bbd90e6c58eee754983ee9dbbffa3c6c606dba"
+      },
+      {
+        "bytes": 120808,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z/gpu_samples.json",
+        "sha256": "b37bdd576f99da9a188f18708531d799407bf70c27b917d4379d0b5a51550b36"
+      },
+      {
+        "bytes": 51124,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z/learning_curve.json",
+        "sha256": "0fcfb35772285d46a3e202e8777d67f52fc67380366957bb2c549e1a6a6e61a4"
+      },
+      {
+        "bytes": 1140919,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z/validation_predictions.npz",
+        "sha256": "98b5f9187a9ba2c9fee7293efacd9ad0f8e7f5d089384eda1170c094357ea3bf"
+      },
+      {
+        "bytes": 2153,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z/validation_subgraph_predictions.npz",
+        "sha256": "0bb1abfc75ce00ff33c05dbab62ace8fb57d8eba443829ba54a5fcf2d3392995"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z/best_checkpoint.pt",
+        "sha256": "3709f175cab17cd999495b2066e9217c6421758e68adb614983c8648b75ce51c"
+      },
+      {
+        "bytes": 252869,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z/gpu_samples.json",
+        "sha256": "0e3b13b64ef7679936a79467a27d464664b6b1ff70921deb604db156eba8e722"
+      },
+      {
+        "bytes": 110955,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z/learning_curve.json",
+        "sha256": "2f4e7b166b9de195b801002f5794d7f1bca5439f79a8ed58281fcafe6dfda56f"
+      },
+      {
+        "bytes": 1145891,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z/validation_predictions.npz",
+        "sha256": "603f3618f375054f280b844bcf461935dfbbb41e00d74e0a8392fc7241df55ee"
+      },
+      {
+        "bytes": 2162,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z/validation_subgraph_predictions.npz",
+        "sha256": "b18bba9dd113b987271a604dbd0abe2fb29acb7a9b1181b0c9c64d61bcb0c477"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z/best_checkpoint.pt",
+        "sha256": "c9d4d45ce0a6e35a79c15cd029336db409aad6191c13659717d43040c4adea26"
+      },
+      {
+        "bytes": 370041,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z/gpu_samples.json",
+        "sha256": "101bc18bc748198fd9377eef256c536d29ed947206217e416e5cefcee6cc1fa9"
+      },
+      {
+        "bytes": 158169,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z/learning_curve.json",
+        "sha256": "8db5c3f007f5a222a9cf90e70c7b0cb92da4c2ef556d202fbdcb013f004d05f3"
+      },
+      {
+        "bytes": 1162977,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z/validation_predictions.npz",
+        "sha256": "0a4aa6ba1c9d8cef0a968f510d498878ed2084ca8b2ba8c205242fac6f4b6f18"
+      },
+      {
+        "bytes": 2154,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z/validation_subgraph_predictions.npz",
+        "sha256": "a79a41d323fb9738af58cee8373ebc637e83cd496ab18e7d8ef7c5be962ac51c"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z/best_checkpoint.pt",
+        "sha256": "fa25f8dc829c9e600a63a10aef7b51dae06a1e59d14071c52e3fdda233f93304"
+      },
+      {
+        "bytes": 267889,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z/gpu_samples.json",
+        "sha256": "3d63dcdb340af641415bee63dd07b1e7e0d104d51b815d4fa4c99d7ff60b6028"
+      },
+      {
+        "bytes": 108474,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z/learning_curve.json",
+        "sha256": "8d52dc2079d86284f143cb5fc12eeb7440c73e2c7105a0e933763221fd2b275a"
+      },
+      {
+        "bytes": 1144992,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z/validation_predictions.npz",
+        "sha256": "05770d690e77c80ad7a3f38e9794c5d6060a651abfd051f97dfbebc52c4971bf"
+      },
+      {
+        "bytes": 2191,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z/validation_subgraph_predictions.npz",
+        "sha256": "8870d0de6567a7c23ef8147c4b41f0d2450236ecf98415fa416f9de7f46713a2"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z/best_checkpoint.pt",
+        "sha256": "521ff2b1de32bcd3d48791db8b38488f43e4439de2ae2cbfc3eb2d6200f4b180"
+      },
+      {
+        "bytes": 37585,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z/gpu_samples.json",
+        "sha256": "a3c327d95d279e8446a7c3100d88954613f7b8b50a6138512ea69b84cadb8a7e"
+      },
+      {
+        "bytes": 16545,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z/learning_curve.json",
+        "sha256": "8bc018ab31ebe05276a8b3d39e474ef9e282e4b3767584e5e95b22109c4f0428"
+      },
+      {
+        "bytes": 1037842,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z/validation_predictions.npz",
+        "sha256": "99d30aa3b71a40e4c46ee9780d9a2070aa380b069799b74d87e906c4f396bf19"
+      },
+      {
+        "bytes": 2065,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z/validation_subgraph_predictions.npz",
+        "sha256": "aa7f64d248cb42d1601f26024b09dee93fd3a50bc0d2baf20e8e4f311a72811f"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z/best_checkpoint.pt",
+        "sha256": "af199afcb68cc898f47e262fecea1b9d107cb6b4f2903d7c30246b4bc36dc032"
+      },
+      {
+        "bytes": 361907,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z/gpu_samples.json",
+        "sha256": "011ab0a931547b7d675978507b41295cea0dc41d820e7de0968e86b60bb9b591"
+      },
+      {
+        "bytes": 158776,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z/learning_curve.json",
+        "sha256": "fae8e09818e52869dd6496eba066f8db3c972217a0cab7407eeeec90b3cffaa1"
+      },
+      {
+        "bytes": 1155659,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z/validation_predictions.npz",
+        "sha256": "567acf9887302a31a8e51c6c1abe6672f07a4fcc19e586e02cc713b5dd0a01db"
+      },
+      {
+        "bytes": 2157,
+        "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z/validation_subgraph_predictions.npz",
+        "sha256": "87ed067c0210d2c5636b8039c612e20db59a7e9b43d936abcead979e85c64600"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z/best_checkpoint.pt",
+        "sha256": "aadae1ad8372677b32b3d151495f8360160cbfd5814fb2d289e4be9d4657298f"
+      },
+      {
+        "bytes": 65527,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z/gpu_samples.json",
+        "sha256": "0facc18b9b7f1d8fee1123e7453c8db7634579962e12d6461fb65bc40c8537a3"
+      },
+      {
+        "bytes": 27251,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z/learning_curve.json",
+        "sha256": "b3dcfd691eaf9bc28410c856e1d035c4667b510b0c004858145c496eba737644"
+      },
+      {
+        "bytes": 1043144,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z/validation_predictions.npz",
+        "sha256": "fa95ae21a5a9989268d5cbba2f3ead27cd5ef4a916fb0bc4fe2bf3429dc7d223"
+      },
+      {
+        "bytes": 2072,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z/validation_subgraph_predictions.npz",
+        "sha256": "3267e44185849cf13fb39e0693d5e5d34e1094dfb969343686a348ffca9f637a"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z/best_checkpoint.pt",
+        "sha256": "667c47e3d8f8fae8cfe154da97266bb82564624b4098f22e0ac35e0d6433b482"
+      },
+      {
+        "bytes": 385441,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z/gpu_samples.json",
+        "sha256": "1157f46bbdf69aca1aae609a5f3f1f547490ee5152796dfe33e1196aded2d151"
+      },
+      {
+        "bytes": 157975,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z/learning_curve.json",
+        "sha256": "acbff0586f8df2288a7e22e052a27fc20bf491c5b45d6f0d08e2ede04ff3429f"
+      },
+      {
+        "bytes": 1142339,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z/validation_predictions.npz",
+        "sha256": "b2dca02d455919c05be858de44e9b2b1ffc797c7d068bbdc94f41f22910f7ce6"
+      },
+      {
+        "bytes": 2147,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z/validation_subgraph_predictions.npz",
+        "sha256": "1d5a86c169224dfe95f10fa735e842c5d83fc8ee8ca22eac7a6ed6da0bbe237e"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z/best_checkpoint.pt",
+        "sha256": "9577e3e5eaafb6aa9f883f133b75fca80dec8e1b82e69e9dbebbf532f8af0bbb"
+      },
+      {
+        "bytes": 389830,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z/gpu_samples.json",
+        "sha256": "3d5a761eb9e2fadd619b122c3817fec0e2e805869b369282e9e32b33aea9e41a"
+      },
+      {
+        "bytes": 158239,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z/learning_curve.json",
+        "sha256": "a2acc0a03129028e6986073ecfbde7a695ac9d82033e868381527fdbe0d38f0e"
+      },
+      {
+        "bytes": 1136407,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z/validation_predictions.npz",
+        "sha256": "eaee739f89b745bed7551f6b80ecbbf303f594b9cfc76a3545747c284eb0710c"
+      },
+      {
+        "bytes": 2149,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z/validation_subgraph_predictions.npz",
+        "sha256": "b69f4aab334958d9c1889d18893188accebf12310da1b9fc3debbf35ef106041"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z/best_checkpoint.pt",
+        "sha256": "00455c8ce36fa5e899b793d5e2913f9e770f97e818cf170eb6e95f364cd2978e"
+      },
+      {
+        "bytes": 385830,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z/gpu_samples.json",
+        "sha256": "36a8c4412bbb27454f7fe262b34010d3948e6234e6f900ece9fba32bdb0ef6bf"
+      },
+      {
+        "bytes": 157924,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z/learning_curve.json",
+        "sha256": "d3f5a03e24cf2baaec40a623aa4067fda75e6900af0f4d0e2bac77f62273732d"
+      },
+      {
+        "bytes": 1147525,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z/validation_predictions.npz",
+        "sha256": "a380e3fdb7b5999a98838f0aa95d36a661d3b03866d8bf9a08b38410408da935"
+      },
+      {
+        "bytes": 2173,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z/validation_subgraph_predictions.npz",
+        "sha256": "1bbb5c7b65416e0dad702224a166f1e23bd8e71a4b533474381e127bb782fc0f"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z/best_checkpoint.pt",
+        "sha256": "97926971f3622a444f486e409078131f59589cb21980dcc390701d5293be2b66"
+      },
+      {
+        "bytes": 383574,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z/gpu_samples.json",
+        "sha256": "349c96636bc46f3091b59f36b5cb10c781bffb57beb275fe39f3fc74d98fada1"
+      },
+      {
+        "bytes": 159882,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z/learning_curve.json",
+        "sha256": "2c13b925d34070fa6dcfa791313ceb1f44f1a6f3e2dfb867ecd1751e4109f175"
+      },
+      {
+        "bytes": 1148374,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z/validation_predictions.npz",
+        "sha256": "8e8a8ab353742f0750bcdae9bbb2577986fd53b97189f3b992014fb055a8fa4e"
+      },
+      {
+        "bytes": 2136,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z/validation_subgraph_predictions.npz",
+        "sha256": "fd0ad56894306ae011d003a763be62cddef6c940462eda17a67741c4ebe51952"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z/best_checkpoint.pt",
+        "sha256": "59e8f7bb8cb637fbb3068086b735156d4ece4f649ab0f359cfe001c79cae73dd"
+      },
+      {
+        "bytes": 210353,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z/gpu_samples.json",
+        "sha256": "9f2197592e815e7db476ce969fc70401fbd48ae7b34c5f0d4960d5786364f551"
+      },
+      {
+        "bytes": 102785,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z/learning_curve.json",
+        "sha256": "9b8bf424ad99bb9300aad715716d05400777645e3a61dcb03804589f254ef7c0"
+      },
+      {
+        "bytes": 1149782,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z/validation_predictions.npz",
+        "sha256": "93af4a42fe74bda03493232d380206a277bd229d01ad9bcc5dc208a8d6cc3b5c"
+      },
+      {
+        "bytes": 2179,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z/validation_subgraph_predictions.npz",
+        "sha256": "99ff657b943d687b0fb4bec53d35985a7cd64294c6bfc8de21776e92b64eb389"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z/best_checkpoint.pt",
+        "sha256": "109508c444ab163d5716abf32315c5e9ed82f76269a8029ce93779adb168041f"
+      },
+      {
+        "bytes": 141717,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z/gpu_samples.json",
+        "sha256": "3508c5a53b22e42a0195f82a6e3eda4c6cfef81847e12f1434406df1f3c640bd"
+      },
+      {
+        "bytes": 69667,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z/learning_curve.json",
+        "sha256": "5a98278b9922a3d04c30ad5803667f3296f304cc3cccfd3b1640e0b80e67b182"
+      },
+      {
+        "bytes": 1083528,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z/validation_predictions.npz",
+        "sha256": "196a753422946bd2b6222d6605311c5b31b4a28ec277f4e209d3606a64b8714d"
+      },
+      {
+        "bytes": 2182,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z/validation_subgraph_predictions.npz",
+        "sha256": "1c12a5aca592642d278f18f3b3698e742e6f6d2f454a176b5055c3cc5c935ad9"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z/best_checkpoint.pt",
+        "sha256": "db557f5b69246221bc3786a356a33fa44ffe2b97e65f5b384cc953ff563ed765"
+      },
+      {
+        "bytes": 298046,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z/gpu_samples.json",
+        "sha256": "0f9897834a1ae936202e071aae4cafff465b36038b618c7c7d4ef64e11a40f01"
+      },
+      {
+        "bytes": 144028,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z/learning_curve.json",
+        "sha256": "0640a747bee95808b6a27cfaff9b5671bfab899505303aaf3d66f1dfb32000f1"
+      },
+      {
+        "bytes": 1110794,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z/validation_predictions.npz",
+        "sha256": "009a6bd68cacd8feba4801d931034e1878c90d4054a3ba560fe0148f9cb167f6"
+      },
+      {
+        "bytes": 2171,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z/validation_subgraph_predictions.npz",
+        "sha256": "6af48a25cec780bc390047c0e95cf741a771425427159b55eb6007dd27be487c"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z/best_checkpoint.pt",
+        "sha256": "270d3a56b07285b52e6d1e97a7cee3eafd191928cc8ea0e5f77d859f6b21f55f"
+      },
+      {
+        "bytes": 87112,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z/gpu_samples.json",
+        "sha256": "9abaf993c9eaf104f95e716478839e252592bf602ec7a2fcfd104e8ffb87e938"
+      },
+      {
+        "bytes": 42550,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z/learning_curve.json",
+        "sha256": "0ae868eeb84bb7f04052fdad34169cd2f858521e9a26d88b80fdf538cf4fb515"
+      },
+      {
+        "bytes": 1009584,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z/validation_predictions.npz",
+        "sha256": "210675a857aa496e51f639b37fe550a5015d36898c83730fd05b6faa6e32ef77"
+      },
+      {
+        "bytes": 2117,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z/validation_subgraph_predictions.npz",
+        "sha256": "77cb72a5be8db1657375f0c7b586c6ccd9b2528f2a557b71cbc6cd4664c7f595"
+      },
+      {
+        "bytes": 48654,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z/best_checkpoint.pt",
+        "sha256": "c3bb399e31684e218cc8a0f8ac7a8272c6016c2c3a9e92c33aa7b3c40832b72d"
+      },
+      {
+        "bytes": 243799,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z/gpu_samples.json",
+        "sha256": "1ec0af382d6b29eba6c3cc777e1d5313c4c6b1fafd92cc6dde99a340a2bb4285"
+      },
+      {
+        "bytes": 119090,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z/learning_curve.json",
+        "sha256": "26f314de7d7bbe8f1647da797d405574880436cc58d942beaf35538216bf7ffd"
+      },
+      {
+        "bytes": 1084693,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z/validation_predictions.npz",
+        "sha256": "9aa6fc7e9e9eaa758c8a0d7a56aefee6ac5e4b39354d8d7e1212d6c2b46d224f"
+      },
+      {
+        "bytes": 2192,
+        "path": "artifacts/phase25c/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z/validation_subgraph_predictions.npz",
+        "sha256": "3243712e14f188ee8526b7804e8d93f5480498d437198f33e126514bed50c4d7"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/best_checkpoint.pt",
+        "sha256": "88ece39dbeff768caf791802ebbad81c1df8f73d7c52cd07628680e4094e18eb"
+      },
+      {
+        "bytes": 3161,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/gpu_samples.json",
+        "sha256": "1227eb484d6c8c15d23cd4e5a83d6556fb375d06b01a99cf3161f7eab74d3400"
+      },
+      {
+        "bytes": 46954,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/learning_curve.json",
+        "sha256": "0dae085e689a82e5dd080f8948cf27ef72842626c629a8ce9076d24764236d48"
+      },
+      {
+        "bytes": 63510,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/validation_predictions.npz",
+        "sha256": "d29942a6b1a089b41b2d140634549082c96d0bb756cd81d5bba5825c5240a837"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/best_checkpoint.pt",
+        "sha256": "c5b327efda5caa41d7202af9136d2d5b407b8f9282921543795e5f7a267f4f57"
+      },
+      {
+        "bytes": 6097,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/gpu_samples.json",
+        "sha256": "7b7f83859c17e4f9ecfff399e4fe66cd10cf030577b6d4c69636843ed0dad0be"
+      },
+      {
+        "bytes": 29746,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/learning_curve.json",
+        "sha256": "dd6bc640f97372d3cb738abc8346186aebd7c0243e756f60883c3079ec31c6a5"
+      },
+      {
+        "bytes": 63422,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/validation_predictions.npz",
+        "sha256": "23e84aca919f54e8f8186250aba247c3949a446321433794fe9f929b5a77a003"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/best_checkpoint.pt",
+        "sha256": "c35eb764578d96e9d3c59f0e46b907f5f98e5067e25fd9c7a1db2bd51c665e4d"
+      },
+      {
+        "bytes": 1924,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/gpu_samples.json",
+        "sha256": "49c0237eaee87040a6a0a3d201279ec777ba9ccd662e3c99ee582262dbb86096"
+      },
+      {
+        "bytes": 30334,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/learning_curve.json",
+        "sha256": "0f5ba18bc1fe9ceb9329c743c0af2d9e85c8ef7f1b740194159eccd0af511e41"
+      },
+      {
+        "bytes": 63246,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/validation_predictions.npz",
+        "sha256": "a071b589606bb3ea7898161441a7d8f6432f8f17a2f3b96d4288dc295d07e776"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/best_checkpoint.pt",
+        "sha256": "f8923df97a16dc4fddd9435ea357d66be817bbbabb203d0dd18b0917b4141e3e"
+      },
+      {
+        "bytes": 2635,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/gpu_samples.json",
+        "sha256": "04739fb916ed0378f31f46bca172d4cb4346990b746458e045a4c6b0238a6500"
+      },
+      {
+        "bytes": 43587,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/learning_curve.json",
+        "sha256": "027dc8a46bf721dbd3e2e388efbcfd62d4976ce51420d41f199675ca24c59c0c"
+      },
+      {
+        "bytes": 63410,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/validation_predictions.npz",
+        "sha256": "3d1ac54eb92cb618cac0c70718dbce733011b71b8ba841a9c4cc80c3b50cfdd6"
+      },
+      {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/best_checkpoint.pt",
+        "sha256": "70be64afe0a2e0ce7763ef3da8b8ffcfbdc9a67ab947a19205930e36c4877d10"
+      },
+      {
+        "bytes": 1759,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/gpu_samples.json",
+        "sha256": "f2826212143fb13e09e5a7d257a9d6415390ba0ee3c0453ab0d12759f7a1d18e"
+      },
+      {
+        "bytes": 28056,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/learning_curve.json",
+        "sha256": "adf4170a286c32151f03ebbc251287977c9af4130b9888923da909eadb6156a5"
+      },
+      {
+        "bytes": 63207,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/validation_predictions.npz",
+        "sha256": "5f028375d58e4833d9f9593ce50fe61cc5619adc9714cd352b64193754682da3"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/best_checkpoint.pt",
+        "sha256": "2860682bbeca53278f42c48497b5895d540189dd315516694a77a0b447d3a99a"
+      },
+      {
+        "bytes": 2816,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/gpu_samples.json",
+        "sha256": "1123cc4e0e658a8d9566ef2ed953535d3f19b2dc6a59b7f44fdf1344096a52f9"
+      },
+      {
+        "bytes": 28000,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/learning_curve.json",
+        "sha256": "35cca327a316a53bfe2947209799715404e70e4e65047c809dd8b82b02a32b33"
+      },
+      {
+        "bytes": 63169,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/validation_predictions.npz",
+        "sha256": "9a800c456b853db5be15a733def9db788f68a15d03c75f63dc034831816df20a"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/best_checkpoint.pt",
+        "sha256": "b5814a61799d3579f68d86a9f1e7c29758c444e647b3bb540eb3fa95552fdf43"
+      },
+      {
+        "bytes": 4216,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/gpu_samples.json",
+        "sha256": "a104f41281496f901073af0d2acb1c8d0c27ba895a98817a267bb7337fc3ea0c"
+      },
+      {
+        "bytes": 44376,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/learning_curve.json",
+        "sha256": "9c55740cc7947231a459a688b0302eb5b8464d39038995d2d9e2c98b00efaf99"
+      },
+      {
+        "bytes": 63470,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/validation_predictions.npz",
+        "sha256": "b239626b48c72d981c317381f16dba27d53e8df46daf42c59f109f80c9cb3665"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/best_checkpoint.pt",
+        "sha256": "8f72d534543bfd47c8916322b3b59f497fab9c3234407e06663dc2ac8f066b4c"
+      },
+      {
+        "bytes": 4213,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/gpu_samples.json",
+        "sha256": "7986fe4efa288b4d59c941a792f354b93793cc508f490566c9480e635ae24db9"
+      },
+      {
+        "bytes": 41549,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/learning_curve.json",
+        "sha256": "93322a94acb05ac8579f738fdf535b70d7b5c4eec7ccdd3970a229fb32192ccf"
+      },
+      {
+        "bytes": 63424,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/validation_predictions.npz",
+        "sha256": "0b9f7205afc54374f721b546653908f418607d6cbad49d4677e4336d7b2032f0"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/best_checkpoint.pt",
+        "sha256": "357272e98d787b30e62b1e7e06f7ea576556c8d6bf9bf28d6488c929d78620ee"
+      },
+      {
+        "bytes": 3163,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/gpu_samples.json",
+        "sha256": "0f5324733849f7fd6cb4a436777d9cdb4e2fe9d9443241409dab308de5173591"
+      },
+      {
+        "bytes": 31139,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/learning_curve.json",
+        "sha256": "e775b81ca941b7603e4d9ff4c3bfadbccebc6c9318c0f14ebebef7d027b7c107"
+      },
+      {
+        "bytes": 63202,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/validation_predictions.npz",
+        "sha256": "d5e2604f0badb0622493023310b9d50e9f91cb848d0e7caffa93cabe1c13d60a"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/best_checkpoint.pt",
+        "sha256": "32a67d34182851ffa5a77e5648878bfe98c12ac5915c84e0981dfc8c3f699cc0"
+      },
+      {
+        "bytes": 4567,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/gpu_samples.json",
+        "sha256": "d8815b4d76c97e0b7a034e9d3cf97e8fe900406c9667d080b874d2f02f1d9a91"
+      },
+      {
+        "bytes": 48279,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/learning_curve.json",
+        "sha256": "bea36131a0093f31960f83ed21e46e4fd0c24a4d9a1e585570d00870120ab05b"
+      },
+      {
+        "bytes": 63507,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/validation_predictions.npz",
+        "sha256": "e4c44d146bb7a4fbbefa53eec19e2909bba2586267c4ddc7b0da43669b944bd6"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+        "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+      },
+      {
+        "bytes": 4742,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/gpu_samples.json",
+        "sha256": "883ba88a9996c71a19fc71547e6d0696bc6ac5827f7e4b1048c307215e2ee8b5"
+      },
+      {
+        "bytes": 35371,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/learning_curve.json",
+        "sha256": "d191063bd09f4310746f44c9ed062be0a7eeab5647ee1a739bb17edb5bfbf271"
+      },
+      {
+        "bytes": 63510,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/validation_predictions.npz",
+        "sha256": "de01a1c54ee20d724034a324dcee9c54f492b98474b56d720e9cc27b367e21dc"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/best_checkpoint.pt",
+        "sha256": "abeb64c673baed33fc46f74a902952fcc47a39cc16cce7f8ab7990ed48bcb98e"
+      },
+      {
+        "bytes": 5968,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/gpu_samples.json",
+        "sha256": "79661b53b23b3f991ee337a4fb5093d28e358f4e303389abf9d657c13d787d26"
+      },
+      {
+        "bytes": 39316,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/learning_curve.json",
+        "sha256": "285fe12bded6da14570800bc85e5b9f6290959552e26ff288b26cf5e478b4dbf"
+      },
+      {
+        "bytes": 63534,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/validation_predictions.npz",
+        "sha256": "9922120176cdc45c9753b62e2a184519b31a9851658768981c2fc4535954a1de"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/best_checkpoint.pt",
+        "sha256": "af8b55f9462ec885aa3c3ad3748d087acb50a857a1a7b7e567d08b12cccb9230"
+      },
+      {
+        "bytes": 4746,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/gpu_samples.json",
+        "sha256": "0883d1a7493148fe8202c4dafcb073599a8d59a595d520c7a19dc89324df9984"
+      },
+      {
+        "bytes": 35382,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/learning_curve.json",
+        "sha256": "89faf40fbe28b7d02513b85c93a17ff5ceb63fe98dd966457e94a3768279c0f0"
+      },
+      {
+        "bytes": 63523,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/validation_predictions.npz",
+        "sha256": "f45a95a6521876687aa8bb005d89cdeec8552fffb3d0ba5a416a7d6b667cc22e"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/best_checkpoint.pt",
+        "sha256": "3982c94a4bdfa92c4f4388c781a7a36390d3e3013fc67138366b22b82ab25c38"
+      },
+      {
+        "bytes": 5443,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/gpu_samples.json",
+        "sha256": "44d361d7e7ed93b1e18d355149e7b9556f720ebe787216cff93c15b61b4477ac"
+      },
+      {
+        "bytes": 41018,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/learning_curve.json",
+        "sha256": "07498b12fccb73f9af93626e1d250db204f562eaacd0ed49b98a1a0b9e724265"
+      },
+      {
+        "bytes": 63424,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/validation_predictions.npz",
+        "sha256": "4be2c688002a6ec281a00220990d9d2cd04b2a31d9e231828f36c31e6df6b091"
+      },
+      {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/best_checkpoint.pt",
+        "sha256": "f65148b6ef7927c5dba3536ae7e54a4fb26c1608d64cf28164d65a69a88eb14c"
+      },
+      {
+        "bytes": 5797,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/gpu_samples.json",
+        "sha256": "08a3ebfc5f4d56f790e91aef988110a702abfcdb3e9552e3e0d97995da66078a"
+      },
+      {
+        "bytes": 43304,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/learning_curve.json",
+        "sha256": "529d0d2e8e0f26a2e3fba8f77045344590a04171637a6183eed7d40bcf6b7e7e"
+      },
+      {
+        "bytes": 63736,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/validation_predictions.npz",
+        "sha256": "e61a26aa80b63288ecc6917dc07f72b932688f8a404eec7a58ae23431f45d957"
+      },
+      {
+        "bytes": 4205,
+        "path": "configs/models/phase25/overnight_training.yaml",
+        "sha256": "277b6bd0e71d4af860ca304103c327990f984158e29b6a75f49c7407197f26ea"
+      },
+      {
+        "bytes": 1597,
+        "path": "configs/models/phase25/phase25d_evaluation.yaml",
+        "sha256": "04fe71295ace5e25730535a440450ca9ddba039f54b5b5214aa665a7609023e1"
+      },
+      {
+        "bytes": 1169,
+        "path": "configs/models/phase25a/gpu_convergence_pilot.yaml",
+        "sha256": "d1b1aa920891c92e0a54b5f0ac00c3318f3b5771e9c5be7d7f5dc5e7935d4fde"
+      },
+      {
+        "bytes": 1476,
+        "path": "configs/models/phase25b/gcn_convergence_and_topology.yaml",
+        "sha256": "a8471dc89a192239bd5b93a646b6a329c0887c02f37b9349d725e1f16480fa9d"
+      },
+      {
+        "bytes": 1342,
+        "path": "configs/models/phase25b/motif_convergence_protocol.yaml",
+        "sha256": "907f84f8d12ebb409a45315fde2e2a209a2cb008cd577e8927b8f10424b281c1"
+      },
+      {
+        "bytes": 988,
+        "path": "configs/models/phase25b/rare_matched_loss_protocol.yaml",
+        "sha256": "e539dc8af37eb9c6f9232ca360116ee9fcc92754adda13976b1cdd4787c69afd"
+      },
+      {
+        "bytes": 1331,
+        "path": "configs/models/phase25c/elliptic_graph_audit.yaml",
+        "sha256": "21e03d99c7b35297b493b39ab5931a4574a6b1a3de2f15beb2e2aa30795a4e52"
+      },
+      {
+        "bytes": 2774,
+        "path": "configs/models/phase25c/native_motif_and_rare.yaml",
+        "sha256": "6a051c4612b337962d9b350aacb2843f86cc5032ffed0d12db5a9f03f2266914"
+      },
+      {
+        "bytes": 4177,
+        "path": "docs/phase25/overnight_training.md",
+        "sha256": "65b6c6f72d852c56bdd27d71b93be56ed74e8ce6e573bb81c8509adb40681102"
+      },
+      {
+        "bytes": 2432,
+        "path": "docs/phase25/overnight_training_summary.md",
+        "sha256": "241160d94f16ef4ea79f20a75eabdce06506735bb31cc194d48bef2e847bf406"
+      },
+      {
+        "bytes": 7249,
+        "path": "docs/phase25/phase25a_completion_report.md",
+        "sha256": "f4e26fb91efe0322f6095404e09d288d132df95ea3afe2690b789b5f45df3510"
+      },
+      {
+        "bytes": 12062,
+        "path": "docs/phase25/phase25b_completion_report.md",
+        "sha256": "6139a886c1f4176eb98ce706d516fa5cf9687b33653987ca11f9d31fefecb33b"
+      },
+      {
+        "bytes": 4282,
+        "path": "docs/phase25/phase25b_convergence_benchmark.md",
+        "sha256": "c5d03e853d6ac531db203a7da8df02c203ac74b5271073bc038d0faeb92eeb11"
+      },
+      {
+        "bytes": 4701,
+        "path": "docs/phase25/phase25b_graph_value_study.md",
+        "sha256": "95b5387114444b7fd0ce71ecf82b156acb1b2e13f70e19e677bcdbc572a33007"
+      },
+      {
+        "bytes": 4261,
+        "path": "docs/phase25/phase25b_motif_rehabilitation.md",
+        "sha256": "86119cf98fff828b5338369971d313c9efd4dc66a1221ef0ba5c87adb2f20ecf"
+      },
+      {
+        "bytes": 16440,
+        "path": "docs/phase25/phase25c_completion_report.md",
+        "sha256": "a2605dd88226b4a25d0ef711903c5d6eab39fc43cbd803cfbd9aff21e980e487"
+      },
+      {
+        "bytes": 3242,
+        "path": "docs/phase25/phase25c_dataset_consistency.md",
+        "sha256": "762a301f6e98e43266f69ce720a56801fa8f4419d93ee86347e965d5779f849f"
+      },
+      {
+        "bytes": 5039,
+        "path": "docs/phase25/phase25c_graph_failure_analysis.md",
+        "sha256": "c62166f5f16a468a4787f86347a82e60dd0a86c94f44a91dcd68e95ec8e39251"
+      },
+      {
+        "bytes": 5142,
+        "path": "docs/phase25/phase25c_motif_ablation.md",
+        "sha256": "c34d64a0586c257dfad2516683de016840e03ba1ba1f1c7202df0d93cd8dfd80"
+      },
+      {
+        "bytes": 4213,
+        "path": "docs/phase25/phase25c_motif_convergence.md",
+        "sha256": "d94b9c97d0a47c1c1420c255c0efb6af76dd165a70391cfa9473fea6ff37a23e"
+      },
+      {
+        "bytes": 1952,
+        "path": "docs/phase25/phase25c_rare_benchmark.md",
+        "sha256": "2e12b9d5c5377f6e9a0d2f1c8509710ae931076c4408b02f1fa3299c6f8d1162"
+      },
+      {
+        "bytes": 1402,
+        "path": "docs/phase25/phase25c_statistical_consolidation.md",
+        "sha256": "0ffb5a063f03277229ca821f3447a4ae4ba6dcc0e5348b4eb3889fce22615192"
+      },
+      {
+        "bytes": 761,
+        "path": "evaluation_registry/phase25_overnight/gpu_smoke.json",
+        "sha256": "71d438a1274381dd902339dfc2d4d15d6aac5e2d0798161441c2389ddb228db6"
+      },
+      {
+        "bytes": 12613,
+        "path": "evaluation_registry/phase25_overnight/queue_state.json",
+        "sha256": "4443fccddf3e8f9dcd2a3474e35fc50d9b9cdfb10b083cccf3301b34854b4e3f"
+      },
+      {
+        "bytes": 18719,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4.json",
+        "sha256": "72b307baaa85cb0461ae254420e8e7cffde6f8e3a6d710c1063db28f1bf704f0"
+      },
+      {
+        "bytes": 18636,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373.json",
+        "sha256": "137d5c211e7a58c311a82bad12906bdedb394e5f13c35b4a4d0d584e2b7ec623"
+      },
+      {
+        "bytes": 18627,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38.json",
+        "sha256": "d90c0e1caac486ac04cf88e90ad45be2a065113215034e8f7492e111cd3c856c"
+      },
+      {
+        "bytes": 18648,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0.json",
+        "sha256": "b775d07180182bee8f58f771852238fa60c72898c91776da5bb4059f801cf7a0"
+      },
+      {
+        "bytes": 18812,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4.json",
+        "sha256": "1d1d4c8cac7208d50dc6e7e0e7848e145366d4264642b771a52b16c101709ff6"
+      },
+      {
+        "bytes": 18426,
+        "path": "evaluation_registry/phase25_overnight/runs/phase25o-amlsim-rare_benchmark-full-bce-s13-50002d1e8c85.json",
+        "sha256": "5655d675c489556af8cdc7dbd2468e28521bafb9ce121eb04a0c0cd36f57d855"
+      },
+      {
+        "bytes": 18676,
+        "path": "evaluation_registry/phase25_overnight/smoke/runs/phase25o-smoke-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b92c35fadb90.json",
+        "sha256": "eac3f83f931f47e08de1899ebe2624a20fc447e2dcbaca149dd2127d356d07c8"
+      },
+      {
+        "bytes": 19674,
+        "path": "evaluation_registry/phase25_overnight/source_preservation_manifest.json",
+        "sha256": "8ee3687446779c6ff93f757b0a1053900e6bf20bf4d9edf9ace8b2b2a03538bb"
+      },
+      {
+        "bytes": 4745,
+        "path": "evaluation_registry/phase25_overnight/summary.json",
+        "sha256": "07c150a201130601d282b0fe970cfa8be2bf26302fbf36670a565964bf85fcd1"
+      },
+      {
+        "bytes": 5305,
+        "path": "evaluation_registry/phase25a/execution_registry.yaml",
+        "sha256": "b7b8597aa179c630216a18c8648e9ec8ede0f9ca889985a4a2e95520a80d05bb"
+      },
+      {
+        "bytes": 2422,
+        "path": "evaluation_registry/phase25a/gpu_readiness.json",
+        "sha256": "612d0d55ac1591ec0ba437322ea8a05e3b409c5ffbb9007a0dae2e09f4380ad7"
+      },
+      {
+        "bytes": 13427,
+        "path": "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z.json",
+        "sha256": "cd5484f0fd277d619b3d51afee863e5afbe8880b37d9795b4bee67bf227cf11d"
+      },
+      {
+        "bytes": 13925,
+        "path": "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json",
+        "sha256": "8abca4104120e91376de43e6342b9def1a7cd0d3220aaacefbbf3101f1d33f58"
+      },
+      {
+        "bytes": 30356,
+        "path": "evaluation_registry/phase25b/benchmark_summary.json",
+        "sha256": "ef741d38dcb5133191cb1d8eb2e577b52a4c4b79d7da967f997d30236c8962b1"
+      },
+      {
+        "bytes": 2099,
+        "path": "evaluation_registry/phase25b/execution_registry.yaml",
+        "sha256": "5bcda5f213eccac3c0a34749ced4dbfe84a6272abc5e86ce8025ff566f48e8c8"
+      },
+      {
+        "bytes": 841,
+        "path": "evaluation_registry/phase25b/imported_phase25a_evidence.yaml",
+        "sha256": "f8480652acb8848e3848bf43cb5f64cd687a4565b99e7a9280b97efa0a8f40ca"
+      },
+      {
+        "bytes": 998,
+        "path": "evaluation_registry/phase25b/legacy_motif_evidence_limitations.yaml",
+        "sha256": "acdf8a7dea9589dff575e1e2198032186298943dc85d8ff0d9042c088cf3f1c7"
+      },
+      {
+        "bytes": 2162,
+        "path": "evaluation_registry/phase25b/motif_cuda_smoke.json",
+        "sha256": "1611f27f1e1252e670b656d499732c046a0d89170d9c7fd938f6d699b3f66f83"
+      },
+      {
+        "bytes": 1929,
+        "path": "evaluation_registry/phase25b/phase25a_preservation_manifest.json",
+        "sha256": "922527d3fb9c2d45afbf0179d4398f13849ae47bdd010864d3eb6839ad60d6a0"
+      },
+      {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z.json",
+        "sha256": "8aab0fae7a4da3432ab361a1f64a80cd63a362ec507b92b2cc0015d15f7bbac2"
+      },
+      {
+        "bytes": 16188,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z.json",
+        "sha256": "3f6aedfe377e07bb697617ca508e73abee2325e51b27d2bfe1b61cb61b0f4dba"
+      },
+      {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z.json",
+        "sha256": "f938d56ca567d740c409096ac05e61feecfff5e8e3cb5282bf7c13f0b2c25068"
+      },
+      {
+        "bytes": 16134,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z.json",
+        "sha256": "bbb34199370ced0d34f09842d9725b315fe6709d9cc75a8511b11ad62cc99036"
+      },
+      {
+        "bytes": 16179,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z.json",
+        "sha256": "4019adddae907dc90db1ad72d94f944c2b45df4a8ab7d677ddac3eba14bf5b8a"
+      },
+      {
+        "bytes": 16043,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-bce-s101-f9da228d99-20261024T094503895077Z.json",
+        "sha256": "70f8d481384b79bbae88ae346b2d128a1412104bb67e91bc62abc013cda8961b"
+      },
+      {
+        "bytes": 16010,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-bce-s13-dd85f8e628-20261024T094411237367Z.json",
+        "sha256": "8ce660ae43331fea2e89196a8a25b92e810ad761dfa5e1e6e77b9d7ca5682ff5"
+      },
+      {
+        "bytes": 16054,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-bce-s29-f037501738-20261024T094423655431Z.json",
+        "sha256": "1dc9d6a451c9f0cc1ad532abf3e7f66fe38362a17484843fde3469740e1de6f8"
+      },
+      {
+        "bytes": 16053,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-bce-s42-72ee66a11a-20261024T094437314894Z.json",
+        "sha256": "9c6533f650671fe81e90d2e43da67e377cf24840ec7149bd63c0af75f6685d50"
+      },
+      {
+        "bytes": 16031,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-bce-s71-0a89ef6368-20261024T094450915844Z.json",
+        "sha256": "e72c9a24cc4a6bacb568e1b1f3179a6f64ac64c9dd6f69e5c972f06cb227a9ee"
+      },
+      {
+        "bytes": 16204,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-effective_number_bce-s101-a794714e36-20261024T094611607568Z.json",
+        "sha256": "321e75859ebcfa193d4b9b18ceface97d1b8557c9c0d67389a8fcf90cfd5e29c"
+      },
+      {
+        "bytes": 16171,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-effective_number_bce-s13-20c8240404-20261024T094518859416Z.json",
+        "sha256": "ebc3778c64c772a666fd736c3ff507dc244e6aaaf3aae3e9e80c48a9f7fa7fe0"
+      },
+      {
+        "bytes": 16157,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-effective_number_bce-s29-33bd0436f3-20261024T094532849849Z.json",
+        "sha256": "82cfdbc037a4b26eea20ce3ebdf2148bc734721638ca0d6b96081108bf956972"
+      },
+      {
+        "bytes": 16157,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-effective_number_bce-s42-540b4b8978-20261024T094545463576Z.json",
+        "sha256": "d4e597f4ac568645e2cc1cbcf42aa420541d19a9b4c04a6c95159a44e52a6752"
+      },
+      {
+        "bytes": 16196,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-effective_number_bce-s71-3730776b39-20261024T094558028785Z.json",
+        "sha256": "da6886716855c1ec3ad8739695ba58ba8097b8ffde5dcfc585de70e163babfd0"
+      },
+      {
+        "bytes": 16123,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z.json",
+        "sha256": "9700be836a51024ec73abf251fbe662f1e59cd07cb82f5ea72794743bf460032"
+      },
+      {
+        "bytes": 16158,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z.json",
+        "sha256": "da4e6b602385d2bbe7c2798a75c5759693f156ccd42b68f0306eee3634be6e26"
+      },
+      {
+        "bytes": 16111,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z.json",
+        "sha256": "31798a9881573c14a3e38b8d6df56a4034df34a4ec47b0c2f53796b45fe5cab9"
+      },
+      {
+        "bytes": 16127,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z.json",
+        "sha256": "42a46fb8c847d4bbbacdb17dcaa4fb82a3e12a9fc44cd8fa79d5cf32977f38a8"
+      },
+      {
+        "bytes": 16232,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z.json",
+        "sha256": "930fd23e1b7661459ee1c4665b4fe1ac15f0e8ca7b6e82561b2f28a05af016df"
+      },
+      {
+        "bytes": 16240,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z.json",
+        "sha256": "3b6abf8430db06450f8364a4953cca22d8bcd0553c0ec2fc063afa205b6cd0f0"
+      },
+      {
+        "bytes": 16212,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z.json",
+        "sha256": "4f826580458a4dcaa5559d0b2dbe3d313010c8efc40f9598c6162e67a99db584"
+      },
+      {
+        "bytes": 16239,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z.json",
+        "sha256": "7285cc71cd9c018262483b735799456795be1fada1430772c39c53258e393ad8"
+      },
+      {
+        "bytes": 16226,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z.json",
+        "sha256": "cbd5414dd873f460251197a2ebe27fc1c4d94ed80a31e9821acd07ab6bce3979"
+      },
+      {
+        "bytes": 84073,
+        "path": "evaluation_registry/phase25c/benchmark_summary.json",
+        "sha256": "6337f7a886762db16f303581ed82d8d3c88d76dedb5bb57ce1e2097f6355bb96"
+      },
+      {
+        "bytes": 12735,
+        "path": "evaluation_registry/phase25c/dataset_consistency.json",
+        "sha256": "93ec12ec29bd0e3ba2cc1b32f7cc823032a3f8449c4d3d8ea7e166033295e62b"
+      },
+      {
+        "bytes": 29085,
+        "path": "evaluation_registry/phase25c/elliptic_graph_audit.json",
+        "sha256": "a1666331400b3848aae610c9c29f81d024d25799fee61fc112034c3b7322d32d"
+      },
+      {
+        "bytes": 1734,
+        "path": "evaluation_registry/phase25c/execution_registry.yaml",
+        "sha256": "a23d0d23d85b385dc78cb3533a6c7c8715401e8a0e2d9b51d1686c66e0b69ed6"
+      },
+      {
+        "bytes": 28729,
+        "path": "evaluation_registry/phase25c/phase25ab_preservation_manifest.json",
+        "sha256": "c94b53fefadf44039017e2130a4c5e7844132a2a67ca6a735f9ced3bcfafe1f3"
+      },
+      {
+        "bytes": 21993,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z.json",
+        "sha256": "94aaa413fce0d5d985c071058403d49bf185ee93dd548ca8d42418a6c08a5686"
+      },
+      {
+        "bytes": 21949,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s13-4ce0685e02-20261024T103413551920Z.json",
+        "sha256": "50965437f45448422ca3db5cc2504167671b3de5671c7141320347dfa8d9353c"
+      },
+      {
+        "bytes": 21906,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s29-92a9cd4f1f-20261024T104358980902Z.json",
+        "sha256": "53bed4978b1edbf64c1fae9af09f2e9759fa1337838b7b63d99e18af9d077ac3"
+      },
+      {
+        "bytes": 21951,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s42-efcf0d9f99-20261024T101915361305Z.json",
+        "sha256": "62a88fa79acf1ff73df51cd08f05f7cd6fd629e5e5e084ad7c659a7ec0e5c38c"
+      },
+      {
+        "bytes": 22144,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s71-65d3e8b6c8-20261024T110145688379Z.json",
+        "sha256": "28ed66367fa2933bd19fa2980b8155ef94fb695abe7c38e0beba0b7484ba7fcf"
+      },
+      {
+        "bytes": 21797,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s101-beb16874af-20261024T121630661774Z.json",
+        "sha256": "16e3e2a1746e08d5b3bce9940d9ee0458be13e5e76bbfbe7534db20c4ee4778e"
+      },
+      {
+        "bytes": 21825,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s13-d1ce49eaf5-20261024T120436492192Z.json",
+        "sha256": "b4bf444a1ad966f8e0d0701d9c0d37455c79f948e74d256b2673d5c4670425f7"
+      },
+      {
+        "bytes": 22020,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s29-1c3d11e7c6-20261024T120528908105Z.json",
+        "sha256": "f1a47a12079ab5b49b43863a167ef973035194a9a08ad80d71fede9cf5f7391f"
+      },
+      {
+        "bytes": 22089,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s42-c8a899a7ab-20261024T121108423607Z.json",
+        "sha256": "be8bd91e99b0f6679ad22248fb234a6d998b03efedcc6369f8a9e8a9b32d2953"
+      },
+      {
+        "bytes": 21723,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-temporal_only-inverse_frequency_bce-s71-b01afea85f-20261024T121542486537Z.json",
+        "sha256": "30ed50a767c4ed67a8b53ceb920857a3d2d6a5912aa78f685bb58269a7e6142d"
+      },
+      {
+        "bytes": 22196,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s101-c8d52bba30-20261024T164823449694Z.json",
+        "sha256": "b07c92c9334fcd7e3a3ae2b5d73748de34b097dc936cf1b2295bc41273054724"
+      },
+      {
+        "bytes": 22248,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s13-4d887c93c6-20261024T161801849299Z.json",
+        "sha256": "aef6fd817bc5091b94b5cd1d9eae88bf37996019d2cfe4cb24aca6b79fa78d54"
+      },
+      {
+        "bytes": 22171,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s29-246af41072-20261024T162538980531Z.json",
+        "sha256": "24fdac1e1133513f85cfeb6783e425cdab6f28fb133d109937c2bbdf60743a0a"
+      },
+      {
+        "bytes": 22266,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s42-3b5064a66b-20261024T163313767150Z.json",
+        "sha256": "159921a9b4dc843607443ff66724fcfffea95488dad2f19fa591736e5ca9c756"
+      },
+      {
+        "bytes": 22047,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_auxiliary_losses-inverse_frequency_bce-s71-04d4a9df4d-20261024T164046225936Z.json",
+        "sha256": "84d4c4005bef1540ad8eb3d36c914d5af39b5bed3c81c32750048c7e60ef7c9c"
+      },
+      {
+        "bytes": 22106,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s101-d5c5026853-20261024T161254051226Z.json",
+        "sha256": "ca08fbddf5a7062249e3ad5ef6a2b9db1f5614b055b4c0fd9b7a0d90c77fd346"
+      },
+      {
+        "bytes": 21968,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s13-6e5b4495e1-20261024T154853818128Z.json",
+        "sha256": "48d31cca91931e9a3795c845e678a92e5c2b85dd4660595c69e719428227f280"
+      },
+      {
+        "bytes": 21984,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s29-8df7730fb8-20261024T155700072325Z.json",
+        "sha256": "08591d07a976a4da867f455f50427884ad3e46925895c92f8a7a71833f81916d"
+      },
+      {
+        "bytes": 22002,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s42-2beac1c33c-20261024T155958555353Z.json",
+        "sha256": "f2468d44dda26a46e0125798892243b44150bbd0bc2e4201b6438dc268e2e299"
+      },
+      {
+        "bytes": 22068,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_motif-inverse_frequency_bce-s71-a16c11c60b-20261024T160938225502Z.json",
+        "sha256": "7167571753cc815ded3c545560125d7c1a4785efe29e9cf7c0ec70842cb1a518"
+      },
+      {
+        "bytes": 22050,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s101-3898270b97-20261024T115757945583Z.json",
+        "sha256": "41cefdf4d405f7bba40627048882aa5756058eeda62624edc348ef00385d338d"
+      },
+      {
+        "bytes": 22010,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s13-7669abf3c2-20261024T113015676082Z.json",
+        "sha256": "a56b9613b21dee4f46932a6f6cf6fc59971564a8446aa3ca0a5e4904d2acec4f"
+      },
+      {
+        "bytes": 22037,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s29-c44b1a4885-20261024T114007023922Z.json",
+        "sha256": "09581ce210966c950d5ab086da4119cefa087b38dc9cdab704a8de5bcb9dcbf1"
+      },
+      {
+        "bytes": 21857,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s42-3857fa37ee-20261024T114720783069Z.json",
+        "sha256": "156187b6de3a2b939b60c5a7d9eb8f906bbf019550486374b649a617a1cf6e70"
+      },
+      {
+        "bytes": 22189,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-motif_ablation-without_relation-inverse_frequency_bce-s71-d481c84b04-20261024T114827434692Z.json",
+        "sha256": "e5b5c62a02e216c2de41e19ed1827e8bbf20bedefe28d6717fe7e3afcd6ef938"
+      },
+      {
+        "bytes": 21434,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-bce-s101-994b14b531-20261024T173137053817Z.json",
+        "sha256": "95813e9b57b68d0c6e84c99cbc6e7d7d76f538e3969e2e6541fe74ae3efaef91"
+      },
+      {
+        "bytes": 21590,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-bce-s13-c4a8a6202d-20261024T165126415948Z.json",
+        "sha256": "95119168609630057cc494ba099a93743e48b921c0c4b50ad9e8dfa6b4291345"
+      },
+      {
+        "bytes": 21598,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-bce-s29-530dca1ee6-20261024T170128586119Z.json",
+        "sha256": "8c6b458aae95c170a681d2ac6f8b18ee6da463b2530d40d606103655e5eb934a"
+      },
+      {
+        "bytes": 21582,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-bce-s42-0948938a00-20261024T171148339472Z.json",
+        "sha256": "7edaac57ee297dc752d57b25a7e55033455d94f79a3a842a8046f7b254e72c2c"
+      },
+      {
+        "bytes": 21677,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-bce-s71-2ecea818af-20261024T172143874380Z.json",
+        "sha256": "dd6e0ed1ef461ab33a1bab3bfbd18c5bd930c3eb3a2e684a6e11d4b3444e7656"
+      },
+      {
+        "bytes": 22017,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z.json",
+        "sha256": "b0131e5915aa666a7c28f3784be7ed5e6c9db9e62475d916b0df3c2c469e40bd"
+      },
+      {
+        "bytes": 21892,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z.json",
+        "sha256": "83836b870ad27319781efc41949e85acc6f6ab596c78c558e43b966092cba144"
+      },
+      {
+        "bytes": 21840,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z.json",
+        "sha256": "d03b1f210d6753c0f60476526e69ae42a5093ca78da5aa1b03bc276ce7f58265"
+      },
+      {
+        "bytes": 21847,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z.json",
+        "sha256": "695f005d7929f0e3a76e7bd652b01895d8dff0720251fa6be3b06afa892fef6d"
+      },
+      {
+        "bytes": 21965,
+        "path": "evaluation_registry/phase25c/runs/phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z.json",
+        "sha256": "96cd2f3ab8b70e5d1ad34da39725f1ba4b492005914994f0d669845e44ede4f5"
+      },
+      {
+        "bytes": 16537,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+        "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+      },
+      {
+        "bytes": 16528,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+        "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+      },
+      {
+        "bytes": 16530,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+        "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+      },
+      {
+        "bytes": 16455,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+        "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+      },
+      {
+        "bytes": 16506,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+        "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+      },
+      {
+        "bytes": 17717,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+        "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+      },
+      {
+        "bytes": 17743,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+        "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+      },
+      {
+        "bytes": 17746,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+        "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+      },
+      {
+        "bytes": 17712,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+        "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+      },
+      {
+        "bytes": 17758,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+        "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+      },
+      {
+        "bytes": 17660,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+        "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+      },
+      {
+        "bytes": 17673,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+        "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+      },
+      {
+        "bytes": 17665,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+        "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+      },
+      {
+        "bytes": 17662,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+        "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+      },
+      {
+        "bytes": 17651,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+        "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+      },
+      {
+        "bytes": 18065,
+        "path": "evaluation_registry/phase25c/verification.json",
+        "sha256": "7a4ede5e25f37e07146a629acc5ef5a60f05875fe2ecba84548959e2f12e0fe7"
+      }
+    ],
+    "entry_count": 510,
+    "historical_identity_mutation_performed": false,
+    "manifest_fingerprint": "8e9947bbbda3814a68568c78ad68076148407ae12bf87a167929cad092ab678b",
+    "total_bytes": 79437816,
+    "unsuccessful_artifacts_deleted": false
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "test_partition_accessed": false
+}

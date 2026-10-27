@@ -1,0 +1,32 @@
+{
+  "artifact_type": "phase25e_annotation_package_manifest",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T07:59:51.100237+00:00",
+  "limitations": [
+    "No locked test indices or labels were loaded.",
+    "Graph cases sharing context are not assumed independent.",
+    "Incomplete human judgments are progress evidence only, never qrels."
+  ],
+  "payload": {
+    "bytes": 5553665,
+    "candidate_count": 1365,
+    "contains_judgments": false,
+    "method_identity_exposed": false,
+    "path": "data/knowledge/phase25e_annotation_package/blinded_annotation_template.jsonl",
+    "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+    "retrieval_scores_exposed": false,
+    "rights_boundary": "LOCAL_ONLY_DO_NOT_COMMIT_PASSAGE_TEXT",
+    "sha256": "b5525d6a0b7edc194d5f5956365bd3c42fee8d09724511d51b28f3b1eb1dfc47",
+    "status": "BLANK_PACKAGE_READY_HUMAN_JUDGMENTS_INCOMPLETE"
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25d/calibration_and_decisions.json": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11",
+    "evaluation_registry/phase25d/graph_explainability.json": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+    "evaluation_registry/phase25d/retrieval_and_rag.json": "d7812c0454009409b07dc9cc1e05f8ad3804abbae1f23c6ad77c746cf3d5baad",
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+  },
+  "status": "BLANK_PACKAGE_READY_HUMAN_JUDGMENTS_INCOMPLETE",
+  "test_partition_accessed": false
+}

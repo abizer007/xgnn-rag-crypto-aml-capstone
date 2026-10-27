@@ -22,7 +22,16 @@ def widget(elements: Any, label: str) -> Any:
 def visible_text(at: Any) -> str:
     return "\n".join(
         e.value.to_json() if hasattr(e.value, "to_json") else str(e.value)
-        for kind in ("text", "caption", "warning", "info", "subheader", "table")
+        for kind in (
+            "text",
+            "caption",
+            "warning",
+            "info",
+            "subheader",
+            "table",
+            "markdown",
+            "error",
+        )
         for e in at.get(kind)
     )
 
@@ -65,6 +74,7 @@ def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fix
         str(ROOT / "dashboard/streamlit_app.py"), default_timeout=60
     ).run()
     assert not at.exception
+    widget(at.radio, "Workspace").set_value("Case workspace").run()
     for dataset in ("ethereum", "elliptic2", "amlsim"):
         widget(at.selectbox, "Dataset").select(dataset).run()
         assert not at.exception
@@ -82,7 +92,7 @@ def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fix
                     assert "BASE SCORE" in text and "CONFIDENCE" in text
                     assert "ALERT TIER" in text
             if panel == "Explanation" and dataset == "ethereum":
-                assert "SEMANTICS_UNVERIFIED" in text
+                assert "FEATURE SEMANTICS UNVERIFIED" in text
             if panel == "Evidence":
                 assert len(at.expander) > 1
                 assert "SEMANTIC SUPPORT NOT ASSESSED" in text
@@ -120,7 +130,7 @@ def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fix
                 assert forbidden not in content.lower()
             if not fixture:
                 assert "NO GENERATED REPORT AVAILABLE FOR THIS CASE" in content
-        assert len(at.get("download_button")) == 2
+        assert len(at.get("download_button")) == 4
     widget(at.selectbox, "Dataset").select("All").run()
     before = at.session_state["case_selector"]
     widget(at.button, "Next case").click().run()
@@ -147,8 +157,8 @@ def test_streamlit_workflow(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, fix
         widget(at.radio, "Investigation panel").set_value("Report").run()
         cases = list(widget(at.selectbox, "Case").options)
         assert len(cases) == 18
-        for case in cases:
-            widget(at.selectbox, "Case").select(case).run()
+        for index, _case in enumerate(cases):
+            widget(at.selectbox, "Case").select_index(index).run()
             assert not at.exception
             assert "REPORT UNAVAILABLE" in visible_text(at)
             assert "N/A — NO REPORT" in visible_text(at)

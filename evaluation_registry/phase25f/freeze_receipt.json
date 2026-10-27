@@ -1,0 +1,660 @@
+{
+  "assessment_classification": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE",
+  "authorization": {
+    "present_at_freeze": false,
+    "required": true,
+    "test_partition_opened_by_phase25f": false
+  },
+  "dataset": {
+    "prepared_artifact": {
+      "bytes": 49690491,
+      "path": "data/prepared/elliptic/transaction_view.npz",
+      "sha256": "7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1"
+    },
+    "prepared_manifest": {
+      "bytes": 11357,
+      "path": "data/prepared/elliptic/manifest.json",
+      "sha256": "1928893038ea2cdcbdf762ae5733b40564671235049c2a7ea1bf599772682e3d"
+    },
+    "raw_source_sha256": {
+      "elliptic_txs_classes.csv": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+      "elliptic_txs_edgelist.csv": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+      "elliptic_txs_features.csv": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+    }
+  },
+  "evaluation_code": {
+    "files": [
+      {
+        "bytes": 27611,
+        "path": "src/cetra_aml/evaluation/phase25f.py",
+        "sha256": "66f72216f5629d52b4aad09312f6951f1a56726b8837bf38190c39cb06202bfd"
+      },
+      {
+        "bytes": 751,
+        "path": "scripts/run_phase25f_final_evaluation.py",
+        "sha256": "4d32cb1986a0ceec7baa158513072ae34ef33dd3621360a21541772ac7a8cfae"
+      },
+      {
+        "bytes": 662,
+        "path": "scripts/freeze_phase25f.py",
+        "sha256": "bb13c257bf1afe98e1b0d26e17be11def139eb533df30ed5869d31512100d78c"
+      }
+    ],
+    "git_revision": "fb018bb6b441985be71555c69267c7eedba48b61"
+  },
+  "frozen_at_utc": "2026-10-25T08:58:15.306732+00:00",
+  "historical_test_exposure": true,
+  "phase": "PHASE_25F",
+  "protocol": {
+    "bytes": 8489,
+    "path": "configs/models/phase25f/final_evaluation_protocol.yaml",
+    "sha256": "65ed5734bba747d118b640344b00f3ad4c08d2213744bd6e50f34b42d8e44d70"
+  },
+  "protocol_id": "phase25f_elliptic_frozen_retrospective_v1",
+  "schema_version": "1.0.0",
+  "selected_models": [
+    {
+      "architecture": "feature_mlp",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/best_checkpoint.pt",
+        "sha256": "c5b327efda5caa41d7202af9136d2d5b407b8f9282921543795e5f7a267f4f57"
+      },
+      "configuration_fingerprint": "0a0e9504256c854f74fa83d19e9889475c1d941134c6a0366b6286710540b6a0",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z",
+      "model_key": "feature_mlp_none",
+      "seed": 13,
+      "source_record": {
+        "bytes": 16528,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+        "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+      },
+      "threshold": 0.9833272099494934,
+      "topology": "none"
+    },
+    {
+      "architecture": "feature_mlp",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/best_checkpoint.pt",
+        "sha256": "c35eb764578d96e9d3c59f0e46b907f5f98e5067e25fd9c7a1db2bd51c665e4d"
+      },
+      "configuration_fingerprint": "cc5a7be12062a33543d04c063fc422c2e05a888d71b164bb4cd3965aa9e6c6ab",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z",
+      "model_key": "feature_mlp_none",
+      "seed": 29,
+      "source_record": {
+        "bytes": 16530,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+        "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+      },
+      "threshold": 0.9724463224411011,
+      "topology": "none"
+    },
+    {
+      "architecture": "feature_mlp",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/best_checkpoint.pt",
+        "sha256": "f8923df97a16dc4fddd9435ea357d66be817bbbabb203d0dd18b0917b4141e3e"
+      },
+      "configuration_fingerprint": "981c09949f4042afbeb967b8f9e8b893353160ea927b980fed6201ba5b7b21a3",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z",
+      "model_key": "feature_mlp_none",
+      "seed": 42,
+      "source_record": {
+        "bytes": 16455,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+        "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+      },
+      "threshold": 0.9898868203163147,
+      "topology": "none"
+    },
+    {
+      "architecture": "feature_mlp",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/best_checkpoint.pt",
+        "sha256": "70be64afe0a2e0ce7763ef3da8b8ffcfbdc9a67ab947a19205930e36c4877d10"
+      },
+      "configuration_fingerprint": "034b088de5d98d2b9026b76c8da7fa9a7cefe9c88c7cf043d3b4a8d5e2901010",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z",
+      "model_key": "feature_mlp_none",
+      "seed": 71,
+      "source_record": {
+        "bytes": 16506,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+        "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+      },
+      "threshold": 0.9698963165283203,
+      "topology": "none"
+    },
+    {
+      "architecture": "feature_mlp",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/best_checkpoint.pt",
+        "sha256": "88ece39dbeff768caf791802ebbad81c1df8f73d7c52cd07628680e4094e18eb"
+      },
+      "configuration_fingerprint": "ce425090a602ce91903f0db674d58a21679a6e29b92c51ee71f3b8d58c23108e",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z",
+      "model_key": "feature_mlp_none",
+      "seed": 101,
+      "source_record": {
+        "bytes": 16537,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+        "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+      },
+      "threshold": 0.9776687622070312,
+      "topology": "none"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/best_checkpoint.pt",
+        "sha256": "5614f6e39f3536a059dc08200c6809a1a5191ef9426b7dd5b68ab43a09f0dc7c"
+      },
+      "configuration_fingerprint": "1fbab0ff7b5eb13c360bc48613467189551dc60dfee2178a62d99bed406621d7",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z",
+      "model_key": "gcn_no_edge",
+      "seed": 13,
+      "source_record": {
+        "bytes": 16188,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z.json",
+        "sha256": "3f6aedfe377e07bb697617ca508e73abee2325e51b27d2bfe1b61cb61b0f4dba"
+      },
+      "threshold": 0.984452486038208,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/best_checkpoint.pt",
+        "sha256": "1d68f10a06becd6c751b55618d4f461f963e412f5e228cec969898753a4aaf3e"
+      },
+      "configuration_fingerprint": "cfa964cbcae3a5301cb02c6bb38faec8799daf25885683bdeebdb6037484b820",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z",
+      "model_key": "gcn_no_edge",
+      "seed": 29,
+      "source_record": {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z.json",
+        "sha256": "f938d56ca567d740c409096ac05e61feecfff5e8e3cb5282bf7c13f0b2c25068"
+      },
+      "threshold": 0.9774048924446106,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/best_checkpoint.pt",
+        "sha256": "6bab3386c203c997a49c8557d90b2f9badd04aaa0745cfb8cd216b828da7b53f"
+      },
+      "configuration_fingerprint": "edac805b0bfabc2018454709f380ab8cd1716b9584d59242586ef9bde4c8a97f",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z",
+      "model_key": "gcn_no_edge",
+      "seed": 42,
+      "source_record": {
+        "bytes": 16134,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z.json",
+        "sha256": "bbb34199370ced0d34f09842d9725b315fe6709d9cc75a8511b11ad62cc99036"
+      },
+      "threshold": 0.9898245930671692,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/best_checkpoint.pt",
+        "sha256": "910f7989cb1cf2e9b3bdff0495374dc5b08d3652e050c540314dedacb186a581"
+      },
+      "configuration_fingerprint": "6b7adc049498080e4088fb475061a7912d655abad75f4eaefd3470eac97134b8",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z",
+      "model_key": "gcn_no_edge",
+      "seed": 71,
+      "source_record": {
+        "bytes": 16179,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z.json",
+        "sha256": "4019adddae907dc90db1ad72d94f944c2b45df4a8ab7d677ddac3eba14bf5b8a"
+      },
+      "threshold": 0.9828316569328308,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/best_checkpoint.pt",
+        "sha256": "812faaab8df423e792357cebaedc134f045fbefd118a1b5e563efc8450afe345"
+      },
+      "configuration_fingerprint": "ee326b0cf777a21a095bbc70000652c306e738a51335567873ab87c09bbdf12a",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z",
+      "model_key": "gcn_no_edge",
+      "seed": 101,
+      "source_record": {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z.json",
+        "sha256": "8aab0fae7a4da3432ab361a1f64a80cd63a362ec507b92b2cc0015d15f7bbac2"
+      },
+      "threshold": 0.9794511198997498,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/best_checkpoint.pt",
+        "sha256": "611360a812e456fcbe97b6f4d3293bc2e4adbea20e4d17f22c14571ce9ce9d62"
+      },
+      "configuration_fingerprint": "f603b8cd98677972e2f35f69942225d016df23fe729565a803245d39c87b731f",
+      "experiment_id": "phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z",
+      "model_key": "gcn_real",
+      "seed": 13,
+      "source_record": {
+        "bytes": 13925,
+        "path": "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json",
+        "sha256": "8abca4104120e91376de43e6342b9def1a7cd0d3220aaacefbbf3101f1d33f58"
+      },
+      "threshold": 0.9420509934425354,
+      "topology": "real"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/best_checkpoint.pt",
+        "sha256": "588f2136626dca1b884a0e89090ac7ea534ace80af0be81076e7252765e3bf3e"
+      },
+      "configuration_fingerprint": "6129a14ddd9174bb8316ed83958e57ec8c34b31e13dfccae6f78b215356de6c3",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z",
+      "model_key": "gcn_real",
+      "seed": 29,
+      "source_record": {
+        "bytes": 16158,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z.json",
+        "sha256": "da4e6b602385d2bbe7c2798a75c5759693f156ccd42b68f0306eee3634be6e26"
+      },
+      "threshold": 0.9405449032783508,
+      "topology": "real"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/best_checkpoint.pt",
+        "sha256": "0f4dd857a756f1e998bd9ecad98f4c0d0fa66d370a222f01179eb22225c1ad77"
+      },
+      "configuration_fingerprint": "23de8c444c338def12c83675f581b7dc665d6413cd125d0aaa6990d71a3b1658",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z",
+      "model_key": "gcn_real",
+      "seed": 42,
+      "source_record": {
+        "bytes": 16111,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z.json",
+        "sha256": "31798a9881573c14a3e38b8d6df56a4034df34a4ec47b0c2f53796b45fe5cab9"
+      },
+      "threshold": 0.934960663318634,
+      "topology": "real"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/best_checkpoint.pt",
+        "sha256": "3d5fa36a441bfe76d152e839a8ab13786b9b71bd289c00aabc668842386f8680"
+      },
+      "configuration_fingerprint": "a3c6a51ba6da97e5f5c4cd1d0564d54e7d30c840d152a0536727d867f0955a8e",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z",
+      "model_key": "gcn_real",
+      "seed": 71,
+      "source_record": {
+        "bytes": 16127,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z.json",
+        "sha256": "42a46fb8c847d4bbbacdb17dcaa4fb82a3e12a9fc44cd8fa79d5cf32977f38a8"
+      },
+      "threshold": 0.9632658362388611,
+      "topology": "real"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/best_checkpoint.pt",
+        "sha256": "b16167f97417c6b9177ff8fd807477b60733d89672273eafdbb51a8eadd7d356"
+      },
+      "configuration_fingerprint": "279cffb41fc1e03fa5454132db5df9317a285dfd75299af156209b44f178aba0",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z",
+      "model_key": "gcn_real",
+      "seed": 101,
+      "source_record": {
+        "bytes": 16123,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z.json",
+        "sha256": "9700be836a51024ec73abf251fbe662f1e59cd07cb82f5ea72794743bf460032"
+      },
+      "threshold": 0.9532586932182312,
+      "topology": "real"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/best_checkpoint.pt",
+        "sha256": "0aa6a609d75b27eb984c288d08e5195501e4fceba91fbd78d3787d39d9150bde"
+      },
+      "configuration_fingerprint": "d30a26479ef51ca9dae7fefba00d230fe26a1c2868c879f5a0a4581347625c17",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z",
+      "model_key": "gcn_shuffled",
+      "seed": 13,
+      "source_record": {
+        "bytes": 16240,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z.json",
+        "sha256": "3b6abf8430db06450f8364a4953cca22d8bcd0553c0ec2fc063afa205b6cd0f0"
+      },
+      "threshold": 0.8522520065307617,
+      "topology": "shuffled"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/best_checkpoint.pt",
+        "sha256": "47e9d053206e97c62f4428f7b34f1f76b1b2842e3c2b3e9dcc8e0fe09bc2e5a7"
+      },
+      "configuration_fingerprint": "e2e91951dffc58a856510f8795c479cc2dedfdeb918b443390ae276b6024baa5",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z",
+      "model_key": "gcn_shuffled",
+      "seed": 29,
+      "source_record": {
+        "bytes": 16212,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z.json",
+        "sha256": "4f826580458a4dcaa5559d0b2dbe3d313010c8efc40f9598c6162e67a99db584"
+      },
+      "threshold": 0.8510295152664185,
+      "topology": "shuffled"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/best_checkpoint.pt",
+        "sha256": "2175be1674d8d2397e4a7b6f4f7fc79812af6789c7aeda09fe9947e7b3e1c55f"
+      },
+      "configuration_fingerprint": "1ea573dfa1c195c9d942834a70e222fb1d434ce1329e23208ce2d576143e157e",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z",
+      "model_key": "gcn_shuffled",
+      "seed": 42,
+      "source_record": {
+        "bytes": 16239,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z.json",
+        "sha256": "7285cc71cd9c018262483b735799456795be1fada1430772c39c53258e393ad8"
+      },
+      "threshold": 0.8506740927696228,
+      "topology": "shuffled"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/best_checkpoint.pt",
+        "sha256": "b244636f513bb351ea63763b15e2316d6217a09a697a4347161d081af90a242b"
+      },
+      "configuration_fingerprint": "f5968062939a51984b5504b5b72f9729edf9feaa23b427368b5466d9a4738344",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z",
+      "model_key": "gcn_shuffled",
+      "seed": 71,
+      "source_record": {
+        "bytes": 16226,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z.json",
+        "sha256": "cbd5414dd873f460251197a2ebe27fc1c4d94ed80a31e9821acd07ab6bce3979"
+      },
+      "threshold": 0.8631349802017212,
+      "topology": "shuffled"
+    },
+    {
+      "architecture": "gcn",
+      "checkpoint": {
+        "bytes": 46597,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/best_checkpoint.pt",
+        "sha256": "138571078656e7a5e219ab72465c4cb0abe14f1161c91bc6001ba7be065d3ceb"
+      },
+      "configuration_fingerprint": "efade65f66c01085ca9b856e32c30349e7d82b9083c7d4652a3bb47922ef0df3",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z",
+      "model_key": "gcn_shuffled",
+      "seed": 101,
+      "source_record": {
+        "bytes": 16232,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z.json",
+        "sha256": "930fd23e1b7661459ee1c4665b4fe1ac15f0e8ca7b6e82561b2f28a05af016df"
+      },
+      "threshold": 0.8651730418205261,
+      "topology": "shuffled"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/best_checkpoint.pt",
+        "sha256": "b5814a61799d3579f68d86a9f1e7c29758c444e647b3bb540eb3fa95552fdf43"
+      },
+      "configuration_fingerprint": "e92bfc3221c4625feedb4ae31daceb6b213d0a5d0535225cab6d200b8acda9ee",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z",
+      "model_key": "graphsage_no_edge",
+      "seed": 13,
+      "source_record": {
+        "bytes": 17743,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+        "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+      },
+      "threshold": 0.9840546250343323,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/best_checkpoint.pt",
+        "sha256": "8f72d534543bfd47c8916322b3b59f497fab9c3234407e06663dc2ac8f066b4c"
+      },
+      "configuration_fingerprint": "a12ddfc1709ffdf5fbf90d71059a7cfded05c0781733b495ec7984ec49d4b84c",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z",
+      "model_key": "graphsage_no_edge",
+      "seed": 29,
+      "source_record": {
+        "bytes": 17746,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+        "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+      },
+      "threshold": 0.9790942072868347,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/best_checkpoint.pt",
+        "sha256": "357272e98d787b30e62b1e7e06f7ea576556c8d6bf9bf28d6488c929d78620ee"
+      },
+      "configuration_fingerprint": "a36b112ac01da1bcfc422d07eee059fcb72354469de1475effba09b508ffcc28",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z",
+      "model_key": "graphsage_no_edge",
+      "seed": 42,
+      "source_record": {
+        "bytes": 17712,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+        "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+      },
+      "threshold": 0.9756985306739807,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/best_checkpoint.pt",
+        "sha256": "32a67d34182851ffa5a77e5648878bfe98c12ac5915c84e0981dfc8c3f699cc0"
+      },
+      "configuration_fingerprint": "3e134530f670ccb69f04ff4b163de15ee356014c293fba2e6fa04e579c577085",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z",
+      "model_key": "graphsage_no_edge",
+      "seed": 71,
+      "source_record": {
+        "bytes": 17758,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+        "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+      },
+      "threshold": 0.9839497208595276,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/best_checkpoint.pt",
+        "sha256": "2860682bbeca53278f42c48497b5895d540189dd315516694a77a0b447d3a99a"
+      },
+      "configuration_fingerprint": "f342bfa014c11138560763686e6c07b48f0fdb4953b7bc18353b8450a822ddd4",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z",
+      "model_key": "graphsage_no_edge",
+      "seed": 101,
+      "source_record": {
+        "bytes": 17717,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+        "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+      },
+      "threshold": 0.9686384201049805,
+      "topology": "no_edge"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/best_checkpoint.pt",
+        "sha256": "abeb64c673baed33fc46f74a902952fcc47a39cc16cce7f8ab7990ed48bcb98e"
+      },
+      "configuration_fingerprint": "97031013bb86d96640410c6e474de10e50a9807f7bb1111fb680f47c9b925efe",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z",
+      "model_key": "graphsage_real",
+      "seed": 13,
+      "source_record": {
+        "bytes": 17673,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+        "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+      },
+      "threshold": 0.9754621982574463,
+      "topology": "real"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/best_checkpoint.pt",
+        "sha256": "af8b55f9462ec885aa3c3ad3748d087acb50a857a1a7b7e567d08b12cccb9230"
+      },
+      "configuration_fingerprint": "13762fbe7e94a36e0153657bac3204263d61cb9c6d3731f0e2e0d57e9d9ca8d4",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z",
+      "model_key": "graphsage_real",
+      "seed": 29,
+      "source_record": {
+        "bytes": 17665,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+        "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+      },
+      "threshold": 0.9378421902656555,
+      "topology": "real"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/best_checkpoint.pt",
+        "sha256": "3982c94a4bdfa92c4f4388c781a7a36390d3e3013fc67138366b22b82ab25c38"
+      },
+      "configuration_fingerprint": "0752d12e8dfd2481e3be67c06cf5a1274ce0db37dd4c309ae4f2aba5b1bf2c56",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z",
+      "model_key": "graphsage_real",
+      "seed": 42,
+      "source_record": {
+        "bytes": 17662,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+        "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+      },
+      "threshold": 0.9778377413749695,
+      "topology": "real"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/best_checkpoint.pt",
+        "sha256": "f65148b6ef7927c5dba3536ae7e54a4fb26c1608d64cf28164d65a69a88eb14c"
+      },
+      "configuration_fingerprint": "c0a4ec46cd969ef3de479eb09c35578232a895a2b63b3002ec3d8a21113893ff",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z",
+      "model_key": "graphsage_real",
+      "seed": 71,
+      "source_record": {
+        "bytes": 17651,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+        "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+      },
+      "threshold": 0.9798377156257629,
+      "topology": "real"
+    },
+    {
+      "architecture": "graphsage",
+      "checkpoint": {
+        "bytes": 87503,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+        "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+      },
+      "configuration_fingerprint": "e562beb619c939ea5ae38c31826dce62d1729825761222d2644702264aa790cb",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+      "model_key": "graphsage_real",
+      "seed": 101,
+      "source_record": {
+        "bytes": 17660,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+        "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+      },
+      "threshold": 0.961391270160675,
+      "topology": "real"
+    },
+    {
+      "architecture": "histogram_gradient_boosting",
+      "checkpoint": {
+        "bytes": 447289,
+        "path": "artifacts/mda_b/mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99.pkl",
+        "sha256": "81ac086a4dca7aad69397f4d0d9791dde66dd247766919c088488c46880ea8f2"
+      },
+      "configuration_fingerprint": "4a49d2ca996916f5cea583c9eef952f3372b39ad4c7757cfdf874c6d2cd648f2",
+      "experiment_id": "mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969",
+      "model_key": "histogram_gradient_boosting_none",
+      "seed": null,
+      "source_record": {
+        "bytes": 20967,
+        "path": "evaluation_registry/mda_b_frozen_configs.yaml",
+        "sha256": "b858e8ed3ef31fa845756e2395d37c7ae336e18027592000eea10b7d3c3319f6"
+      },
+      "threshold": 0.5,
+      "topology": "none"
+    }
+  ],
+  "split": {
+    "fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+    "indices": {
+      "bytes": 72406,
+      "path": "data_registry/split_indices/elliptic/elliptic_temporal_v1.indices.npz",
+      "sha256": "716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3"
+    },
+    "manifest": {
+      "bytes": 1378,
+      "path": "data_registry/split_indices/elliptic/elliptic_temporal_v1.json",
+      "sha256": "6850401b432d2fdb975808910f5f0e693e51c466581a2d5ea602766dd3bbffc2"
+    }
+  },
+  "status": "FROZEN_AWAITING_PROJECT_OWNER_AUTHORIZATION"
+}

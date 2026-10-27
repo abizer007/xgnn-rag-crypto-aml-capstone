@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25f_freeze_receipt.schema.json",
+  "title": "Phase 25F frozen retrospective assessment receipt",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "protocol_id",
+    "assessment_classification",
+    "status",
+    "frozen_at_utc",
+    "protocol",
+    "dataset",
+    "split",
+    "evaluation_code",
+    "selected_models",
+    "historical_test_exposure",
+    "authorization"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25F"},
+    "protocol_id": {"const": "phase25f_elliptic_frozen_retrospective_v1"},
+    "assessment_classification": {"const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"},
+    "status": {"const": "FROZEN_AWAITING_PROJECT_OWNER_AUTHORIZATION"},
+    "frozen_at_utc": {"type": "string", "format": "date-time"},
+    "protocol": {"$ref": "#/$defs/fileFingerprint"},
+    "dataset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prepared_manifest", "prepared_artifact", "raw_source_sha256"],
+      "properties": {
+        "prepared_manifest": {"$ref": "#/$defs/fileFingerprint"},
+        "prepared_artifact": {"$ref": "#/$defs/fileFingerprint"},
+        "raw_source_sha256": {"type": "object", "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}
+      }
+    },
+    "split": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["manifest", "indices", "fingerprint"],
+      "properties": {
+        "manifest": {"$ref": "#/$defs/fileFingerprint"},
+        "indices": {"$ref": "#/$defs/fileFingerprint"},
+        "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      }
+    },
+    "evaluation_code": {
+      "type": "object",
+      "required": ["git_revision", "files"],
+      "properties": {
+        "git_revision": {"type": "string", "minLength": 1},
+        "files": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/fileFingerprint"}}
+      }
+    },
+    "selected_models": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "required": ["model_key", "experiment_id", "architecture", "topology", "seed", "configuration_fingerprint", "checkpoint", "threshold"],
+        "properties": {
+          "model_key": {"type": "string"},
+          "experiment_id": {"type": "string"},
+          "architecture": {"type": "string"},
+          "topology": {"type": "string"},
+          "seed": {"type": ["integer", "null"]},
+          "configuration_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "checkpoint": {"$ref": "#/$defs/fileFingerprint"},
+          "threshold": {"type": "number", "minimum": 0, "maximum": 1},
+          "source_record": {"$ref": "#/$defs/fileFingerprint"}
+        }
+      }
+    },
+    "historical_test_exposure": {"const": true},
+    "authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["required", "present_at_freeze", "test_partition_opened_by_phase25f"],
+      "properties": {
+        "required": {"const": true},
+        "present_at_freeze": {"const": false},
+        "test_partition_opened_by_phase25f": {"const": false}
+      }
+    }
+  },
+  "$defs": {
+    "fileFingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

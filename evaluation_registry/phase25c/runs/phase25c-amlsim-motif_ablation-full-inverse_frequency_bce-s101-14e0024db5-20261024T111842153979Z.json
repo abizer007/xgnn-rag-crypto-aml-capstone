@@ -1,0 +1,704 @@
+{
+  "artifacts": {
+    "checkpoint": {
+      "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/best_checkpoint.pt",
+      "sha256": "d0a0fa0d9ec49ad09c574170f6f45f26a4a13770ba375e4d383c375315198f07"
+    },
+    "gpu_samples": {
+      "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/gpu_samples.json",
+      "sha256": "cbf17b6bd71df705d9e48bf4d40af4af0bbd6f5c1e1e420e2c6439bbbe3a07a8"
+    },
+    "learning_curve": {
+      "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/learning_curve.json",
+      "sha256": "274f0783b391be3750b6a22ba7779de343d56de8840940ca6466ece991b29cd3"
+    },
+    "validation_predictions": {
+      "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/validation_predictions.npz",
+      "sha256": "ce61bdf66394cd8fef90e55ddf1ef0e4f5b478bee2d878b77c4660d39b9b4ae6"
+    },
+    "validation_subgraph_predictions": {
+      "path": "artifacts/phase25c/phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z/validation_subgraph_predictions.npz",
+      "sha256": "76fe552b566ed6c1a233315b5e26cc0094f3ccd23f660cccd3899b587c5cb190"
+    }
+  },
+  "configuration_fingerprint": "14e0024db5e2300298ab08fde8e5c7fd16899f1ba90b5ccf383c592816020c3a",
+  "dataset": {
+    "build_seconds": 50.76082339999266,
+    "cache_key": "43dc856acc151d83c02d12a2ef4db9e3e5c66d82772eec84e48f91522fd3168d",
+    "cache_path": "artifacts/phase25c/cache/native_development_43dc856acc151d83.pt",
+    "context_policy": "causal_motif_subgraph_relation_context_without_future_events",
+    "dataset_id": "amlsim",
+    "history_policy": "predict_before_update_bounded_last_k_account_events",
+    "history_size": 4,
+    "locked_test_count_excluded": 200118,
+    "prepared_checksum": "fc4e10b21b2e6efab65777e7c4b5db1f9c4573dc08805f78ab58c805124193d6",
+    "split_artifact_checksum": "7974909b4a5ae3b65764f705930a7f993694e6c55befe3dc9f4c49e5689b4246",
+    "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+    "split_id": "amlsim_temporal_v1",
+    "subgraph_audit": {
+      "excluded_locked_test_record_count": 139,
+      "fingerprint": "d4f5b81b42c7116fc4337a947cb5b6d92e1bdb2488e085b189ecf7b5896ee20c",
+      "matched_negative_construction": {
+        "account_count_match": "minimum_absolute_difference_over_96_candidates",
+        "algorithm": "bounded_deterministic_temporal_window_lexicographic_size_match",
+        "edge_count_match": "exact",
+        "native_step_span_match": "secondary_minimum_absolute_difference",
+        "negative_edge_reuse_allowed": false,
+        "prediction_used": false,
+        "source_alert_transactions_allowed": false,
+        "test_labels_used": false
+      },
+      "source_manifest_sha256": "ddabe37383d32f94141d863224df37430c99bdb6f796a5c575f76c45339331c8",
+      "source_semantics": {
+        "legal_conduct_claimed": false,
+        "negative": "MATCHED_NON_ALERT_SUBGRAPH",
+        "positive": "SOURCE_ALERT_SUBGRAPH"
+      },
+      "split_id": "amlsim_phase25c_temporal_subgraphs_v1",
+      "train_record_count": 521,
+      "train_validation_transaction_overlap": 0,
+      "training_cutoff_inclusive": 139,
+      "validation_end_inclusive": 169,
+      "validation_record_count": 122,
+      "validation_start_inclusive": 140
+    },
+    "subgraph_records_fingerprint": "d6c7b117d88dea52c7fa06df6bfe8d3a7e3fddef03f074369152cd296ee4f5ae",
+    "test_transaction_features_tensorized": false,
+    "test_transaction_labels_indexed": false,
+    "train_count": 923579,
+    "validation_count": 199537
+  },
+  "experiment_id": "phase25c-amlsim-motif_ablation-full-inverse_frequency_bce-s101-14e0024db5-20261024T111842153979Z",
+  "experiment_kind": "native_motif",
+  "git_revision": "fb018bb6b441985be71555c69267c7eedba48b61-dirty",
+  "gpu": {
+    "monitor": {
+      "errors": [],
+      "memory_used_mib": {
+        "maximum": 2991.0,
+        "mean": 2991.0,
+        "median": 2991.0,
+        "p95": 2991.0
+      },
+      "power_watts": {
+        "maximum": 61.17,
+        "mean": 36.9761257189811,
+        "median": 32.4,
+        "p95": 55.04
+      },
+      "sample_count": 2434,
+      "status": "MEASURED_DEVICE_WIDE",
+      "temperature_celsius": {
+        "maximum": 62.0,
+        "mean": 57.146261298274446,
+        "median": 57.0,
+        "p95": 62.0
+      },
+      "utilization_percent": {
+        "maximum": 100.0,
+        "mean": 48.84264585045193,
+        "median": 31.0,
+        "p95": 92.0
+      }
+    },
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "peak_allocated_mib": 1513.594,
+    "peak_reserved_mib": 2300.0,
+    "requested": "cuda",
+    "resolved": "cuda:0",
+    "torch_cuda_runtime": "12.8",
+    "torch_version": "2.8.0+cu128"
+  },
+  "metrics": {
+    "score_distribution": {
+      "negative": {
+        "count": 199259.0,
+        "mean": 0.010394304442426136,
+        "median": 1.3879386528969917e-08,
+        "p05": 3.0991196275920174e-09,
+        "p95": 1.1548579186637597e-05,
+        "sd": 0.0927304674011202
+      },
+      "positive": {
+        "count": 278.0,
+        "mean": 0.9142372264572083,
+        "median": 0.9984660744667053,
+        "p05": 0.05128405634313822,
+        "p95": 0.9999011039733887,
+        "sd": 0.24698712481526727
+      }
+    },
+    "validation_subgraph": {
+      "alert_budgets": [
+        {
+          "effective_budget": 25,
+          "population_fraction": 0.20491803278688525,
+          "precision": 1.0,
+          "recall": 0.423728813559322,
+          "requested_budget": 25,
+          "true_positives": 25
+        },
+        {
+          "effective_budget": 100,
+          "population_fraction": 0.819672131147541,
+          "precision": 0.59,
+          "recall": 1.0,
+          "requested_budget": 100,
+          "true_positives": 59
+        },
+        {
+          "effective_budget": 122,
+          "population_fraction": 1.0,
+          "precision": 0.48360655737704916,
+          "recall": 1.0,
+          "requested_budget": 122,
+          "true_positives": 59
+        }
+      ],
+      "average_precision": 1.0,
+      "calibration": {
+        "bins": [
+          {
+            "bin": 0,
+            "confidence": 0.03178918000961107,
+            "count": 63,
+            "prevalence": 0.0
+          },
+          {
+            "bin": 1,
+            "confidence": 0.1878606379032135,
+            "count": 1,
+            "prevalence": 1.0
+          },
+          {
+            "bin": 2,
+            "confidence": null,
+            "count": 0,
+            "prevalence": null
+          },
+          {
+            "bin": 3,
+            "confidence": 0.36992254853248596,
+            "count": 1,
+            "prevalence": 1.0
+          },
+          {
+            "bin": 4,
+            "confidence": null,
+            "count": 0,
+            "prevalence": null
+          },
+          {
+            "bin": 5,
+            "confidence": null,
+            "count": 0,
+            "prevalence": null
+          },
+          {
+            "bin": 6,
+            "confidence": 0.6673157016436259,
+            "count": 3,
+            "prevalence": 1.0
+          },
+          {
+            "bin": 7,
+            "confidence": null,
+            "count": 0,
+            "prevalence": null
+          },
+          {
+            "bin": 8,
+            "confidence": 0.8577127854029337,
+            "count": 3,
+            "prevalence": 1.0
+          },
+          {
+            "bin": 9,
+            "confidence": 0.9617076095412759,
+            "count": 51,
+            "prevalence": 1.0
+          }
+        ],
+        "brier": 0.01320851745042805,
+        "calibration_status": "UNCALIBRATED_DIAGNOSTIC",
+        "ece": 0.0559242754625004
+      },
+      "confusion_matrix": {
+        "false_negative": 0,
+        "false_positive": 0,
+        "true_negative": 63,
+        "true_positive": 59
+      },
+      "decision_metrics": {
+        "historical_fixed_0_5": {
+          "confusion_matrix": {
+            "false_negative": 2,
+            "false_positive": 0,
+            "true_negative": 63,
+            "true_positive": 57
+          },
+          "f1": 0.9827586206896551,
+          "f2": 0.9726962457337884,
+          "precision": 1.0,
+          "predicted_positive_count": 57,
+          "recall": 0.9661016949152542,
+          "threshold": 0.5
+        },
+        "validation_selected_f1": {
+          "confusion_matrix": {
+            "false_negative": 0,
+            "false_positive": 0,
+            "true_negative": 63,
+            "true_positive": 59
+          },
+          "f1": 1.0,
+          "f2": 1.0,
+          "precision": 1.0,
+          "predicted_positive_count": 59,
+          "recall": 1.0,
+          "threshold": 0.1878606379032135
+        }
+      },
+      "f1": 1.0,
+      "f2": 1.0,
+      "precision": 1.0,
+      "predicted_positive_count": 59,
+      "primary_metric": "average_precision",
+      "recall": 1.0,
+      "roc_auc": 1.0,
+      "support": {
+        "negative": 63,
+        "positive": 59
+      },
+      "threshold": 0.1878606379032135,
+      "threshold_policy": "validation_f1_maximum"
+    },
+    "validation_transaction": {
+      "alert_budgets": [
+        {
+          "effective_budget": 25,
+          "population_fraction": 0.00012529004645754922,
+          "precision": 1.0,
+          "recall": 0.08992805755395683,
+          "requested_budget": 25,
+          "true_positives": 25
+        },
+        {
+          "effective_budget": 100,
+          "population_fraction": 0.0005011601858301969,
+          "precision": 0.93,
+          "recall": 0.3345323741007194,
+          "requested_budget": 100,
+          "true_positives": 93
+        },
+        {
+          "effective_budget": 500,
+          "population_fraction": 0.0025058009291509843,
+          "precision": 0.396,
+          "recall": 0.7122302158273381,
+          "requested_budget": 500,
+          "true_positives": 198
+        }
+      ],
+      "average_precision": 0.6417031925562164,
+      "calibration": {
+        "bins": [
+          {
+            "bin": 0,
+            "confidence": 0.0001331011155432271,
+            "count": 196572,
+            "prevalence": 8.139511222351098e-05
+          },
+          {
+            "bin": 1,
+            "confidence": 0.1425531437859855,
+            "count": 179,
+            "prevalence": 0.0111731843575419
+          },
+          {
+            "bin": 2,
+            "confidence": 0.24614360703612273,
+            "count": 106,
+            "prevalence": 0.009433962264150943
+          },
+          {
+            "bin": 3,
+            "confidence": 0.34571882330098197,
+            "count": 103,
+            "prevalence": 0.019417475728155338
+          },
+          {
+            "bin": 4,
+            "confidence": 0.4540304424836464,
+            "count": 97,
+            "prevalence": 0.0
+          },
+          {
+            "bin": 5,
+            "confidence": 0.5518049955368042,
+            "count": 150,
+            "prevalence": 0.0
+          },
+          {
+            "bin": 6,
+            "confidence": 0.6530204366606015,
+            "count": 208,
+            "prevalence": 0.009615384615384616
+          },
+          {
+            "bin": 7,
+            "confidence": 0.7552333066337987,
+            "count": 285,
+            "prevalence": 0.010526315789473684
+          },
+          {
+            "bin": 8,
+            "confidence": 0.8534737429939784,
+            "count": 416,
+            "prevalence": 0.014423076923076924
+          },
+          {
+            "bin": 9,
+            "confidence": 0.9704496192311335,
+            "count": 1421,
+            "prevalence": 0.17311752287121746
+          }
+        ],
+        "brier": 0.008790088310030591,
+        "calibration_status": "UNCALIBRATED_DIAGNOSTIC",
+        "ece": 0.010260335967006082
+      },
+      "confusion_matrix": {
+        "false_negative": 130,
+        "false_positive": 61,
+        "true_negative": 199198,
+        "true_positive": 148
+      },
+      "decision_metrics": {
+        "historical_fixed_0_5": {
+          "confusion_matrix": {
+            "false_negative": 21,
+            "false_positive": 2223,
+            "true_negative": 197036,
+            "true_positive": 257
+          },
+          "f1": 0.18636693255982595,
+          "f2": 0.357739420935412,
+          "precision": 0.10362903225806451,
+          "predicted_positive_count": 2480,
+          "recall": 0.9244604316546763,
+          "threshold": 0.5
+        },
+        "validation_selected_f1": {
+          "confusion_matrix": {
+            "false_negative": 130,
+            "false_positive": 61,
+            "true_negative": 199198,
+            "true_positive": 148
+          },
+          "f1": 0.6078028747433265,
+          "f2": 0.5601816805450416,
+          "precision": 0.7081339712918661,
+          "predicted_positive_count": 209,
+          "recall": 0.5323741007194245,
+          "threshold": 0.9981406927108765
+        }
+      },
+      "f1": 0.6078028747433265,
+      "f2": 0.5601816805450416,
+      "precision": 0.7081339712918661,
+      "predicted_positive_count": 209,
+      "primary_metric": "average_precision",
+      "recall": 0.5323741007194245,
+      "roc_auc": 0.9955566127899552,
+      "support": {
+        "negative": 199259,
+        "positive": 278
+      },
+      "threshold": 0.9981406927108765,
+      "threshold_policy": "validation_f1_maximum"
+    },
+    "validation_typology": {
+      "macro_f1": 0.7937062937062938,
+      "status": "CLOSED_SET_SOURCE_VERIFIED",
+      "support": {
+        "0": 31,
+        "1": 28
+      },
+      "unsupported_examples_excluded": 63
+    }
+  },
+  "model": {
+    "configuration": {
+      "active_channels": [
+        "temporal",
+        "subgraph",
+        "motif",
+        "relation"
+      ],
+      "attention_heads": 1,
+      "camouflage_probability": 0.15,
+      "dropout": 0.2,
+      "fusion_dim": 16,
+      "gradient_clip": 1.0,
+      "head_hidden_dim": 16,
+      "hidden_dim": 16,
+      "history_signal_dim": 4,
+      "history_size": 4,
+      "lambda_camouflage": 0.2,
+      "lambda_cross_scale": 0.1,
+      "lambda_subgraph": 0.5,
+      "lambda_typology": 0.2,
+      "layers": 1,
+      "learning_rate": 0.001,
+      "model_name": "cetra_motif",
+      "pooling": "motif_role_gated",
+      "time_encoding_dim": 4,
+      "typology_classes": 2,
+      "typology_enabled": true,
+      "wavelet_level": 1,
+      "weight_decay": 0.0001
+    },
+    "initialization_fingerprint": "bc4cc0fb36fa103deca476d13876dda863f9d07482fb094f2c9701358205a3f4",
+    "metadata": {
+      "active_channels": [
+        "temporal",
+        "subgraph",
+        "motif",
+        "relation"
+      ],
+      "fusion_dimension": 16,
+      "hidden_dimension": 16,
+      "model_name": "cetra_motif",
+      "motif_role_dimension": 10,
+      "parameter_count": 6826,
+      "pooling": "motif_role_gated",
+      "relation_parameter_count": 544,
+      "relation_types": [
+        "account__sends__transaction_event",
+        "transaction_event__received_by__account"
+      ],
+      "shared_encoder_parameter_count": 6214,
+      "subgraph_head_parameter_count": 289,
+      "temporal_parameter_count": 2961,
+      "transaction_head_parameter_count": 289,
+      "typology_classes": [
+        "cycle",
+        "fan_in"
+      ],
+      "typology_head_parameter_count": 34
+    },
+    "name": "cetra_motif",
+    "temporal_encoder_semantics": "causal_gru_history_encoder_not_temporal_graph_message_passing",
+    "variant": "full"
+  },
+  "phase": "PHASE_25C",
+  "provenance": {
+    "configuration": {
+      "comparison": "motif_ablation",
+      "dataset_id": "amlsim",
+      "execution": {
+        "cache_directory": "artifacts/phase25c/cache",
+        "single_gpu_queue": true
+      },
+      "loss": "inverse_frequency_bce",
+      "model": {
+        "attention_heads": 1,
+        "camouflage_probability": 0.15,
+        "dropout": 0.2,
+        "fusion_dim": 16,
+        "gradient_clip": 1.0,
+        "head_hidden_dim": 16,
+        "hidden_dim": 16,
+        "history_signal_dim": 4,
+        "history_size": 4,
+        "lambda_camouflage": 0.2,
+        "lambda_cross_scale": 0.1,
+        "lambda_subgraph": 0.5,
+        "lambda_typology": 0.2,
+        "layers": 1,
+        "learning_rate": 0.001,
+        "model_name": "cetra_motif",
+        "pooling": "motif_role_gated",
+        "time_encoding_dim": 4,
+        "typology_classes": 2,
+        "typology_enabled": true,
+        "wavelet_level": 1,
+        "weight_decay": 0.0001
+      },
+      "monitoring": {
+        "alert_budgets": [
+          25,
+          100,
+          500
+        ],
+        "calibration_bins": 10,
+        "nvidia_smi_interval_seconds": 0.2
+      },
+      "motif_ablation_loss": "inverse_frequency_bce",
+      "phase": "PHASE_25C",
+      "profile": "native_amlsim_cetra_motif_temporal_firewall_v1",
+      "rare": {
+        "alpha_negative": 0.1,
+        "alpha_positive": 0.9,
+        "effective_number_beta": 0.999999,
+        "gamma_negative": 4.0,
+        "gamma_positive": 1.0,
+        "hard_negative_fraction": 0.75,
+        "lambda_ranking": 1.0,
+        "ranking_maximum_pairs_per_batch": 256,
+        "ranking_temperature": 1.0
+      },
+      "rare_losses": [
+        "bce",
+        "inverse_frequency_bce",
+        "cetra_rare"
+      ],
+      "schema_version": "1.0.0",
+      "scientific_contract": {
+        "class_weights": "training_labels_only",
+        "source_typologies": [
+          "cycle",
+          "fan_in"
+        ],
+        "temporal_encoder": "causal_predict_before_update_gru_history_encoder_not_temporal_graph_message_passing",
+        "temporal_subgraph_training_cutoff_inclusive": 139,
+        "temporal_subgraph_validation_end_inclusive": 169,
+        "temporal_subgraph_validation_start_inclusive": 140,
+        "test_transaction_features_tensorized": false,
+        "test_transaction_labels_used": false,
+        "transaction_target": "source_defined_alert_membership_not_adjudicated_criminal_conduct",
+        "unsupported_typologies": "excluded_from_typology_metrics"
+      },
+      "seed": 101,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "selection_metric": "validation_average_precision",
+      "split_id": "amlsim_temporal_v1",
+      "subgraph_split_id": "amlsim_phase25c_temporal_subgraphs_v1",
+      "training": {
+        "allow_cpu_fallback": false,
+        "amp": false,
+        "best_checkpoint_restored": true,
+        "device": "cuda",
+        "early_stopping_patience": 20,
+        "event_batch_size": 65536,
+        "gpu_resident_development_tensors": true,
+        "gradient_clip": 1.0,
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 20,
+        "test_partition_access": "forbidden",
+        "validation_batch_size": 131072
+      },
+      "variant": "full",
+      "variants": {
+        "full": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ]
+        },
+        "temporal_only": {
+          "active_channels": [
+            "temporal"
+          ],
+          "lambda_camouflage": 0.0,
+          "lambda_cross_scale": 0.0,
+          "lambda_subgraph": 0.0,
+          "lambda_typology": 0.0
+        },
+        "without_auxiliary_losses": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif",
+            "relation"
+          ],
+          "lambda_camouflage": 0.0,
+          "lambda_cross_scale": 0.0,
+          "lambda_subgraph": 0.0,
+          "lambda_typology": 0.0
+        },
+        "without_motif": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "relation"
+          ]
+        },
+        "without_relation": {
+          "active_channels": [
+            "temporal",
+            "subgraph",
+            "motif"
+          ]
+        }
+      }
+    },
+    "elapsed_seconds": 693.182058,
+    "end_time": "2026-10-24T11:30:15.336037+00:00",
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.14",
+    "source_checksums": {
+      "cetra_motif": "6789850551093a5d6d0f8079c562624f4555c8701cb8e453ed35dac0e611b735",
+      "phase25c_trainer": "782a179b64f3924d29385fb1fad49859fceea7d7a29d267d919b30e0daa25d78",
+      "rare_event_loss": "eb2b7c8b87c398d60ac79dafe9b84cfaf495c3ecbe0d5d20b3548adb5c0fb261"
+    },
+    "start_time": "2026-10-24T11:18:42.153979+00:00"
+  },
+  "schema_version": "1.0.0",
+  "selection": {
+    "best_validation_average_precision": 0.6417031925562164,
+    "checkpoint_restore_maximum_score_delta": 0.0,
+    "test_labels_used": false,
+    "threshold": {
+      "f1": 0.6078028747433265,
+      "precision": 0.7081339712918661,
+      "recall": 0.5323741007194245,
+      "threshold": 0.9981406927108765
+    }
+  },
+  "split": {
+    "split_checksum": "7974909b4a5ae3b65764f705930a7f993694e6c55befe3dc9f4c49e5689b4246",
+    "split_fingerprint": "9a377741cc1307f09588e3d5c0e5402aff0ee4aa9034177a8c38b92f2f37afd3",
+    "split_id": "amlsim_temporal_v1",
+    "test_labels_used": false,
+    "test_partition_loaded": false,
+    "train_count": 923579,
+    "validation_count": 199537
+  },
+  "status": "SUCCEEDED",
+  "test_partition_accessed": false,
+  "training": {
+    "amp": false,
+    "best_epoch": 189,
+    "class_weights": {
+      "negative": 0.5006325806689418,
+      "negative_count": 922412,
+      "positive": 395.7065124250214,
+      "positive_count": 1167,
+      "source": "inverse_frequency"
+    },
+    "comparison": "motif_ablation",
+    "early_stopping_patience": 20,
+    "event_batch_size": 65536,
+    "first_epoch_seconds": 5.18520940002054,
+    "gradient_clipping": true,
+    "loss": "inverse_frequency_bce",
+    "maximum_epochs": 200,
+    "minimum_diagnostic_epochs": 20,
+    "optimizer": "AdamW",
+    "seed": 101,
+    "selection_metric": "validation_average_precision",
+    "stopped_epoch": 200,
+    "training_seconds": 686.1547135000583
+  }
+}

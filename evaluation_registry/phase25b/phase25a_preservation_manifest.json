@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_25B",
+  "status": "FROZEN_PHASE25A_EVIDENCE_HASHES",
+  "files": {
+    "configs/models/phase25a/gpu_convergence_pilot.yaml": "d1b1aa920891c92e0a54b5f0ac00c3318f3b5771e9c5be7d7f5dc5e7935d4fde",
+    "docs/phase25/corrective_training_protocol.md": "81ff678d84ebfd3ce27517c5008e450ca72fea530edb072ebe7b07c8db33ff5f",
+    "docs/phase25/gpu_convergence_pilot.md": "f9dad49b611e8ab8d5176f45063f3c7960964d24607f627baae79989bcfce8fa",
+    "docs/phase25/gpu_readiness_and_optimization.md": "55d205972c4e18685fe0f6c20312f1530be894a27722608d329e2b7cb492c659",
+    "docs/phase25/independent_scientific_audit.md": "8a1071ad983050915fa0bacce87f6cb894cf11c027f921db316ba780748de861",
+    "docs/phase25/phase25a_completion_report.md": "f4e26fb91efe0322f6095404e09d288d132df95ea3afe2690b789b5f45df3510",
+    "evaluation_registry/phase25a/execution_registry.yaml": "b7b8597aa179c630216a18c8648e9ec8ede0f9ca889985a4a2e95520a80d05bb",
+    "evaluation_registry/phase25a/gpu_readiness.json": "612d0d55ac1591ec0ba437322ea8a05e3b409c5ffbb9007a0dae2e09f4380ad7",
+    "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z.json": "cd5484f0fd277d619b3d51afee863e5afbe8880b37d9795b4bee67bf227cf11d",
+    "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json": "8abca4104120e91376de43e6342b9def1a7cd0d3220aaacefbbf3101f1d33f58"
+  },
+  "artifact_hashes_are_bound_by": [
+    "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z.json",
+    "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json"
+  ],
+  "source_code_note": "The shared Phase 25 trainer is intentionally extended for Phase 25B; immutable Phase 25A records retain the original trainer source checksum."
+}

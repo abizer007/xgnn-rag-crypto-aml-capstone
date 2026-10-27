@@ -1,0 +1,147 @@
+schema_version: "1.0.0"
+phase: PHASE_25
+rehabilitation_budget_hours: 25
+gpu_queue_policy: single_exclusive_process
+primary_metric: validation_average_precision
+target_seeds: [13, 29, 42, 71, 101]
+global_acceptance:
+  - no_test_access_during_training_selection_or_threshold_selection
+  - maximum_200_epochs
+  - patience_approximately_20
+  - best_validation_ap_checkpoint_restored
+  - learning_curve_and_gpu_telemetry_preserved
+  - configuration_and_artifact_fingerprints_recorded
+  - failures_and_ooms_remain_visible
+experiments:
+  - queue_id: P25-Q001
+    priority: 1
+    title: Elliptic GCN CUDA convergence pilot and deterministic replay
+    status: SUCCEEDED
+    dataset: elliptic
+    split: elliptic_temporal_v1
+    model: gcn
+    topology: real
+    loss: weighted_bce
+    seeds_completed: [13]
+    estimated_gpu_minutes_per_seed: 1
+    dependencies: []
+    acceptance:
+      - at_least_100_epochs_or_documented_failure
+      - exact_checkpoint_restore_parity
+      - test_partition_not_loaded
+      - live_gpu_samples_available
+    evidence:
+      - evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090510622819Z.json
+      - evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json
+  - queue_id: P25-Q002
+    priority: 2
+    title: Elliptic GCN loss and seed study
+    status: READY
+    dataset: elliptic
+    split: elliptic_temporal_v1
+    model: gcn
+    topology: real
+    losses: [bce, weighted_bce, effective_number_bce]
+    seeds: [13, 29, 42, 71, 101]
+    estimated_gpu_minutes_total: 15
+    dependencies: [P25-Q001]
+    acceptance:
+      - five_complete_independent_initializations_per_loss
+      - no_seed_device_confounding
+      - validation_ap_mean_sd_and_individual_runs_reported
+  - queue_id: P25-Q003
+    priority: 3
+    title: Elliptic GCN topology falsification
+    status: READY
+    dataset: elliptic
+    split: elliptic_temporal_v1
+    model: gcn
+    topologies: [real, no_edge, shuffled]
+    seeds: [13, 29, 42, 71, 101]
+    estimated_gpu_minutes_total: 15
+    dependencies: [P25-Q001]
+    acceptance:
+      - no_edge_is_literal_empty_edge_set
+      - shuffled_destinations_are_seeded_and_fingerprinted
+      - paired_seed_effects_reported_without_test_labels
+  - queue_id: P25-Q004
+    priority: 4
+    title: Causal GRU history baseline extended training
+    status: ADAPTER_REQUIRED
+    dataset: amlsim
+    split: amlsim_temporal_v1
+    model: phase6_temporal_gnn_gru_history_encoder
+    seeds: [13, 29, 42, 71, 101]
+    estimated_gpu_minutes_total: 60
+    dependencies: [phase25_temporal_adapter, P25-Q001]
+    acceptance:
+      - terminology_states_history_encoder_not_temporal_graph_message_passing
+      - predict_before_update_history_contract_preserved
+      - independent_pretraining_or_no_pretraining_per_seed_disclosed
+  - queue_id: P25-Q005
+    priority: 5
+    title: CETRA MoTIF repaired channel ablation and convergence study
+    status: IMPLEMENTATION_DEFECT_BLOCKED
+    dataset: amlsim
+    split: amlsim_temporal_v1
+    model: cetra_motif
+    seeds: [13, 29, 42, 71, 101]
+    estimated_gpu_minutes_total: 120
+    dependencies: [motif_inactive_channel_gradient_isolation_test, P25-Q004]
+    acceptance:
+      - inactive_channels_cannot_influence_gate_inputs_or_gradients
+      - relation_channel_full_and_removed_runs_share_budget_and_seed
+      - no_architecture_superiority_claim_without_paired_evidence
+  - queue_id: P25-Q006
+    priority: 6
+    title: Strong feature only comparator
+    status: READY_CPU
+    dataset: elliptic
+    split: elliptic_temporal_v1
+    model: histogram_gradient_boosting
+    seeds: [13, 29, 42, 71, 101]
+    estimated_cpu_minutes_total: 15
+    dependencies: []
+    acceptance:
+      - same_train_only_feature_policy
+      - same_validation_threshold_and_alert_budget_protocol
+      - GPU_not_claimed_for_CPU_estimator
+  - queue_id: P25-Q007
+    priority: 7
+    title: CETRA RARE matched imbalance comparison
+    status: PROTOCOL_REQUIRED
+    dataset: amlsim
+    split: amlsim_temporal_v1
+    models: [inverse_frequency_bce, effective_number_bce, cetra_rare]
+    seeds: [13, 29, 42, 71, 101]
+    estimated_gpu_minutes_total: 120
+    dependencies: [P25-Q005]
+    acceptance:
+      - independently_initialized_backbone_per_seed
+      - paired_effect_and_uncertainty_reported
+      - claim_narrowed_if_gain_is_not_material_and_stable
+  - queue_id: P25-Q008
+    priority: 8
+    title: CETRA GUARD independent confirmation
+    status: PROTOCOL_REQUIRED
+    dataset: elliptic
+    model: cetra_guard
+    estimated_gpu_minutes_total: 90
+    dependencies: [independent_holdout_or_nested_development_protocol]
+    acceptance:
+      - feature_expert_and_graph_controls_matched
+      - real_edges_beat_both_controls_consistently
+      - checkpoint_and_curve_preservation_added
+  - queue_id: P25-Q009
+    priority: 9
+    title: Graph explanation and RAG end to end evaluation
+    status: BLOCKED_UPSTREAM
+    dependencies:
+      - trained_eligible_graph_model
+      - completed_human_qrels
+      - real_generated_reports
+      - blinded_human_assessment
+    acceptance:
+      - intrinsic_graph_explanation_fidelity_and_stability
+      - retrieval_relevance_metrics_on_frozen_qrels
+      - grounded_report_support_and_human_quality_metrics

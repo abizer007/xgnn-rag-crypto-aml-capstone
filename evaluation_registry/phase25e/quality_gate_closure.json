@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "phase": "PHASE_25E",
+  "artifact_type": "phase25e_quality_gate_closure",
+  "status": "PASS_WITH_EXPECTED_HISTORICAL_PHASE20_MISMATCH",
+  "generated_at": "2026-10-25T08:12:00+00:00",
+  "test_partition_accessed": false,
+  "evidence_classification": "exploratory_development_only",
+  "payload": {
+    "checks": [
+      {"command": ".venv\\Scripts\\python.exe -m ruff format --check .", "result": "PASS_688_FILES"},
+      {"command": ".venv\\Scripts\\python.exe -m ruff check .", "result": "PASS"},
+      {"command": ".venv\\Scripts\\python.exe -m mypy src", "result": "PASS_191_SOURCE_FILES"},
+      {"command": ".venv\\Scripts\\python.exe -m pytest -q", "result": "PASS_759_PASSED_5_SKIPPED_3_WARNINGS_33.56_SECONDS"},
+      {"command": ".venv\\Scripts\\python.exe -m pytest tests\\test_phase25e.py tests\\test_phase25e_evidence.py tests\\test_phase25e_publication.py tests\\test_phase25e_rare_queue.py -q", "result": "PASS_7"},
+      {"command": ".venv\\Scripts\\python.exe -m pytest tests\\test_phase25_overnight.py tests\\test_phase25e_rare_queue.py -q", "result": "PASS_8"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_master_plan.py; render_master_plan.py --check", "result": "PASS_P001_P200_24_PHASES_RENDER_CURRENT"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_dataset_registry.py", "result": "PASS_11_SOURCES"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_evidence_matrix.py", "result": "PASS_P1_P26_S1"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase25a.py --real-local", "result": "PASS_2_RUNS"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase25b.py --real-local --require-complete", "result": "PASS_25_IDENTITIES_24_NEW_RUNS"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase25c.py --require-complete", "result": "PASS_50_SUCCESSFUL_RECORDS"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase25d.py", "result": "PASS_10_RECORDS_510_PRESERVED_20_EXPLANATIONS"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase25_overnight.py --require-cuda --require-smoke", "result": "PASS_22_ELIGIBLE_6_SUCCESSFUL_GPU_SMOKE"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase15.py --real-local", "result": "READY_48_QUERIES_228_METHOD_RUNS"},
+      {"command": ".venv\\Scripts\\python.exe -m pytest tests\\test_smoke_graph.py -q", "result": "PASS_3"},
+      {"command": "dashboard and Phase25D-E focused pytest", "result": "PASS_8_SKIPPED_3_OPTIONAL_PLOTLY"},
+      {"command": "git diff --check", "result": "PASS_WITH_CRLF_CONVERSION_WARNINGS"},
+      {"command": ".venv\\Scripts\\python.exe scripts\\validate_phase20.py", "result": "EXPECTED_FAIL_DASHBOARD_IMPLEMENTATION_CHANGED:.streamlit/config.toml"}
+    ],
+    "historical_phase20_receipt_preserved": true,
+    "long_training_executed": false,
+    "gpu_smoke_executed": true,
+    "gpu_smoke_epochs": 2
+  },
+  "source_fingerprints": {
+    "paper/archive/manuscript_pre_phase25f.md": "fa006f0a8488149815ce1e3f88a20dca620f5ce7720715ad34aa88d927848f95",
+    "docs/phase25/phase25e_completion_report.md": "c306a9f5b274083920d6f6c37c505aa57a722041827899f2e2a14ab49b56cf9f",
+    "scripts/validate_phase25e.py": "d5e0e9d1fb542c802ce4147079c1c164d419fac11ce1395c2010e67d5a0fa4f3",
+    "src/cetra_aml/evaluation/phase25e.py": "28f2c28463664a93d16cefecc46fa777f6bc70209090d7eb8c54a20aa7e35b56"
+  },
+  "limitations": [
+    "The historical Phase 20 frozen receipt correctly detects later dashboard drift.",
+    "Five matched extended CETRA-RARE scientific runs remain pending.",
+    "Complete human qrels and genuine generated reports remain unavailable."
+  ]
+}

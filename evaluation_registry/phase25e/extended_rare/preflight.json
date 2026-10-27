@@ -1,0 +1,179 @@
+{
+  "artifact_type": "matched_extended_rare_preflight",
+  "comparison_contract": {
+    "architecture": "corrected_native_cetra_motif_full",
+    "cpu_fallback": false,
+    "dataset": "amlsim",
+    "device": "cuda",
+    "early_stopping_patience": 40,
+    "maximum_epochs": 1000,
+    "minimum_meaningful_improvement": 0.0001,
+    "only_intended_difference": "loss_objective_and_its_required_parameters",
+    "optimizer": "AdamW",
+    "seeds": [
+      13,
+      29,
+      42,
+      71,
+      101
+    ],
+    "selection_metric": "validation_average_precision",
+    "split": "amlsim_temporal_v1",
+    "test_partition_access": "forbidden"
+  },
+  "comparison_contract_sha256": "1c241b60f6017243018af6876dd83d27950f24fce59be2e2c1f4267a17072233",
+  "configuration": "configs/models/phase25e/extended_rare.yaml",
+  "configuration_sha256": "0894c9da78286786b2d9226f62b32c29e87aaf491541b292a9f5d7c9e05d9306",
+  "extended_rare_conclusion": "INCONCLUSIVE_PENDING_FIVE_MATCHED_RUNS",
+  "generated_at": "2026-10-25T08:01:41.331398+00:00",
+  "gpu_smoke": {
+    "checks": {
+      "checkpoint_restored": true,
+      "checkpoint_written": true,
+      "duplicate_prevention": true,
+      "finite_loss_and_gradient": true,
+      "held_out_test_firewall": true,
+      "maximum_runtime_policy": true,
+      "simulated_interruption_recorded_partial": true,
+      "source_evidence_preserved": true
+    },
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "experiment_id": "phase25o-smoke-amlsim-rare_benchmark-full-cetra_rare-s42-4725a42df79a",
+    "status": "PASS"
+  },
+  "matched_rows": [
+    {
+      "checks": {
+        "dataset_prepared_checksum": true,
+        "initialization_policy_and_seed": true,
+        "maximum_epochs": true,
+        "minimum_improvement": true,
+        "model_configuration": true,
+        "optimizer_family": true,
+        "patience": true,
+        "selection_metric": true,
+        "split_checksum": true,
+        "split_fingerprint": true,
+        "test_firewall": true
+      },
+      "inverse_frequency_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s13-e463d55f3373",
+      "inverse_frequency_record_sha256": "137d5c211e7a58c311a82bad12906bdedb394e5f13c35b4a4d0d584e2b7ec623",
+      "inverse_frequency_validation_ap": 0.6970136364259286,
+      "rare_configuration_fingerprint": "a10f9147d8e1ae665e3b17b96c4af18161499b4054b03c845a19ed0f80f32297",
+      "rare_experiment_id": "phase25o-amlsim-rare_benchmark-full-cetra_rare-s13-a10f9147d8e1",
+      "rare_source_experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z",
+      "rare_source_record_sha256": "83836b870ad27319781efc41949e85acc6f6ab596c78c558e43b966092cba144",
+      "seed": 13
+    },
+    {
+      "checks": {
+        "dataset_prepared_checksum": true,
+        "initialization_policy_and_seed": true,
+        "maximum_epochs": true,
+        "minimum_improvement": true,
+        "model_configuration": true,
+        "optimizer_family": true,
+        "patience": true,
+        "selection_metric": true,
+        "split_checksum": true,
+        "split_fingerprint": true,
+        "test_firewall": true
+      },
+      "inverse_frequency_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s29-87f5387deb38",
+      "inverse_frequency_record_sha256": "d90c0e1caac486ac04cf88e90ad45be2a065113215034e8f7492e111cd3c856c",
+      "inverse_frequency_validation_ap": 0.7168333289717475,
+      "rare_configuration_fingerprint": "716df2c4b7858ec128ca6b46bcaefb4052f3e34b83dc06f909e8914ceebc9ed2",
+      "rare_experiment_id": "phase25o-amlsim-rare_benchmark-full-cetra_rare-s29-716df2c4b785",
+      "rare_source_experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z",
+      "rare_source_record_sha256": "d03b1f210d6753c0f60476526e69ae42a5093ca78da5aa1b03bc276ce7f58265",
+      "seed": 29
+    },
+    {
+      "checks": {
+        "dataset_prepared_checksum": true,
+        "initialization_policy_and_seed": true,
+        "maximum_epochs": true,
+        "minimum_improvement": true,
+        "model_configuration": true,
+        "optimizer_family": true,
+        "patience": true,
+        "selection_metric": true,
+        "split_checksum": true,
+        "split_fingerprint": true,
+        "test_firewall": true
+      },
+      "inverse_frequency_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s42-b65464e136f0",
+      "inverse_frequency_record_sha256": "b775d07180182bee8f58f771852238fa60c72898c91776da5bb4059f801cf7a0",
+      "inverse_frequency_validation_ap": 0.79615173399859,
+      "rare_configuration_fingerprint": "ba4b61c02f8fff4aaf3ce5ce7bfc7b7dfaf8eb6ed00f7ac9d7160b0fb39c18ca",
+      "rare_experiment_id": "phase25o-amlsim-rare_benchmark-full-cetra_rare-s42-ba4b61c02f8f",
+      "rare_source_experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z",
+      "rare_source_record_sha256": "695f005d7929f0e3a76e7bd652b01895d8dff0720251fa6be3b06afa892fef6d",
+      "seed": 42
+    },
+    {
+      "checks": {
+        "dataset_prepared_checksum": true,
+        "initialization_policy_and_seed": true,
+        "maximum_epochs": true,
+        "minimum_improvement": true,
+        "model_configuration": true,
+        "optimizer_family": true,
+        "patience": true,
+        "selection_metric": true,
+        "split_checksum": true,
+        "split_fingerprint": true,
+        "test_firewall": true
+      },
+      "inverse_frequency_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s71-282808101cb4",
+      "inverse_frequency_record_sha256": "1d1d4c8cac7208d50dc6e7e0e7848e145366d4264642b771a52b16c101709ff6",
+      "inverse_frequency_validation_ap": 0.6412027331417253,
+      "rare_configuration_fingerprint": "6b1901842a4bd59d4ab8f9f37a2bac6ea16d3a67ae50b3d567e0c9308b4de6bc",
+      "rare_experiment_id": "phase25o-amlsim-rare_benchmark-full-cetra_rare-s71-6b1901842a4b",
+      "rare_source_experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z",
+      "rare_source_record_sha256": "96cd2f3ab8b70e5d1ad34da39725f1ba4b492005914994f0d669845e44ede4f5",
+      "seed": 71
+    },
+    {
+      "checks": {
+        "dataset_prepared_checksum": true,
+        "initialization_policy_and_seed": true,
+        "maximum_epochs": true,
+        "minimum_improvement": true,
+        "model_configuration": true,
+        "optimizer_family": true,
+        "patience": true,
+        "selection_metric": true,
+        "split_checksum": true,
+        "split_fingerprint": true,
+        "test_firewall": true
+      },
+      "inverse_frequency_experiment_id": "phase25o-amlsim-motif_ablation-full-inverse_frequency_bce-s101-4857ad0d44c4",
+      "inverse_frequency_record_sha256": "72b307baaa85cb0461ae254420e8e7cffde6f8e3a6d710c1063db28f1bf704f0",
+      "inverse_frequency_validation_ap": 0.7085585901511195,
+      "rare_configuration_fingerprint": "8cf5071b3c8fb1768b620cf75de1b45af5a08f36799459f3f3214e05413b036f",
+      "rare_experiment_id": "phase25o-amlsim-rare_benchmark-full-cetra_rare-s101-8cf5071b3c8f",
+      "rare_source_experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z",
+      "rare_source_record_sha256": "b0131e5915aa666a7c28f3784be7ed5e6c9db9e62475d916b0df3c2c469e40bd",
+      "seed": 101
+    }
+  ],
+  "phase": "PHASE_25E",
+  "queue_count": 5,
+  "repository_validation": {
+    "configuration": "configs/models/phase25e/extended_rare.yaml",
+    "eligible_experiments": 5,
+    "failed_records": 0,
+    "gpu_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_smoke": "PASS",
+    "partial_records": 0,
+    "preserved_source_files": 108,
+    "status": "PASS",
+    "successful_records": 0,
+    "test_partition_accessed": false
+  },
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "test_partition_accessed": false
+}

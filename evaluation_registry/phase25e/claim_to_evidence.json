@@ -1,0 +1,329 @@
+{
+  "artifact_type": "claim_to_evidence_matrix",
+  "claims": [
+    {
+      "claim_id": "P25E-RQ1-FEATURE-OVER-GRAPH",
+      "classification": "SUPPORTED_FOR_EVALUATED_ELLIPTIC_PROTOCOL",
+      "evidence": [
+        {
+          "pointer": "/payload/roles/best_validated_feature_only_predictor/mean_validation_average_precision",
+          "source": "evaluation_registry/phase25d/model_selection.json",
+          "value": 0.9091897223636511
+        },
+        {
+          "pointer": "/payload/roles/best_validated_graph_dependent_predictor/mean_validation_average_precision",
+          "source": "evaluation_registry/phase25d/model_selection.json",
+          "value": 0.8347903294119579
+        }
+      ],
+      "limitations": [
+        "validation only",
+        "architecture specific",
+        "not a universal graph-value claim"
+      ],
+      "statement": "The Phase 25C feature MLP has higher mean validation AP than the evaluated real-edge GraphSAGE family."
+    },
+    {
+      "claim_id": "P25E-RQ1-TOPOLOGY-CONTROLS",
+      "classification": "MIXED_GRAPH_VALUE_EVIDENCE",
+      "evidence": [
+        {
+          "pointer": "/paired_effects/real_minus_shuffled/mean",
+          "source": "evaluation_registry/phase25b/benchmark_summary.json",
+          "value": 0.14868185594973776
+        },
+        {
+          "pointer": "/paired_effects/real_minus_no_edge/mean",
+          "source": "evaluation_registry/phase25b/benchmark_summary.json",
+          "value": -0.20077564063542477
+        }
+      ],
+      "limitations": [
+        "five seeds on one temporal split",
+        "no independent-node inference"
+      ],
+      "statement": "Real GCN edges outperform shuffled edges but underperform the literal no-edge control."
+    },
+    {
+      "claim_id": "P25E-RQ2-RARE-ORIGINAL",
+      "classification": "SUPPORTED_UNDER_ORIGINAL_200_EPOCH_PROTOCOL",
+      "evidence": [
+        {
+          "pointer": "/paired_effects/cetra_rare_minus_inverse_frequency_bce",
+          "source": "evaluation_registry/phase25c/benchmark_summary.json",
+          "value": {
+            "bootstrap_replicates": 50000,
+            "bootstrap_seed": 25025,
+            "direction": "left_minus_right",
+            "direction_consistency": "LEFT_HIGHER_ALL_MATCHED_SEEDS",
+            "left": "cetra_rare",
+            "limitation": "seed_level_descriptive_interval_one_split_not_independent_dataset_inference",
+            "matched_seeds": [
+              13,
+              29,
+              42,
+              71,
+              101
+            ],
+            "mean": 0.05930799929970983,
+            "most_influential_seed_by_deviation_from_mean": 42,
+            "paired_standardized_effect_dz": 1.683311044333619,
+            "per_seed": {
+              "101": 0.07144831619502179,
+              "13": 0.06176804974958261,
+              "29": 0.045828707325814344,
+              "42": 0.010634668278019288,
+              "71": 0.10686025495011109
+            },
+            "right": "inverse_frequency_bce",
+            "sample_sd": 0.03523294135053239,
+            "seed_bootstrap_95_percentile_interval": [
+              0.031088020866644618,
+              0.08757155767423389
+            ],
+            "status": "COMPLETE_FIVE_SEED"
+          }
+        }
+      ],
+      "limitations": [
+        "synthetic AMLSim",
+        "development only",
+        "200-epoch protocol"
+      ],
+      "statement": "CETRA-RARE exceeds inverse-frequency BCE in validation AP for all five original matched seeds."
+    },
+    {
+      "claim_id": "P25E-RQ2-RARE-EXTENDED",
+      "classification": "INCONCLUSIVE_PENDING_FIVE_MATCHED_RUNS",
+      "evidence": [
+        {
+          "pointer": "/queue_count",
+          "source": "evaluation_registry/phase25e/extended_rare/preflight.json",
+          "value": 5
+        },
+        {
+          "pointer": "/completed_experiment_count",
+          "source": "evaluation_registry/phase25e/extended_rare/summary.json",
+          "value": 0
+        }
+      ],
+      "limitations": [
+        "unmatched training budgets cannot support a superiority claim"
+      ],
+      "statement": "The validated five-seed extended CETRA-RARE queue has no completed scientific run."
+    },
+    {
+      "claim_id": "P25E-RQ3-GRAPH-XAI",
+      "classification": "BOUNDED_MODEL_SENSITIVITY_EVIDENCE",
+      "evidence": [
+        {
+          "pointer": "/payload/recomputed/deletion_fidelity_advantage_over_random",
+          "source": "evaluation_registry/phase25e/explainability_evidence.json",
+          "value": 0.013946698583895342
+        },
+        {
+          "pointer": "/payload/case_level_deletion_advantage/positive_case_count",
+          "source": "evaluation_registry/phase25e/explainability_evidence.json",
+          "value": 2
+        }
+      ],
+      "limitations": [
+        "cases are graph-dependent",
+        "not causal laundering explanations"
+      ],
+      "statement": "Twenty checkpoint-bound GraphSAGE cases have a small mean deletion-fidelity advantage concentrated in two cases."
+    },
+    {
+      "claim_id": "P25E-CALIBRATION",
+      "classification": "DEVELOPMENT_ONLY_CLASS_IMBALANCE_SENSITIVE",
+      "evidence": [
+        {
+          "pointer": "/payload/calibration/aggregate",
+          "source": "evaluation_registry/phase25e/operational_validity.json",
+          "value": {
+            "calibrated_brier_mean_recomputed": 0.0005639877125293076,
+            "calibrated_unique_score_counts": [
+              20,
+              25,
+              38,
+              20,
+              22
+            ],
+            "constant_prevalence_brier_mean": 0.0015757322591203825,
+            "selected_method_counts": {
+              "isotonic": 5
+            }
+          }
+        },
+        {
+          "pointer": "/payload/partition_policy",
+          "source": "evaluation_registry/phase25d/calibration_and_decisions.json",
+          "value": {
+            "calibrator_evaluation": "validation timestamps > 157",
+            "calibrator_fit": "validation timestamps <= 157",
+            "evaluation_positives": 125,
+            "evaluation_rows": 79203,
+            "fit_positives": 153,
+            "fit_rows": 120334,
+            "interpretation": "chronologically separated development estimate, not independent test evidence",
+            "locked_test_used": false
+          }
+        }
+      ],
+      "limitations": [
+        "aggregate ECE is majority dominated",
+        "new checkpoints require new calibration"
+      ],
+      "statement": "Isotonic calibration reduces aggregate ECE and Brier score, but the late-development population is extremely imbalanced."
+    },
+    {
+      "claim_id": "P25E-SUBGRAPH",
+      "classification": "SYNTHETIC_TASK_WITH_LABEL_SEMANTIC_COUPLING_AND_CONSTRUCTION_SHORTCUT_RISK",
+      "evidence": [
+        {
+          "pointer": "/payload/simple_diagnostic_baselines",
+          "source": "evaluation_registry/phase25d/subgraph_integrity_audit.json",
+          "value": {
+            "model_accessible_aggregated_event_tensors": {
+              "hist_gradient_boosting": {
+                "average_precision": 0.982495137538205,
+                "roc_auc": 0.9830508474576272
+              },
+              "logistic": {
+                "average_precision": 1.0,
+                "roc_auc": 1.0
+              }
+            },
+            "post_hoc_non_deployable_label_proxies": {
+              "member_transaction_alert_id_fraction_ap": 1.0,
+              "member_transaction_fraud_fraction_ap": 1.0,
+              "transaction_identifier_gap_ap": 0.9999999999999998,
+              "warning": "Fraud/alert labels and transaction identifiers are diagnostic construction probes and are not model inputs."
+            },
+            "record_size_time_metadata_only": {
+              "hist_gradient_boosting": {
+                "average_precision": 1.0,
+                "roc_auc": 1.0
+              },
+              "logistic": {
+                "average_precision": 0.9999999999999999,
+                "roc_auc": 1.0
+              }
+            }
+          }
+        }
+      ],
+      "limitations": [
+        "synthetic",
+        "label-semantic coupling",
+        "shortcut risk"
+      ],
+      "statement": "Near-perfect synthetic subgraph AP is construction-coupled and is not evidence of distinctive real-world laundering discovery."
+    },
+    {
+      "claim_id": "P25E-RETRIEVAL-RAG",
+      "classification": "BLOCKED_INCOMPLETE_HUMAN_QRELS_AND_ZERO_REAL_REPORTS",
+      "evidence": [
+        {
+          "pointer": "/payload/retrieval_execution",
+          "source": "evaluation_registry/phase25e/retrieval_and_grounding.json",
+          "value": {
+            "citation_lineage_structural_rate": 1.0,
+            "existing_validator": "scripts/validate_phase15.py --real-local",
+            "latency_seconds_mean": null,
+            "latency_status": "UNAVAILABLE_NOT_RECORDED_PER_QUERY",
+            "methods": {
+              "bm25": 48,
+              "dense": 48,
+              "hybrid": 48,
+              "hybrid_reranked": 84
+            },
+            "query_count": 48,
+            "record_count": 228,
+            "retrieved_hit_count": 4398,
+            "routes": {
+              "HISTORICAL_CASE": 18,
+              "REGULATION_TYPOLOGY": 192,
+              "THREAT_INTELLIGENCE": 18
+            },
+            "snapshot_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+            "structurally_complete_hit_count": 4398,
+            "unique_chunk_count": 155,
+            "unique_source_count": 14
+          }
+        },
+        {
+          "pointer": "/payload/effectiveness",
+          "source": "evaluation_registry/phase25e/retrieval_and_grounding.json",
+          "value": {
+            "mrr": null,
+            "ndcg_at_k": null,
+            "partial_single_reviewer_labels_used": false,
+            "precision_at_k": null,
+            "recall_at_k": null,
+            "status": "BLOCKED_NO_COMPLETE_ADJUDICATED_QRELS"
+          }
+        }
+      ],
+      "limitations": [
+        "zero human qrels",
+        "zero genuine generated reports"
+      ],
+      "statement": "Retrieval execution and structural lineage are verified; effectiveness and real report grounding remain blocked."
+    }
+  ],
+  "generation_policy": "read_only_projection_of_registered_evidence",
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25b/benchmark_summary.json": {
+      "bytes": 30356,
+      "sha256": "ef741d38dcb5133191cb1d8eb2e577b52a4c4b79d7da967f997d30236c8962b1"
+    },
+    "evaluation_registry/phase25c/benchmark_summary.json": {
+      "bytes": 84073,
+      "sha256": "6337f7a886762db16f303581ed82d8d3c88d76dedb5bb57ce1e2097f6355bb96"
+    },
+    "evaluation_registry/phase25d/calibration_and_decisions.json": {
+      "bytes": 73650,
+      "sha256": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11"
+    },
+    "evaluation_registry/phase25d/extended_training_comparison.json": {
+      "bytes": 11844,
+      "sha256": "aea19fd2d9c7ab8d4c993755d662fead79d5e38e624605589335ad062cf6fd5d"
+    },
+    "evaluation_registry/phase25d/graph_explainability.json": {
+      "bytes": 99885,
+      "sha256": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96"
+    },
+    "evaluation_registry/phase25d/model_selection.json": {
+      "bytes": 4012,
+      "sha256": "397fbe8c2745559bbaa3e7d99d8d4a8e4ecdd91be5037cafab9540e597f5d289"
+    },
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": {
+      "bytes": 3081,
+      "sha256": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+    },
+    "evaluation_registry/phase25e/explainability_evidence.json": {
+      "bytes": 3571,
+      "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+    },
+    "evaluation_registry/phase25e/extended_rare/preflight.json": {
+      "bytes": 7932,
+      "sha256": "34c7a725957ccc0dd32b0e49b5d59d19d5224241c7b78f2e175d8adc6ddbc01c"
+    },
+    "evaluation_registry/phase25e/extended_rare/summary.json": {
+      "bytes": 803,
+      "sha256": "944e2e9dc6b71a9afdc7028c4f94e415239fef3c78603355bd834f1b91d19b25"
+    },
+    "evaluation_registry/phase25e/operational_validity.json": {
+      "bytes": 19427,
+      "sha256": "9d16cee975256752881ed80b76634ad1f1340a90c2e19aff0f047ad72ceb27f5"
+    },
+    "evaluation_registry/phase25e/retrieval_and_grounding.json": {
+      "bytes": 4316,
+      "sha256": "caf7de96bd2132779ff86bbbc644db09fdc0da18a5d3628cf6aab5753f5abf64"
+    }
+  },
+  "test_partition_accessed": false
+}

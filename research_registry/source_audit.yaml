@@ -738,3 +738,87 @@ observations:
       - evaluation_registry/phase22_historical_integrity_repair.json
     issue: The live dataset-role registry had a pre-existing infrastructure-folder update and no longer matched the original Phase12 frozen hash.
     resolution: Recovered exact CRLF bytes from e56f40a matching the original checksum into a byte-preserved historical snapshot. Phase12 validates that snapshot without changing its original evidence or checksum. Current registry remains unchanged and separately validated.
+
+  - id: SRC-PHASE25A-REVIEW-BOUNDARY
+    severity: evidence_availability
+    sources:
+      - docs/phase25/independent_scientific_audit.md
+      - docs/phase25/phase25a_completion_report.md
+    issue: >-
+      The Phase 25A instruction refers to an independent review with ten criticisms,
+      but no verbatim review artifact or authoritative numbered list is present in the
+      repository. Exact quotation and one-to-one numbering are therefore NOT_VERIFIABLE.
+    resolution: >-
+      Operationalize the ten scientific issue categories stated in the Phase 25A brief,
+      classify each from repository evidence, and preserve the missing external review
+      as an explicit evidence gap. Do not attribute wording, authorship, or conclusions
+      to an unavailable document.
+
+  - id: SRC-PHASE25F-FROZEN-RETROSPECTIVE
+    severity: evidence_availability
+    sources:
+      - configs/models/phase25f/final_evaluation_protocol.yaml
+      - evaluation_registry/phase25f/freeze_receipt.json
+      - evaluation_registry/phase25f/development_evidence.json
+      - research_sources/capstone_scope.pdf
+      - research_sources/references_sheet.pdf
+    issue: >-
+      The approved project framing motivates graph learning as a promising AML approach,
+      while the controlled Elliptic validation evidence shows that the evaluated real-edge
+      GCN and GraphSAGE families underperform literal no-edge and feature-only controls.
+      The wider repository also contains historical Elliptic test observations, so the
+      authorization-gated steps 42-49 assessment cannot be described as pristine or
+      prospectively untouched. No project-owner authorization receipt is present.
+    resolution: >-
+      Preserve both statements without silently reconciling them. Report that real GCN
+      edges outperform a degree-and-time-controlled shuffle but underperform no edges,
+      which supports informative topology and negative net message-passing utility under
+      the evaluated protocol. Freeze 31 checkpoint identities, thresholds, hypotheses,
+      code hashes and split artifacts before any assessment access. Classify any later
+      authorized result as FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE.
+      Until authorization exists, test metrics and final temporal claims are
+      UNAVAILABLE and PENDING_VERIFICATION.
+
+  - id: SRC-SPRINGER-CORRECTED-GCN-GENERATION
+    severity: scope_conflict
+    sources:
+      - paper/manuscript.md
+      - docs/phase25/phase25h_corrected_gcn_benchmark.md
+      - paper/springer_final/audits/reconciliation.json
+    issue: Historical manuscript and inherited publication comparison pair Phase25B GCN validation figures with corrected Phase25H assessment checkpoints; the old minimum AP decline assertion is consequently false for the matched generation.
+    resolution: Preserve historical records. New Springer tables use same-checkpoint registered development vectors and corrected GCN runs. Independently recompute all 62 preserved vectors; corrected minimum decline is 0.3235354317606623. No new inference or assessment selection.
+
+  - id: SRC-SPRINGER-TEMPORAL-ACCESS-GENERATIONS
+    severity: scope_conflict
+    sources:
+      - src/cetra_aml/evaluation/phase25c.py
+      - src/cetra_aml/evaluation/phase25h_data.py
+      - configs/models/phase25h/final_evaluation_protocol.yaml
+      - paper/springer_final/audits/scientific_evidence_notes.md
+    issue: Corrected GCN skips future raw numeric decoding; inherited MLP, GraphSAGE and original HGB source preparation may materialize the prepared source before restricting permitted computation. A uniform stronger raw-access statement would exceed the demonstrated implementation.
+    resolution: Distinguish training-only preprocessing and chronological fitting/inference tensors from the stronger corrected GCN raw-decoding boundary. Retain categorical inherited access limitations and historical test exposure. No evidence of numerical equivalence repairs an access-contract difference.
+
+  - id: SRC-SPRINGER-LITERATURE-AVAILABILITY
+    severity: evidence_availability
+    sources:
+      - research_sources/papers/*.pdf
+      - paper/springer_final/audits/reference_verification.json
+      - paper/springer_final/audits/legacy_manuscript_numeric_audit.json
+    issue: Original registry PDFs are UNAVAILABLE locally, and the historical manuscript cites numbered reference 11 despite listing only seven references.
+    resolution: Rebuild the Springer bibliography from individually inspected primary publisher, official proceedings and original arXiv sources; record claim support and URLs. Preserve historical sources and do not claim unavailable local PDFs were inspected.
+
+  - id: SRC-SPRINGER-LIN-TEMPORAL-PROTOCOL
+    severity: scope_conflict
+    sources:
+      - https://www.nature.com/articles/s41598-025-23901-3
+      - paper/springer_final/audits/related_work_matrix.json
+    issue: Lin et al. describe stratified 80/10/10 dataset partitions and later chronological paired comparisons without reconciling the settings.
+    resolution: PENDING_VERIFICATION for equivalence of those protocol statements. Retain both and do not pool cross-paper scores or classify the entire paper as uniformly chronological.
+
+  - id: SRC-SPRINGER-DWIVEDI-PUBLISHER-METADATA
+    severity: scope_conflict
+    sources:
+      - https://www.jmlr.org/papers/v24/22-0567.html
+      - paper/springer_final/audits/reference_verification.json
+    issue: Final publisher catalog assigns volume24 article43 year2023 whereas the available PDF masthead retains volume23 year2022.
+    resolution: Use final publisher catalog metadata for the cited archival identity and preserve the discrepancy in the audit; do not silently reconcile it.

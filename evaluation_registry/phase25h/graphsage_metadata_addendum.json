@@ -1,0 +1,24 @@
+{
+  "schema_version": "2.0.0",
+  "phase": "PHASE_25H",
+  "protocol_id": "phase25h_elliptic_retrospective_v2",
+  "addendum_id": "phase25h_graphsage_root_semantics_v1",
+  "historical_records_modified": false,
+  "computational_defect_found": false,
+  "affected_records": [
+    {"experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z", "seed": 13, "topology": "no_edge"},
+    {"experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z", "seed": 29, "topology": "no_edge"},
+    {"experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z", "seed": 42, "topology": "no_edge"},
+    {"experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z", "seed": 71, "topology": "no_edge"},
+    {"experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z", "seed": 101, "topology": "no_edge"},
+    {"experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z", "seed": 13, "topology": "real"},
+    {"experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z", "seed": 29, "topology": "real"},
+    {"experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z", "seed": 42, "topology": "real"},
+    {"experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z", "seed": 71, "topology": "real"},
+    {"experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z", "seed": 101, "topology": "real"}
+  ],
+  "superseded_description": "SparseGCNLayer adds one architecture self-loop per node.",
+  "corrected_description": "SparseSAGELayer applies an explicit learned root transformation and a separate mean incoming-neighbor transformation; it does not add GCN-style self-loop edges.",
+  "no_edge_description": "The no-edge GraphSAGE control removes all inter-node messages while retaining the explicit learned root transformation.",
+  "test_partition_accessed": false
+}

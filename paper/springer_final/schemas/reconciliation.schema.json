@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "cetra-publication-reconciliation-v1",
+  "title": "Source-bound same-checkpoint publication reconciliation",
+  "type": "object",
+  "required": ["schema_version", "status", "mode", "freeze_receipt", "run_count", "prediction_archives_recomputed", "records", "aggregates", "contrasts", "assessment_classification"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "status": {"const": "PASS"},
+    "mode": {"const": "READ_ONLY_PRESERVED_PREDICTION_RECOMPUTATION_NO_INFERENCE"},
+    "run_count": {"const": 31},
+    "prediction_archives_recomputed": {"const": 62},
+    "freeze_receipt": {"$ref": "#/$defs/source"},
+    "assessment_classification": {"const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"},
+    "records": {"type": "array", "minItems": 31, "maxItems": 31, "items": {
+      "type": "object", "required": ["model_family", "seed", "checkpoint", "development_metric_source", "assessment_metric_source", "development_ap", "assessment_ap", "assessment_minus_development", "verification", "checkpoint_generation"],
+      "properties": {
+        "model_family": {"enum": ["feature_mlp_none", "gcn_no_edge", "gcn_real", "gcn_shuffled", "graphsage_no_edge", "graphsage_real", "histogram_gradient_boosting_none"]},
+        "seed": {"enum": [13,29,42,71,101,null]},
+        "checkpoint": {"$ref": "#/$defs/source"},
+        "development_metric_source": {"$ref": "#/$defs/source"},
+        "assessment_metric_source": {"$ref": "#/$defs/source"},
+        "development_ap": {"type": "number", "minimum": 0, "maximum": 1},
+        "assessment_ap": {"type": "number", "minimum": 0, "maximum": 1},
+        "assessment_minus_development": {"type": "number", "minimum": -1, "maximum": 1},
+        "verification": {"const": "PASS"},
+        "checkpoint_generation": {"enum": ["MDA_B_FROZEN_HGB_WITH_PHASE25H_VALIDATION_REPRODUCTION", "PHASE25H_CORRECTED_STRICT_GCN", "PHASE25C_STRICT_TENSOR_SCOPE"]}
+      }
+    }},
+    "aggregates": {"type": "object", "minProperties": 7, "maxProperties": 7},
+    "contrasts": {"type": "array", "minItems": 4, "maxItems": 4}
+  },
+  "additionalProperties": false,
+  "$defs": {"source": {"type": "object", "required": ["path", "sha256"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}, "additionalProperties": false}}
+}

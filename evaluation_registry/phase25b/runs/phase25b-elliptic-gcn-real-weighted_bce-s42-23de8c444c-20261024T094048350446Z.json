@@ -1,0 +1,607 @@
+{
+  "artifacts": {
+    "checkpoint": {
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/best_checkpoint.pt",
+      "sha256": "0f4dd857a756f1e998bd9ecad98f4c0d0fa66d370a222f01179eb22225c1ad77"
+    },
+    "gpu_samples": {
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/gpu_samples.json",
+      "sha256": "f527caa45a20c6553a3e797ff91623005e59ec00b31bb2c5ae70eeb6bc33b41b"
+    },
+    "learning_curve": {
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/learning_curve.json",
+      "sha256": "d07884ca9ce9ce59357903f33556d66a6fc9339c5efc61a13664ed96c996444c"
+    },
+    "validation_predictions": {
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/validation_predictions.npz",
+      "sha256": "37b61b68c4ba301923c0c6f34b599aefe1378a37793f31ce17a570c857efada5"
+    }
+  },
+  "configuration_fingerprint": "23de8c444c338def12c83675f581b7dc665d6413cd125d0aaa6990d71a3b1658",
+  "dataset": {
+    "controlled_edge_count": 234355,
+    "dataset_id": "elliptic",
+    "feature_fingerprint": "55ff981e010f3270e6ada2a498b080b1cf462cb8178850bf9a406b2860d68dc0",
+    "node_count": 203769,
+    "permitted_real_edge_count": 234355,
+    "prepared_checksum": "7b7fd1864f0f7e948d38ddd06850514ef43382f605dc7367663bb9575265f5f1",
+    "source_edge_count": 234355,
+    "unknown_label_count": 157205
+  },
+  "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z",
+  "git_revision": "fb018bb6b441985be71555c69267c7eedba48b61-dirty",
+  "gpu": {
+    "cudnn_version": 91002,
+    "monitor": {
+      "errors": [],
+      "memory_used_mib": {
+        "maximum": 1595.0,
+        "mean": 1570.3157894736842,
+        "median": 1595.0,
+        "p95": 1595.0
+      },
+      "power_watts": {
+        "maximum": 51.42,
+        "mean": 45.435789473684224,
+        "median": 50.38,
+        "p95": 51.1
+      },
+      "sample_count": 38,
+      "status": "MEASURED_DEVICE_WIDE",
+      "temperature_celsius": {
+        "maximum": 56.0,
+        "mean": 53.23684210526316,
+        "median": 54.0,
+        "p95": 56.0
+      },
+      "utilization_percent": {
+        "maximum": 82.0,
+        "mean": 70.94736842105263,
+        "median": 79.0,
+        "p95": 81.0
+      }
+    },
+    "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "peak_allocated_mib": 853.533,
+    "peak_reserved_mib": 908.0,
+    "requested": "cuda",
+    "resolved": "cuda:0",
+    "torch_cuda_runtime": "12.8",
+    "torch_version": "2.8.0+cu128"
+  },
+  "metrics": {
+    "validation": {
+      "alert_budgets": [
+        {
+          "effective_budget": 25,
+          "population_fraction": 0.003193255843658194,
+          "precision": 0.88,
+          "recall": 0.03259259259259259,
+          "requested_budget": 25,
+          "true_positives": 22
+        },
+        {
+          "effective_budget": 100,
+          "population_fraction": 0.012773023374632776,
+          "precision": 0.94,
+          "recall": 0.13925925925925925,
+          "requested_budget": 100,
+          "true_positives": 94
+        },
+        {
+          "effective_budget": 500,
+          "population_fraction": 0.06386511687316387,
+          "precision": 0.756,
+          "recall": 0.56,
+          "requested_budget": 500,
+          "true_positives": 378
+        }
+      ],
+      "average_precision": 0.7001771434762349,
+      "calibration": {
+        "bins": [
+          {
+            "bin": 0,
+            "confidence": 0.022828123534827317,
+            "count": 3863,
+            "prevalence": 0.003106393994304944
+          },
+          {
+            "bin": 1,
+            "confidence": 0.14661486847374414,
+            "count": 772,
+            "prevalence": 0.014248704663212436
+          },
+          {
+            "bin": 2,
+            "confidence": 0.24796968651416135,
+            "count": 538,
+            "prevalence": 0.03345724907063197
+          },
+          {
+            "bin": 3,
+            "confidence": 0.34744947003779436,
+            "count": 354,
+            "prevalence": 0.03954802259887006
+          },
+          {
+            "bin": 4,
+            "confidence": 0.4479179381340644,
+            "count": 303,
+            "prevalence": 0.039603960396039604
+          },
+          {
+            "bin": 5,
+            "confidence": 0.5495555963247053,
+            "count": 248,
+            "prevalence": 0.0846774193548387
+          },
+          {
+            "bin": 6,
+            "confidence": 0.6493243636229099,
+            "count": 234,
+            "prevalence": 0.05555555555555555
+          },
+          {
+            "bin": 7,
+            "confidence": 0.7511165710595938,
+            "count": 260,
+            "prevalence": 0.057692307692307696
+          },
+          {
+            "bin": 8,
+            "confidence": 0.8532965674024561,
+            "count": 368,
+            "prevalence": 0.125
+          },
+          {
+            "bin": 9,
+            "confidence": 0.9638752405635418,
+            "count": 889,
+            "prevalence": 0.5770528683914511
+          }
+        ],
+        "brier": 0.13752908625278762,
+        "calibration_status": "UNCALIBRATED_DIAGNOSTIC",
+        "ece": 0.20090891324387056
+      },
+      "confusion_matrix": {
+        "false_negative": 191,
+        "false_positive": 258,
+        "true_negative": 6896,
+        "true_positive": 484
+      },
+      "decision_metrics": {
+        "historical_fixed_0_5": {
+          "confusion_matrix": {
+            "false_negative": 67,
+            "false_positive": 1391,
+            "true_negative": 5763,
+            "true_positive": 608
+          },
+          "f1": 0.45474943904263276,
+          "f2": 0.6469461587571824,
+          "precision": 0.304152076038019,
+          "predicted_positive_count": 1999,
+          "recall": 0.9007407407407407,
+          "threshold": 0.5
+        },
+        "validation_selected_f1": {
+          "confusion_matrix": {
+            "false_negative": 191,
+            "false_positive": 258,
+            "true_negative": 6896,
+            "true_positive": 484
+          },
+          "f1": 0.6831333803810868,
+          "f2": 0.7030796048808832,
+          "precision": 0.6522911051212938,
+          "predicted_positive_count": 742,
+          "recall": 0.717037037037037,
+          "threshold": 0.934960663318634
+        }
+      },
+      "f1": 0.6831333803810868,
+      "f2": 0.7030796048808832,
+      "precision": 0.6522911051212938,
+      "predicted_positive_count": 742,
+      "primary_metric": "average_precision",
+      "recall": 0.717037037037037,
+      "roc_auc": 0.9389886000062126,
+      "support": {
+        "negative": 7154,
+        "positive": 675
+      },
+      "threshold": 0.934960663318634,
+      "threshold_policy": "validation_f1_maximum"
+    }
+  },
+  "model": {
+    "configuration": {
+      "dropout": 0.2,
+      "hidden_dim": 64,
+      "layers": 2
+    },
+    "name": "gcn",
+    "parameters": {
+      "encoder": 10432,
+      "head": 65,
+      "total": 10497
+    },
+    "topology": "real",
+    "topology_audit": {
+      "architecture_root_behavior": "SparseGCNLayer adds one architecture self-loop per node in addition to supplied edges.",
+      "controlled_edge_count": 234355,
+      "controlled_self_loop_count": 0,
+      "destination_changed_fraction": 0.0,
+      "edge_sha256": "571908e701dd8a8f838309e2ee89ef6d74d984f2e900745e24054478928e78ac",
+      "in_degree_preserved": true,
+      "label_free": true,
+      "literal_no_inter_node_edges": false,
+      "out_degree_preserved": true,
+      "policy": "real",
+      "randomization": "none",
+      "real_edge_count": 234355,
+      "temporal_order_violation_count": 0
+    }
+  },
+  "phase": "PHASE_25B",
+  "provenance": {
+    "configuration": {
+      "dataset_id": "elliptic",
+      "execution": {
+        "allow_cpu_fallback": false,
+        "device": "cuda",
+        "preserve_checkpoint": true,
+        "preserve_validation_predictions": true,
+        "single_gpu_queue": true,
+        "test_partition_access": "forbidden"
+      },
+      "loss": "weighted_bce",
+      "model_name": "gcn",
+      "models": {
+        "cetra_motif_elliptic": {
+          "available_channels": [
+            "temporal",
+            "structural",
+            "motif"
+          ],
+          "dropout": 0.2,
+          "hidden_dim": 64
+        },
+        "gat": {
+          "dropout": 0.15,
+          "hidden_dim": 64,
+          "layers": 1
+        },
+        "gcn": {
+          "dropout": 0.2,
+          "hidden_dim": 64,
+          "layers": 2
+        },
+        "graphsage": {
+          "dropout": 0.2,
+          "hidden_dim": 64,
+          "layers": 2
+        },
+        "temporal_gnn": {
+          "available_channels": [
+            "temporal"
+          ],
+          "dropout": 0.2,
+          "hidden_dim": 64
+        }
+      },
+      "monitoring": {
+        "alert_budgets": [
+          25,
+          100,
+          500
+        ],
+        "calibration_bins": 10,
+        "nvidia_smi_interval_seconds": 0.2
+      },
+      "phase": "PHASE_25B",
+      "profile": "gcn_convergence_and_topology_v1",
+      "schema_version": "1.0.0",
+      "scientific_contract": {
+        "aggregate_elliptic_features_in_model_input": false,
+        "feature_view": "STRICT_SOURCE_LOCAL_93",
+        "shuffled_degree_policy": "preserve_exact_directed_in_and_out_degrees",
+        "test_partition_access": "forbidden",
+        "topology_randomization": "destination_permutation_within_destination_time_strata"
+      },
+      "seed": 42,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "selection_metric": "validation_average_precision",
+      "split_id": "elliptic_temporal_v1",
+      "threshold_policy": "validation_f1_maximum",
+      "topology": "real",
+      "training": {
+        "amp": false,
+        "early_stopping_patience": 20,
+        "gradient_clip": 5.0,
+        "learning_rate": 0.003,
+        "maximum_epochs": 200,
+        "minimum_diagnostic_epochs": 100,
+        "non_blocking_transfers": true,
+        "pin_memory": true,
+        "weight_decay": 0.0001
+      }
+    },
+    "determinism": {
+      "bitwise_cuda_reproducibility_claimed": false,
+      "cublas_workspace_config": ":4096:8",
+      "seed_controlled": true,
+      "torch_deterministic_algorithms": true
+    },
+    "elapsed_seconds": 16.886947,
+    "end_time": "2026-10-24T09:41:05.237393+00:00",
+    "numpy": "1.26.4",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "preprocessing": {
+      "local_context": {
+        "available_feature_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "fit_partition": "train_only",
+        "input_dimension": 93,
+        "mean_checksum": "6b7a2b3362c3c733b34bb53df8cd6914f61a797cc73a1667a3346037120a05ca",
+        "output_dimension": 93,
+        "scale_checksum": "ed642025198b1d6cacc71792bde7f1eaf8d3fe38e126f460dda178a453b4e999",
+        "validation_or_test_statistics_used": false
+      },
+      "native": {
+        "available_feature_mask": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "fit_partition": "train_only",
+        "input_dimension": 93,
+        "mean_checksum": "6b7a2b3362c3c733b34bb53df8cd6914f61a797cc73a1667a3346037120a05ca",
+        "output_dimension": 93,
+        "scale_checksum": "ed642025198b1d6cacc71792bde7f1eaf8d3fe38e126f460dda178a453b4e999",
+        "validation_or_test_statistics_used": false
+      }
+    },
+    "python": "3.12.14",
+    "source_checksums": {
+      "phase25_trainer": "eef9f62d0b407b9233ffa820e3a7225a46ea192fac07d4221d6cea0f93e67be6",
+      "portable_models": "f276c60fd328cc5ad4fdd2d2a8859075e24f019528c25d8e361d1504a6d55cbe",
+      "sparse_gnn": "117092cacdce0baa99a408c7e7b2727e4ff84b2f531fcb8ca0ecde5bc85ca374"
+    },
+    "start_time": "2026-10-24T09:40:48.350446+00:00"
+  },
+  "schema_version": "1.0.0",
+  "selection": {
+    "best_validation_average_precision": 0.7001771434762349,
+    "checkpoint_restore_maximum_score_delta": 0.0,
+    "test_labels_used": false,
+    "threshold": {
+      "f1": 0.683133380381087,
+      "precision": 0.6522911051212938,
+      "recall": 0.717037037037037,
+      "threshold": 0.934960663318634
+    }
+  },
+  "split": {
+    "split_checksum": "716e8e4afa45c2f711f08a0fbee08c30689025aedca6f8d5560e6531ee30eee3",
+    "split_fingerprint": "e74501dfbe7974182a75b2e717757b0b8260500854d60f86ca7b9bbd19610b04",
+    "split_id": "elliptic_temporal_v1",
+    "test_partition_loaded": false,
+    "train_count": 29894,
+    "validation_count": 7829
+  },
+  "status": "SUCCEEDED",
+  "test_partition_accessed": false,
+  "training": {
+    "amp": false,
+    "best_epoch": 90,
+    "early_stopping_patience": 20,
+    "epochs_per_second": 10.71180561820366,
+    "full_graph_batch": {
+      "edges": 234355,
+      "nodes": 203769,
+      "supervised_train_nodes": 29894
+    },
+    "loss": "weighted_bce",
+    "maximum_epochs": 200,
+    "minimum_diagnostic_epochs": 100,
+    "non_blocking_transfers": true,
+    "pin_memory": true,
+    "positive_weight": 7.634893125361063,
+    "seed": 42,
+    "selection_metric": "validation_average_precision",
+    "stopped_epoch": 110,
+    "training_seconds": 10.269043700071052
+  }
+}

@@ -1,0 +1,955 @@
+{
+  "aggregates": [
+    {
+      "display_name": "Histogram gradient boosting",
+      "model_key": "histogram_gradient_boosting_none",
+      "run_count": 1,
+      "seeds": [
+        null
+      ],
+      "validation_average_precision_mean": 0.9244146720564912,
+      "validation_average_precision_sample_sd": null,
+      "validation_roc_auc_mean": 0.9789302022178736,
+      "validation_roc_auc_sample_sd": null
+    },
+    {
+      "display_name": "Feature-only MLP",
+      "model_key": "feature_mlp_none",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.9091897223636513,
+      "validation_average_precision_sample_sd": 0.0018742979575973524,
+      "validation_roc_auc_mean": 0.9709731929301401,
+      "validation_roc_auc_sample_sd": 0.0014381994571357323
+    },
+    {
+      "display_name": "GCN \u2014 real edges",
+      "model_key": "gcn_real",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.7090062466960236,
+      "validation_average_precision_sample_sd": 0.02393140488286535,
+      "validation_roc_auc_mean": 0.9379960861056751,
+      "validation_roc_auc_sample_sd": 0.0026070938265503134
+    },
+    {
+      "display_name": "GCN \u2014 no edges",
+      "model_key": "gcn_no_edge",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.9097818873314484,
+      "validation_average_precision_sample_sd": 0.0026330860138937527,
+      "validation_roc_auc_mean": 0.9705258078878432,
+      "validation_roc_auc_sample_sd": 0.001717671863040797
+    },
+    {
+      "display_name": "GCN \u2014 shuffled edges",
+      "model_key": "gcn_shuffled",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.5603243907462859,
+      "validation_average_precision_sample_sd": 0.01611704745837007,
+      "validation_roc_auc_mean": 0.8583993207633129,
+      "validation_roc_auc_sample_sd": 0.005765809028891093
+    },
+    {
+      "display_name": "GraphSAGE \u2014 real edges",
+      "model_key": "graphsage_real",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.8347903294119579,
+      "validation_average_precision_sample_sd": 0.016811082561261497,
+      "validation_roc_auc_mean": 0.9533857463837895,
+      "validation_roc_auc_sample_sd": 0.00610679677718917
+    },
+    {
+      "display_name": "GraphSAGE \u2014 no edges",
+      "model_key": "graphsage_no_edge",
+      "run_count": 5,
+      "seeds": [
+        13,
+        29,
+        42,
+        71,
+        101
+      ],
+      "validation_average_precision_mean": 0.9089561462862616,
+      "validation_average_precision_sample_sd": 0.003317120531596939,
+      "validation_roc_auc_mean": 0.9701056337298999,
+      "validation_roc_auc_sample_sd": 0.002182865215642184
+    }
+  ],
+  "assessment_classification": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE",
+  "evidence_classification": "DEVELOPMENT_VALIDATION_ONLY_FINAL_ASSESSMENT_PENDING_AUTHORIZATION",
+  "limitations": [
+    "one public transaction graph and one temporal split",
+    "five neural seeds are not independent dataset replications",
+    "validation was used for checkpoint and threshold selection",
+    "historical test exposure prevents a pristine prospective claim",
+    "Phase 25F has not accessed the locked assessment partition"
+  ],
+  "owner_authorization_present": false,
+  "paired_effects": [
+    {
+      "bootstrap_95_percentile_interval": [
+        -0.21797359958209378,
+        -0.1797172284371004
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 25025,
+      "direction": "left_minus_right",
+      "label": "GCN real - no-edge",
+      "left": "real",
+      "limitation": "five_seed_descriptive_paired_interval_not_independent_graph_node_inference",
+      "mean": -0.20077564063542477,
+      "per_seed": {
+        "101": -0.15960352062174588,
+        "13": -0.22741302715640876,
+        "29": -0.19439678852007736,
+        "42": -0.21257707671875958,
+        "71": -0.20988779016013215
+      },
+      "right": "no_edge",
+      "sample_sd": 0.025824836611236343
+    },
+    {
+      "bootstrap_95_percentile_interval": [
+        0.14190705896777142,
+        0.15809466633176436
+      ],
+      "bootstrap_replicates": 50000,
+      "bootstrap_seed": 25025,
+      "direction": "left_minus_right",
+      "label": "GCN real - shuffled",
+      "left": "real",
+      "limitation": "five_seed_descriptive_paired_interval_not_independent_graph_node_inference",
+      "mean": 0.14868185594973776,
+      "per_seed": {
+        "101": 0.16698599080449705,
+        "13": 0.14243951200418026,
+        "29": 0.14009392656790787,
+        "42": 0.14446841769468088,
+        "71": 0.1494214326774228
+      },
+      "right": "shuffled",
+      "sample_sd": 0.010794220414745797
+    },
+    {
+      "direction": "left_minus_right",
+      "label": "GraphSAGE real - no-edge",
+      "left": "graphsage_real",
+      "limitation": "five_seed_descriptive_effect_not_independent_dataset_inference",
+      "mean": -0.07416581687430379,
+      "per_seed": {
+        "101": -0.048698195789434684,
+        "13": -0.0640160809604392,
+        "29": -0.09150239737718091,
+        "42": -0.08593109144610978,
+        "71": -0.08068131879835438
+      },
+      "right": "graphsage_no_edge",
+      "sample_sd": 0.01755738688877628
+    },
+    {
+      "direction": "left_minus_right",
+      "label": "GraphSAGE real - feature MLP",
+      "left": "graphsage_real",
+      "limitation": "five_seed_descriptive_effect_not_independent_dataset_inference",
+      "mean": -0.07439939295169333,
+      "per_seed": {
+        "101": -0.05522936135366807,
+        "13": -0.06262908469425377,
+        "29": -0.09200116580394913,
+        "42": -0.08813679231726967,
+        "71": -0.07400056058932603
+      },
+      "right": "feature_mlp_none",
+      "sample_sd": 0.0158487214316286
+    }
+  ],
+  "phase": "PHASE_25F",
+  "protocol_scope": {
+    "feature_view": "STRICT_SOURCE_LOCAL_93",
+    "primary_metric": "average_precision",
+    "split": {
+      "test": {
+        "ambiguous": 0,
+        "negative": 8433,
+        "positive": 408,
+        "rows": 8841,
+        "unknown": 0
+      },
+      "train": {
+        "ambiguous": 0,
+        "negative": 26432,
+        "positive": 3462,
+        "rows": 29894,
+        "unknown": 0
+      },
+      "validation": {
+        "ambiguous": 0,
+        "negative": 7154,
+        "positive": 675,
+        "rows": 7829,
+        "unknown": 0
+      }
+    },
+    "time_steps": {
+      "locked_test": [
+        42,
+        49
+      ],
+      "train": [
+        1,
+        34
+      ],
+      "validation": [
+        35,
+        41
+      ]
+    }
+  },
+  "runs": [
+    {
+      "best_epoch": null,
+      "display_name": "Histogram gradient boosting",
+      "experiment_id": "mda-b-elliptic-feature_baseline-elliptic_temporal_v1-4a49d2ca9969",
+      "learning_curve": null,
+      "maximum_epochs": null,
+      "model_key": "histogram_gradient_boosting_none",
+      "parameter_count": null,
+      "seed": null,
+      "source_record": {
+        "bytes": 244790,
+        "path": "evaluation_registry/mda_b_development_trials.yaml",
+        "sha256": "12dde96d9d308f412b63115a607594faa9557ae596f28e95f31a4b233c849fa3"
+      },
+      "stopped_epoch": null,
+      "training_seconds": null,
+      "validation_average_precision": 0.9244146720564912,
+      "validation_roc_auc": 0.9789302022178736
+    },
+    {
+      "best_epoch": 86,
+      "display_name": "Feature-only MLP",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z",
+      "learning_curve": {
+        "bytes": 29746,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/learning_curve.json",
+        "sha256": "dd6bc640f97372d3cb738abc8346186aebd7c0243e756f60883c3079ec31c6a5"
+      },
+      "maximum_epochs": 200,
+      "model_key": "feature_mlp_none",
+      "parameter_count": 10497,
+      "seed": 13,
+      "source_record": {
+        "bytes": 16528,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+        "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+      },
+      "stopped_epoch": 106,
+      "training_seconds": 8.910574299981818,
+      "validation_average_precision": 0.909877888335918,
+      "validation_roc_auc": 0.971849573923938
+    },
+    {
+      "best_epoch": 88,
+      "display_name": "Feature-only MLP",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z",
+      "learning_curve": {
+        "bytes": 30334,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/learning_curve.json",
+        "sha256": "0f5ba18bc1fe9ceb9329c743c0af2d9e85c8ef7f1b740194159eccd0af511e41"
+      },
+      "maximum_epochs": 200,
+      "model_key": "feature_mlp_none",
+      "parameter_count": 10497,
+      "seed": 29,
+      "source_record": {
+        "bytes": 16530,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+        "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+      },
+      "stopped_epoch": 108,
+      "training_seconds": 2.8859631000086665,
+      "validation_average_precision": 0.9080659163500542,
+      "validation_roc_auc": 0.9699742179977013
+    },
+    {
+      "best_epoch": 135,
+      "display_name": "Feature-only MLP",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z",
+      "learning_curve": {
+        "bytes": 43587,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/learning_curve.json",
+        "sha256": "027dc8a46bf721dbd3e2e388efbcfd62d4976ce51420d41f199675ca24c59c0c"
+      },
+      "maximum_epochs": 200,
+      "model_key": "feature_mlp_none",
+      "parameter_count": 10497,
+      "seed": 42,
+      "source_record": {
+        "bytes": 16455,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+        "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+      },
+      "stopped_epoch": 155,
+      "training_seconds": 3.9959496000083163,
+      "validation_average_precision": 0.9100879228551699,
+      "validation_roc_auc": 0.9719922550450927
+    },
+    {
+      "best_epoch": 80,
+      "display_name": "Feature-only MLP",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z",
+      "learning_curve": {
+        "bytes": 28056,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/learning_curve.json",
+        "sha256": "adf4170a286c32151f03ebbc251287977c9af4130b9888923da909eadb6156a5"
+      },
+      "maximum_epochs": 200,
+      "model_key": "feature_mlp_none",
+      "parameter_count": 10497,
+      "seed": 71,
+      "source_record": {
+        "bytes": 16506,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+        "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+      },
+      "stopped_epoch": 100,
+      "training_seconds": 2.6941555999219418,
+      "validation_average_precision": 0.9065707954136595,
+      "validation_roc_auc": 0.9689332049410326
+    },
+    {
+      "best_epoch": 147,
+      "display_name": "Feature-only MLP",
+      "experiment_id": "phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z",
+      "learning_curve": {
+        "bytes": 46954,
+        "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/learning_curve.json",
+        "sha256": "0dae085e689a82e5dd080f8948cf27ef72842626c629a8ce9076d24764236d48"
+      },
+      "maximum_epochs": 200,
+      "model_key": "feature_mlp_none",
+      "parameter_count": 10497,
+      "seed": 101,
+      "source_record": {
+        "bytes": 16537,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+        "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+      },
+      "stopped_epoch": 167,
+      "training_seconds": 4.544501999975182,
+      "validation_average_precision": 0.9113460888634546,
+      "validation_roc_auc": 0.9721167127429359
+    },
+    {
+      "best_epoch": 81,
+      "display_name": "GCN \u2014 no edges",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z",
+      "learning_curve": {
+        "bytes": 35445,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/learning_curve.json",
+        "sha256": "decdaa1d00ee32ff0d9a79f80767bb5802a892ac0a8d66d033d80613dc8a8f67"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_no_edge",
+      "parameter_count": null,
+      "seed": 13,
+      "source_record": {
+        "bytes": 16188,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z.json",
+        "sha256": "3f6aedfe377e07bb697617ca508e73abee2325e51b27d2bfe1b61cb61b0f4dba"
+      },
+      "stopped_epoch": 101,
+      "training_seconds": 7.481538900057785,
+      "validation_average_precision": 0.9100858046124309,
+      "validation_roc_auc": 0.9708510131602109
+    },
+    {
+      "best_epoch": 79,
+      "display_name": "GCN \u2014 no edges",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z",
+      "learning_curve": {
+        "bytes": 35105,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/learning_curve.json",
+        "sha256": "a0f703324299cdb6c6821084e015802f5ffc20e65291a47e1c43fbf9853b9cd0"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_no_edge",
+      "parameter_count": null,
+      "seed": 29,
+      "source_record": {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z.json",
+        "sha256": "f938d56ca567d740c409096ac05e61feecfff5e8e3cb5282bf7c13f0b2c25068"
+      },
+      "stopped_epoch": 100,
+      "training_seconds": 7.502416000002995,
+      "validation_average_precision": 0.9074965201300238,
+      "validation_roc_auc": 0.9682206276726826
+    },
+    {
+      "best_epoch": 124,
+      "display_name": "GCN \u2014 no edges",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z",
+      "learning_curve": {
+        "bytes": 50647,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/learning_curve.json",
+        "sha256": "22ccbb3f9bb5809a3077a83378b7c8ab1725e2784f9a0cf22c0d847af734e88c"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_no_edge",
+      "parameter_count": null,
+      "seed": 42,
+      "source_record": {
+        "bytes": 16134,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z.json",
+        "sha256": "bbb34199370ced0d34f09842d9725b315fe6709d9cc75a8511b11ad62cc99036"
+      },
+      "stopped_epoch": 144,
+      "training_seconds": 10.689798800041899,
+      "validation_average_precision": 0.9127542201949945,
+      "validation_roc_auc": 0.9730125596661799
+    },
+    {
+      "best_epoch": 96,
+      "display_name": "GCN \u2014 no edges",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z",
+      "learning_curve": {
+        "bytes": 40752,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/learning_curve.json",
+        "sha256": "0520ed5218c4880fe77cfbadfe9e691a94ad3af30c8d67841310f657e63c9ac0"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_no_edge",
+      "parameter_count": null,
+      "seed": 71,
+      "source_record": {
+        "bytes": 16179,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z.json",
+        "sha256": "4019adddae907dc90db1ad72d94f944c2b45df4a8ab7d677ddac3eba14bf5b8a"
+      },
+      "stopped_epoch": 116,
+      "training_seconds": 8.553780499962159,
+      "validation_average_precision": 0.9118449231132681,
+      "validation_roc_auc": 0.970459002474658
+    },
+    {
+      "best_epoch": 92,
+      "display_name": "GCN \u2014 no edges",
+      "experiment_id": "phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z",
+      "learning_curve": {
+        "bytes": 39341,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/learning_curve.json",
+        "sha256": "2a383d1e41c930b2596e713fb295ab9ec2c460a0bfcc5f2098d5973ef6facc46"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_no_edge",
+      "parameter_count": null,
+      "seed": 101,
+      "source_record": {
+        "bytes": 16182,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z.json",
+        "sha256": "8aab0fae7a4da3432ab361a1f64a80cd63a362ec507b92b2cc0015d15f7bbac2"
+      },
+      "stopped_epoch": 112,
+      "training_seconds": 8.375131900073029,
+      "validation_average_precision": 0.9067279686065247,
+      "validation_roc_auc": 0.9700858364654842
+    },
+    {
+      "best_epoch": 105,
+      "display_name": "GCN \u2014 real edges",
+      "experiment_id": "phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z",
+      "learning_curve": {
+        "bytes": 38127,
+        "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/learning_curve.json",
+        "sha256": "91185dd93c1fee926bbca96824b7fb4712026cc79e5148fe02acafd032e093ba"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_real",
+      "parameter_count": null,
+      "seed": 13,
+      "source_record": {
+        "bytes": 13925,
+        "path": "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json",
+        "sha256": "8abca4104120e91376de43e6342b9def1a7cd0d3220aaacefbbf3101f1d33f58"
+      },
+      "stopped_epoch": 125,
+      "training_seconds": 17.561348799965344,
+      "validation_average_precision": 0.6826727774560222,
+      "validation_roc_auc": 0.9377943445262428
+    },
+    {
+      "best_epoch": 104,
+      "display_name": "GCN \u2014 real edges",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z",
+      "learning_curve": {
+        "bytes": 43503,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/learning_curve.json",
+        "sha256": "caa7ce482afe4582e897c6dc74519a0733cf6b87750900a715f863a70a952caf"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_real",
+      "parameter_count": null,
+      "seed": 29,
+      "source_record": {
+        "bytes": 16158,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z.json",
+        "sha256": "da4e6b602385d2bbe7c2798a75c5759693f156ccd42b68f0306eee3634be6e26"
+      },
+      "stopped_epoch": 124,
+      "training_seconds": 18.86639069998637,
+      "validation_average_precision": 0.7130997316099464,
+      "validation_roc_auc": 0.9379078267532278
+    },
+    {
+      "best_epoch": 90,
+      "display_name": "GCN \u2014 real edges",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z",
+      "learning_curve": {
+        "bytes": 38586,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/learning_curve.json",
+        "sha256": "d07884ca9ce9ce59357903f33556d66a6fc9339c5efc61a13664ed96c996444c"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_real",
+      "parameter_count": null,
+      "seed": 42,
+      "source_record": {
+        "bytes": 16111,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z.json",
+        "sha256": "31798a9881573c14a3e38b8d6df56a4034df34a4ec47b0c2f53796b45fe5cab9"
+      },
+      "stopped_epoch": 110,
+      "training_seconds": 10.269043700071052,
+      "validation_average_precision": 0.7001771434762349,
+      "validation_roc_auc": 0.9389886000062126
+    },
+    {
+      "best_epoch": 150,
+      "display_name": "GCN \u2014 real edges",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z",
+      "learning_curve": {
+        "bytes": 59688,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/learning_curve.json",
+        "sha256": "5fca244edbd5608a26a854a956740b6a0bf366f4a72d37a029bf4680c7c676c9"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_real",
+      "parameter_count": null,
+      "seed": 71,
+      "source_record": {
+        "bytes": 16127,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z.json",
+        "sha256": "42a46fb8c847d4bbbacdb17dcaa4fb82a3e12a9fc44cd8fa79d5cf32977f38a8"
+      },
+      "stopped_epoch": 170,
+      "training_seconds": 15.407985599944368,
+      "validation_average_precision": 0.701957132953136,
+      "validation_roc_auc": 0.9340457035173277
+    },
+    {
+      "best_epoch": 171,
+      "display_name": "GCN \u2014 real edges",
+      "experiment_id": "phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z",
+      "learning_curve": {
+        "bytes": 67105,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/learning_curve.json",
+        "sha256": "02e34956eb6ee6436061607161d0505e2463e3c3a982d9e001db0adf7bc367e3"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_real",
+      "parameter_count": null,
+      "seed": 101,
+      "source_record": {
+        "bytes": 16123,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z.json",
+        "sha256": "9700be836a51024ec73abf251fbe662f1e59cd07cb82f5ea72794743bf460032"
+      },
+      "stopped_epoch": 191,
+      "training_seconds": 16.58082110004034,
+      "validation_average_precision": 0.7471244479847788,
+      "validation_roc_auc": 0.9412439557253647
+    },
+    {
+      "best_epoch": 138,
+      "display_name": "GCN \u2014 shuffled edges",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z",
+      "learning_curve": {
+        "bytes": 55440,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/learning_curve.json",
+        "sha256": "561de61b78a89154ad92dfb727bc0a2ef1f9b19445a5cbc4c9181f97c4c9cf48"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_shuffled",
+      "parameter_count": null,
+      "seed": 13,
+      "source_record": {
+        "bytes": 16240,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z.json",
+        "sha256": "3b6abf8430db06450f8364a4953cca22d8bcd0553c0ec2fc063afa205b6cd0f0"
+      },
+      "stopped_epoch": 158,
+      "training_seconds": 14.760116100078449,
+      "validation_average_precision": 0.5402332654518419,
+      "validation_roc_auc": 0.8562969175493638
+    },
+    {
+      "best_epoch": 136,
+      "display_name": "GCN \u2014 shuffled edges",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z",
+      "learning_curve": {
+        "bytes": 54719,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/learning_curve.json",
+        "sha256": "1a1e6dd479721c784bdaa587f8df2281a46ad91517695243644079d260d5ab39"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_shuffled",
+      "parameter_count": null,
+      "seed": 29,
+      "source_record": {
+        "bytes": 16212,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z.json",
+        "sha256": "4f826580458a4dcaa5559d0b2dbe3d313010c8efc40f9598c6162e67a99db584"
+      },
+      "stopped_epoch": 156,
+      "training_seconds": 14.004101700033061,
+      "validation_average_precision": 0.5730058050420386,
+      "validation_roc_auc": 0.861681524969196
+    },
+    {
+      "best_epoch": 127,
+      "display_name": "GCN \u2014 shuffled edges",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z",
+      "learning_curve": {
+        "bytes": 51551,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/learning_curve.json",
+        "sha256": "1d8d6933131d378aba28a27094674276d886c9952438cf107a8f778d00d49b6d"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_shuffled",
+      "parameter_count": null,
+      "seed": 42,
+      "source_record": {
+        "bytes": 16239,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z.json",
+        "sha256": "7285cc71cd9c018262483b735799456795be1fada1430772c39c53258e393ad8"
+      },
+      "stopped_epoch": 147,
+      "training_seconds": 12.938853200059384,
+      "validation_average_precision": 0.5557087257815541,
+      "validation_roc_auc": 0.8493055426127832
+    },
+    {
+      "best_epoch": 109,
+      "display_name": "GCN \u2014 shuffled edges",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z",
+      "learning_curve": {
+        "bytes": 45206,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/learning_curve.json",
+        "sha256": "316abb2bd7c5b46c2018bfb7a769712701cd281d5dd545df074e44dd9445567e"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_shuffled",
+      "parameter_count": null,
+      "seed": 71,
+      "source_record": {
+        "bytes": 16226,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z.json",
+        "sha256": "cbd5414dd873f460251197a2ebe27fc1c4d94ed80a31e9821acd07ab6bce3979"
+      },
+      "stopped_epoch": 129,
+      "training_seconds": 11.31795139994938,
+      "validation_average_precision": 0.5525357002757132,
+      "validation_roc_auc": 0.8637297963325362
+    },
+    {
+      "best_epoch": 110,
+      "display_name": "GCN \u2014 shuffled edges",
+      "experiment_id": "phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z",
+      "learning_curve": {
+        "bytes": 45582,
+        "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/learning_curve.json",
+        "sha256": "c89a41a4aaefb1634711b46bcbb9c31ffb6d200662793f3778e2d5f5352014bc"
+      },
+      "maximum_epochs": 200,
+      "model_key": "gcn_shuffled",
+      "parameter_count": null,
+      "seed": 101,
+      "source_record": {
+        "bytes": 16232,
+        "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z.json",
+        "sha256": "930fd23e1b7661459ee1c4665b4fe1ac15f0e8ca7b6e82561b2f28a05af016df"
+      },
+      "stopped_epoch": 130,
+      "training_seconds": 11.29831700003706,
+      "validation_average_precision": 0.5801384571802818,
+      "validation_roc_auc": 0.8609828223526854
+    },
+    {
+      "best_epoch": 138,
+      "display_name": "GraphSAGE \u2014 no edges",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z",
+      "learning_curve": {
+        "bytes": 44376,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/learning_curve.json",
+        "sha256": "9c55740cc7947231a459a688b0302eb5b8464d39038995d2d9e2c98b00efaf99"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_no_edge",
+      "parameter_count": 20545,
+      "seed": 13,
+      "source_record": {
+        "bytes": 17743,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+        "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+      },
+      "stopped_epoch": 158,
+      "training_seconds": 6.41236130008474,
+      "validation_average_precision": 0.9112648846021034,
+      "validation_roc_auc": 0.9710231002598909
+    },
+    {
+      "best_epoch": 128,
+      "display_name": "GraphSAGE \u2014 no edges",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z",
+      "learning_curve": {
+        "bytes": 41549,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/learning_curve.json",
+        "sha256": "93322a94acb05ac8579f738fdf535b70d7b5c4eec7ccdd3970a229fb32192ccf"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_no_edge",
+      "parameter_count": 20545,
+      "seed": 29,
+      "source_record": {
+        "bytes": 17746,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+        "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+      },
+      "stopped_epoch": 148,
+      "training_seconds": 6.209801600081846,
+      "validation_average_precision": 0.907567147923286,
+      "validation_roc_auc": 0.9707290404746374
+    },
+    {
+      "best_epoch": 91,
+      "display_name": "GraphSAGE \u2014 no edges",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z",
+      "learning_curve": {
+        "bytes": 31139,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/learning_curve.json",
+        "sha256": "e775b81ca941b7603e4d9ff4c3bfadbccebc6c9318c0f14ebebef7d027b7c107"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_no_edge",
+      "parameter_count": 20545,
+      "seed": 42,
+      "source_record": {
+        "bytes": 17712,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+        "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+      },
+      "stopped_epoch": 111,
+      "training_seconds": 4.716213100007735,
+      "validation_average_precision": 0.90788222198401,
+      "validation_roc_auc": 0.9697998529701073
+    },
+    {
+      "best_epoch": 152,
+      "display_name": "GraphSAGE \u2014 no edges",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z",
+      "learning_curve": {
+        "bytes": 48279,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/learning_curve.json",
+        "sha256": "bea36131a0093f31960f83ed21e46e4fd0c24a4d9a1e585570d00870120ab05b"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_no_edge",
+      "parameter_count": 20545,
+      "seed": 71,
+      "source_record": {
+        "bytes": 17758,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+        "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+      },
+      "stopped_epoch": 172,
+      "training_seconds": 6.803396299947053,
+      "validation_average_precision": 0.9132515536226878,
+      "validation_roc_auc": 0.972401246647822
+    },
+    {
+      "best_epoch": 63,
+      "display_name": "GraphSAGE \u2014 no edges",
+      "experiment_id": "phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z",
+      "learning_curve": {
+        "bytes": 28000,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/learning_curve.json",
+        "sha256": "35cca327a316a53bfe2947209799715404e70e4e65047c809dd8b82b02a32b33"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_no_edge",
+      "parameter_count": 20545,
+      "seed": 101,
+      "source_record": {
+        "bytes": 17717,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+        "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+      },
+      "stopped_epoch": 100,
+      "training_seconds": 4.156452200026251,
+      "validation_average_precision": 0.9048149232992212,
+      "validation_roc_auc": 0.9665749282970417
+    },
+    {
+      "best_epoch": 120,
+      "display_name": "GraphSAGE \u2014 real edges",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z",
+      "learning_curve": {
+        "bytes": 39316,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/learning_curve.json",
+        "sha256": "285fe12bded6da14570800bc85e5b9f6290959552e26ff288b26cf5e478b4dbf"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_real",
+      "parameter_count": 20545,
+      "seed": 13,
+      "source_record": {
+        "bytes": 17673,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+        "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+      },
+      "stopped_epoch": 140,
+      "training_seconds": 9.040231000049971,
+      "validation_average_precision": 0.8472488036416642,
+      "validation_roc_auc": 0.9605277544807879
+    },
+    {
+      "best_epoch": 106,
+      "display_name": "GraphSAGE \u2014 real edges",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z",
+      "learning_curve": {
+        "bytes": 35382,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/learning_curve.json",
+        "sha256": "89faf40fbe28b7d02513b85c93a17ff5ceb63fe98dd966457e94a3768279c0f0"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_real",
+      "parameter_count": 20545,
+      "seed": 29,
+      "source_record": {
+        "bytes": 17665,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+        "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+      },
+      "stopped_epoch": 126,
+      "training_seconds": 6.974224700010382,
+      "validation_average_precision": 0.816064750546105,
+      "validation_roc_auc": 0.9462311682663934
+    },
+    {
+      "best_epoch": 126,
+      "display_name": "GraphSAGE \u2014 real edges",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z",
+      "learning_curve": {
+        "bytes": 41018,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/learning_curve.json",
+        "sha256": "07498b12fccb73f9af93626e1d250db204f562eaacd0ed49b98a1a0b9e724265"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_real",
+      "parameter_count": 20545,
+      "seed": 42,
+      "source_record": {
+        "bytes": 17662,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+        "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+      },
+      "stopped_epoch": 146,
+      "training_seconds": 8.02930150006432,
+      "validation_average_precision": 0.8219511305379003,
+      "validation_roc_auc": 0.9483409436834093
+    },
+    {
+      "best_epoch": 134,
+      "display_name": "GraphSAGE \u2014 real edges",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z",
+      "learning_curve": {
+        "bytes": 43304,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/learning_curve.json",
+        "sha256": "529d0d2e8e0f26a2e3fba8f77045344590a04171637a6183eed7d40bcf6b7e7e"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_real",
+      "parameter_count": 20545,
+      "seed": 71,
+      "source_record": {
+        "bytes": 17651,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+        "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+      },
+      "stopped_epoch": 154,
+      "training_seconds": 8.740212300093845,
+      "validation_average_precision": 0.8325702348243335,
+      "validation_roc_auc": 0.9538243303409645
+    },
+    {
+      "best_epoch": 106,
+      "display_name": "GraphSAGE \u2014 real edges",
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+      "learning_curve": {
+        "bytes": 35371,
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/learning_curve.json",
+        "sha256": "d191063bd09f4310746f44c9ed062be0a7eeab5647ee1a739bb17edb5bfbf271"
+      },
+      "maximum_epochs": 200,
+      "model_key": "graphsage_real",
+      "parameter_count": 20545,
+      "seed": 101,
+      "source_record": {
+        "bytes": 17660,
+        "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+        "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+      },
+      "stopped_epoch": 126,
+      "training_seconds": 7.004188199993223,
+      "validation_average_precision": 0.8561167275097865,
+      "validation_roc_auc": 0.9580045351473924
+    }
+  ],
+  "schema_version": "1.0.0",
+  "test_partition_accessed": false
+}

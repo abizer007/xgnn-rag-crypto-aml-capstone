@@ -1,0 +1,487 @@
+{
+  "artifact_type": "phase25e_operational_validity",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T07:59:49.924733+00:00",
+  "limitations": [
+    "No locked test indices or labels were loaded.",
+    "Graph cases sharing context are not assumed independent.",
+    "Incomplete human judgments are progress evidence only, never qrels."
+  ],
+  "payload": {
+    "calibration": {
+      "aggregate": {
+        "calibrated_brier_mean_recomputed": 0.0005639877125293076,
+        "calibrated_unique_score_counts": [
+          20,
+          25,
+          38,
+          20,
+          22
+        ],
+        "constant_prevalence_brier_mean": 0.0015757322591203825,
+        "selected_method_counts": {
+          "isotonic": 5
+        }
+      },
+      "interpretation": "Low global ECE is majority-sensitive; report ranking, alert budgets, minority support, class-conditional scores, and isotonic ties.",
+      "new_extended_models_require_new_calibrators": true,
+      "partition_policy": {
+        "calibrator_evaluation": "validation timestamps > 157",
+        "calibrator_fit": "validation timestamps <= 157",
+        "evaluation_positives": 125,
+        "evaluation_rows": 79203,
+        "fit_positives": 153,
+        "fit_rows": 120334,
+        "interpretation": "chronologically separated development estimate, not independent test evidence",
+        "locked_test_used": false
+      },
+      "per_seed": [
+        {
+          "calibrated": {
+            "average_precision": 0.6908631762001882,
+            "brier": 0.0006027186604847606,
+            "largest_tie_count": 67265,
+            "largest_tie_fraction": 0.8492733861091121,
+            "negative_score_mean": 0.0004020618176236614,
+            "negative_score_median": 0.0,
+            "one_score_count": 74,
+            "positive_score_mean": 0.614406064558418,
+            "positive_score_median": 1.0,
+            "predicted_positive_count_at_0_5": 76,
+            "roc_auc": 0.9865622802802296,
+            "unique_score_count": 20,
+            "zero_score_count": 67265
+          },
+          "constant_prevalence_reference": {
+            "average_precision": 0.0015782230471068014,
+            "brier": 0.0015757322591203825,
+            "ece_when_evaluated_on_same_population": 0.0,
+            "predicted_positive_count_at_0_5": 0,
+            "roc_auc": 0.5,
+            "score": 0.0015782230471068014,
+            "warning": "Illustrative non-discriminating reference, not a fitted comparator."
+          },
+          "experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s13-73d514a198-20261024T173319270873Z",
+          "population": 79203,
+          "positive_count": 125,
+          "prediction_artifact": {
+            "bytes": 447930,
+            "path": "artifacts/phase25d/calibration/cetra_rare_s13_late_validation.npz",
+            "sha256": "f44eb8f2e1161646463bada0215d38bebb7e9798b82703754d741e8ae107fff2"
+          },
+          "prevalence": 0.0015782230471068014,
+          "raw": {
+            "average_precision": 0.7109325394787718,
+            "brier": 0.22650936993000112,
+            "largest_tie_count": 3,
+            "largest_tie_fraction": 3.787735313056323e-05,
+            "negative_score_mean": 0.4581180121496664,
+            "negative_score_median": 0.40974681079387665,
+            "one_score_count": 0,
+            "positive_score_mean": 0.8576721034049988,
+            "positive_score_median": 0.9665588736534119,
+            "predicted_positive_count_at_0_5": 30870,
+            "roc_auc": 0.9934343306608665,
+            "unique_score_count": 78332,
+            "zero_score_count": 0
+          },
+          "registered_alert_budgets": [
+            {
+              "effective_budget": 25,
+              "population_fraction": 0.0003156446094213603,
+              "precision": 1.0,
+              "recall": 0.2,
+              "requested_budget": 25,
+              "true_positives": 25
+            },
+            {
+              "effective_budget": 100,
+              "population_fraction": 0.0012625784376854412,
+              "precision": 0.8,
+              "recall": 0.64,
+              "requested_budget": 100,
+              "true_positives": 80
+            },
+            {
+              "effective_budget": 500,
+              "population_fraction": 0.006312892188427206,
+              "precision": 0.184,
+              "recall": 0.736,
+              "requested_budget": 500,
+              "true_positives": 92
+            }
+          ],
+          "seed": 13,
+          "selected_method": "isotonic"
+        },
+        {
+          "calibrated": {
+            "average_precision": 0.7224595646280727,
+            "brier": 0.0005147492190766741,
+            "largest_tie_count": 43981,
+            "largest_tie_fraction": 0.5552946226784339,
+            "negative_score_mean": 0.0003888186645302481,
+            "negative_score_median": 1.4952153110047847e-05,
+            "one_score_count": 80,
+            "positive_score_mean": 0.667308502771756,
+            "positive_score_median": 1.0,
+            "predicted_positive_count_at_0_5": 84,
+            "roc_auc": 0.9890224841295935,
+            "unique_score_count": 25,
+            "zero_score_count": 32273
+          },
+          "constant_prevalence_reference": {
+            "average_precision": 0.0015782230471068014,
+            "brier": 0.0015757322591203825,
+            "ece_when_evaluated_on_same_population": 0.0,
+            "predicted_positive_count_at_0_5": 0,
+            "roc_auc": 0.5,
+            "score": 0.0015782230471068014,
+            "warning": "Illustrative non-discriminating reference, not a fitted comparator."
+          },
+          "experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s29-b1564cf894-20261024T173659379269Z",
+          "population": 79203,
+          "positive_count": 125,
+          "prediction_artifact": {
+            "bytes": 470570,
+            "path": "artifacts/phase25d/calibration/cetra_rare_s29_late_validation.npz",
+            "sha256": "9940574f9b97a75d8f12b0c4e14e3e2bd06866fc74687d432eaaeb6340958c22"
+          },
+          "prevalence": 0.0015782230471068014,
+          "raw": {
+            "average_precision": 0.7312474966770186,
+            "brier": 0.13154446679318807,
+            "largest_tie_count": 928,
+            "largest_tie_fraction": 0.011716727901720894,
+            "negative_score_mean": 0.31635787043013236,
+            "negative_score_median": 0.26350821554660797,
+            "one_score_count": 0,
+            "positive_score_mean": 0.9146885118484497,
+            "positive_score_median": 0.9995691180229187,
+            "predicted_positive_count_at_0_5": 12723,
+            "roc_auc": 0.994872202129543,
+            "unique_score_count": 77966,
+            "zero_score_count": 0
+          },
+          "registered_alert_budgets": [
+            {
+              "effective_budget": 25,
+              "population_fraction": 0.0003156446094213603,
+              "precision": 1.0,
+              "recall": 0.2,
+              "requested_budget": 25,
+              "true_positives": 25
+            },
+            {
+              "effective_budget": 100,
+              "population_fraction": 0.0012625784376854412,
+              "precision": 0.85,
+              "recall": 0.68,
+              "requested_budget": 100,
+              "true_positives": 85
+            },
+            {
+              "effective_budget": 500,
+              "population_fraction": 0.006312892188427206,
+              "precision": 0.19,
+              "recall": 0.76,
+              "requested_budget": 500,
+              "true_positives": 95
+            }
+          ],
+          "seed": 29,
+          "selected_method": "isotonic"
+        },
+        {
+          "calibrated": {
+            "average_precision": 0.6848721577326964,
+            "brier": 0.0006268822387621786,
+            "largest_tie_count": 63100,
+            "largest_tie_fraction": 0.7966869941795134,
+            "negative_score_mean": 0.0005373936346666386,
+            "negative_score_median": 0.0,
+            "one_score_count": 76,
+            "positive_score_mean": 0.6253329564668852,
+            "positive_score_median": 1.0,
+            "predicted_positive_count_at_0_5": 84,
+            "roc_auc": 0.9786419990389237,
+            "unique_score_count": 38,
+            "zero_score_count": 63100
+          },
+          "constant_prevalence_reference": {
+            "average_precision": 0.0015782230471068014,
+            "brier": 0.0015757322591203825,
+            "ece_when_evaluated_on_same_population": 0.0,
+            "predicted_positive_count_at_0_5": 0,
+            "roc_auc": 0.5,
+            "score": 0.0015782230471068014,
+            "warning": "Illustrative non-discriminating reference, not a fitted comparator."
+          },
+          "experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s42-2b6e01738e-20261024T174441278749Z",
+          "population": 79203,
+          "positive_count": 125,
+          "prediction_artifact": {
+            "bytes": 427524,
+            "path": "artifacts/phase25d/calibration/cetra_rare_s42_late_validation.npz",
+            "sha256": "8a2940692becae864b5330b55dc28ab802cab40de16977b7bcc5afc6bfaefd07"
+          },
+          "prevalence": 0.0015782230471068014,
+          "raw": {
+            "average_precision": 0.7113658375079013,
+            "brier": 0.28257777858920374,
+            "largest_tie_count": 2340,
+            "largest_tie_fraction": 0.029544335441839324,
+            "negative_score_mean": 0.531435532565996,
+            "negative_score_median": 0.5315618216991425,
+            "one_score_count": 0,
+            "positive_score_mean": 0.77959490442276,
+            "positive_score_median": 0.8031883835792542,
+            "predicted_positive_count_at_0_5": 72672,
+            "roc_auc": 0.9857797617542173,
+            "unique_score_count": 74377,
+            "zero_score_count": 0
+          },
+          "registered_alert_budgets": [
+            {
+              "effective_budget": 25,
+              "population_fraction": 0.0003156446094213603,
+              "precision": 1.0,
+              "recall": 0.2,
+              "requested_budget": 25,
+              "true_positives": 25
+            },
+            {
+              "effective_budget": 100,
+              "population_fraction": 0.0012625784376854412,
+              "precision": 0.81,
+              "recall": 0.648,
+              "requested_budget": 100,
+              "true_positives": 81
+            },
+            {
+              "effective_budget": 500,
+              "population_fraction": 0.006312892188427206,
+              "precision": 0.186,
+              "recall": 0.744,
+              "requested_budget": 500,
+              "true_positives": 93
+            }
+          ],
+          "seed": 42,
+          "selected_method": "isotonic"
+        },
+        {
+          "calibrated": {
+            "average_precision": 0.7201949048650405,
+            "brier": 0.0005204062376643121,
+            "largest_tie_count": 74331,
+            "largest_tie_fraction": 0.9384871785159653,
+            "negative_score_mean": 0.0003675502145619244,
+            "negative_score_median": 0.0,
+            "one_score_count": 80,
+            "positive_score_mean": 0.6723459728403559,
+            "positive_score_median": 1.0,
+            "predicted_positive_count_at_0_5": 86,
+            "roc_auc": 0.9881689976984749,
+            "unique_score_count": 20,
+            "zero_score_count": 74331
+          },
+          "constant_prevalence_reference": {
+            "average_precision": 0.0015782230471068014,
+            "brier": 0.0015757322591203825,
+            "ece_when_evaluated_on_same_population": 0.0,
+            "predicted_positive_count_at_0_5": 0,
+            "roc_auc": 0.5,
+            "score": 0.0015782230471068014,
+            "warning": "Illustrative non-discriminating reference, not a fitted comparator."
+          },
+          "experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s71-373595d173-20261024T174659791002Z",
+          "population": 79203,
+          "positive_count": 125,
+          "prediction_artifact": {
+            "bytes": 444236,
+            "path": "artifacts/phase25d/calibration/cetra_rare_s71_late_validation.npz",
+            "sha256": "a2eb2c1b88a01532aba451aee2c115dac73e53060129671e03fcb85f5b117309"
+          },
+          "prevalence": 0.0015782230471068014,
+          "raw": {
+            "average_precision": 0.7341571142107605,
+            "brier": 0.18594964576256862,
+            "largest_tie_count": 4,
+            "largest_tie_fraction": 5.050313750741765e-05,
+            "negative_score_mean": 0.4009824310549263,
+            "negative_score_median": 0.3161756098270416,
+            "one_score_count": 0,
+            "positive_score_mean": 0.8830544452667236,
+            "positive_score_median": 0.9965846538543701,
+            "predicted_positive_count_at_0_5": 24704,
+            "roc_auc": 0.9942799767318344,
+            "unique_score_count": 78255,
+            "zero_score_count": 0
+          },
+          "registered_alert_budgets": [
+            {
+              "effective_budget": 25,
+              "population_fraction": 0.0003156446094213603,
+              "precision": 1.0,
+              "recall": 0.2,
+              "requested_budget": 25,
+              "true_positives": 25
+            },
+            {
+              "effective_budget": 100,
+              "population_fraction": 0.0012625784376854412,
+              "precision": 0.84,
+              "recall": 0.672,
+              "requested_budget": 100,
+              "true_positives": 84
+            },
+            {
+              "effective_budget": 500,
+              "population_fraction": 0.006312892188427206,
+              "precision": 0.19,
+              "recall": 0.76,
+              "requested_budget": 500,
+              "true_positives": 95
+            }
+          ],
+          "seed": 71,
+          "selected_method": "isotonic"
+        },
+        {
+          "calibrated": {
+            "average_precision": 0.6884060593236181,
+            "brier": 0.0005551822066586127,
+            "largest_tie_count": 75931,
+            "largest_tie_fraction": 0.9586884335189324,
+            "negative_score_mean": 0.0004186220637216203,
+            "negative_score_median": 0.0,
+            "one_score_count": 73,
+            "positive_score_mean": 0.6458616246672941,
+            "positive_score_median": 1.0,
+            "predicted_positive_count_at_0_5": 82,
+            "roc_auc": 0.9745566149877336,
+            "unique_score_count": 22,
+            "zero_score_count": 75931
+          },
+          "constant_prevalence_reference": {
+            "average_precision": 0.0015782230471068014,
+            "brier": 0.0015757322591203825,
+            "ece_when_evaluated_on_same_population": 0.0,
+            "predicted_positive_count_at_0_5": 0,
+            "roc_auc": 0.5,
+            "score": 0.0015782230471068014,
+            "warning": "Illustrative non-discriminating reference, not a fitted comparator."
+          },
+          "experiment_id": "phase25c-amlsim-rare_benchmark-full-cetra_rare-s101-6a228c5dad-20261024T175318925895Z",
+          "population": 79203,
+          "positive_count": 125,
+          "prediction_artifact": {
+            "bytes": 467849,
+            "path": "artifacts/phase25d/calibration/cetra_rare_s101_late_validation.npz",
+            "sha256": "91ddd669d159d21665e87a015f9c2d77d9b198fe2074a5499a35c064b0e1f810"
+          },
+          "prevalence": 0.0015782230471068014,
+          "raw": {
+            "average_precision": 0.706661038635749,
+            "brier": 0.06363767672340721,
+            "largest_tie_count": 798,
+            "largest_tie_fraction": 0.010075375932729821,
+            "negative_score_mean": 0.11498612213185226,
+            "negative_score_median": 0.004256387939676642,
+            "one_score_count": 0,
+            "positive_score_mean": 0.8917983009219169,
+            "positive_score_median": 0.996146559715271,
+            "predicted_positive_count_at_0_5": 10288,
+            "roc_auc": 0.9911773185968284,
+            "unique_score_count": 78042,
+            "zero_score_count": 0
+          },
+          "registered_alert_budgets": [
+            {
+              "effective_budget": 25,
+              "population_fraction": 0.0003156446094213603,
+              "precision": 1.0,
+              "recall": 0.2,
+              "requested_budget": 25,
+              "true_positives": 25
+            },
+            {
+              "effective_budget": 100,
+              "population_fraction": 0.0012625784376854412,
+              "precision": 0.83,
+              "recall": 0.664,
+              "requested_budget": 100,
+              "true_positives": 83
+            },
+            {
+              "effective_budget": 500,
+              "population_fraction": 0.006312892188427206,
+              "precision": 0.184,
+              "recall": 0.736,
+              "requested_budget": 500,
+              "true_positives": 92
+            }
+          ],
+          "seed": 101,
+          "selected_method": "isotonic"
+        }
+      ]
+    },
+    "subgraph": {
+      "classification": "SYNTHETIC_TASK_WITH_LABEL_SEMANTIC_COUPLING_AND_CONSTRUCTION_SHORTCUT_RISK",
+      "direct_model_input_label_leakage_found": false,
+      "overlap": {
+        "entity_disjoint_claimed": false,
+        "train_validation_account_overlap": 199,
+        "train_validation_transaction_overlap": 0
+      },
+      "population": {
+        "test_subgraphs_loaded": false,
+        "training_subgraphs": 521,
+        "validation_negative": 63,
+        "validation_positive": 59,
+        "validation_subgraphs": 122
+      },
+      "real_world_detection_evidence": false,
+      "simple_diagnostic_baselines": {
+        "model_accessible_aggregated_event_tensors": {
+          "hist_gradient_boosting": {
+            "average_precision": 0.982495137538205,
+            "roc_auc": 0.9830508474576272
+          },
+          "logistic": {
+            "average_precision": 1.0,
+            "roc_auc": 1.0
+          }
+        },
+        "post_hoc_non_deployable_label_proxies": {
+          "member_transaction_alert_id_fraction_ap": 1.0,
+          "member_transaction_fraud_fraction_ap": 1.0,
+          "transaction_identifier_gap_ap": 0.9999999999999998,
+          "warning": "Fraud/alert labels and transaction identifiers are diagnostic construction probes and are not model inputs."
+        },
+        "record_size_time_metadata_only": {
+          "hist_gradient_boosting": {
+            "average_precision": 1.0,
+            "roc_auc": 1.0
+          },
+          "logistic": {
+            "average_precision": 0.9999999999999999,
+            "roc_auc": 1.0
+          }
+        }
+      }
+    }
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25d/calibration_and_decisions.json": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11",
+    "evaluation_registry/phase25d/graph_explainability.json": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+    "evaluation_registry/phase25d/retrieval_and_rag.json": "d7812c0454009409b07dc9cc1e05f8ad3804abbae1f23c6ad77c746cf3d5baad",
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+  },
+  "status": "PASS_WITH_OPERATIONAL_LIMITATIONS",
+  "test_partition_accessed": false
+}

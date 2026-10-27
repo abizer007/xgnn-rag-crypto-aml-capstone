@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_gcn_equivalence.schema.json",
+  "title": "Phase 25H historical GCN strict-inference equivalence",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "protocol_id", "evidence_kind", "historical_fitting_contract_compliant", "development_scope", "comparisons", "all_equivalent_within_tolerance", "scientific_interpretation", "test_partition_accessed", "created_at"],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "evidence_kind": {"const": "HISTORICAL_CHECKPOINT_STRICT_INFERENCE_EQUIVALENCE"},
+    "historical_fitting_contract_compliant": {"const": false},
+    "development_scope": {"type": "object", "additionalProperties": false, "required": ["cutoff_inclusive", "node_count", "edge_count", "fingerprint"], "properties": {"cutoff_inclusive": {"const": 41}, "node_count": {"type": "integer", "minimum": 1}, "edge_count": {"type": "integer", "minimum": 0}, "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}},
+    "comparisons": {"type": "array", "minItems": 15, "maxItems": 15, "items": {"type": "object", "additionalProperties": false, "required": ["experiment_id", "topology", "seed", "historical_checkpoint_sha256", "evaluated_rows", "strict_scope_prediction_maximum_absolute_delta", "equivalent_within_tolerance", "tolerance"], "properties": {"experiment_id": {"type": "string"}, "topology": {"enum": ["real", "no_edge", "shuffled"]}, "seed": {"enum": [13, 29, 42, 71, 101]}, "historical_checkpoint_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "evaluated_rows": {"const": 7829}, "strict_scope_prediction_maximum_absolute_delta": {"type": "number", "minimum": 0}, "equivalent_within_tolerance": {"type": "boolean"}, "tolerance": {"const": 1e-6}}}},
+    "all_equivalent_within_tolerance": {"type": "boolean"},
+    "scientific_interpretation": {"type": "string", "minLength": 30},
+    "test_partition_accessed": {"const": false},
+    "created_at": {"type": "string", "format": "date-time"}
+  }
+}

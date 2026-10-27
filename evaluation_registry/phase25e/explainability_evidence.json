@@ -1,0 +1,78 @@
+{
+  "artifact_type": "phase25e_explainability_evidence",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T07:59:47.603569+00:00",
+  "limitations": [
+    "No locked test indices or labels were loaded.",
+    "Graph cases sharing context are not assumed independent.",
+    "Incomplete human judgments are progress evidence only, never qrels."
+  ],
+  "payload": {
+    "case_count": 20,
+    "case_level_deletion_advantage": {
+      "cohort_means": {
+        "false_negative": 0.0015410854807123536,
+        "false_positive": 0.0,
+        "true_negative": 0.05424570885486901,
+        "true_positive": 0.0
+      },
+      "interpretation": "Descriptive only; selected cases and overlapping graph context preclude independent-sample inference.",
+      "maximum": 0.27122854427434506,
+      "median": 0.0,
+      "minimum": 0.0,
+      "negative_case_count": 0,
+      "positive_case_count": 2,
+      "sample_standard_deviation": 0.06058230105134987,
+      "zero_case_count": 18
+    },
+    "cohort_counts": {
+      "false_negative": 5,
+      "false_positive": 5,
+      "true_negative": 5,
+      "true_positive": 5
+    },
+    "comparison_seed_model": {
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/best_checkpoint.pt",
+        "sha256": "abeb64c673baed33fc46f74a902952fcc47a39cc16cce7f8ab7990ed48bcb98e"
+      },
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z",
+      "seed": 13
+    },
+    "explainee": {
+      "architecture": "SparseNodeClassifier(GraphSAGE)",
+      "checkpoint": {
+        "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/best_checkpoint.pt",
+        "sha256": "94fe28a48aa79251a01e8cc143c0d658508dcd604cfc83a8089484b096d58861"
+      },
+      "experiment_id": "phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z",
+      "genuine_inter_node_message_passing": true,
+      "seed": 101,
+      "test_partition_accessed": false,
+      "topology": "real",
+      "validation_average_precision": 0.8561167275097865
+    },
+    "interpretation": "Occlusion measures checkpoint sensitivity, not causal money-laundering explanations.",
+    "maximum_registered_recomputation_delta": 6.938893903907228e-18,
+    "recomputed": {
+      "deletion_fidelity_advantage_over_random": 0.013946698583895342,
+      "deletion_fidelity_mean": 0.07490163939073682,
+      "insertion_fidelity_mean": 0.09544498778413982,
+      "maximum_exactness_error": 1.1920928955078125e-07,
+      "perturbation_top_k_jaccard_mean": 0.9,
+      "random_deletion_fidelity_mean": 0.060954940806841475,
+      "reported_edge_sparsity_fraction_mean": 0.8234375,
+      "seed_top_k_jaccard_mean": 0.8547619047619047
+    }
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25d/calibration_and_decisions.json": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11",
+    "evaluation_registry/phase25d/graph_explainability.json": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+    "evaluation_registry/phase25d/retrieval_and_rag.json": "d7812c0454009409b07dc9cc1e05f8ad3804abbae1f23c6ad77c746cf3d5baad",
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+  },
+  "status": "PASS_BOUNDED_MODEL_SENSITIVITY",
+  "test_partition_accessed": false
+}

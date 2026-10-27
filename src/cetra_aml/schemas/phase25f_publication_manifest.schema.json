@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25f_publication_manifest.schema.json",
+  "title": "Phase 25F publication manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "builder", "test_partition_accessed", "inputs", "outputs"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25F"},
+    "builder": {"$ref": "#/$defs/fileFingerprint"},
+    "test_partition_accessed": {"const": false},
+    "inputs": {"type": "object", "minProperties": 6, "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}},
+    "outputs": {"type": "object", "minProperties": 20, "additionalProperties": {"$ref": "#/$defs/fileFingerprint"}}
+  },
+  "$defs": {
+    "fileFingerprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "bytes": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

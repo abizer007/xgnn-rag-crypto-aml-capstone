@@ -1,0 +1,72 @@
+{
+  "artifact_type": "retrieval_and_rag",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T03:08:31.217431+00:00",
+  "limitations": [
+    "All Phase 25D model results are exploratory development/validation evidence.",
+    "No locked Elliptic test indices or AMLSim test labels are loaded.",
+    "One temporal split and synthetic AMLSim data do not establish real-world generalization.",
+    "Validation-selected checkpoints and thresholds are not independent test confirmation."
+  ],
+  "payload": {
+    "effectiveness_evaluation": {
+      "annotation_status": "ANNOTATION_REQUIRED",
+      "automated_diagnostics_are_relevance_judgments": false,
+      "human_judgment_count": 0,
+      "mrr": null,
+      "ndcg_at_k": null,
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "status": "BLOCKED_NO_HUMAN_QRELS"
+    },
+    "generation": {
+      "api_credential_present": false,
+      "api_provider_status": "API_EXECUTION_BLOCKED_NO_CREDENTIAL",
+      "canonical_cases_attempted": 6,
+      "local_confirmed_diagnostic_error": "CUDA error: out of memory",
+      "local_provider_status": "LOCAL_RESOURCE_BLOCKED",
+      "new_provider_call_attempted_in_phase25d": false,
+      "real_outputs_received": 0,
+      "reason_not_retried": "No operational authorized provider exists; the local provider has a preserved CUDA OOM diagnostic and the API lacks credentials/rights.",
+      "rights_status": "API_REAL_CONTEXT_EXECUTION_BLOCKED_RIGHTS",
+      "schema_valid_real_reports": 0,
+      "template_presented_as_real_generation": false
+    },
+    "grounding": {
+      "contradiction_count": null,
+      "real_reports_available": 0,
+      "semantic_support_verification": "BLOCKED_ZERO_REAL_REPORTS_AND_ZERO_HUMAN_JUDGMENTS",
+      "structural_citation_verification": "NOT_APPLICABLE_ZERO_REAL_REPORTS",
+      "unsupported_statement_count": null
+    },
+    "retrieval_execution": {
+      "citation_lineage_structural_rate": 1.0,
+      "existing_validator": "scripts/validate_phase15.py --real-local",
+      "latency_seconds_mean": null,
+      "latency_status": "UNAVAILABLE_NOT_RECORDED_PER_QUERY",
+      "methods": {
+        "bm25": 48,
+        "dense": 48,
+        "hybrid": 48,
+        "hybrid_reranked": 84
+      },
+      "query_count": 48,
+      "record_count": 228,
+      "retrieved_hit_count": 4398,
+      "routes": {
+        "HISTORICAL_CASE": 18,
+        "REGULATION_TYPOLOGY": 192,
+        "THREAT_INTELLIGENCE": 18
+      },
+      "snapshot_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+      "structurally_complete_hit_count": 4398,
+      "unique_chunk_count": 155,
+      "unique_source_count": 14
+    },
+    "status_summary": "RETRIEVAL_EXECUTED_AND_STRUCTURALLY_AUDITED; EFFECTIVENESS_AND_REAL_GENERATION_BLOCKED"
+  },
+  "phase": "PHASE_25D",
+  "schema_version": "1.0.0",
+  "status": "BLOCKED_UPSTREAM_WITH_EXECUTED_RETRIEVAL",
+  "test_partition_accessed": false
+}

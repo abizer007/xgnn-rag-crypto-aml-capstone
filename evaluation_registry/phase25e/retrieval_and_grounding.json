@@ -1,0 +1,98 @@
+{
+  "artifact_type": "phase25e_retrieval_and_grounding",
+  "evidence_classification": "exploratory_development_only",
+  "generated_at": "2026-10-25T07:59:50.689851+00:00",
+  "limitations": [
+    "No locked test indices or labels were loaded.",
+    "Graph cases sharing context are not assumed independent.",
+    "Incomplete human judgments are progress evidence only, never qrels."
+  ],
+  "payload": {
+    "blank_annotation_package": {
+      "bytes": 5553665,
+      "candidate_count": 1365,
+      "contains_judgments": false,
+      "method_identity_exposed": false,
+      "path": "data/knowledge/phase25e_annotation_package/blinded_annotation_template.jsonl",
+      "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+      "retrieval_scores_exposed": false,
+      "rights_boundary": "LOCAL_ONLY_DO_NOT_COMMIT_PASSAGE_TEXT",
+      "sha256": "b5525d6a0b7edc194d5f5956365bd3c42fee8d09724511d51b28f3b1eb1dfc47",
+      "status": "BLANK_PACKAGE_READY_HUMAN_JUDGMENTS_INCOMPLETE"
+    },
+    "effectiveness": {
+      "mrr": null,
+      "ndcg_at_k": null,
+      "partial_single_reviewer_labels_used": false,
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "status": "BLOCKED_NO_COMPLETE_ADJUDICATED_QRELS"
+    },
+    "generation": {
+      "api_credential_present": false,
+      "api_provider_status": "API_EXECUTION_BLOCKED_NO_CREDENTIAL",
+      "canonical_cases_attempted": 6,
+      "local_confirmed_diagnostic_error": "CUDA error: out of memory",
+      "local_provider_status": "LOCAL_RESOURCE_BLOCKED",
+      "new_provider_call_attempted_in_phase25d": false,
+      "real_outputs_received": 0,
+      "reason_not_retried": "No operational authorized provider exists; the local provider has a preserved CUDA OOM diagnostic and the API lacks credentials/rights.",
+      "rights_status": "API_REAL_CONTEXT_EXECUTION_BLOCKED_RIGHTS",
+      "schema_valid_real_reports": 0,
+      "template_presented_as_real_generation": false
+    },
+    "grounding": {
+      "contradiction_count": null,
+      "real_reports_available": 0,
+      "semantic_support_verification": "BLOCKED_ZERO_REAL_REPORTS_AND_ZERO_HUMAN_JUDGMENTS",
+      "structural_citation_verification": "NOT_APPLICABLE_ZERO_REAL_REPORTS",
+      "unsupported_statement_count": null
+    },
+    "human_annotation": {
+      "judgments_used_for_metrics": 0,
+      "per_annotator_completed": {
+        "ANN_A": 281,
+        "ANN_B": 0
+      },
+      "protocol_fingerprint": "7155775ed2c9cf1e2debfc0a6ccd6427e342535ee9eba893428147daa540ecab",
+      "required_per_annotator": 1365,
+      "sealed_candidate_count": 1365,
+      "two_complete_independent_annotators": false
+    },
+    "interpretation": "Structural citation lineage is not semantic claim support; zero real reports leave grounding unavailable.",
+    "retrieval_execution": {
+      "citation_lineage_structural_rate": 1.0,
+      "existing_validator": "scripts/validate_phase15.py --real-local",
+      "latency_seconds_mean": null,
+      "latency_status": "UNAVAILABLE_NOT_RECORDED_PER_QUERY",
+      "methods": {
+        "bm25": 48,
+        "dense": 48,
+        "hybrid": 48,
+        "hybrid_reranked": 84
+      },
+      "query_count": 48,
+      "record_count": 228,
+      "retrieved_hit_count": 4398,
+      "routes": {
+        "HISTORICAL_CASE": 18,
+        "REGULATION_TYPOLOGY": 192,
+        "THREAT_INTELLIGENCE": 18
+      },
+      "snapshot_fingerprint": "e27ceaef4cf65d154f7aba6efe7d56ce7878ab7cafda9d1e3377cc0f536f17d7",
+      "structurally_complete_hit_count": 4398,
+      "unique_chunk_count": 155,
+      "unique_source_count": 14
+    }
+  },
+  "phase": "PHASE_25E",
+  "schema_version": "1.0.0",
+  "source_fingerprints": {
+    "evaluation_registry/phase25d/calibration_and_decisions.json": "8ddb57c24fc198aa402ea030242b070a91a2fe5899993ac817fa6795fb888d11",
+    "evaluation_registry/phase25d/graph_explainability.json": "df3916b732d7d80ebb1c6d79eca5dd5aa9ff5ddd95a52a77bd7030963850ec96",
+    "evaluation_registry/phase25d/retrieval_and_rag.json": "d7812c0454009409b07dc9cc1e05f8ad3804abbae1f23c6ad77c746cf3d5baad",
+    "evaluation_registry/phase25d/subgraph_integrity_audit.json": "471cd050e344e7164baf6f1ad4ecfd1c18442482daae61e622b9210d4e11f569"
+  },
+  "status": "BLOCKED_INCOMPLETE_HUMAN_QRELS_AND_ZERO_REAL_REPORTS",
+  "test_partition_accessed": false
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_hgb_reproduction.schema.json",
+  "title": "Phase 25H deterministic HGB validation reproduction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "status", "protocol_id", "source_trial_id", "checkpoint", "validation_predictions", "dataset", "split", "feature_view", "score_kind", "threshold", "average_precision", "roc_auc", "registered_average_precision", "registered_roc_auc", "maximum_metric_delta", "test_partition_accessed", "created_at"],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "status": {"const": "REPRODUCED_FROM_FROZEN_CHECKPOINT"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "source_trial_id": {"const": "mda-b-dev-elliptic-feature_baseline-elliptic_temporal_v1-c1-s42-4a49d2ca99"},
+    "checkpoint": {"$ref": "#/$defs/file"},
+    "validation_predictions": {"$ref": "#/$defs/file"},
+    "dataset": {"type": "object", "additionalProperties": false, "required": ["dataset_id", "raw_source_sha256", "decoded_cutoff_inclusive", "assessment_feature_rows_decoded", "assessment_labels_decoded"], "properties": {"dataset_id": {"const": "elliptic"}, "raw_source_sha256": {"type": "object", "minProperties": 3, "additionalProperties": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}, "decoded_cutoff_inclusive": {"const": 41}, "assessment_feature_rows_decoded": {"const": false}, "assessment_labels_decoded": {"const": false}}},
+    "split": {"type": "object", "additionalProperties": false, "required": ["split_id", "split_fingerprint", "validation_time_steps", "evaluated_rows"], "properties": {"split_id": {"const": "elliptic_temporal_v1"}, "split_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "validation_time_steps": {"const": [35, 41]}, "evaluated_rows": {"const": 7829}}},
+    "feature_view": {"type": "object", "additionalProperties": false, "required": ["id", "fingerprint", "preprocessing"], "properties": {"id": {"const": "STRICT_SOURCE_LOCAL_93"}, "fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "preprocessing": {"type": "object"}}},
+    "score_kind": {"type": "string", "minLength": 1},
+    "threshold": {"const": 0.5},
+    "average_precision": {"type": "number", "minimum": 0, "maximum": 1},
+    "roc_auc": {"type": "number", "minimum": 0, "maximum": 1},
+    "registered_average_precision": {"type": "number", "minimum": 0, "maximum": 1},
+    "registered_roc_auc": {"type": "number", "minimum": 0, "maximum": 1},
+    "maximum_metric_delta": {"type": "number", "minimum": 0, "maximum": 1e-12},
+    "test_partition_accessed": {"const": false},
+    "created_at": {"type": "string", "format": "date-time"}
+  },
+  "$defs": {"file": {"type": "object", "additionalProperties": false, "required": ["path", "sha256", "bytes"], "properties": {"path": {"type": "string", "minLength": 1}, "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}, "bytes": {"type": "integer", "minimum": 1}}}}
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25h_metadata_addendum.schema.json",
+  "title": "Phase 25H GraphSAGE metadata addendum",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "phase", "protocol_id", "addendum_id", "historical_records_modified", "computational_defect_found", "affected_records", "superseded_description", "corrected_description", "no_edge_description", "test_partition_accessed"],
+  "properties": {
+    "schema_version": {"const": "2.0.0"},
+    "phase": {"const": "PHASE_25H"},
+    "protocol_id": {"const": "phase25h_elliptic_retrospective_v2"},
+    "addendum_id": {"const": "phase25h_graphsage_root_semantics_v1"},
+    "historical_records_modified": {"const": false},
+    "computational_defect_found": {"const": false},
+    "affected_records": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"type": "object", "additionalProperties": false, "required": ["experiment_id", "seed", "topology"], "properties": {"experiment_id": {"type": "string", "minLength": 1}, "seed": {"enum": [13, 29, 42, 71, 101]}, "topology": {"enum": ["real", "no_edge"]}}}},
+    "superseded_description": {"type": "string"},
+    "corrected_description": {"type": "string"},
+    "no_edge_description": {"type": "string"},
+    "test_partition_accessed": {"const": false}
+  }
+}

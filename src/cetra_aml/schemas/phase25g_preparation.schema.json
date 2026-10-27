@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25g_preparation.schema.json",
+  "title": "Phase 25G preparation-only integrity record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "phase",
+    "status",
+    "final_readiness_classification",
+    "assessment_classification",
+    "protocol_id",
+    "protocol_sha256",
+    "authorization_status",
+    "assessment_status",
+    "authorization_receipt_present",
+    "test_partition_accessed",
+    "final_assessment_artifact_created",
+    "frozen_evidence_preserved",
+    "selected_model_count",
+    "selected_models",
+    "checks",
+    "findings",
+    "hypotheses",
+    "external_artifact_requirements"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25G"},
+    "status": {"const": "PREPARATION_BLOCKED_PROTOCOL_INCONSISTENCY"},
+    "final_readiness_classification": {"const": "NOT_READY_FOR_SUBMISSION"},
+    "assessment_classification": {"const": "FROZEN_RETROSPECTIVE_TEST_ASSESSMENT_WITH_HISTORICAL_EXPOSURE"},
+    "protocol_id": {"const": "phase25f_elliptic_frozen_retrospective_v1"},
+    "protocol_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "authorization_status": {
+      "enum": [
+        "PENDING_PROJECT_OWNER_AUTHORIZATION",
+        "PRESENT_NOT_USED_PROTOCOL_REVIEW_REQUIRED"
+      ]
+    },
+    "assessment_status": {"const": "NOT_EXECUTED"},
+    "authorization_receipt_present": {"type": "boolean"},
+    "test_partition_accessed": {"const": false},
+    "final_assessment_artifact_created": {"const": false},
+    "frozen_evidence_preserved": {"const": true},
+    "selected_model_count": {"const": 31},
+    "selected_models": {
+      "type": "array",
+      "minItems": 31,
+      "maxItems": 31,
+      "items": {
+        "type": "object",
+        "required": [
+          "model_key",
+          "experiment_id",
+          "seed",
+          "checkpoint_path",
+          "checkpoint_sha256",
+          "configuration_fingerprint",
+          "threshold",
+          "restore",
+          "validation_reproduction"
+        ],
+        "properties": {
+          "model_key": {"type": "string", "minLength": 1},
+          "experiment_id": {"type": "string", "minLength": 1},
+          "seed": {"type": ["integer", "null"]},
+          "checkpoint_path": {"type": "string", "minLength": 1},
+          "checkpoint_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "configuration_fingerprint": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "threshold": {"type": "number", "minimum": 0, "maximum": 1},
+          "configuration_contract": {"enum": ["PASS", "FAIL"]},
+          "restore": {"type": "object"},
+          "validation_reproduction": {"type": "object"}
+        }
+      }
+    },
+    "checks": {"type": "object", "minProperties": 1},
+    "findings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "severity",
+          "status",
+          "summary",
+          "evidence",
+          "qualification",
+          "required_action"
+        ],
+        "properties": {
+          "id": {"type": "string", "pattern": "^P25G-F[0-9]{2}$"},
+          "severity": {"enum": ["BLOCKING", "MAJOR", "MINOR"]},
+          "status": {"const": "CONFIRMED"},
+          "summary": {"type": "string", "minLength": 1},
+          "evidence": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+          "qualification": {"type": "string", "minLength": 1},
+          "required_action": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status"],
+        "properties": {
+          "id": {"enum": ["H1", "H2", "H3", "H4"]},
+          "status": {"const": "NOT_EXECUTED"}
+        }
+      }
+    },
+    "external_artifact_requirements": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1}
+    }
+  }
+}

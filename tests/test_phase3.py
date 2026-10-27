@@ -493,11 +493,13 @@ def test_real_amlsim_phase3_artifacts_when_local() -> None:
     assert sum(split["counts"]["temporal"].values()) == manifest["row_count"]
 
 
-def test_investigation_packages_are_infrastructure_not_datasets(tmp_path: Path) -> None:
+def test_application_evidence_is_infrastructure_not_datasets(tmp_path: Path) -> None:
     (tmp_path / "investigations").mkdir()
+    (tmp_path / "dashboard").mkdir()
     report = discover_local_datasets(tmp_path)
     assert report["valid"] is True
     assert "investigations" in report["infrastructure_folders"]
+    assert "dashboard" in report["infrastructure_folders"]
     (tmp_path / "unregistered_dataset").mkdir()
     assert discover_local_datasets(tmp_path)["valid"] is False
 

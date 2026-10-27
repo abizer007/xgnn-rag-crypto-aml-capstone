@@ -1,0 +1,459 @@
+{
+  "builder": {
+    "bytes": 40029,
+    "path": "scripts/build_phase25f_publication.py",
+    "sha256": "19b50d881ea16844485039a25c9e2d108dfa6ec51647b37124c2b34821661aca"
+  },
+  "inputs": {
+    "curve:phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z": {
+      "bytes": 38127,
+      "path": "artifacts/phase25a/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z/learning_curve.json",
+      "sha256": "91185dd93c1fee926bbca96824b7fb4712026cc79e5148fe02acafd032e093ba"
+    },
+    "curve:phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z": {
+      "bytes": 39341,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z/learning_curve.json",
+      "sha256": "2a383d1e41c930b2596e713fb295ab9ec2c460a0bfcc5f2098d5973ef6facc46"
+    },
+    "curve:phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z": {
+      "bytes": 35445,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z/learning_curve.json",
+      "sha256": "decdaa1d00ee32ff0d9a79f80767bb5802a892ac0a8d66d033d80613dc8a8f67"
+    },
+    "curve:phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z": {
+      "bytes": 35105,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z/learning_curve.json",
+      "sha256": "a0f703324299cdb6c6821084e015802f5ffc20e65291a47e1c43fbf9853b9cd0"
+    },
+    "curve:phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z": {
+      "bytes": 50647,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z/learning_curve.json",
+      "sha256": "22ccbb3f9bb5809a3077a83378b7c8ab1725e2784f9a0cf22c0d847af734e88c"
+    },
+    "curve:phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z": {
+      "bytes": 40752,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z/learning_curve.json",
+      "sha256": "0520ed5218c4880fe77cfbadfe9e691a94ad3af30c8d67841310f657e63c9ac0"
+    },
+    "curve:phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z": {
+      "bytes": 67105,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z/learning_curve.json",
+      "sha256": "02e34956eb6ee6436061607161d0505e2463e3c3a982d9e001db0adf7bc367e3"
+    },
+    "curve:phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z": {
+      "bytes": 43503,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z/learning_curve.json",
+      "sha256": "caa7ce482afe4582e897c6dc74519a0733cf6b87750900a715f863a70a952caf"
+    },
+    "curve:phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z": {
+      "bytes": 38586,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z/learning_curve.json",
+      "sha256": "d07884ca9ce9ce59357903f33556d66a6fc9339c5efc61a13664ed96c996444c"
+    },
+    "curve:phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z": {
+      "bytes": 59688,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z/learning_curve.json",
+      "sha256": "5fca244edbd5608a26a854a956740b6a0bf366f4a72d37a029bf4680c7c676c9"
+    },
+    "curve:phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z": {
+      "bytes": 45582,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z/learning_curve.json",
+      "sha256": "c89a41a4aaefb1634711b46bcbb9c31ffb6d200662793f3778e2d5f5352014bc"
+    },
+    "curve:phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z": {
+      "bytes": 55440,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z/learning_curve.json",
+      "sha256": "561de61b78a89154ad92dfb727bc0a2ef1f9b19445a5cbc4c9181f97c4c9cf48"
+    },
+    "curve:phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z": {
+      "bytes": 54719,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z/learning_curve.json",
+      "sha256": "1a1e6dd479721c784bdaa587f8df2281a46ad91517695243644079d260d5ab39"
+    },
+    "curve:phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z": {
+      "bytes": 51551,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z/learning_curve.json",
+      "sha256": "1d8d6933131d378aba28a27094674276d886c9952438cf107a8f778d00d49b6d"
+    },
+    "curve:phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z": {
+      "bytes": 45206,
+      "path": "artifacts/phase25b/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z/learning_curve.json",
+      "sha256": "316abb2bd7c5b46c2018bfb7a769712701cd281d5dd545df074e44dd9445567e"
+    },
+    "curve:phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z": {
+      "bytes": 46954,
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z/learning_curve.json",
+      "sha256": "0dae085e689a82e5dd080f8948cf27ef72842626c629a8ce9076d24764236d48"
+    },
+    "curve:phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z": {
+      "bytes": 29746,
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z/learning_curve.json",
+      "sha256": "dd6bc640f97372d3cb738abc8346186aebd7c0243e756f60883c3079ec31c6a5"
+    },
+    "curve:phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z": {
+      "bytes": 30334,
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z/learning_curve.json",
+      "sha256": "0f5ba18bc1fe9ceb9329c743c0af2d9e85c8ef7f1b740194159eccd0af511e41"
+    },
+    "curve:phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z": {
+      "bytes": 43587,
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z/learning_curve.json",
+      "sha256": "027dc8a46bf721dbd3e2e388efbcfd62d4976ce51420d41f199675ca24c59c0c"
+    },
+    "curve:phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z": {
+      "bytes": 28056,
+      "path": "artifacts/phase25c/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z/learning_curve.json",
+      "sha256": "adf4170a286c32151f03ebbc251287977c9af4130b9888923da909eadb6156a5"
+    },
+    "curve:phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z": {
+      "bytes": 28000,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z/learning_curve.json",
+      "sha256": "35cca327a316a53bfe2947209799715404e70e4e65047c809dd8b82b02a32b33"
+    },
+    "curve:phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z": {
+      "bytes": 44376,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z/learning_curve.json",
+      "sha256": "9c55740cc7947231a459a688b0302eb5b8464d39038995d2d9e2c98b00efaf99"
+    },
+    "curve:phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z": {
+      "bytes": 41549,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z/learning_curve.json",
+      "sha256": "93322a94acb05ac8579f738fdf535b70d7b5c4eec7ccdd3970a229fb32192ccf"
+    },
+    "curve:phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z": {
+      "bytes": 31139,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z/learning_curve.json",
+      "sha256": "e775b81ca941b7603e4d9ff4c3bfadbccebc6c9318c0f14ebebef7d027b7c107"
+    },
+    "curve:phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z": {
+      "bytes": 48279,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z/learning_curve.json",
+      "sha256": "bea36131a0093f31960f83ed21e46e4fd0c24a4d9a1e585570d00870120ab05b"
+    },
+    "curve:phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z": {
+      "bytes": 35371,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z/learning_curve.json",
+      "sha256": "d191063bd09f4310746f44c9ed062be0a7eeab5647ee1a739bb17edb5bfbf271"
+    },
+    "curve:phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z": {
+      "bytes": 39316,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z/learning_curve.json",
+      "sha256": "285fe12bded6da14570800bc85e5b9f6290959552e26ff288b26cf5e478b4dbf"
+    },
+    "curve:phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z": {
+      "bytes": 35382,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z/learning_curve.json",
+      "sha256": "89faf40fbe28b7d02513b85c93a17ff5ceb63fe98dd966457e94a3768279c0f0"
+    },
+    "curve:phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z": {
+      "bytes": 41018,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z/learning_curve.json",
+      "sha256": "07498b12fccb73f9af93626e1d250db204f562eaacd0ed49b98a1a0b9e724265"
+    },
+    "curve:phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z": {
+      "bytes": 43304,
+      "path": "artifacts/phase25c/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z/learning_curve.json",
+      "sha256": "529d0d2e8e0f26a2e3fba8f77045344590a04171637a6183eed7d40bcf6b7e7e"
+    },
+    "data_registry/split_indices/elliptic/elliptic_temporal_v1.json": {
+      "bytes": 1378,
+      "path": "data_registry/split_indices/elliptic/elliptic_temporal_v1.json",
+      "sha256": "6850401b432d2fdb975808910f5f0e693e51c466581a2d5ea602766dd3bbffc2"
+    },
+    "evaluation_registry/mda_b_development_trials.yaml": {
+      "bytes": 244790,
+      "path": "evaluation_registry/mda_b_development_trials.yaml",
+      "sha256": "12dde96d9d308f412b63115a607594faa9557ae596f28e95f31a4b233c849fa3"
+    },
+    "evaluation_registry/phase25b/benchmark_summary.json": {
+      "bytes": 30356,
+      "path": "evaluation_registry/phase25b/benchmark_summary.json",
+      "sha256": "ef741d38dcb5133191cb1d8eb2e577b52a4c4b79d7da967f997d30236c8962b1"
+    },
+    "evaluation_registry/phase25d/model_selection.json": {
+      "bytes": 4012,
+      "path": "evaluation_registry/phase25d/model_selection.json",
+      "sha256": "397fbe8c2745559bbaa3e7d99d8d4a8e4ecdd91be5037cafab9540e597f5d289"
+    },
+    "evaluation_registry/phase25e/explainability_evidence.json": {
+      "bytes": 3571,
+      "path": "evaluation_registry/phase25e/explainability_evidence.json",
+      "sha256": "d5cc3c2d1ceba182bc78ec8148e035ddcc76f0ad2b32ce5b29c453b9ad7493b4"
+    },
+    "evaluation_registry/phase25f/freeze_receipt.json": {
+      "bytes": 31741,
+      "path": "evaluation_registry/phase25f/freeze_receipt.json",
+      "sha256": "2ceda38cad541086a1ff5bf8877d69f2127dfdcab2bf8a13d522d7fcf1c41585"
+    },
+    "run:phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z": {
+      "bytes": 13925,
+      "path": "evaluation_registry/phase25a/runs/phase25a-elliptic-gcn-real-weighted_bce-s13-f603b8cd98-20261024T090738421565Z.json",
+      "sha256": "8abca4104120e91376de43e6342b9def1a7cd0d3220aaacefbbf3101f1d33f58"
+    },
+    "run:phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z": {
+      "bytes": 16182,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s101-ee326b0cf7-20261024T094234533163Z.json",
+      "sha256": "8aab0fae7a4da3432ab361a1f64a80cd63a362ec507b92b2cc0015d15f7bbac2"
+    },
+    "run:phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z": {
+      "bytes": 16188,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s13-1fbab0ff7b-20261024T094145679385Z.json",
+      "sha256": "3f6aedfe377e07bb697617ca508e73abee2325e51b27d2bfe1b61cb61b0f4dba"
+    },
+    "run:phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z": {
+      "bytes": 16182,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s29-cfa964cbca-20261024T094156069601Z.json",
+      "sha256": "f938d56ca567d740c409096ac05e61feecfff5e8e3cb5282bf7c13f0b2c25068"
+    },
+    "run:phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z": {
+      "bytes": 16134,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s42-edac805b0b-20261024T094207476047Z.json",
+      "sha256": "bbb34199370ced0d34f09842d9725b315fe6709d9cc75a8511b11ad62cc99036"
+    },
+    "run:phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z": {
+      "bytes": 16179,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-no_edge-weighted_bce-s71-6b7adc0494-20261024T094221853120Z.json",
+      "sha256": "4019adddae907dc90db1ad72d94f944c2b45df4a8ab7d677ddac3eba14bf5b8a"
+    },
+    "run:phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z": {
+      "bytes": 16123,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s101-279cffb41f-20261024T094124902109Z.json",
+      "sha256": "9700be836a51024ec73abf251fbe662f1e59cd07cb82f5ea72794743bf460032"
+    },
+    "run:phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z": {
+      "bytes": 16158,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s29-6129a14ddd-20261024T093934532126Z.json",
+      "sha256": "da4e6b602385d2bbe7c2798a75c5759693f156ccd42b68f0306eee3634be6e26"
+    },
+    "run:phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z": {
+      "bytes": 16111,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s42-23de8c444c-20261024T094048350446Z.json",
+      "sha256": "31798a9881573c14a3e38b8d6df56a4034df34a4ec47b0c2f53796b45fe5cab9"
+    },
+    "run:phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z": {
+      "bytes": 16127,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-real-weighted_bce-s71-a3c6a51ba6-20261024T094105568945Z.json",
+      "sha256": "42a46fb8c847d4bbbacdb17dcaa4fb82a3e12a9fc44cd8fa79d5cf32977f38a8"
+    },
+    "run:phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z": {
+      "bytes": 16232,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s101-efade65f66-20261024T094356050168Z.json",
+      "sha256": "930fd23e1b7661459ee1c4665b4fe1ac15f0e8ca7b6e82561b2f28a05af016df"
+    },
+    "run:phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z": {
+      "bytes": 16240,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s13-d30a26479e-20261024T094246405993Z.json",
+      "sha256": "3b6abf8430db06450f8364a4953cca22d8bcd0553c0ec2fc063afa205b6cd0f0"
+    },
+    "run:phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z": {
+      "bytes": 16212,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s29-e2e91951df-20261024T094305593158Z.json",
+      "sha256": "4f826580458a4dcaa5559d0b2dbe3d313010c8efc40f9598c6162e67a99db584"
+    },
+    "run:phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z": {
+      "bytes": 16239,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s42-1ea573dfa1-20261024T094323617785Z.json",
+      "sha256": "7285cc71cd9c018262483b735799456795be1fada1430772c39c53258e393ad8"
+    },
+    "run:phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z": {
+      "bytes": 16226,
+      "path": "evaluation_registry/phase25b/runs/phase25b-elliptic-gcn-shuffled-weighted_bce-s71-f596806293-20261024T094341103478Z.json",
+      "sha256": "cbd5414dd873f460251197a2ebe27fc1c4d94ed80a31e9821acd07ab6bce3979"
+    },
+    "run:phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z": {
+      "bytes": 16537,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s101-ce425090a6-20261024T154714458449Z.json",
+      "sha256": "6fddb2b389187dd9a861fa304bd5ebec909f05d9327dd4d9c407a04e0ae2e5b6"
+    },
+    "run:phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z": {
+      "bytes": 16528,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s13-0a0e950425-20261024T154515383507Z.json",
+      "sha256": "fef194fbbda454dc8f7b521098e127162b1719e91934f57d4c2853b9a6318b60"
+    },
+    "run:phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z": {
+      "bytes": 16530,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s29-cc5a7be120-20261024T154600903968Z.json",
+      "sha256": "cdc9933117e5ee49bbb647ea90a8906ba99e2c0240eff6f88c84fbbf2ea26b80"
+    },
+    "run:phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z": {
+      "bytes": 16455,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s42-981c09949f-20261024T154624353201Z.json",
+      "sha256": "10cf3fc1021ba1c73b034f276af4d051f84264d5a79a4e4784ac18f01f74dfa5"
+    },
+    "run:phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z": {
+      "bytes": 16506,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-feature_mlp-none-weighted_bce-s71-034b088de5-20261024T154648747990Z.json",
+      "sha256": "5784440d0d9ec7ef0325b3c3a0e41c218f45904f0d5dd9e1d49255fcd4b868fd"
+    },
+    "run:phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z": {
+      "bytes": 17717,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s101-f342bfa014-20261024T154731238590Z.json",
+      "sha256": "ba16db6c8f0fce4241d193038a7af69faa60059fb80e169a926ef7e564e2d4e7"
+    },
+    "run:phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z": {
+      "bytes": 17743,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s13-e92bfc3221-20261024T154551940584Z.json",
+      "sha256": "0888dccd114f960a1c4b7d8c52b7f670338b271bd5d5c5cd39ac84a18790aaa1"
+    },
+    "run:phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z": {
+      "bytes": 17746,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s29-a12ddfc170-20261024T154615668990Z.json",
+      "sha256": "6a1d0b0285d480ffd33094f4a1d0f2591c848330bcc6b133e4f66b3d21b077c0"
+    },
+    "run:phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z": {
+      "bytes": 17712,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s42-a36b112ac0-20261024T154641448259Z.json",
+      "sha256": "19fb8ee5415c1a2e97c1ee6d4bc7ae71833df20cbd2c1bd2f0446b357d4d3c3b"
+    },
+    "run:phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z": {
+      "bytes": 17758,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-no_edge-weighted_bce-s71-3e134530f6-20261024T154705171966Z.json",
+      "sha256": "c65bf592178ff991be22beea9e5a35187487d3a753b0fb6ce9b7a6e7b75047cd"
+    },
+    "run:phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z": {
+      "bytes": 17660,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z.json",
+      "sha256": "fbf350b28631b36a3f6af8488eaa92d27a9447f246152adb095433448dc92cf4"
+    },
+    "run:phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z": {
+      "bytes": 17673,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z.json",
+      "sha256": "ee6f68da8f2db84b86e269550c50d58770299347221a78240d3767ff09868fd8"
+    },
+    "run:phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z": {
+      "bytes": 17665,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s29-13762fbe7e-20261024T154606178580Z.json",
+      "sha256": "14b1d2bc7266b8ed7a5e79951bf35f745a505613092b80051cf0f91dcdea20b4"
+    },
+    "run:phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z": {
+      "bytes": 17662,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s42-0752d12e8d-20261024T154630767456Z.json",
+      "sha256": "be2e75ca4dfb90bdc7eb615aff17b9267e151386c9b2a391d70bae509ea2ea06"
+    },
+    "run:phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z": {
+      "bytes": 17651,
+      "path": "evaluation_registry/phase25c/runs/phase25c-elliptic-graphsage-real-weighted_bce-s71-c0a4ec46cd-20261024T154653969504Z.json",
+      "sha256": "2456a1d1e78a05fe4d41209a79345ead7366545d324b1d606d854ffb22bf6d42"
+    }
+  },
+  "outputs": {
+    "evaluation_registry/phase25f/bibliography.json": {
+      "bytes": 4235,
+      "path": "evaluation_registry/phase25f/bibliography.json",
+      "sha256": "8a5aff0cabf9ecd5bf8b5573d3a5a21b3b620fee225ffbba676d9f8ae2269a3e"
+    },
+    "evaluation_registry/phase25f/claim_to_evidence.json": {
+      "bytes": 2610,
+      "path": "evaluation_registry/phase25f/claim_to_evidence.json",
+      "sha256": "052a7cf6c0a0901edcf53d3f22487953447469f0b35346fb84fd0e3cfb2c4a15"
+    },
+    "evaluation_registry/phase25f/development_evidence.json": {
+      "bytes": 39497,
+      "path": "evaluation_registry/phase25f/development_evidence.json",
+      "sha256": "6e3e296fb4b645a2c4974fef7da083940a4464bc5f956ee4f8fe8952ba0dfa44"
+    },
+    "publication/phase25f/README.md": {
+      "bytes": 1834,
+      "path": "publication/phase25f/README.md",
+      "sha256": "89e6171fe055550c37940d7ccfbf08df19162dac7bb2a7b8075f1067b8d8c059"
+    },
+    "publication/phase25f/figures/figure1_framework.png": {
+      "bytes": 48226,
+      "path": "publication/phase25f/figures/figure1_framework.png",
+      "sha256": "1969244ae12cfcb3fa5f73481f9631646914322ffc1ab462bb8baf9834507844"
+    },
+    "publication/phase25f/figures/figure1_framework.svg": {
+      "bytes": 2805,
+      "path": "publication/phase25f/figures/figure1_framework.svg",
+      "sha256": "03e2a9022fb052e8b91ea824f701eb599f3ea7b0779dcc082d48af30c05f2b71"
+    },
+    "publication/phase25f/figures/figure2_convergence_curves.png": {
+      "bytes": 35888,
+      "path": "publication/phase25f/figures/figure2_convergence_curves.png",
+      "sha256": "2cee2665873ff23f6477c7b23d991b1002e7770552db113345462566c37e0902"
+    },
+    "publication/phase25f/figures/figure2_convergence_curves.svg": {
+      "bytes": 10417,
+      "path": "publication/phase25f/figures/figure2_convergence_curves.svg",
+      "sha256": "66168ceebad478b0d8c1fb60a006a47d57738843174737de98aeb6e6445a2dae"
+    },
+    "publication/phase25f/figures/figure3_validation_model_comparison.png": {
+      "bytes": 51253,
+      "path": "publication/phase25f/figures/figure3_validation_model_comparison.png",
+      "sha256": "defcd29658b637b769df3cda2e576172caca4f0b416a630f454552ea50f6569a"
+    },
+    "publication/phase25f/figures/figure3_validation_model_comparison.svg": {
+      "bytes": 2959,
+      "path": "publication/phase25f/figures/figure3_validation_model_comparison.svg",
+      "sha256": "49c71e6a3ce3206ae735e2ea92ed64db5289dd6c4cf6c9fa5054c94db4f449f9"
+    },
+    "publication/phase25f/figures/figure4_paired_topology_effects.png": {
+      "bytes": 38954,
+      "path": "publication/phase25f/figures/figure4_paired_topology_effects.png",
+      "sha256": "ef5ff65ad44157b4d4538d921a21ad2a8990504f05c6fad14a7595aa404c98cd"
+    },
+    "publication/phase25f/figures/figure4_paired_topology_effects.svg": {
+      "bytes": 2036,
+      "path": "publication/phase25f/figures/figure4_paired_topology_effects.svg",
+      "sha256": "a575fff10a1e51778c498a3a6c0b118291aa158393234fdcf0872db04cc97fd2"
+    },
+    "publication/phase25f/figures/figure5_temporal_scope_pending.png": {
+      "bytes": 56630,
+      "path": "publication/phase25f/figures/figure5_temporal_scope_pending.png",
+      "sha256": "31a949d151d169d291c8bc55db26e50f00b1e4ba63980cfb3ccabb457de55540"
+    },
+    "publication/phase25f/figures/figure5_temporal_scope_pending.svg": {
+      "bytes": 2458,
+      "path": "publication/phase25f/figures/figure5_temporal_scope_pending.svg",
+      "sha256": "827b2b8461624b2072835f5aa63b54fbb47ddee123a795e246e84b9d7ab3d2da"
+    },
+    "publication/phase25f/figures/figure6_explanation_sensitivity.png": {
+      "bytes": 44273,
+      "path": "publication/phase25f/figures/figure6_explanation_sensitivity.png",
+      "sha256": "09af78286e1286c8c361576dd090c0dcb0904f6d54e3a768f2bc4b7afea06eb3"
+    },
+    "publication/phase25f/figures/figure6_explanation_sensitivity.svg": {
+      "bytes": 1643,
+      "path": "publication/phase25f/figures/figure6_explanation_sensitivity.svg",
+      "sha256": "b8899dbd6e7e92b9fa1d466be1de71e9c06b40314d85e29a91d74e23a2866651"
+    },
+    "publication/phase25f/references.bib": {
+      "bytes": 3688,
+      "path": "publication/phase25f/references.bib",
+      "sha256": "5b9a6ccc2d734fdea8270696832436e711c7a6202c0edab7ac189c55c71c3b1e"
+    },
+    "publication/phase25f/supplement.md": {
+      "bytes": 3157,
+      "path": "publication/phase25f/supplement.md",
+      "sha256": "f84eed26e7d2f718e3f6eddd47ad177b586d6f08ede9eaa8fe37de0366aa0078"
+    },
+    "publication/phase25f/tables/table1_dataset_protocol.md": {
+      "bytes": 475,
+      "path": "publication/phase25f/tables/table1_dataset_protocol.md",
+      "sha256": "1540877ad11ae63a1fd6bd2bc0d78edc727a79d3d4d30b1f99dea4186f72074f"
+    },
+    "publication/phase25f/tables/table2_validation_model_comparison.md": {
+      "bytes": 774,
+      "path": "publication/phase25f/tables/table2_validation_model_comparison.md",
+      "sha256": "aa95156027e249eaf112d8ade0c0e51a75c2483d361135088c516d85ed2efda8"
+    },
+    "publication/phase25f/tables/table3_topology_interventions.md": {
+      "bytes": 506,
+      "path": "publication/phase25f/tables/table3_topology_interventions.md",
+      "sha256": "b77a33f5330a6ad33c6ce9d4db7cc6013b26abe963d83f7fb08bb38d914b9dac"
+    },
+    "publication/phase25f/tables/table4_convergence.md": {
+      "bytes": 1529,
+      "path": "publication/phase25f/tables/table4_convergence.md",
+      "sha256": "e03c0311f1dcdd41ddae0716cfb139c4e9df9485b2b60175530095081ad1ee20"
+    },
+    "publication/phase25f/tables/table5_final_assessment_status.md": {
+      "bytes": 399,
+      "path": "publication/phase25f/tables/table5_final_assessment_status.md",
+      "sha256": "42c14fb13a6aac93e8304048884b0a065bccd109262266f5b7fd78f9dbe5d0f0"
+    }
+  },
+  "phase": "PHASE_25F",
+  "schema_version": "1.0.0",
+  "test_partition_accessed": false
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cetra-aml.local/schemas/phase25_experiment/1.0.0",
+  "title": "Phase 25 Corrective Experiment",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "phase",
+    "experiment_id",
+    "status",
+    "configuration_fingerprint",
+    "git_revision",
+    "dataset",
+    "split",
+    "model",
+    "training",
+    "selection",
+    "metrics",
+    "gpu",
+    "artifacts",
+    "provenance",
+    "test_partition_accessed"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "phase": {"const": "PHASE_25A"},
+    "experiment_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["SUCCEEDED", "FAILED", "ABORTED"]},
+    "configuration_fingerprint": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "git_revision": {"type": "string", "minLength": 1},
+    "dataset": {
+      "type": "object",
+      "required": ["dataset_id", "prepared_checksum", "feature_fingerprint"],
+      "properties": {
+        "dataset_id": {"type": "string", "minLength": 1},
+        "prepared_checksum": {"type": "string", "minLength": 1},
+        "feature_fingerprint": {"type": "string", "minLength": 1}
+      }
+    },
+    "split": {
+      "type": "object",
+      "required": ["split_id", "split_fingerprint", "split_checksum"],
+      "properties": {
+        "split_id": {"type": "string", "minLength": 1},
+        "split_fingerprint": {"type": "string", "minLength": 1},
+        "split_checksum": {"type": "string", "minLength": 1}
+      }
+    },
+    "model": {"type": "object"},
+    "training": {"type": "object"},
+    "selection": {"type": "object"},
+    "metrics": {"type": "object"},
+    "gpu": {"type": "object"},
+    "artifacts": {"type": "object"},
+    "provenance": {"type": "object"},
+    "test_partition_accessed": {"const": false}
+  }
+}

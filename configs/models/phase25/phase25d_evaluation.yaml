@@ -1,0 +1,44 @@
+schema_version: 1.0.0
+phase: PHASE_25D
+evidence_classification: exploratory_development_only
+test_partition_access: forbidden
+
+overnight:
+  config: configs/models/phase25/overnight_training.yaml
+  registry: evaluation_registry/phase25_overnight
+  artifact_root: artifacts/phase25_overnight
+
+graph_explainability:
+  primary_experiment_id: phase25c-elliptic-graphsage-real-weighted_bce-s101-e562beb619-20261024T154721523508Z
+  comparison_experiment_id: phase25c-elliptic-graphsage-real-weighted_bce-s13-97031013bb-20261024T154540651072Z
+  cases_per_confusion_cohort: 5
+  message_passing_hops: 2
+  maximum_reported_edges: 5
+  maximum_reported_features: 10
+  random_baseline_repeats: 20
+  perturbation_fraction: 0.01
+  selection_threshold_source: primary_record_validation_selected_f1
+
+calibration:
+  model_family: phase25c_cetra_rare
+  seeds: [13, 29, 42, 71, 101]
+  fit_time_fraction: 0.6
+  methods: [identity, platt, isotonic, temperature]
+  internal_folds: 5
+  selection_metric: mean_internal_fold_brier
+  evaluation_population: chronological_late_validation_only
+  alert_budgets: [25, 100, 500]
+
+subgraph_audit:
+  training_end_inclusive: 139
+  validation_end_inclusive: 169
+  diagnostic_seed: 25025
+
+retrieval_and_rag:
+  retrieval_results: evaluation_registry/phase15_retrieval_results.json
+  human_judgments: evaluation_registry/phase16_annotation_manifest.json
+  generation_results: evaluation_registry/phase17_generation_results.json
+  provider_evaluation: evaluation_registry/phase17_provider_evaluation.json
+  never_create_synthetic_qrels: true
+  never_present_template_as_generation: true
+

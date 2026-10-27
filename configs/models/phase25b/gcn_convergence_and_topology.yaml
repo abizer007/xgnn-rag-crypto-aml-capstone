@@ -1,0 +1,51 @@
+schema_version: 1.0.0
+phase: PHASE_25B
+profile: gcn_convergence_and_topology_v1
+dataset_id: elliptic
+split_id: elliptic_temporal_v1
+model_name: gcn
+topology: real
+seed: 13
+seeds: [13, 29, 42, 71, 101]
+selection_metric: validation_average_precision
+threshold_policy: validation_f1_maximum
+loss: weighted_bce
+training:
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 100
+  early_stopping_patience: 20
+  learning_rate: 0.003
+  weight_decay: 0.0001
+  gradient_clip: 5.0
+  amp: false
+  pin_memory: true
+  non_blocking_transfers: true
+models:
+  gcn: {hidden_dim: 64, layers: 2, dropout: 0.2}
+  graphsage: {hidden_dim: 64, layers: 2, dropout: 0.2}
+  gat: {hidden_dim: 64, layers: 1, dropout: 0.15}
+  temporal_gnn:
+    hidden_dim: 64
+    dropout: 0.2
+    available_channels: [temporal]
+  cetra_motif_elliptic:
+    hidden_dim: 64
+    dropout: 0.2
+    available_channels: [temporal, structural, motif]
+monitoring:
+  nvidia_smi_interval_seconds: 0.2
+  alert_budgets: [25, 100, 500]
+  calibration_bins: 10
+execution:
+  device: cuda
+  allow_cpu_fallback: false
+  single_gpu_queue: true
+  preserve_checkpoint: true
+  preserve_validation_predictions: true
+  test_partition_access: forbidden
+scientific_contract:
+  feature_view: STRICT_SOURCE_LOCAL_93
+  aggregate_elliptic_features_in_model_input: false
+  topology_randomization: destination_permutation_within_destination_time_strata
+  shuffled_degree_policy: preserve_exact_directed_in_and_out_degrees
+  test_partition_access: forbidden

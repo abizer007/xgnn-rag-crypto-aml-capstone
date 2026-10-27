@@ -1,0 +1,41 @@
+schema_version: "1.0.0"
+phase: PHASE_25B
+profile: native_amlsim_cetra_motif_corrected_v1
+execution_status: PROTOCOL_PREPARED_ADAPTER_PENDING
+dataset_id: amlsim
+split_id: amlsim_temporal_v1
+implementation: src/cetra_aml/models/cetra_motif.py
+seeds: [13, 29, 42, 71, 101]
+selection_metric: validation_average_precision
+training:
+  device: cuda
+  allow_cpu_fallback: false
+  maximum_epochs: 200
+  minimum_diagnostic_epochs: 100
+  early_stopping_patience: 20
+  preserve_complete_learning_curve: true
+  test_partition_access: forbidden
+variants:
+  full:
+    active_channels: [temporal, subgraph, motif, relation]
+    auxiliary_losses: enabled
+  without_motif:
+    active_channels: [temporal, subgraph, relation]
+    auxiliary_losses: enabled
+  without_relation:
+    active_channels: [temporal, subgraph, motif]
+    auxiliary_losses: enabled
+  without_auxiliary_losses:
+    active_channels: [temporal, subgraph, motif, relation]
+    auxiliary_losses: disabled
+    lambda_subgraph: 0.0
+    lambda_typology: 0.0
+    lambda_camouflage: 0.0
+    lambda_cross_scale: 0.0
+  temporal_baseline:
+    active_channels: [temporal]
+    auxiliary_losses: disabled
+scientific_boundary: >-
+  This is the native AMLSim four-channel architecture. It is not the Elliptic portable
+  three-channel adapter and must not be reported as interchangeable with that adapter.
+

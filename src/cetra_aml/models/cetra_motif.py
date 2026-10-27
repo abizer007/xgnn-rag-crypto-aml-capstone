@@ -179,6 +179,7 @@ class CetraMotifModel(nn.Module):
             raise ValueError(f"unsupported Phase 7 model: {model_name}")
         self.model_name = model_name
         hidden_dim = int(config["hidden_dim"])
+        self.hidden_dim = hidden_dim
         fusion_dim = int(config.get("fusion_dim", hidden_dim))
         if fusion_dim != hidden_dim:
             raise ValueError("the compact Phase 7 implementation requires fusion_dim == hidden_dim")
@@ -269,24 +270,39 @@ class CetraMotifModel(nn.Module):
         motif_roles: torch.Tensor,
         relation_features: torch.Tensor,
     ) -> tuple[torch.Tensor, torch.Tensor, torch.Tensor]:
-        """Encode and gate the four causally available channels per transaction."""
-        event = self.temporal_encoder.encode_events(
-            node_features,
-            endpoints,
-            source_history,
-            destination_history,
-            source_mask,
-            destination_mask,
+        """Encode active channels and exclude inactive paths before fusion.
+
+        A disabled channel is represented by a detached zero embedding.  Its encoder is not
+        evaluated, its values cannot enter the gate input or motif-conditioned pooling, and its
+        channel-specific parameters therefore receive no prediction-objective gradient.
+        """
+        zero = edge_features.new_zeros((len(edge_features), self.hidden_dim))
+        if "temporal" in self.active_channels:
+            event = self.temporal_encoder.encode_events(
+                node_features,
+                endpoints,
+                source_history,
+                destination_history,
+                source_mask,
+                destination_mask,
+            )
+            event = self.event_norm(event + self.event_feature_projection(edge_features))
+        else:
+            event = zero
+        subgraph = (
+            self.subgraph_encoder(subgraph_features) if "subgraph" in self.active_channels else zero
         )
-        event = self.event_norm(event + self.event_feature_projection(edge_features))
-        subgraph = self.subgraph_encoder(subgraph_features)
-        motif = self.motif_encoder(motif_roles)
-        relation = self.relation_encoder(
-            source_history,
-            destination_history,
-            source_mask,
-            destination_mask,
-            relation_features,
+        motif = self.motif_encoder(motif_roles) if "motif" in self.active_channels else zero
+        relation = (
+            self.relation_encoder(
+                source_history,
+                destination_history,
+                source_mask,
+                destination_mask,
+                relation_features,
+            )
+            if "relation" in self.active_channels
+            else zero
         )
         channels = torch.stack((event, subgraph, motif, relation), dim=1)
         gate_logits = self.fusion_gate(torch.cat((event, subgraph, motif, relation), dim=1))

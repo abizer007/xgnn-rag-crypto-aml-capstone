@@ -155,3 +155,25 @@ research_sources/papers/*.pdf
 # Phase20 local workflow state and isolated optional dashboard environment
 data/dashboard/
 .venv-dashboard/
+
+# Public-release hygiene: local bundles, private receipts, and generated publication intermediates
+/*.zip
+evaluation_registry/phase25h/owner_authorization.json
+evaluation_registry/phase25h_post_assessment/verification.json
+capstone_report/final_2026_27/
+research_sources/templates/
+paper/springer_final/CETRA_AML_Publication_Evidence.zip
+paper/springer_final/CETRA_AML_Publication_Evidence.zip.sha256
+paper/springer_final/CETRA_AML_Springer_Nature_Overleaf.zip
+paper/springer_final/CETRA_AML_Springer_Nature_Overleaf.zip.sha256
+paper/springer_final/template_original/
+paper/springer_final/audits/build/
+paper/springer_final/audits/rendered/
+paper/springer_final/audits/figure_runtime.md
+paper/springer_final/audits/template_manual_extracted.txt
+paper/springer_final/source/*.aux
+paper/springer_final/source/*.bbl
+paper/springer_final/source/*.blg
+paper/springer_final/source/*.log
+paper/springer_final/source/*.out
+paper/springer_final/source/sn-article.pdf
